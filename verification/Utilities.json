@@ -1,0 +1,40 @@
+{
+  "model": "calculated, provisional, no test measurements",
+  "rated_bus_V": 48.0,
+  "bus_budget_A": 8.0,
+  "allocated_W": 384.0,
+  "lead_max_drop_V": 0.3326,
+  "lead_total_loss_W": 1.792,
+  "wire_65C_ohm_per_m": 0.028244,
+  "mechanical_peak_out_W": 3.7509,
+  "mechanical_peak_negative_W": 3.9095,
+  "negative_cycle_J": 42.3321,
+  "negative_avg_W": 0.3887,
+  "kinetic_peak_J": 0.04974,
+  "dsr_trip_V": 53.0,
+  "dsr_switches": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "dsr_nominal_capacitance_F": 0.0088,
+  "dsr_only_J_at_48V": 10.138,
+  "dsr_48to53_J": 2.222,
+  "bleed_ohm": 2200.0,
+  "bleed_W_at_53V": 1.2768,
+  "bleed_dsr_only_53to10_s": 32.29,
+  "each_valve_nominal_A": 0.1083,
+  "coils_25v2_A": 0.3413,
+  "q1_through_q4_budget_A": 0.3713,
+  "board_external_loads_A": 0.6113,
+  "estimated_vol_ml": {
+    "AH3": 18.43,
+    "AH4": 17.6
+  },
+  "one_pad_ideal_45kPa_N": 9.048,
+  "test_piece_weight_N": 0.588,
+  "center_to_innermost_surface_P5_mm": 19.173
+}

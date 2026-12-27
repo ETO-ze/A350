@@ -40,3 +40,9 @@ python -m engineering.vendor_fit /path/to/vendor_step
 ~~~
 
 最后一项只读本机的 [原厂资料](https://github.com/RobStride/Product_Information/tree/500f0ff470bcde4050efdabd37adabc5b977c3c9/Product%20Literature/CAN2.0)。按 [脚本](../engineering/vendor_fit.py) 的 FILES 列表放置四个原始 STP，可简命名为 RS00.stp、RS03.stp、RS06.stp 和 RS05.stp，程序会先比较文件标识。
+
+### 现场电源与气路
+
+- [BranchPower.csv](BranchPower.csv) 按六条 48 V 动力支路各自的毛坯长度和分配电流估算含来回的电压损失。不含触点和启动电流。
+- [Utilities.json](Utilities.json) 包含再生功率积分、初选耗能阈值和静态放电估算、24 V 线圈负载、气管容积。放电时间不作检修依据。用 `python -m engineering.utilities` 可重算。
+- [接点通断](../wiring/Station/ContactTest.csv) 按理想无源网络对照 34 组期望值，不能替代实物测量。用 `python -m engineering.installation` 可重建。

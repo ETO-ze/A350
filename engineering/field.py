@@ -60,8 +60,8 @@ def prepare():
             prev=st
         cut(wire+'-R','S2.J'+str(12+2*j)+'.3','REF'+str(j),1,'24 AWG 黑',45,55,'柜内参考点，禁止承担动力回流',240)
     for tag,n,ref in [('EM',8,'MT'),('SL7',3,'LS7'),('SL8',3,'LS8')]:
-        cut(tag,'X41 / PS2',ref,n,'M8 直出柔性成品' if n==8 else 'SQ 配套柔性线',stations[tag]+L[tag],140,'插头外径及成型尾套先试配。多余长度留在柜端',650,5000)
-    for k,a in zip(['AHLOCK','AHUNLOCK','AH5','AH3','AH4'],['V1.L','V1.U','V2.OUT','EJ3.V','EJ4.V']):
+        cut(tag,{'EM':'X41 / BT','SL7':'X41 / PS2','SL8':'X41 / B8'}[tag],ref,n,'M8 直出柔性成品' if n==8 else 'SQ 配套柔性线',stations[tag]+L[tag],140,'插头外径及成型尾套先试配。多余长度留在柜端',650,5000)
+    for k,a in zip(['AHLOCK','AHUNLOCK','AH5','AH3','AH4'],['TL.A','TU.A','V2.2','TV3.A','TV4.A']):
         cut(k,a,'MC-'+k[2:],1,'PU Ø4 × 0.75',stations[k]+L[k],120,'管壁热缩双端标号。套管避开插入段，按实物加计插深并方切',650)
     for x in source('ToolTubes.csv'):
         t=x['tube']
