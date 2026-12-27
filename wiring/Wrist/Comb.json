@@ -1,0 +1,12 @@
+{
+  "step_mm": 0.05,
+  "lead_count": 22,
+  "pairs": 231,
+  "outer_radius_mm": 11.5,
+  "ELBOW_pair_mm": 0.4,
+  "P0_min_pair_mm": 0.18607,
+  "P0_min_wall_mm": 0.28559,
+  "min_radius_mm": 47.60667,
+  "max_growth_mm": 2.67317,
+  "limits": "Separate 90 degree elbow and straight envelope to s370 (AX-01,02) or s424. Fixed cold gauge only. Excludes M1 emergence after s370, splice body, installation tolerances, deformation, friction and connectors."
+}

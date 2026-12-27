@@ -1,0 +1,16 @@
+{
+  "scope": "R350 offline approach and retreat, 10 ms sampled inverse dynamics. Q1-B hardware, nominal harness lumps, two 0.35 shims. No drive friction, reflected inertia, brakes, compliance, emergency stops, drop, impact, hose drag or thermal qualification.",
+  "loads": 9,
+  "carrier": "300g",
+  "axis": "J2",
+  "gear": "RS03",
+  "rigid_peak_Nm": 13.47393,
+  "rms_Nm": 8.62794,
+  "scaled_peak_Nm": 18.86351,
+  "reference_Nm": 20.0,
+  "ratio": 1.06025,
+  "spare_Nm": 1.13649,
+  "event": "test_lift",
+  "second": 32.96,
+  "nominal_frames": 7221
+}

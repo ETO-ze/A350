@@ -1,0 +1,301 @@
+{
+  "centre": [
+    -210.0,
+    280.0,
+    40.0
+  ],
+  "radius": 350.0,
+  "fixture": {
+    "W11": {
+      "holes": 70,
+      "removed_mm3": 547.3911,
+      "screws": [
+        {
+          "id": "Nest-T1-1.01",
+          "base": "Nest-T1-1",
+          "hole": 1,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 11.5,
+          "engagement": 10.5,
+          "max_depth": 16.0,
+          "note": "",
+          "receiving_hole": 67,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.02",
+          "base": "Nest-T1-1",
+          "hole": 2,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 11.5,
+          "engagement": 10.5,
+          "max_depth": 16.0,
+          "note": "",
+          "receiving_hole": 68,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.03",
+          "base": "Nest-T1-1",
+          "hole": 3,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 11.5,
+          "engagement": 10.5,
+          "max_depth": 16.0,
+          "note": "",
+          "receiving_hole": 69,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.04",
+          "base": "Nest-T1-1",
+          "hole": 4,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 11.5,
+          "engagement": 10.5,
+          "max_depth": 16.0,
+          "note": "",
+          "receiving_hole": 70,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        }
+      ],
+      "new_parts": 0,
+      "nearest_separate": [
+        [
+          6.0,
+          "Mark4"
+        ],
+        [
+          31.0,
+          "Nest-T1-2"
+        ]
+      ],
+      "moved": [
+        "Nest-T1-1",
+        "Mark31",
+        "Nest-T1-1.01",
+        "Nest-T1-1.02",
+        "Nest-T1-1.03",
+        "Nest-T1-1.04"
+      ],
+      "loaded_vs_fixed_contacts": [],
+      "min_land_mm_local_receiving_pair": [
+        40.277,
+        2,
+        53
+      ]
+    },
+    "S2": {
+      "holes": 70,
+      "removed_mm3": 547.3911,
+      "screws": [
+        {
+          "id": "Nest-T1-1.01",
+          "base": "Nest-T1-1",
+          "hole": 1,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 67,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.02",
+          "base": "Nest-T1-1",
+          "hole": 2,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 68,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.03",
+          "base": "Nest-T1-1",
+          "hole": 3,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 69,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.04",
+          "base": "Nest-T1-1",
+          "hole": 4,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 70,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        }
+      ],
+      "new_parts": 0,
+      "nearest_separate": [
+        [
+          5.2,
+          "Mark4"
+        ],
+        [
+          9.0,
+          "Nest-T1-2"
+        ],
+        [
+          26.5,
+          "Nest-T1-2.04"
+        ],
+        [
+          26.50056,
+          "Nest-T1-2.02"
+        ]
+      ],
+      "moved": [
+        "Nest-T1-1",
+        "Nest-T1-1.01",
+        "Nest-T1-1.02",
+        "Nest-T1-1.03",
+        "Nest-T1-1.04",
+        "Mark33"
+      ],
+      "loaded_vs_fixed_contacts": []
+    },
+    "FIO": {
+      "holes": 70,
+      "removed_mm3": 547.3911,
+      "screws": [
+        {
+          "id": "Nest-T1-1.01",
+          "base": "Nest-T1-1",
+          "hole": 1,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 67,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.02",
+          "base": "Nest-T1-1",
+          "hole": 2,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 68,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.03",
+          "base": "Nest-T1-1",
+          "hole": 3,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 69,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        },
+        {
+          "id": "Nest-T1-1.04",
+          "base": "Nest-T1-1",
+          "hole": 4,
+          "target": "W01",
+          "part": "SH4-22",
+          "m": 4,
+          "length": 22,
+          "grip": 8.5,
+          "engagement": 13.5,
+          "max_depth": 16.0,
+          "note": "沿用原 W11 螺钉",
+          "receiving_hole": 70,
+          "axis_delta_mm": 0.0,
+          "projection_mm": 0.0
+        }
+      ],
+      "new_parts": 0,
+      "nearest_separate": [
+        [
+          5.2,
+          "Mark4"
+        ],
+        [
+          9.0,
+          "Nest-T1-2"
+        ],
+        [
+          26.5,
+          "Nest-T1-2.04"
+        ],
+        [
+          26.50056,
+          "Nest-T1-2.02"
+        ]
+      ],
+      "moved": [
+        "Nest-T1-1",
+        "Nest-T1-1.01",
+        "Nest-T1-1.02",
+        "Nest-T1-1.03",
+        "Nest-T1-1.04",
+        "Mark33"
+      ],
+      "loaded_vs_fixed_contacts": []
+    }
+  }
+}

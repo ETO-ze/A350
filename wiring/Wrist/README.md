@@ -34,3 +34,13 @@ python -m engineering.flex_pack
 python -m engineering.flex_slip
 python -m engineering.flex_test
 ```
+
+## 穿台过渡与外圈
+
+[A350-P0.step](A350-P0.step) 拆出穿台到 P1 入口的 22 个实体。检查时先隐藏 Through-P0 和原 P0 总包络，保留胶圈。动力 01、02 只到 M1 分岔，其余到 P1。Y11 的压接实体、分支保护和实物变形未包含。P0 护套上部以 s = 0 起算，机台坐标 (−424 + s, −117 + Y偏, 56 + Z偏)。[成形站位](Comb.csv) 给三次 Hermite 曲线各点及切向斜率，孔出口横截面 (u,v) 随 90° 弯变成 (v,−u)。
+
+[逐线数据](CombCheck.csv) · [231 对平段间隙](CombPairs.csv) · [回读](CombStep.csv) · [容积校验](CombVolume.csv)。平段用 0.05 mm 采样并按导数上界扣除离散误差，标称外径下的对线间隙下界为 0.186，平段距护套内边下界为 0.285。曲线弯曲半径下界为 47.60。实际护套壁、线标与胶带也要占空间。成形检查通过后再固定，禁止灌封刚化。
+
+[外圈试验](../../mechanical/Reach/) 仅增加 T1 独立路径。按 [Range](Range.csv)、[分段量](Allowance.csv) 和 [全长最坏累加](Travel.csv) 更新两套工装的退让试装值。SL8 单段差约 6.66，各段差相加 17.41。试装给 25 可退让行程，检查端部是否仍然无拉力。累计行程、线长偏置与修配余量分开核对。
+
+复算命令为 `python -m engineering.comb`、`python -m engineering.comb_step` 和 `python -m engineering.flex_allowance`。

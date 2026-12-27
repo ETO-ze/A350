@@ -1,0 +1,81 @@
+{
+  "samples": 7221,
+  "signature": "2a684d8a315d9dc2ace11b55fc0bff8b9d94b12cf17e16cfd56178c2179fc658",
+  "domain_deg": [
+    [
+      -102.66506376504238,
+      43.213588569833426,
+      -101.89571193550663,
+      0.0,
+      -104.42422081325569,
+      -115.70074075958293
+    ],
+    [
+      115.70074075958293,
+      87.25193439873085,
+      -48.35054504061844,
+      0.0,
+      -65.16101331175416,
+      102.66506376504238
+    ]
+  ],
+  "max_deg_s": [
+    39.180443399865524,
+    11.6799725028919,
+    34.2608760763909,
+    0.0,
+    34.23765604659508,
+    39.180443399865524
+  ],
+  "max_deg_s2": [
+    80.62001533467367,
+    26.048658465072094,
+    76.68179369076711,
+    0.0,
+    92.52660552149905,
+    80.62001533467367
+  ],
+  "P3_n9_margin_mm": 1.852175368582948,
+  "pick": [
+    -210.0,
+    280.0,
+    40.0
+  ],
+  "drop": [
+    -214.0,
+    155.0,
+    40.0
+  ],
+  "max_radius": 350.0,
+  "height_before_retract": 326.0,
+  "scope": "Offline W01E proof, not a live recipe. Two T1 fixtures separately, Q1 wrist, extended shoulder loop. Rigid and loom vs parts at 10 ms, branch pairs at 100 ms. Nominal discrete geometry. No sag, tolerances, sample interpolation, safety claim or load certification.",
+  "W11": {
+    "timestep_s": 0.01,
+    "sample_count": 7221,
+    "triangles": 558422,
+    "groups": 35,
+    "narrow_phase": 125518,
+    "accepted_interfaces": [
+      "Nest-T1-1 / P01",
+      "P02 / hook-L",
+      "P02 / hook-R",
+      "QC-M / T1-QC"
+    ],
+    "other_contacts": {}
+  },
+  "WB1": {
+    "timestep_s": 0.01,
+    "sample_count": 7221,
+    "triangles": 572826,
+    "groups": 35,
+    "narrow_phase": 125431,
+    "accepted_interfaces": [
+      "Nest-T1-1 / P01",
+      "P02 / hook-L",
+      "P02 / hook-R",
+      "QC-M / T1-QC"
+    ],
+    "other_contacts": {}
+  },
+  "dress": {}
+}

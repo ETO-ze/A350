@@ -28,11 +28,11 @@ def tests(tag):
     for q in np.linspace(a,b,int(b-a)+1):yield q,0.
 def normal(a):
     return a/np.maximum(np.linalg.norm(a,axis=-1,keepdims=True),1.e-12)
-def track(tag,q,r,n):
+def track(tag,q,r,n,*,route=flex.paths):
     x=[0.,70.,-70.,0.,-79.,0.]
     x[{'P1':0,'P2':1,'P3':2,'P4':4,'P5':5}[tag]]=q
     x[3]=r
-    p=flex.paths(x,only={tag},n=n)[tag].p
+    p=route(x,only={tag},n=n)[tag].p
     dp=np.diff(p,axis=0)
     s=np.r_[0.,np.cumsum(np.linalg.norm(dp,axis=1))]
     T=normal(dp)
@@ -65,8 +65,8 @@ def track(tag,q,r,n):
     return p,s,tang,U,V,residual
 def blend(x,start):
     return .5-.5*np.cos(math.pi*np.clip((x-start)/95.,0.,1.))
-def one(tag,q,r,phase=None,n=24,*,tap=None):
-    p,s,t,U,V,res=track(tag,q,r,n)
+def one(tag,q,r,phase=None,n=24,*,tap=None,route=flex.paths):
+    p,s,t,U,V,res=track(tag,q,r,n,route=route)
     ix={'P1':0,'P2':1,'P3':2,'P4':4,'P5':5}[tag]
     pre=profile(ix);post=profile(ix+1)
     uv0=np.array([e[:2]for e in pre.values()])
