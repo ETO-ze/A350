@@ -1,0 +1,11 @@
+{
+  "old_links": 157,
+  "links": 173,
+  "ports": 314,
+  "static_pairs": 49141,
+  "topology_changes": 0,
+  "contact_cases": 34,
+  "added_X51_poles": 16,
+  "loads_disconnected": true,
+  "note": "Net and contact model only. Physical checks remain open."
+}

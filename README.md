@@ -23,6 +23,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
+| [柜装版](wiring/Cabinet/) · [32 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、173 条接线、37 条气路与排气要求。选用柜装版时用本目录的下料表和线标 |
 | [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
 | [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧、10 个镜头，控制盒和底板另有 230 帧拆盖动画 |
@@ -38,6 +39,10 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 ![控制盒与端子底板](docs/images/Patch.png)
 
 左侧 S2 保留六层、绿色阻焊和两面装件。右侧 FIO1 为独立的两层现场接口板，接 24 V 阀和传感器。两块板都提供嘉立创 EDA 专业版原始工程。控制盒用两只深红色尼龙上罩，便于分别拆检。端子底板可以单独加工，已接到控制板的一侧可按 [开盖俯视图](docs/images/PatchPlan.png) 逐根核对。
+
+![机座下的配电与气路](docs/images/CabinetPair.png)
+
+按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。[柜版裁线表](wiring/Cabinet/Cut.csv)已计入柜内转接与穿台段。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。两套下料表请勿叠加。
 
 ### 350 mm 与 300 g 的含义
 

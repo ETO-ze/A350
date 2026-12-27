@@ -3,7 +3,6 @@ from .paper import *
 from .export import writecsv
 from .installation import OUT,CAB
 def labels():
-    q=Sheet(OUT/'A350-Tags.pdf','A350  /  接线双端标记','TAG',(210.,297.))
     endpoints=[]
     can={r[2]:r[0] for r in read(CAB/'Conductors.csv')if r[0].startswith('C0')}
     for r in read(CAB/'Conductors.csv'):
@@ -14,13 +13,17 @@ def labels():
         if not name.startswith('EX'):endpoints.append((name,a,b,'P',''))
     assert len(can)==6 and sum(bool(i[-1])for i in endpoints)==6
     assert len(endpoints)==len(set(t[0] for t in endpoints))==243
-    for i in range(3):
+    print_tags(OUT,'A350-Tags.pdf',endpoints)
+def print_tags(folder,filename,endpoints,rev='P1',title='双端线标'):
+    q=Sheet(folder/filename,'A350  /  '+title,'TAG',(210.,297.))
+    pages=(len(endpoints)+80)//81
+    for i in range(pages):
         # 81 pairs per page. Port numbers, not wire colours, identify the ends.
         if i:q.c.showPage()
         q.pages.append(i)
         q.text(10,13.8,'A350',16,R,'Mono')
-        q.text(34,13.6,'双端线标     /     上排本端，下排去向',11,BK,'Bold')
-        q.text(200,13.5,f'P1    /    {i+1:02}   OF   03',10,R,'Mono','R')
+        q.text(34,13.6,title+'     /     上排本端，下排去向',11,BK,'Bold',maxw=119)
+        q.text(200,13.5,f'{rev}    /    {i+1:02}   OF   {pages:02}',10,R,'Mono','R')
         q.text(10,21,'每对左右两张。E 为电线，P 为气管。浅色边为裁切线。实际标签须用耐磨材料，避开弯曲区。',9,T,maxw=190)
         for j,(name,a,b,k,also)in enumerate(endpoints[81*i:81*i+81]):
             Y=26+9.15*(j//3);X=10+64*(j%3)
@@ -38,7 +41,7 @@ def labels():
         for x in [150,200]:q.line(x,280.6,x,283.4,BK,.25)
         q.text(175,280.3,'50 mm',8.3,T,'Mono','C')
     q.save();audit(q.path,(210,297))
-    writecsv(OUT/'TagData.csv',['介质','线号','机内别名','本端','去向'],
+    writecsv(folder/'TagData.csv',['介质','线号','机内别名','本端','去向'],
         [[k,name,also,a,b] for name,l,r,k,also in endpoints for a,b in [(l,r),(r,l)]])
     print('tag pairs',len(endpoints))
 if __name__=='__main__':labels()

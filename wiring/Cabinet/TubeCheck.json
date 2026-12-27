@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    "A350-DC",
+    "A350-Air",
+    "A350-Bench"
+  ],
+  "obstructions": 1100,
+  "solids": 30,
+  "exact": 764,
+  "tube_pairs_exact": 144,
+  "hits": [],
+  "endpoint": "socket face or gland, HA ends at C81 outer slot",
+  "coordinate": "world mm, shares A350-Station base"
+}

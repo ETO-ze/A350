@@ -143,7 +143,7 @@ def motors(n):
     for k in ['DSR.3','DSR.8','PS0.4','PS1.4','PS2.4','PS6A.4','PS6B.4',
               'V1.PE','V2.PE','V3.PE','E01.BOND','R01.BOND','FRAME.BOND','W30.BOND','W01.BOND']:
         n.add('EQ','PE.'+str(n.no['EQ']+1).zfill(2),k,'等电位接口','黄绿，按保护设计','接口清单，导体和连接按现场保护设计，禁止接 0V 端')
-def verify(n):
+def verify(n,folder=OUT):
     g=n.groups()
     for j,x in enumerate(['M1','M2V','M3','M4','M5','M6'],1):
         assert g(x+'.VBAT+')==g('VM+.IN')==g('RD.1')==g('DSR.4')
@@ -192,7 +192,7 @@ def verify(n):
     assert g('PS48.+')==g('PROT.IN+')!=g('PROT.OUT+')
     assert len(set(x[0]for x in n.rows))==len(n.rows)
     for r in source('Terminals.csv',CAB):assert r['端子号'] in n.used
-    writecsv(OUT/'ContactTest.csv',['回路','A','B','合闸或触发状态','逻辑接通'],tests)
+    writecsv(folder/'ContactTest.csv',['回路','A','B','合闸或触发状态','逻辑接通'],tests)
     return len(tests)
 def main():
     n=Net();console(n);tools(n);motors(n)
