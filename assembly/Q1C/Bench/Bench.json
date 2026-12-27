@@ -1,0 +1,9 @@
+{
+  "scope": "J6 u,d,v axes. Isolated subassembly. Approximate screw solids. Loose rigid sleeves, two dummy plugs and 16.8 gauge. No actual cable, preloads, threads, wrist, supplier tool changer, live I/O or human reach. Approach points 1 mm apart, last 1 mm by 0.1 mm. Rigid pair overlap threshold 0.001 cubic mm. Exploded view for identification only.",
+  "solids": 22,
+  "steps": 13,
+  "stations": 532,
+  "exact_pairs": 740,
+  "tool_positions": 10,
+  "conflicts": 0
+}

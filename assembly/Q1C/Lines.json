@@ -1,0 +1,140 @@
+{
+  "scope": "Desk check only. Air, PE and electrical endpoints remain distinct. Through-links only, no continuity inferred across fuses, relays or a tool. Seven additional site bonding topics not physical line IDs.",
+  "records": 269,
+  "kinds": {
+    "IN": 59,
+    "CP": 158,
+    "PE": 15,
+    "AIR": 37
+  },
+  "stock_count": 136,
+  "two_ended_labels": 261,
+  "exhaust": 8,
+  "local_aliases": 6,
+  "terms": 44,
+  "through": 36,
+  "parked": 8,
+  "X51": 16,
+  "additional_bonds": 7,
+  "paths": {
+    "CAN1H": [
+      "CN-01",
+      "CN-02",
+      "CN-03",
+      "CN-04",
+      "CN-05"
+    ],
+    "CAN1L": [
+      "CN-06",
+      "CN-07",
+      "CN-08",
+      "CN-09",
+      "CN-10"
+    ],
+    "CAN2H": [
+      "CN-12",
+      "CN-13",
+      "CN-14",
+      "CN-15",
+      "CN-16"
+    ],
+    "CAN2L": [
+      "CN-17",
+      "CN-18",
+      "CN-19",
+      "CN-20",
+      "CN-21"
+    ],
+    "LS7.4": [
+      "VL-17",
+      "SA11"
+    ],
+    "LS8.4": [
+      "TX-35",
+      "VL-10",
+      "VL-11",
+      "I08-2"
+    ],
+    "X41.08": [
+      "TX-26",
+      "I03-2"
+    ],
+    "MT.7": [
+      "TX-32",
+      "I07-2"
+    ],
+    "MT1.1": [
+      "TC-01"
+    ],
+    "MT2.3": [
+      "TC-02"
+    ],
+    "X31.03": [
+      "S02-3"
+    ],
+    "PS2.3": [
+      "TX-23",
+      "SA12",
+      "I02-2"
+    ],
+    "V2.PE": [
+      "EQ-09"
+    ],
+    "AHLOCK": [
+      "AHLOCK"
+    ],
+    "T2-3": [
+      "AT3"
+    ]
+  },
+  "synthetic_changes_rejected": [
+    [
+      "Cabinet/TagData",
+      "TX-01"
+    ],
+    [
+      "Cabinet/TubeList",
+      "AH3"
+    ],
+    [
+      "Cabinet/Bonding",
+      "EQ-01"
+    ],
+    [
+      "Wrist/Termination",
+      "SL7"
+    ],
+    [
+      "Wrist/Stock",
+      "LINE-25"
+    ],
+    [
+      "Wrist/Cut",
+      "AH5"
+    ],
+    [
+      "Wrist/Trim",
+      "SL7"
+    ],
+    [
+      "Cabinet/WireList",
+      "TX-28"
+    ],
+    [
+      "Cabinet/Continuity",
+      "TX-01"
+    ],
+    [
+      "Cabinet/X51",
+      "X51.01"
+    ],
+    [
+      "Terminals",
+      "X41.04"
+    ],
+    [
+      "Conductors",
+      "I02-1"
+    ]
+  ]
+}

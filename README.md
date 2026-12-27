@@ -6,7 +6,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 ![A350 Q1-C 台上机构](docs/images/Q1Bench.png)
 
-**新制从这里开始**　[装配次序](assembly/Q1C/) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
+**新制从这里开始**　[装配次序](assembly/Q1C/) · [腕部试装与逐点接线册](assembly/Q1C/A350-Q1C.pdf) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
 
 [整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,959 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
 
@@ -18,6 +18,8 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。以上视频均由模型生成。早期全站动画保留 462 件安装基准。实际装载用 P11、B99 或 C6 各自图纸，腕部和台架以 Q1-C 为准。
 
 </details>
+
+[查 269 条连接与逐点记录](assembly/Q1C/#工位上怎样查图)也可以在仓库根运行 `python -m a350 wire LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire V1.1 --family AIR`。
 
 ### 先选要搬的工件
 

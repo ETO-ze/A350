@@ -16,6 +16,8 @@ def parse(argv=None):
     seat_command(commands)
     from .quote import command as quote_command
     quote_command(commands)
+    from .linebook import command as wire_command
+    wire_command(commands)
     loom.command(commands)
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
     d.add_argument("--out",type=Path)
@@ -77,6 +79,9 @@ def main(argv=None):
             write(a.save,d)
         dump(d)
         return 0 if d['status']=='within_screen' else 2
+    elif k=='wire':
+        from .linebook import trace
+        d=trace(a.key,direct=a.direct,family=a.family)
     elif k=='quote':
         from .quote import run as quote_run
         d=quote_run(a)
