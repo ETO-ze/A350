@@ -6,9 +6,9 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 ![A350 全站和相机](docs/images/Station.png)
 
-[完整 Blender 工作站](blender/A350-Station-Vision.blend) · [直接看分拣视频](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
+[完整 Blender 工作站](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
 
-双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算，视频为约三倍速的三维演示。
+双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。两部视频均由模型生成。
 
 | 入口 | 内容 |
 |---|---|

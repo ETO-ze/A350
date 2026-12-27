@@ -200,7 +200,7 @@ def build(sc,d,save):
     return [overview,motion,story,hero,close,change,optical,wrist,eye,guide],parts,a,items
 def main():
     args=sys.argv[sys.argv.index('--')+1:] if '--'in sys.argv else []
-    proof='proof'in args;save=not proof or 'write'in args;shots=set(args)-{'proof','write'}
+    proof='proof'in args;save=(not proof or 'write'in args)and 'stills'not in args;shots=set(args)-{'proof','write','stills'}
     sc=start();d=getdata('arm')
     cams,parts,a,items=build(sc,d,save)
     if save:

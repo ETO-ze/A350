@@ -46,14 +46,15 @@ def run():
     proof='proof' in args
     lo,hi=map(int,args[:2]) if not proof and len(args)>1 else (0,10**6)
     sc=bpy.context.scene
-    if sc.frame_end!=2725 or len([o for o in sc.objects if 'harness_id'in o])!=29:
+    if (sc.frame_end!=2725 or len([o for o in sc.objects if 'harness_id'in o])!=29
+        or len([o for o in sc.objects if o.name.startswith('Aruco 4x4')])!=10):
         raise ValueError('Load A350-Station-Vision.blend first')
-    folder=ROOT/'build'/('motion-preview' if proof else 'motion')
+    folder=ROOT/'build'/('vision-test' if proof else 'vision-film')
     folder.mkdir(exist_ok=True,parents=True)
     use_device(sc)
     sc.render.engine='CYCLES';sc.render.use_persistent_data=True
-    sc.view_settings.exposure+=.31
-    sc.cycles.samples=6 if proof else 26
+    sc.view_settings.exposure+=.39
+    sc.cycles.samples=6 if proof else 32
     sc.cycles.use_denoising=True
     sc.cycles.max_bounces=5
     sc.render.resolution_percentage=100

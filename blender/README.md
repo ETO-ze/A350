@@ -52,3 +52,16 @@ python -m engineering.buildbook
 ~~~
 
 第 2 条命令还生成每组零件的可见区域，用于在工序页标注。第 4 条命令在 existing 后加 proof 可出低采样小图，配合最后一条追加 --proof 在 build/blender 下打样。成品按 2000 × 1600 像素输出，PDF 中引线和表格为矢量。
+
+## 从关键帧制作分拣影片
+
+[高清影片](../simulation/A350-studio.mp4)使用 Vision 的 462 件工作站。时间轴按正序采样，以 21 个镜头覆盖从第 1 帧到 2725 帧的整个循环。[F 曲线检验](../verification/Studio.json)重新读取六个关节在剪辑表全部 1262 个时刻的角度，对照 10 ms 参考数据插值，最大差 0.000152° 以内。这个差值只反映关键帧和数值换算，无法推断实体精度。[视频核验](../verification/Movies.json)记录两份 MP4 的解码帧数、尺寸和散列。
+
+~~~powershell
+blender -b --factory-startup --disable-autoexec blender/A350-Station-Vision.blend --python-exit-code 1 -P blender/motion.py -- 0 1262
+ffmpeg -framerate 25 -start_number 0 -i "build/vision-film/%05d.png" -frames:v 1262 -an -c:v libx264 -crf 19 -preset slow -pix_fmt yuv420p -movflags +faststart -y simulation/A350-studio.mp4
+blender -b --factory-startup --disable-autoexec blender/A350-Station-Vision.blend --python-exit-code 1 -P blender/film_check.py
+python -B -m simulation.verify_movies
+~~~
+
+渲染参数的起始号包含在内，结束号不包含。使用 proof 代替两个数字可为每个镜头试渲一帧。正式渲染会续用目录中的完整 PNG，修改轨迹、颜色或镜头后先把上次输出另存到别处。最后一步也检查仓库的 WebGL 回放影片，要求 OpenCV 能读取 H.264。

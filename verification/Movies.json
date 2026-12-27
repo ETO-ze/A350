@@ -1,0 +1,26 @@
+[
+  {
+    "name": "A350-cycle.mp4",
+    "resolution": [
+      1600,
+      900
+    ],
+    "fps": 30,
+    "decoded": 1119,
+    "seconds": 37.3,
+    "min_sample_stddev": 60.811,
+    "sha256": "e7f7c0de386353a2022e76208ea0706552b003eeb7a662e1fe7738449032933c"
+  },
+  {
+    "name": "A350-studio.mp4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 25,
+    "decoded": 1262,
+    "seconds": 50.48,
+    "min_sample_stddev": 42.179,
+    "sha256": "fc0f9b9987e56033c290e610e84447ddd22a274dff070df1788726da732dc63d"
+  }
+]

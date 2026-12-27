@@ -1,0 +1,25 @@
+{
+  "frames": 1262,
+  "shots": 21,
+  "points_per_axis": [
+    3924,
+    8472,
+    8472,
+    483,
+    8472,
+    3924
+  ],
+  "fps": 25,
+  "model_seconds": 108.96,
+  "file_seconds": 50.48,
+  "max_deg_by_joint": [
+    0.0001375,
+    5.7e-05,
+    0.0001327,
+    3.5e-06,
+    0.0001516,
+    0.0001375
+  ],
+  "rms_deg": 1.481e-05,
+  "reference": "Saved joint F-curves sampled at edl.csv blend_frame versus cycle.csv linearly interpolated at 10 ms."
+}
