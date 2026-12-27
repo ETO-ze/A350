@@ -122,7 +122,7 @@ class Witness:
             nn=0;issues=[]
             exclude={'Tubes','Field',src}
             prefix='CP01-'if src=='DC'else'CP02-'
-            if src=='top':exclude.update({'clamp','DC','Air','panel','Arm','Dress','W30'})
+            if src=='top':exclude.update({'clamp','DC','Air','panel','Arm','Dress','W30','guide','liner','guide-screw'})
             wall=[k for k,typ in self.unit.items()if typ not in exclude and not (typ=='panel'and k.startswith(prefix))]
             guard=np.asarray([self.bb[k] for k in wall])
             nearest=(float('inf'),'','')

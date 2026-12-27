@@ -7,6 +7,20 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).parent))
 from core import *
+from wiring import rope
+
+def transfer():
+    data=getdata('transfer');top=coll('A350    /    Under-table breakout')
+    body=coll('H01    |   Split guides',top);cable=coll('H02    |   Harness',top)
+    for a in data['guides']:
+        col=material('H | '+a['hex'],a['hex'],.36 if a['kind']=='guide-screw'else .02,.41,.06)
+        t=solid(a['id']+'   /   '+a['part'],a['v'],a['f'],col,body,bevel=.07)
+        t['guide_id']=a['id'];t['guide_part']=a['part']
+    for a in data['wires']:
+        m='H | '+a['hex'];material(m,a['hex'],.02,.32,.14)
+        t=rope(a['id']+'   /   '+a['split']+' to '+a['target'],a['v'],a['od']/2,m,cable,None,4)
+        t['wire_H']=a['id'];t['cut_id']=a['cut'];t['nominal_mm']=a['length'];t['OD']=a['od']
+    return top
 
 def cyclorama(art):
     p=[(2150.,-900.05),(2700.,-900.05)]
@@ -59,6 +73,7 @@ def assemble():
              'FW6':'Nickel','FN8':'Nickel','S8':'Oxide','G-':'Rubber'}.get(code,'Basalt')
         t=solid(k+'   /   '+code,a['v'],a['f'],cmf,groups[kind],bevel=.0 if code in ('W30-F','G-')else (.106 if kind in ('panel','clamp')else .28))
         t['stand_id']=k;t['drawing']=code;t['kind']=kind;t['drawing_colour']=col
+    tray=transfer()
     art=coll('91   |   Survey cameras & light')
     cyclorama(art)
     softbox(art,(0.,106.,58.),1140.,.88)
@@ -66,7 +81,15 @@ def assemble():
     light('Control fill',(-25,25,-410),(955,-1070,-427),680,2330,(1.,.95,.86),art,400)
     light('Panel bounce',(-385,75,-510),(-822,-869,-670),534,900,(1.,.95,.93),art,230)
     light('Upper rim',(20,165,320),(-920,940,1308),480,6400,(.88,.92,1.),art,1060)
+    lights=coll('92   |   Harness inspection')
+    light('Inspection / A',(-465,-85,-142),(-540,-300,-363),210,133,(1.,.92,.81),lights,95)
+    light('Inspection / B',(-465,-85,-142),(-232,-80,-211),117,92,(.80,.89,1.),lights,203)
+    light('Inspection / C',(135,480,-155),(230,254,-519),292,372,(1.,.96,.88),lights,250)
     views=[
+     ('HPower',(-476,-292,-217),(-468,-59,-164),43.,None,1.54),
+     ('HRoute',(-364,-311,-302),(-472,-67,-156),51.,None,1.36),
+     ('HVideo',(-80,258,-518),(160,455,-220),30.8,None,1.45),
+     ('HGuide',(-401,-260,-255),(-502,-101,-128),72.,None,1.36),
      ('Workcell',(-1990.,-2630.,1040.),(-10.,119.,-101.),54.,None,.96),
      ('Chassis',(-1750,-2530,755),(0,140,-490),68.,1870.,1.27),
      ('Weldment',(-2050,-2210,1150),(0,161,-499),62.,1885.,1.19),
@@ -79,16 +102,17 @@ def assemble():
     cams={name:(camera('Cell   /   '+name,pt,ctr,art,f,w),ratio)for name,pt,ctr,f,w,ratio in views}
     sc.name='A350    /    Integrated cell'
     sc['scope']='Arm and utilities on the F frame. Nominal mechanical assembly only. No guarding, site services or floor anchors.'
-    sc['routes']='30 terminal services, 5 feedthroughs. The short CP01 leads inside the duct boundary are illustrative.'
+    sc['routes']='21 under-table electrical runs, 30 terminal services, 5 feedthroughs. The short CP01 leads inside the duct boundary are illustrative.'
     sc.camera=cams['Workcell'][0];sc.render.resolution_x=1920;sc.render.resolution_y=2000
     sc.render.filepath='//renders/Workcell-'
     sc.frame_set(876)
-    return sc,cams,groups,arm,cabinet
+    lights.hide_render=True;lights.hide_viewport=True
+    return sc,cams,groups,arm,cabinet,tray,lights
 
 def main():
     args=sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else []
     proof='proof'in args;save='write'in args;shots=set(args)-{'proof','write'}
-    sc,cams,groups,arm,cabinet=assemble()
+    sc,cams,groups,arm,cabinet,tray,lights=assemble()
     if save:
         assert all(Path(p).name=='A350-Cabinet.blend' for p in bpy.utils.blend_paths(absolute=True,packed=False) if p)
         assert not any(o.library for o in sc.objects)
@@ -99,9 +123,11 @@ def main():
     print('Workcell',len(sc.objects),len(cabinet.all_objects),len(arm.all_objects),flush=True)
     for name,(cam,ratio)in cams.items():
         if shots and name not in shots:continue
-        arm.hide_render=name not in ('Workcell','FrontFull')
+        arm.hide_render=name not in ('Workcell','FrontFull','FSlot') and not name.startswith('H')
         cabinet.hide_render=name in ('Weldment','FBench','FClamp')
         groups['panel'].hide_render=cabinet.hide_render
+        tray.hide_render=cabinet.hide_render
+        lights.hide_render=not name.startswith('H')
         for k in ['clamp','top','bench','sleeve']:groups[k].hide_render=name=='Weldment'
         for o in groups['bench'].objects:o.hide_render=arm.hide_render and o['drawing']=='S8'
         if name in ('FBench','FClamp'):groups['bench'].hide_render=True

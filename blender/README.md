@@ -2,7 +2,7 @@
 
 ![机械臂与腕部布线](../docs/images/Arm.png)
 
-[落地版 A350-Workcell.blend](A350-Workcell.blend)把机架、台面、桌面机械臂、视觉模组、两块柜板和管线放在同一个坐标系。沿用桌面版 2725 帧时间轴，机柜保持闭盖。切到 Cell / Workcell 看全站，FFront 和 FSide 查看控制与配气。内嵌 PCB 贴图，可单独打开。另见[空目录重开检查](A350-Workcell-Checks.json)与[台架尺寸和重建方式](../support/)。装配图里的隐藏件由渲染脚本按机位切换，源场景默认保留全部装机件。
+[落地版 A350-Workcell.blend](A350-Workcell.blend)把机架、台面、桌面机械臂、视觉模组、两块柜板和管线放在同一个坐标系。沿用桌面版 2725 帧时间轴，机柜保持闭盖。切到 Cell / Workcell 看全站，FFront 和 FSide 查看控制与配气。整站共 23 个机位。HRoute、HPower、HGuide 展示穿台接线与台下分路，HVideo 展示相机与照明成品线的中段承托。对应[十页装配图](../wiring/Transfer/A350-Transfer.pdf)。内嵌 PCB 贴图，可单独打开。另见[空目录重开检查](A350-Workcell-Checks.json)与[台架尺寸和重建方式](../support/)。装配图里的隐藏件由渲染脚本按机位切换，源场景默认保留全部装机件。
 
 [桌面版 A350-Station-Vision.blend](A350-Station-Vision.blend) 含 462 个机构零件、29 组线束与管线，另含灯光、相机、印记、5 段台面出线和运动坐标系。第 1 帧从观察位开始，第 2,725 帧结束，25 fps。时间轴可跳转至各道工序。按时间 t 秒查看时输入 1 + 25t 帧。六段活动线的控制点随时间变化，刚性段随安装座。10 个镜头从全景到导槽、腕部和视觉支架，按名称排序。
 

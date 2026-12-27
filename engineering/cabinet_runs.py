@@ -91,11 +91,12 @@ def ports():
     return e
 PORT=ports()
 class Grid:
-    def __init__(self):
+    def __init__(self,ports=None):
+        self.port=PORT if ports is None else ports
         on=defaultdict(set)
         for k,(a,f,lo,hi)in LANES.items():
             on[k].update((axis(k,lo),axis(k,hi)))
-        for _,(c,x),extra in PORT.values():on[c].add(x)
+        for _,(c,x),extra in self.port.values():on[c].add(x)
         for k,(a,f,lo,hi)in LANES.items():
             for j,(b,g,l,h)in LANES.items():
                 if a!=b and lo<=g<=hi and l<=f<=h:on[k].add(axis(k,g))
@@ -105,7 +106,7 @@ class Grid:
             for p,q in zip(a,a[1:]):
                 self.paths[p].append((q,tag));self.paths[q].append((p,tag))
     def path(self,a,b):
-        (p,(j,x),e),(q,(k,y),f)=PORT[a],PORT[b]
+        (p,(j,x),e),(q,(k,y),f)=self.port[a],self.port[b]
         if {a,b}=={'B0.10','VM0.8'}:
             return via(p,(329,p[1],98),(329,q[1],98),q)+e+f,'BOND',[]
         done=set();s=[(0.,x,[])]

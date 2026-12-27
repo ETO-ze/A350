@@ -1,4 +1,4 @@
-"""Single seven-group STEP, assembled from the published STEP documents.
+"""Single eight-group STEP, assembled from the published STEP documents.
 Placement, local geometry, names and imported colours are retained in XDE.
 """
 from .stand_check import UNITS
@@ -37,8 +37,8 @@ def make():
     title='A350-P1-CELL'
     TDataStd_Name.Set_s(root,TCollection_ExtendedString(title))
     names={};checks={};files={}
-    for i,key in enumerate(['Arm','Dress','Support','DC','Air','Tubes','Field'],1):
-        file,n=('support/A350-Support.step',194) if key=='Support'else UNITS[key]
+    for i,key in enumerate(['Arm','Dress','Support','DC','Air','Tubes','Field','Transfer'],1):
+        file,n=('support/A350-Support.step',194) if key=='Support'else ('wiring/Transfer/A350-Transfer.step',95)if key=='Transfer'else UNITS[key]
         path=ROOT/file;files[key]=hashlib.sha256(path.read_bytes()).hexdigest()
         prev={l.Tag()for l in labels(st)}
         load(path,doc)
@@ -64,7 +64,7 @@ def make():
     assert labelname(top)==title
     solid=st.GetShape_s(top)
     if not valid(solid,False):raise ValueError('invalid topology')
-    solids=len(list(sub(solid)));assert solids==1793
+    solids=len(list(sub(solid)));assert solids==1888
     for l in labels(st,top):
         part=ref(st,l);key=labelname(part)
         cur=signature(st,labels(st,part))
@@ -77,7 +77,7 @@ def make():
         assert max(errors)<.001,(key,max(errors))
         checks[key]=dict(count=len(cur),max_BB_delta_mm=round(max(errors),7),max_abs_volume_delta_mm3=round(max(dv),7))
         print('Checked',key,checks[key],flush=True)
-    assert len(checks)==7
+    assert len(checks)==8
     z=DEST/'A350-Workcell.step.zip';raw=dest.read_bytes()
     entry=zipfile.ZipInfo(dest.name,(2026,12,28,0,0,0))
     with zipfile.ZipFile(z,'w')as f:f.writestr(entry,raw,compress_type=zipfile.ZIP_DEFLATED,compresslevel=8)

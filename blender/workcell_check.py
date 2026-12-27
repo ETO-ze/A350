@@ -50,6 +50,14 @@ def check():
         for p,data in c['cells'].items():
             for a in data:compare(cabinet[p+'/'+a['ref']],a['v'],np.array(c['poses'][p]))
         for a in c['pipes']:compare(runs[a['id']],a['p'],np.array(c['poses']['CP02']),True)
+        h=getdata('transfer')
+        clips={o['guide_id']:o for o in sc.objects if 'guide_id'in o}
+        tails={o['wire_H']:o for o in sc.objects if 'wire_H'in o}
+        assert (len(clips),len(tails))==(74,21)
+        for a in h['guides']:compare(clips[a['id']],a['v'],np.eye(4))
+        for a in h['wires']:
+            assert abs(tails[a['id']].data.bevel_depth/K*2-a['od'])<.0001
+            compare(tails[a['id']],a['v'],np.eye(4),True)
         assert max(errors)<.0002
         with (ROOT/'simulation/data/cycle.csv').open(encoding='utf-8-sig')as f:track=list(csv.DictReader(f))
         assert len(track)==10897 and sc.frame_end==2725 and sc.render.fps==25
@@ -63,12 +71,12 @@ def check():
             angular.append(max(abs(math.degrees(f.evaluate(1+int(r['tick'])/4))*sgn-float(r[key]))for r in track))
         assert max(angular)<.001
         cams=len([o for o in sc.objects if o.type=='CAMERA'])
-        assert cams==19 and sc.camera.name.endswith('Workcell')
+        assert cams==23 and sc.camera.name.endswith('Workcell')
         result=dict(file=path.name,objects=len(sc.objects),stand_meshes=len(stand),cabinet_parts=len(cabinet),
             cabinet_curves=len(runs),points_checked=points,max_mm=round(max(errors),8),packed_maps=len(maps),
-            pcb_components=510,external_libraries=0,cameras=cams,frames=sc.frame_end,reference_ticks=len(track),
+            pcb_components=510,under_table_guides=len(clips),under_table_wires=len(tails),external_libraries=0,cameras=cams,frames=sc.frame_end,reference_ticks=len(track),
             max_joint_delta_deg=[round(k,8)for k in angular],
-            note='Stand, panels and cabinet ropes compared to mesh inputs. Joint F-curves compared to cycle.csv. No load or physical test.')
+            note='Stand, panels, underside cables, guides and cabinet ropes compared to mesh inputs. Joint F-curves compared to cycle.csv. No load or physical test.')
         (OUT/'A350-Workcell-Checks.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf8',newline='\n')
         print(result)
 if __name__=='__main__':check()

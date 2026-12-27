@@ -10,6 +10,7 @@ import numpy as np
 from a350.spec import ROOT
 from a350.kinematics import rx,ry,rz,offset
 from a350.bench import BOLT,PASS
+from a350.transfer_spec import machine
 from .geometry import (I,XP,YP,Part,box,rect,path,plate,cut,join,cyl,tube,bbox,move,
                        sub,props,circle,socket,valid,op,BRepAlgoAPI_Common)
 from .cabinet_layout import TRANS,mount,xyz,fmt
@@ -73,7 +74,7 @@ def misc():
 def tabletop():
     p=board();p.code='W30-F';p.desc='机架版工装台面';p.note='6061-T6'
     p.drill(CLAMP,9,note='机架夹紧')
-    return p
+    return machine(p)
 
 def build():
     parts=[];m=misc()
