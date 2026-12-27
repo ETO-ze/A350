@@ -1,22 +1,35 @@
-# A350 · 桌面六轴视觉分拣机械臂
+# A350 · 桌面六轴视觉分拣工作站
 
-A350 面向电子零件分拣、PCB 托片搬运和双工具自动对接。以已有的 [RoboBridge G4 S2](https://github.com/ETO-ze/RoboBridge-G4) 为主控，用独立 CAN 关节完成六轴运动。相机固定在工作台上方，平行夹爪和真空吸具各有独立的停放座。
+A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片，T2 双吸盘拾取轻薄试片，腕部在两个固定工位自动对接。上位机负责视觉和任务规划，RoboBridge G4 S2 用两条 CAN 总线分别连接底座至肘和前臂至末轴。
 
-**当前归档为概念版 01。** 350 mm 工作半径、300 g 净载和 280 g 工具总成均为设计目标。没有经过实物验证，装配包络不能直接下发加工或通电运行。
+**P1 为工程原型。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
-[五页方案](concept/A350-Design.pdf) · [设计文件索引](concept/README.md) · [初步预算](concept/Budget.csv) · [参考资料](concept/References.md)
+| 入口 | 内容 |
+|---|---|
+| [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。交叉滚子支承，六个一体式 CAN 关节，气动自动快换 |
+| [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
+| [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
+| [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
+| [最初的概念包](https://github.com/ETO-ze/A350/releases/tag/concept-01) · [五页方案](concept/A350-Design.pdf) | 独立保存原版 30 项资料。概念版的尺寸、预算和轨迹只用于追溯 |
 
-![A350 概念版工作站](concept/Preview.png)
+### 查看与修改
 
-## 本地查看
+完整解压仓库。先打开机械装配 STEP，按零件代号查材料和工艺。在仓库根目录运行以下命令可检查主要装配关系。CAD 环境使用 Python 3.14、NumPy 与 cadquery-ocp-novtk 7.9.3.1.1。
 
-下载仓库，完整解压后用浏览器打开 `concept/A350.html`。可切换 9 个姿态、旋转三维视图和试算负载。无 WebGL 时保留静态图和计算功能。打开 `concept/A350-Station.step` 可在 CAD 软件中测量初步装配边界。
+~~~sh
+python -m engineering.validation
+python -m engineering.assembly
+~~~
 
-## 原型设计
+### 上电边界
 
-- 机械臂有独立的底座、肩、肘、前臂转动、腕俯仰和工具转动六个关节。腕部采用短工具，在固定料盘间工作。
-- 视觉电脑负责相机、标定、料号识别和示教。主控负责检查任务、管理关节和工具状态。控制板的 4 路脉冲接口保留给其他外置驱动器。
-- 关节使用独立动力支路。S2 的 J13 无法切断 CAN 关节，整机需要独立的停机、防坠和防护装置。
-- 初始样机预算为 8,801 至 13,701 元，假设已有主控和电脑。各项依据和未包含费用见预算表。
+S2 使用独立逻辑电源。关节母线与气动负载走外部电源和保护链。S2 的 J13 不能切断 CAN 关节。首件先在固定夹具和独立防坠条件下分部试装。外部急停、掉电保持、再生能量吸收、围挡和异常停机必须独立验证。
 
-原始概念资料采用独立目录保留。后续工程文件将按机械、电控、固件、仿真和验证区分版本，不覆盖原始包。
+<details>
+<summary>早期概念渲染与参考资料</summary>
+
+![早期方案](concept/Preview.png)
+
+[概念版说明](concept/README.md) · [参考来源](concept/References.md) · [交互展示](concept/A350.html)
+
+</details>
