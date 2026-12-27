@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pyc
+*.log
+!hardware/S2/BringUp/simulated.log
+node_modules/
+build/
+.cache/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+.vscode/
