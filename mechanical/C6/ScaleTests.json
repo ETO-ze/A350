@@ -1,0 +1,239 @@
+{
+  "synthetic": [
+    [
+      2,
+      -1.8,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      2,
+      -1.8,
+      0.0,
+      "within_screen"
+    ],
+    [
+      2,
+      -1.8,
+      1.8,
+      "within_screen"
+    ],
+    [
+      2,
+      0.0,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      2,
+      0.0,
+      0.0,
+      "within_screen"
+    ],
+    [
+      2,
+      0.0,
+      1.8,
+      "within_screen"
+    ],
+    [
+      2,
+      1.8,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      2,
+      1.8,
+      0.0,
+      "within_screen"
+    ],
+    [
+      2,
+      1.8,
+      1.8,
+      "within_screen"
+    ],
+    [
+      4,
+      -1.8,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      4,
+      -1.8,
+      0.0,
+      "within_screen"
+    ],
+    [
+      4,
+      -1.8,
+      1.8,
+      "within_screen"
+    ],
+    [
+      4,
+      0.0,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      4,
+      0.0,
+      0.0,
+      "within_screen"
+    ],
+    [
+      4,
+      0.0,
+      1.8,
+      "within_screen"
+    ],
+    [
+      4,
+      1.8,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      4,
+      1.8,
+      0.0,
+      "within_screen"
+    ],
+    [
+      4,
+      1.8,
+      1.8,
+      "within_screen"
+    ],
+    [
+      6,
+      -1.8,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      6,
+      -1.8,
+      0.0,
+      "within_screen"
+    ],
+    [
+      6,
+      -1.8,
+      1.8,
+      "within_screen"
+    ],
+    [
+      6,
+      0.0,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      6,
+      0.0,
+      0.0,
+      "within_screen"
+    ],
+    [
+      6,
+      0.0,
+      1.8,
+      "within_screen"
+    ],
+    [
+      6,
+      1.8,
+      -1.8,
+      "within_screen"
+    ],
+    [
+      6,
+      1.8,
+      0.0,
+      "within_screen"
+    ],
+    [
+      6,
+      1.8,
+      1.8,
+      "within_screen"
+    ]
+  ],
+  "invalid": [
+    [
+      "too many slots",
+      "C6 需要 6 项净重及两对读数"
+    ],
+    [
+      "empty",
+      [
+        "C6 至少一槽须有载荷"
+      ]
+    ],
+    [
+      "negative",
+      "质量非负，总重和误差界必须大于零"
+    ],
+    [
+      "above single cell",
+      [
+        "第 6 槽含误差须在 0 至 50 g 内，空槽填 0"
+      ]
+    ],
+    [
+      "uncertain cell",
+      [
+        "第 1 槽含误差须在 0 至 50 g 内，空槽填 0"
+      ]
+    ],
+    [
+      "overload",
+      [
+        "第 1 槽含误差须在 0 至 50 g 内，空槽填 0",
+        "第 2 槽含误差须在 0 至 50 g 内，空槽填 0",
+        "第 3 槽含误差须在 0 至 50 g 内，空槽填 0",
+        "第 4 槽含误差须在 0 至 50 g 内，空槽填 0",
+        "第 5 槽含误差须在 0 至 50 g 内，空槽填 0",
+        "第 6 槽含误差须在 0 至 50 g 内，空槽填 0",
+        "净重含误差超过 300 g"
+      ]
+    ],
+    [
+      "tare outside window",
+      [
+        "工装实重偏离 CAD 估重超过 5%，复查配置、称量和额外附件"
+      ]
+    ],
+    [
+      "gross ceiling",
+      [
+        "总重含误差超过原校核质量 409.3 g",
+        "工装实重偏离 CAD 估重超过 5%，复查配置、称量和额外附件"
+      ]
+    ],
+    [
+      "disagree",
+      [
+        "两次支承和独立总重不相容，检查去皮、台面、量程和读数"
+      ]
+    ],
+    [
+      "uncertain CoM",
+      [
+        "X 重心含误差超过 ±2 mm"
+      ]
+    ],
+    [
+      "one end",
+      [
+        "Y 重心含误差超过 ±2 mm"
+      ]
+    ]
+  ],
+  "model_tare_g": 102.28517,
+  "scope": "Synthetic balance tests. C6 with paired centrally loaded P14 bars. Centre.csv coordinates referenced to grip shoulders. Extremes account for translations within CAD cells, not tilt, tolerances or impact."
+}

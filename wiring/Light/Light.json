@@ -1,0 +1,102 @@
+{
+  "FCB2_ref_mm": 28.8,
+  "Basler_2200000621_fixed_radius_mm": 28.0,
+  "cases": [
+    {
+      "mast": "V02D",
+      "levels": [
+        172.0,
+        568.0,
+        660.0
+      ],
+      "mm": 875.95667,
+      "envelope": [
+        16.0,
+        16.0,
+        36.0
+      ],
+      "assumption_s_mm": 300.0,
+      "take_up_mm": 10.0,
+      "min_radius_mm": 36.0,
+      "straight_start_z": 670.96301,
+      "centre_xyz": [
+        6.5,
+        449.0,
+        622.408
+      ],
+      "gap_to_clips_mm": [
+        4.592,
+        21.408
+      ],
+      "upper_clip_to_bend_mm": 5.96301,
+      "USB_footprint_mm": [
+        27.0,
+        13.5,
+        48.0
+      ],
+      "USB_first_tangent_mm": 56.7,
+      "USB_IO_min_gap_mm": 0.9,
+      "USB_V04_min_gap_mm": 0.85,
+      "checked_solids": 62,
+      "USB_to_SM_mm": 1.85,
+      "readback": [
+        "Light-D.step",
+        62,
+        62,
+        2284195.2,
+        2284195.2,
+        "PASS"
+      ],
+      "volume_hits": [],
+      "geometry_scope": "Static, 16 x 16 x 36 SM clearance proxy. Probe extended +/-10 along Z. Jackets OD <=6.3, no nominal sag. Verify actual length, housing and bend at both leads."
+    },
+    {
+      "mast": "V02E",
+      "levels": [
+        172.0,
+        568.0,
+        667.0
+      ],
+      "mm": 880.51493,
+      "envelope": [
+        16.0,
+        16.0,
+        36.0
+      ],
+      "assumption_s_mm": 300.0,
+      "take_up_mm": 10.0,
+      "min_radius_mm": 36.0,
+      "straight_start_z": 679.98096,
+      "centre_xyz": [
+        6.5,
+        449.0,
+        626.96626
+      ],
+      "gap_to_clips_mm": [
+        7.03374,
+        25.96626
+      ],
+      "upper_clip_to_bend_mm": 7.98096,
+      "USB_footprint_mm": [
+        27.0,
+        13.5,
+        48.0
+      ],
+      "USB_first_tangent_mm": 56.7,
+      "USB_IO_min_gap_mm": 0.9,
+      "USB_V04_min_gap_mm": 0.85,
+      "checked_solids": 62,
+      "USB_to_SM_mm": 1.85,
+      "readback": [
+        "Light-E.step",
+        62,
+        62,
+        2369405.84,
+        2369405.84,
+        "PASS"
+      ],
+      "volume_hits": [],
+      "geometry_scope": "Static, 16 x 16 x 36 SM clearance proxy. Probe extended +/-10 along Z. Jackets OD <=6.3, no nominal sag. Verify actual length, housing and bend at both leads."
+    }
+  ]
+}

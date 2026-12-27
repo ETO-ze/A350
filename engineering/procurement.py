@@ -2,7 +2,7 @@
 
 The quantities are *alternatives* including common permanent instruments. Never
 sum the configuration columns. KIT equips one cell and one carrier per family,
-using shared screws and replacing only the tag when changing the PCB family.
+with one WB1 pair for the PCB and cassette. P14 bars move between two trays.
 """
 from collections import Counter, defaultdict
 import csv,hashlib,json,re
@@ -22,7 +22,11 @@ H='wiring/Transfer/Parts.csv'
 COST='wiring/Harness-BOM.csv'
 P1=('P11','P11-2','P11-3','P11-4','100g','200g','300g')
 BOARD=('B99-S2','B99-FIO')
-PLANS=(*P1,*BOARD,'KIT')
+PLANS=(*P1,*BOARD,'C6','KIT')
+C6=ARM+'C6/Parts.csv'
+Q1=ARM+'Interface/Changes.csv'
+QW='wiring/Wrist/'
+LV='wiring/Light/'
 def rows(p,table=False):
     with (ROOT/p).open(encoding='utf-8-sig',newline='') as f:
         if table:
@@ -114,10 +118,27 @@ class Buy:
         self.audit['station_per_configuration']={k:sum(base.values())+4+sum(v.values())for k,v in choices.items()}
         self.audit['station_per_configuration'].update({k:sum(base.values())-8+35+q for k,q in zip(BOARD,(367,145))})
         expected=self.audit['station_per_configuration']
-        assert [expected[k]for k in PLANS[:-1]]==[468,470,472,474,464,466,468,842,620],expected
+        # C6 list shares eight M4x22 with every fixture. All setups receive
+        # the E mast instead of the original, and ten added camera parts.
+        cassette={r[0]:r for r in rows(C6,True)}
+        extra={'V07','V08','SH4-35','V09','V10','SH4-14'}
+        nc=sum(int(r[2])for k,r in cassette.items()if k not in extra|{'SH4-22','V02E','V03E'})
+        light=sum(int(cassette[k][2])for k in extra)
+        wrist=sum(int(r[1])for r in rows(Q1,True)if r[0]!='A62Q')
+        assert (nc,light,wrist)==(35,10,12)
+        expected['C6']=sum(base.values())+nc
+        assert [expected[k]for k in PLANS[:-1]]==[468,470,472,474,464,466,468,842,620,483],expected
+        self.audit['geometry_increments']=dict(Q1=wrist,SQ_pairs=2,V=light,T13_example=2)
+        self.audit['reference_before_changes']=expected.copy()
+        for k in expected:expected[k]+=sum(self.audit['geometry_increments'].values())
+        assert expected['C6']==509
+        superseded={'A62':'A62Q','W01':'W01E','V02':'V02E','V03':'V03E'}
         for r in rows(src,True):
             k,title,_,method,mat=r[:5];q=base[k]
             if not q:continue
+            if k in superseded:
+                self.traces.append([src,k,q,'改领 '+superseded[k]+'，不重复加工'])
+                continue
             if k.startswith('SH'):
                 if k=='SH5-16':
                     self.add('ATI-M5-16','快换','配作','ISO 4762 M5×16 12.9 级 · M02 专用','件',8,
@@ -151,8 +172,27 @@ class Buy:
                 assert method in ('外购','紧固件'),(k,method)
                 group=('视觉'if k in ('CAM','OPT','LDR')else '线端'if k.startswith('MP-')else '末端')
                 self.add('OEM-'+k,group,'核版',title,'件',q,src,k,r[11],where=r[10])
+        self.make('W01E','带外圈试位的基准台面','6061-T6','CNC',1,ARM+'Reach/Holes.csv',ARM+'Reach/W01E.step',
+                  '上部常装','W01 的 66 项特征外，追加 67–70 四处 M4。生产位与 R350 试验位共用入料座。',True)
+        for k,n,title,method,mat,*r in rows(Q1,True):
+            if joint(k):self.bolt(k,int(n),Q1,k,'腕端')
+            elif k=='QN3':
+                self.add('BOX-N03','控制盒','核版','M3 六角螺母 · 钢','件',int(n),Q1,k,r[-1],where='腕端')
+            else:
+                self.make(k,title,mat,method,int(n),Q1,ARM+'Interface/STEP/'+k+'.step','腕端',r[-1],True)
+        for k in ('V02E','V03E','V07','V08','SH4-35','V09','V10','SH4-14'):
+            _,title,q,source,method,mat,*r=cassette[k]
+            if joint(k):self.bolt(k,int(q),C6,k,'光学支架')
+            else:
+                filename={'C6':ARM+'C6/STEP/','Light':LV,'P1':ARM+'STEP/'}[source]+k+'.step'
+                self.make(k,title,mat,method,int(q),C6,filename,'光学支架',r[-1],k.endswith('E'))
+        self.add('TIE-V','装配辅料','配作','V09 和 V10 可松式束带及 V07、V08 软衬','套',1,LV+'Saddles.csv',
+                 'V07–V10','两条约 4.8×1.2×140。开槽支承 2 处，立柱 3 对 6 处，按实测护套配衬。',doc=LV+'A350-Light.pdf')
         for k in sorted(set().union(*choices.values())):
             ns={p:v[k]for p,v in choices.items()};ns['KIT']=max(ns.values())
+            if k=='P14':
+                ns['C6']=int(cassette[k][2])
+                assert ns['C6']==ns['KIT']==6
             if joint(k):self.bolt(k,ns,VB,k,'P01 换装')
             else:
                 r=items[k]
@@ -171,6 +211,9 @@ class Buy:
                       [src,'W11 W03×2',4,'按 T1 载具族配入。M4×22 保留 8 颗']])
         for k,title,q,method,mat,*r in rows(B99,True):
             ns=only(int(q),BOARD)
+            if k in ('W03','WB1'):
+                ns['C6']=int(cassette[k][2])
+                assert ns['C6']==ns['KIT']==2
             if k=='SH4-22':self.traces.append([B99,k,q,'共用上部的八颗'])
             elif joint(k):self.bolt(k,ns,B99,k,'B99 独立托框')
             elif k=='W03':
@@ -182,7 +225,26 @@ class Buy:
                          '左右各一。换板识别号随板种更换，重复装卸另备。',doc=ARM+'B99/A350-B99-Labels.pdf')
             elif k=='PN3':
                 self.add('PN3','紧固件','核版','Ettinger 003.10.030 · '+title,'件',ns,B99,k,r[-1])
-            else:self.make(k,title,mat,method,ns,B99,ARM+'B99/STEP/'+k+'.step','B99',r[-1],k=='PB3')
+            else:self.make(k,title,mat,method,ns,B99,ARM+'B99/STEP/'+k+'.step','B99 / 共用宽口座' if k=='WB1'else'B99',r[-1],k=='PB3')
+        # Two independent full frames in KIT. No second WB1 pair.
+        common={r[0]:r for r in rows(B99,True)}
+        for k,(_,title,q,source,method,mat,*r)in cassette.items():
+            if k in extra|{'V02E','V03E','P14','WB1','W03','SH4-22'}:continue
+            ns=only(int(q),('C6',))
+            if joint(k):self.bolt(k,ns,C6,k,'C6 独立托框')
+            elif k=='PB4':
+                for n in (13,16):
+                    self.add('PB4-'+str(n),'标识','按图询价','PB4 · 标记 '+str(n),'枚',only(1,('C6',)),C6,k,
+                        'C6 只配 13 和 16。四片盖签另列 C63。',doc=ARM+'C6/A350-C6-Labels.pdf')
+            elif k=='PN3':
+                self.add('PN3','紧固件','核版','Ettinger 003.10.030 · '+common[k][1],'件',ns,C6,k,r[-1])
+            elif k in ('PB1','PB3'):
+                assert common[k][1:5]==[title,q,method,mat]
+                self.make(k,title,mat,method,ns,C6,ARM+'B99/STEP/'+k+'.step','C6 独立托框',r[-1],k=='PB3')
+            else:
+                assert k in ('PB2L','C61','C62','C63')
+                doc={'C61':'Stock/C61M.step','C63':'A350-C6-Labels.pdf'}.get(k,'STEP/'+k+'.step')
+                self.make(k,title,mat,method,ns,C6,ARM+'C6/'+doc,'六槽盒',r[-1],k in ('PB2L','C61'))
     def panels(self):
         raw=rows(RACK,True)
         assert sum(int(r[2])for r in raw)==190
@@ -350,37 +412,40 @@ class Buy:
                 group='线端' if i<=10 else '装配辅料';title=code+' · '+desc
             self.add(sku,group,'含余量',title,unit,D(spare),COST,code,'按线束表的含备件数备料。',net=D(n))
         assert not by_type
-        cuts={x['下料号']:x for x in rows(CP+'Cut.csv')}
+        cuts={x['下料号']:x for x in rows(QW+'Cut.csv')}
         assert len(cuts)==136
         allocated=Counter()
-        for j,(name,count,mm,m,refs,note) in enumerate(rows(CP+'Stock.csv',True),1):
+        for j,(sku,name,count,mm,m,old,inc,refs,note) in enumerate(rows(QW+'Stock.csv',True),1):
+            assert sku==f'LINE-{j:02d}' and D(m)-D(old)==D(inc)
+            if j in (24,25):name+=' · 动态单芯外径 ≤2.30 mm'
+            if j in (18,21):name+=' · 对外径 ≤'+('2.10'if j==18 else'2.60')+' mm'
             ids=refs.split()
             assert len(ids)==int(count)
             allocated.update(ids)
-            assert sum(int(cuts[r]['备料每根_mm']) for r in ids)==int(mm)
-            self.add('LINE-'+str(j).zfill(2),'气管' if name.startswith('PUN-')else'现场线','含余量',name,'m',
-                     D(m),CP+'Stock.csv',refs,note,net=D(mm)/1000,doc=CP+'Cut.csv')
+            assert sum(int(cuts[r]['Q1C每根备料_mm']) for r in ids)==int(mm)
+            self.add(sku,'气管' if name.startswith('PUN-')else'现场线','含余量',name,'m',
+                     D(m),QW+'Stock.csv',refs,note,net=D(mm)/1000,doc=QW+'Cut.csv')
         completed={'EM','SL7','SL8','ET','DSC','DSO','D1','D2','CAM-USB','LDR-24','ET2'}
         assert set(cuts)-set(allocated)==completed
         assert {k:n for k,n in allocated.items()if n!=1}=={'48-'+str(i):2 for i in range(1,7)}
         for k in sorted(completed):
             a=cuts[k]
             if k in ('DSC','DSO','D1','D2'):
-                self.traces.append([CP+'Cut.csv',k,1,'原有开关自带线。勿计入单芯采购。'])
+                self.traces.append([QW+'Cut.csv',k,1,'原有开关自带线。勿计入单芯采购。'])
                 continue
-            size=a['备料每根_mm']
-            spec={'EM':'M8 8 芯母头直出柔性成品 5 m','ET':'M8 8 芯公头柔性尾线，毛坯至少 185 mm',
+            size=a['Q1C每根备料_mm']
+            spec={'EM':'M8 8 芯母头直出 · CF98.PLUS.01.08 配作候选 5 m','ET':'M8 8 芯公头柔性尾线，毛坯至少 195 mm',
                   'ET2':'M8 8 芯公头密封编码插头，按 3–4 桥接图配作',
-                  'SL7':'SQ 配套柔性线 · 5 m','SL8':'SQ 配套柔性线 · 5 m',
-                  'CAM-USB':'Basler 2000033239 · 3 m USB 3 Micro B 锁紧至 A，静态候选',
+                  'SL7':'SQ 含配对端 · CF98.PLUS.01.03 配作候选 5 m','SL8':'SQ 含配对端 · CF98.PLUS.01.03 配作候选 5 m',
+                  'CAM-USB':'Basler 2200000621 · 3 m USB 3 Micro B 锁紧至 A，仅固定安装',
                   'LDR-24':'CCS FCB-2 · 2 m 延长线'}[k]
-            assert size=={'CAM-USB':'3000','LDR-24':'2300','ET2':'配作','ET':'185'}.get(k,'5000')
+            assert size=={'CAM-USB':'3000','LDR-24':'2300','ET2':'配作','ET':'195'}.get(k,'5000')
             label='SQ' if k in ('SL7','SL8')else k
             group='视觉' if k in ('CAM-USB','LDR-24')else'快换'
-            self.add('TAIL-'+label,group,'核版'if group=='视觉'else'待认可',spec,'套',1,CP+'Cut.csv',k,
-                     a['说明']+'。'+a['备注'],doc='wiring/Cell/README.md')
+            self.add('TAIL-'+label,group,'核版'if group=='视觉'else'待认可',spec,'套',1,QW+'Cut.csv',k,
+                     a['说明']+'。'+a['备注'],doc=LV+'A350-Light.pdf'if group=='视觉'else QW+'README.md')
         self.money.extend([['OEM-CAM','EUR',929,'欧站净目录价，订单号 107209','https://www.baslerweb.com/en/shop/aca2440-35uc/'],
-            ['TAIL-CAM-USB','EUR',30,'欧站静态线候选。核接头与弯曲空间','https://www.baslerweb.com/en/shop/cable-usb-3-0-micro-b-sl-a-p-3-m/'],
+            ['TAIL-CAM-USB','EUR',20,'欧站静态线。限固定相机，固定弯曲半径至少 28 mm','https://www.baslerweb.com/en/shop/cable-usb-3-0-micro-b-sl-a-s-3-m/'],
             ['OEM-OPT','EUR',239,'欧站净目录价，订单号 2200002369','https://www.baslerweb.com/en/shop/basler-lens-c23-1228-16m-f12mm/']])
         for code,label,n,net in [('GHR-02V-S','GH 1.25 胶壳 2P',2,1),('SSHL-002T-P0.2','GH 1.25 端子',4,2)]:
             self.add('JST-'+code,'线端','含余量',code+' · '+label,'件',n,'wiring/Cell/README.md','M2D','配 26 AWG，对插版次确认',net=net)
@@ -400,7 +465,7 @@ class Buy:
             self.add('TAG-'+key,'标识','按图询价',label,'张',qty,CP+'TagData.csv',key,
                 '柜装版共 261 对。按线径选旗签或热缩形式。',doc=CP+'A350-Cabinet-Tags.pdf')
         self.audit.update(local_conductors=65,local_cut=59,can_in_cabinet=6,CP_cut_ids=136,CP_bulk_ids=len(allocated),
-                          CP_tail_ids=len(completed),CP_tag_pairs=len(pairs))
+                          CP_tail_ids=len(completed),CP_tag_pairs=len(pairs),cut_file=QW+'Cut.csv',mast='V02E + V03E')
     def packages(self):
         self.add('OPT-PD4','视觉','核版','CCS PD4-6024-2-E 独立控制器','套',1,
                'wiring/Station/README.md','PD4','含配对触发插座，核对电源线和量测 12 V 触发。灯具与延长线单独领。')
@@ -460,10 +525,10 @@ class Buy:
               ids[k],*['']*len(FIELDS)]for k in keys])
         total=Counter()
         for k,ccy,value,*_ in self.money:total[ccy]+=self.count[k]['KIT']*value
-        self.audit.update(scope='One F+H+CP workcell. Commissioning scopes included as lump sum lines. No sales offer, order or physical validation.',
+        self.audit.update(scope='One F+H+CP workcell with Q1-C, W01E and the V02E head. Commissioning scopes included as lump sum lines. No sales offer, order or physical validation.',
             lines_by_setup={p:sum(self.count[k][p]>0 for k in keys)for p in PLANS},
             listed_items_only={k:fmt(v)for k,v in total.items()})
-        assert total=={'USD':920,'EUR':1198}
+        assert total=={'USD':920,'EUR':1188}
         (OUT/'Check.json').write_text(json.dumps(self.audit,indent=2,ensure_ascii=False)+'\n',encoding='utf8',newline='\n')
         print(self.audit,flush=True)
 def main():

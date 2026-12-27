@@ -29,22 +29,29 @@ def labelname(lab):
     return n.Get().ToExtString()
 def signature(st,labs):
     return [(labelname(ref(st,l)),bbox(st.GetShape_s(l)),props(st.GetShape_s(l))[0])for l in labs]
-def make():
+def join(units,stem,title,prefix,folder,register,expected,*,skip=None,note=''):
     silent()
     build=ROOT/'build'/'stand';build.mkdir(parents=True,exist_ok=True)
-    dest=build/'A350-Workcell.step'
+    dest=build/(stem+'.step')
     doc,st=document();root=st.NewShape()
-    title='A350-P1-CELL'
+    skip=skip or {}
     TDataStd_Name.Set_s(root,TCollection_ExtendedString(title))
     names={};checks={};files={}
-    for i,key in enumerate(['Arm','Dress','Support','DC','Air','Tubes','Field','Transfer'],1):
-        file,n=('support/A350-Support.step',194) if key=='Support'else ('wiring/Transfer/A350-Transfer.step',95)if key=='Transfer'else UNITS[key]
+    for i,(key,(file,n))in enumerate(units.items(),1):
         path=ROOT/file;files[key]=hashlib.sha256(path.read_bytes()).hexdigest()
         prev={l.Tag()for l in labels(st)}
         load(path,doc)
         nodes=[l for l in labels(st)if l.Tag()not in prev]
         assert len(nodes)==n,(key,n,len(nodes))
-        name='P1-%02d-%s'%(i,key)
+        if key in skip:
+            remove={labelname(ref(st,l))for l in nodes}&set(skip[key])
+            assert remove==set(skip[key])
+            for l in nodes.copy():
+                if labelname(ref(st,l))in remove:
+                    nodes.remove(l)
+                    assert st.RemoveShape(l,True)
+            assert len(nodes)+len(remove)==n
+        name=prefix+'-%02d-%s'%(i,key)
         names[name]=signature(st,nodes)
         part=st.NewShape()
         TDataStd_Name.Set_s(part,TCollection_ExtendedString(name))
@@ -53,7 +60,7 @@ def make():
             TDataStd_Name.Set_s(x,TCollection_ExtendedString(labelname(l)))
         l=st.AddComponent(root,part,TopLoc_Location())
         TDataStd_Name.Set_s(l,TCollection_ExtendedString(name))
-        print('Unit',name,n,flush=True)
+        print('Unit',name,len(nodes),flush=True)
     st.UpdateAssemblies()
     assert len(labels(st))==1
     wr=STEPCAFControl_Writer();wr.SetColorMode(True);wr.SetNameMode(True)
@@ -64,7 +71,7 @@ def make():
     assert labelname(top)==title
     solid=st.GetShape_s(top)
     if not valid(solid,False):raise ValueError('invalid topology')
-    solids=len(list(sub(solid)));assert solids==1888
+    solids=len(list(sub(solid)));assert solids==expected,(solids,expected)
     for l in labels(st,top):
         part=ref(st,l);key=labelname(part)
         cur=signature(st,labels(st,part))
@@ -77,15 +84,22 @@ def make():
         assert max(errors)<.001,(key,max(errors))
         checks[key]=dict(count=len(cur),max_BB_delta_mm=round(max(errors),7),max_abs_volume_delta_mm3=round(max(dv),7))
         print('Checked',key,checks[key],flush=True)
-    assert len(checks)==8
-    z=DEST/'A350-Workcell.step.zip';raw=dest.read_bytes()
+    assert len(checks)==len(units)
+    z=folder/(dest.name+'.zip');raw=dest.read_bytes()
     entry=zipfile.ZipInfo(dest.name,(2026,12,28,0,0,0))
     with zipfile.ZipFile(z,'w')as f:f.writestr(entry,raw,compress_type=zipfile.ZIP_DEFLATED,compresslevel=8)
     with zipfile.ZipFile(z,'r')as f:
         assert f.testzip()is None and f.read(dest.name)==raw
     record=dict(file=z.name,bytes=z.stat().st_size,step_sha256=hashlib.sha256(raw).hexdigest(),solids=solids,
                 name=title,BB_mm=bbox(solid).round(4).tolist(),checks=checks,inputs=files,
-                note='Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests.')
-    (DEST/'Workcell.json').write_text(json.dumps(record,indent=2)+'\n',encoding='utf8',newline='\n')
+                note='Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests.'+note)
+    if skip:record.update(excluded=skip)
+    (folder/register).write_text(json.dumps(record,indent=2)+'\n',encoding='utf8',newline='\n')
     print(dest.name,len(raw),z.name,z.stat().st_size,solids)
+    return record
+def make():
+    units={key:('support/A350-Support.step',194) if key=='Support'else
+           ('wiring/Transfer/A350-Transfer.step',95)if key=='Transfer'else UNITS[key]
+           for key in ['Arm','Dress','Support','DC','Air','Tubes','Field','Transfer']}
+    join(units,'A350-Workcell','A350-P1-CELL','P1',DEST,'Workcell.json',1888)
 if __name__=='__main__':make()

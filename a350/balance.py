@@ -6,10 +6,10 @@ from .fixtures import RIGHT
 BOXES=('P11','P11-2','P11-3','P11-4')
 TESTS=('100g','200g','300g')
 BOARDS=tuple('B99-'+k for k in RIGHT)
-NAMES=(*BOXES,*TESTS,*BOARDS)
+NAMES=(*BOXES,*TESTS,*BOARDS,'C6')
 ARM={'P1':(30.,16.),'B99':(42.,51.)}
 LIMIT=2.
-TARE=dict(zip(NAMES,[133.508,155.138,176.769,198.4,100.343,101.527,102.712,81.850,81.850]))
+TARE=dict(zip(NAMES,[133.508,155.138,176.769,198.4,100.343,101.527,102.712,81.850,81.850,102.285]))
 
 def reaction(arm,left,right,e,position_error):
     if min(left,right)<=e:raise ValueError('两端须分别承重，检查去皮和接触')
@@ -19,7 +19,7 @@ def reaction(arm,left,right,e,position_error):
             'range_mm':[min(values)-position_error,max(values)+position_error]}
 def calculate(setup,gross,load,x,y,error_g,error_mm):
     if setup not in NAMES:raise ValueError('未登记该装配')
-    count=2*(TESTS.index(setup)+1) if setup in TESTS else 1
+    count=2*(TESTS.index(setup)+1) if setup in TESTS else 6 if setup=='C6' else 1
     if len(load)!=count or len(x)!=2 or len(y)!=2:
         raise ValueError(f'{setup} 需要 {count} 项净重及两对读数')
     values=(*x,*y,gross,*load,error_g,error_mm)
@@ -28,7 +28,7 @@ def calculate(setup,gross,load,x,y,error_g,error_mm):
     if min(load)<0 or gross<=0 or error_g<=0 or error_mm<=0:
         raise ValueError('质量非负，总重和误差界必须大于零')
     if sum(load)>=gross:raise ValueError('总重须包含整副工装及所有紧固件')
-    family='B99' if setup in BOARDS else 'P1'
+    family='B99' if setup in BOARDS or setup=='C6' else 'P1'
     reasons=[];notes=[]
     r={k:reaction(d,*pair,error_g,error_mm)for k,d,pair in zip('XY',ARM[family],(x,y))}
     totals=[gross-error_g,gross+error_g]
@@ -39,6 +39,11 @@ def calculate(setup,gross,load,x,y,error_g,error_mm):
     if setup in TESTS:
         for i,m in enumerate(load):
             if m-error_g<49.95-1.e-9 or m+error_g>50.+1.e-9:reasons.append(f'第 {i+1} 条 P14 含误差超出单条质量窗')
+    elif setup=='C6':
+        if max(load)<=error_g:reasons.append('C6 至少一槽须有载荷')
+        for i,m in enumerate(load,1):
+            if m and (m<=error_g or m+error_g>50.+1.e-9):reasons.append(f'第 {i} 槽含误差须在 0 至 50 g 内，空槽填 0')
+        count=sum(v>0 for v in load)
     elif (setup!='P11'and load[0]<=error_g):
         reasons.append('该配置不可按空件搬运')
     if sum(load)+count*error_g>300.+1.e-9:reasons.append('净重含误差超过 300 g')
@@ -59,7 +64,7 @@ def command(commands):
     d=commands.add_parser('balance',help='离机称重，两副等高支点测量托片重心')
     d.add_argument('setup',choices=NAMES)
     d.add_argument('--gross',type=float,required=True,help='独立实测总重，g')
-    d.add_argument('--load',type=float,nargs='+',required=True,help='净重，试重时按层列每条 P14 的实测克数')
+    d.add_argument('--load',type=float,nargs='+',required=True,help='净重，试重时按层列每条 P14 的实测克数，C6 沿 -Y 到 +Y 报六槽，空槽 0')
     for name in ('x','y'):
         d.add_argument('--'+name,type=float,nargs=2,metavar=('MINUS','PLUS'),required=True,help='先负向、后正向，分别去皮后的克数')
     d.add_argument('--error-g',type=float,required=True,help='每次称量绝对误差上界，g')

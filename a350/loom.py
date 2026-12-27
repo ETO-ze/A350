@@ -1,4 +1,4 @@
-"""Offline Q1-B loop feasibility. No drivers, IO or protection functions.
+"""Offline Q1-C fixed paths and Q1-B elbow loop feasibility. No drivers, IO or protection functions.
 
 Test the available form range of the elbow at *every supplied sample*.
 The screen does not sweep links or classify interpolated poses. Even an
@@ -8,12 +8,13 @@ import csv
 from pathlib import Path
 import numpy as np
 from . import spec,flex
+from .fancheck import validate as wrist_forms
 
 LIMITS=((-103.,116.),(61.,88.),(-106.,-53.),(-12.,20.),flex.DOMAIN,(-116.,103.))
 FIELDS='tick J1 J2 J3 J4 J5 J6 Xw Yw Zw tool carried settled jaw_mm DO action'.split()
 TARGET=474.
 def command(commands):
-    p=commands.add_parser('dress',help='Q1-B 线束离线检查，按角度或逐行读取 cycle.csv')
+    p=commands.add_parser('dress',help='Q1-C 分线与肘部形状初筛，按角度或逐行读取 cycle.csv')
     a=p.add_mutually_exclusive_group(required=True)
     a.add_argument('--pose',type=float,nargs=6,metavar=('J1','J2','J3','J4','J5','J6'))
     a.add_argument('--cycle',type=Path)
@@ -74,7 +75,7 @@ def screen(rows):
     inside=(a>=lo)&(a<=hi)
     ok=inside.all(axis=1)
     idx=np.flatnonzero(ok)
-    result={'revision':'Q1-B','samples':len(a),'scope':'Cold loop screening at supplied samples only. No collision, motion or safety clearance.',
+    result={'revision':'Q1-C','elbow':'Q1-B','wrist':wrist_forms(),'samples':len(a),'scope':'Cold loop screening at supplied samples only. No collision, motion or safety clearance.',
             'range_deg':LIMITS,'outside_by_axis':np.sum(~inside,axis=0).tolist(),'P3_checked':len(idx)}
     fail=[]
     chord_only=0

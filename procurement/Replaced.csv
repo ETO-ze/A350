@@ -5,6 +5,7 @@ mechanical/Parts.csv,RS06-R,1,随原厂总成，确认随件
 mechanical/Parts.csv,RS05-R,1,随原厂总成，确认随件
 mechanical/Parts.csv,RU85-I,1,随原厂总成，确认随件
 mechanical/Parts.csv,RU42-I,1,随原厂总成，确认随件
+mechanical/Parts.csv,A62,1,改领 A62Q，不重复加工
 mechanical/Parts.csv,MP-GH2,1,已拆为胶壳和端子
 mechanical/Parts.csv,M01,1,随 QC-M 一起询价。请勿单订或加工
 mechanical/Parts.csv,SIP-P1,1,随原厂总成，确认随件
@@ -15,7 +16,10 @@ mechanical/Parts.csv,ZP-N,4,随原厂总成，确认随件
 mechanical/Parts.csv,AT1,1,按柜装配管统一裁切
 mechanical/Parts.csv,AT3,1,按柜装配管统一裁切
 mechanical/Parts.csv,AT4,1,按柜装配管统一裁切
+mechanical/Parts.csv,W01,1,改领 W01E，不重复加工
 mechanical/Parts.csv,D04N,4,随原厂总成，确认随件
+mechanical/Parts.csv,V02,1,改领 V02E，不重复加工
+mechanical/Parts.csv,V03,1,改领 V03E，不重复加工
 mechanical/Parts.csv,P01 P02 P11 P12 SH3-8×2 SH3-18×4,10,先移除旧 loadT1，再按 VariantBOM 配套
 mechanical/Parts.csv,W11 W03×2,4,按 T1 载具族配入。M4×22 保留 8 颗
 mechanical/B99/Parts.csv,SH4-22,8,共用上部的八颗
@@ -35,7 +39,7 @@ support/Parts.csv,F08,1,拆为方管母料与切割钻孔工序，随台架焊�
 support/Parts.csv,F09,1,拆为方管母料与切割钻孔工序，随台架焊接报价
 mechanical/Drawings/Index.csv,W30,1,已改为 W30-F，下表面见 H 02
 wiring/Harness-BOM.csv,双端线标,130,整柜统一印 522 张。不重复备 130 张
-wiring/Cabinet/Cut.csv,D1,1,原有开关自带线。勿计入单芯采购。
-wiring/Cabinet/Cut.csv,D2,1,原有开关自带线。勿计入单芯采购。
-wiring/Cabinet/Cut.csv,DSC,1,原有开关自带线。勿计入单芯采购。
-wiring/Cabinet/Cut.csv,DSO,1,原有开关自带线。勿计入单芯采购。
+wiring/Wrist/Cut.csv,D1,1,原有开关自带线。勿计入单芯采购。
+wiring/Wrist/Cut.csv,D2,1,原有开关自带线。勿计入单芯采购。
+wiring/Wrist/Cut.csv,DSC,1,原有开关自带线。勿计入单芯采购。
+wiring/Wrist/Cut.csv,DSO,1,原有开关自带线。勿计入单芯采购。

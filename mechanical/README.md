@@ -1,6 +1,8 @@
 # A350 · 机械制造资料 P1
 
-先选 [日常小件盒 STEP](Options/A350-R1-P11.step.zip)、[三级试重 STEP](Options/A350-R1-300g.step.zip) 或 [载板 STEP](B99/)。核对原装配基准时打开 [标准全站 STEP](A350-Station.step)，按原点重合叠入 [机外线束 STEP](../wiring/Cell/A350-Dress.step)。标准全站为加平衡片之前的 462 个实体，包含 276 颗有对应接收孔的螺钉。线束文件另有 29 条外廓。各整站与机外线束均为 T1 接合、托片离输入支承面 32 mm 的同一姿态。
+**新制先打开 [Q1-C 九组总装](../assembly/Q1C/)。** 这套文件以 [C6 带盖六槽盒](C6/)为例，包含 [W01E](Reach/)、[Q1 腕件](Interface/)和[E 版相机支架](../wiring/Light/)。原套图保留下列共同零件及工装的装配关系。
+
+查看其他装载组合可选 [日常小件盒 STEP](Options/A350-R1-P11.step.zip)、[三级试重 STEP](Options/A350-R1-300g.step.zip) 或 [载板 STEP](B99/)。核对原装配基准时打开 [标准全站 STEP](A350-Station.step)，按原点重合叠入 [机外线束 STEP](../wiring/Cell/A350-Dress.step)。标准全站为加平衡片之前的 462 个实体，包含 276 颗有对应接收孔的螺钉。线束文件另有 29 条外廓。各整站与机外线束均为 T1 接合、托片离输入支承面 32 mm 的同一姿态。
 
 [手臂局部](A350-Arm.step) 用于检查本体接口。[T1 夹具](A350-T1.step) 和 [T2 吸具](A350-T2.step) 单独回到腕心坐标系。局部 +Y 沿工具朝工件。图面和数据以 mm 为单位。
 

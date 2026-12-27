@@ -4,23 +4,25 @@
 
 P1 识别两类标准载具。左侧 T1 按标记位置和角度算出托片提手中心，右侧 T2 求平整试片中心和两只吸盘方向。空槽底有另一套 ID。示教时把基准件摆到实际放置目标，软件记录两处位置。每次重放都重新测来料，自动选择 T1、T2 或先 T1 再 T2。适用范围是固定料槽、已知工件和固定工具。没有训练任意散件分类器，也没有在带电状态拖动关节的手引导功能。
 
+**新制光学架用 [E 版](../wiring/Light/)。** 默认离线样本位于 [E](E/)，有 P1、B99-S2、B99-FIO 和 C6 四个独立目录。各目录的 Synthetic.json 与图像配套使用。运行 demo 时可以加 `--head baseline` 复看原分项样本。现场标定使用实机图和 --fixture，不能把 demo 的参数迁移到实机。
+
 ## 从离线演示开始
 
 在仓库根目录执行，以下命令只读本地文件。使用 Python 3.14、NumPy、OpenCV 4.13 的 aruco 模块。使用专用虚拟环境，一种 OpenCV Python 发行包即可。
 
 ~~~sh
 python -m a350 demo
-python -m a350 inspect vision/example/Synthetic.json vision/example/Input.png
-python -m a350 teach vision/example/Synthetic.json vision/example/Output.png --save build/demo/Targets.json
-python -m a350 replay vision/example/Synthetic.json build/demo/Targets.json vision/example/Input.png --scale 2 --out build/replay
-python -m a350 inspect vision/example/Synthetic.json vision/example/Output.png --after 3
+python -m a350 inspect vision/E/P1/Synthetic.json vision/E/P1/Input.png
+python -m a350 teach vision/E/P1/Synthetic.json vision/E/P1/Output.png --save build/demo/Targets.json
+python -m a350 replay vision/E/P1/Synthetic.json build/demo/Targets.json vision/E/P1/Input.png --scale 2 --out build/replay
+python -m a350 inspect vision/E/P1/Synthetic.json vision/E/P1/Output.png --after 3
 ~~~
 
 `build/replay` 生成取放偏差、关节角、动作段、速度和加速度。轨迹保留开头 0.95 秒的静止曝光示意。实机拍照由状态机独立计时，另有到位等待。空槽时返回 empty，不生成运动。演示标定带有 synthetic 标志，现场执行入口会拒绝。
 
 ## 定位槽四边间隙
 
-小件托片在 W11，薄片在 W12，电路板托框在 WB1。即使工件中心和偏角各自落在窗口内，旋转后的角也可能碰到槽壁。举例，W11 在 Y 正向偏 0.714 mm、转 0.78° 时，名义外廓超出 0.188 mm。[CAD 实体对照](../verification/SeatBRep.csv)的交叠约 4.43 mm³。
+小件托片在 W11，薄片在 W12，电路板托框及 C6 在 WB1。即使工件中心和偏角各自落在窗口内，旋转后的角也可能碰到槽壁。举例，W11 在 Y 正向偏 0.714 mm、转 0.78° 时，名义外廓超出 0.188 mm。[CAD 实体对照](../verification/SeatBRep.csv)的交叠约 4.43 mm³。
 
 主机对入料和送达的每张图、汇总中位姿态及计划放置位分别做[平面投影](../a350/seating.py)。工件外圆角半径不小于槽内圆角半径，先把两边长度各减掉两倍外圆角半径，投影内矩形，再加回半径。角度误差区间取投影最大值。余量为零或负时拒绝。命令行会报告 pocket clearance 和方向，成功时见 seat_screen。
 
@@ -46,7 +48,7 @@ python -m a350 seat W11 --part 80 60 5 --pocket 82 62 2.5 --pose 0 0.714 0.78
 
 - 机型选 [Basler acA2440-35uc](https://docs.baslerweb.com/aca2440-35uc)，USB 3.0，3.45 µm 像素，保持默认 2448 × 2048 成像区，禁止软件缩放、裁剪及翻转。相机与灯的 V1、V2 线缆分开固定，灯控见 [配电](../wiring/Station/)。头部运动时不作定位。
 - 镜头改为 [C23-1228-16M，12 mm](https://docs.baslerweb.com/c23-1228-16m)。原先 16 mm 的覆盖不足以给两个出料槽留出边界。装配图按 Ø39.2、伸出 39 包络。按原厂图螺纹侧伸入 7.6 mm，C 口允许 10.8 mm，须校对 [相机口型和伸入限制](https://docs.baslerweb.com/maximum-allowed-lens-intrusion)。不混用 CS 口。装好后确认锁紧螺钉、对焦环和线缆净空。
-- 机身安装法兰中心为 (0, 230, 755)。实际投影中心由内外参求解。用四角 W02 与四个空槽检查画面，尤其是左侧出料时 P01 的标记。全部目标黑框离图像边界至少 26 px。实际视野与焦距、对焦及安装角有关。先正确对准，再锁紧安装板、镜头与曝光。
+- E 版相机安装中心为 (−22.5, 230, 767)，模拟入瞳为 (−22.5, 230, 762)。原版安装中心为 (0, 230, 755)。实际投影中心由内外参求解。用四角 W02 与四个空槽检查画面，尤其是左侧出料时 P01 的标记。全部目标黑框离图像边界至少 26 px。实际视野与焦距、对焦及安装角有关。先正确对准，再锁紧安装板、镜头与曝光。
 - 基于 [OpenCV 标记检测](https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html) 和 [相机标定与三维重建](https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html)。按 16 个已知角点解台面位姿，再把去畸变的射线与各图案高度相交。忽略高度会让靠边工件产生毫米级视差。每个标记还检查方形拟合、身份唯一性、位置、方向和多帧稳定性。
 
 | ID | 贴装位置 | 黑框 / mm | 表面高度 Z / mm |
@@ -91,9 +93,9 @@ B99 在 T1 的两个座上用 33 和 23 代替 31 和 21，仍在 Z = 12.95 mm�
 ~~~sh
 python -m a350 demo --fixture B99-S2
 python -m a350 demo --fixture B99-FIO
-python -m a350 inspect vision/B99-S2/Synthetic.json vision/B99-S2/Input.png
-python -m a350 inspect vision/B99-FIO/Synthetic.json vision/B99-FIO/Output.png --after 3
-python -m a350 inspect vision/B99-FIO/Synthetic.json vision/B99-FIO/OpenInput.png
+python -m a350 inspect vision/E/B99-S2/Synthetic.json vision/E/B99-S2/Input.png
+python -m a350 inspect vision/E/B99-FIO/Synthetic.json vision/E/B99-FIO/Output.png --after 3
+python -m a350 inspect vision/E/B99-FIO/Synthetic.json vision/E/B99-FIO/OpenInput.png
 ~~~
 
 前两条分别输出到 build/B99-S2 和 build/B99-FIO。最后一条应返回 2。空框仍然带两个正确的码，单看提手会把空框判作有板。程序在板上表面 Z = 19.6 mm，按相对提手 (±20.5, ±30) 提取四个 35 × 20 mm 区域。每区重采样为 105 × 60，用高通后的归一化相关搜索 ±5 像素。每区有板匹配度至少 0.48，比空框高至少 0.18，纹理标准差至少 4，四区平均匹配度至少 0.62。每帧均须满足。板面遮挡、强反光、换阻焊、换板型、改贴装或换光源时要重新验证。该检查不证明型号、焊接质量或夹紧状态。
@@ -113,6 +115,23 @@ python -m a350 replay build/B99/verified.json build/B99/teach.json build/incomin
 
 参考 [模拟图像测试](../mechanical/B99/Vision.json)、[独立照片回归](../verification/SiteImages.json) 和 [虚拟相机](../mechanical/B99/CameraEmu.json)。两个 profile 各有 19 组采集记录异常测试，全部基于模拟输入。真实标定用现场照片另建。程序会在访问硬件前拒绝模拟配置。
 
+## C6 六槽盒
+
+[工装与装载检查](../mechanical/C6/) · [配套印刷件](../mechanical/C6/A350-C6-Labels.pdf) · [E 版合成图](E/C6/) · [交叉检查结果](../verification/Q1Vision.json)
+
+沿用 WB1 两槽和空位码 33、23，提手用 13、16，T2 保持原配置。装配后沿用上面的 B99 现场流程，将配置名改为 C6，所有文件保存到独立目录。四组参考分别为入料有盖、入料无盖、出料有盖、出料无盖。无盖时卸去四角螺钉，留在固定工作台上采集，禁止起吊。盖面四块贴片位于 Z 26.2，四角螺钉头另取 Z 29.5。程序逐帧检查四块贴片和四个角区。结果字段为 lid_check 和 screw_head_check。定位码、外观、盖上实物清点和锁紧记录分别确认。
+
+~~~sh
+python -m a350 demo --fixture C6
+python -m a350 inspect vision/E/C6/Synthetic.json vision/E/C6/Input.png
+python -m a350 inspect vision/E/C6/Synthetic.json vision/E/C6/Output.png --after 3
+python -m a350 inspect vision/E/C6/Synthetic.json vision/E/C6/OpenInput.png
+python -m a350 inspect vision/E/C6/Synthetic.json vision/E/C6/InBolt1.png
+python -m a350 inspect vision/E/C6/Synthetic.json vision/E/C6/OutBolt4.png --after 3
+~~~
+
+最后三行应返回 2。缺盖、盖片异常或螺钉头不匹配时，取件前不发运行命令，送达后报告失败并等待独立承托。**相机无法判断螺纹是否旋紧，也看不到盒内缺料。** 合成测试中少放一条或完全不装仍可能通过外观。每次装盒须按 [C6 记录](../mechanical/C6/Record.csv)核对保持、载荷和重心。称重命令独立运行，不会自动给设备授权。
+
 ## 现场运行入口
 
 仅适用于完成防护、单轴、耦合器和空载验证的工位。参见 [固件说明](../firmware/) 与 [独立防护边界](../wiring/Station/)。J7 用 pyserial 3.5，先执行 `python -m a350 watch COM7 --count 25`。确认板端为单台版、初始位置已经就位、外部防坠及独立停止装置可用。COM7 和 UNIT.json 要替换为现场端口及单台编译生成的同名 JSON。
@@ -122,6 +141,26 @@ python -m a350 run COM7 build/verified.json build/teach.json build/controller/un
 ~~~
 
 每次创建新的日志，拒绝覆盖。启动只接受一次明确发起。主机向控制器申请拍照，使用新鲜五帧决定动作，保持心跳，回到观察位后再取五帧核验落位。复查结果无论成功或失败，均保持当前位置等待外部承托。**确认独立承托已经可靠承载，且外部防护允许关节卸力，才在终端输入大写 S。** 退出程序、丢失通信或断电可能导致关节失去主动支承，不能用它们当作正常的卸力顺序。
+
+## 复算新版模拟相机
+
+在工作副本内先按 [Q1-C](../assembly/Q1C/) 准备场景和数据，再生成控制板贴图与光学样本。原始渲染留在 build/optical-e，不复用现场照片。运行以下命令会更新离线示例和计算记录。
+
+~~~sh
+python -m blender.prepare console
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- P11 q1 Input Output Empty
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- S2 q1
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- FIO q1
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- S2 q1 ref Input Output OpenInput OpenOutput
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- FIO q1 ref Input Output OpenInput OpenOutput
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- C6 q1 ref Input Output OpenInput OpenOutput
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/b99_photo.py -- C6 q1
+python -m engineering.q1_vision
+python -m engineering.site_test
+python -m firmware.tests.session
+~~~
+
+最后一条需[固件测试环境](../firmware/)。[主机联调记录](../verification/Q1Host.json)中四个出料异常的预期结果为 failed。此处表示复核发现异常，模拟控制器在承托确认后执行 STOP。
 
 ## 数字验证
 

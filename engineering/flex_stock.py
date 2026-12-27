@@ -91,6 +91,16 @@ def issue():
         z[5:9]=[round(upper,2),round(under,2),int(spare),qty]
         z.extend([round(extra,3),trim,round(qty-(upper+under+extra+trim+spare),3)])
         change.append([k,row[8],qty,qty-int(row[8]),z[5],z[6],z[12],trim,spare,z[14]])
+    # Use the larger E head on every new build. D is a separate legacy retrofit.
+    fixed={v[1]:v for v in read(D.parent/'Light'/'Route.csv')[1:]if v[0]=='V02E'}
+    for k,id,spec in [('CAM-USB','V1','Basler 2200000621 USB 3 固定锁紧线'),('LDR-24','V2','CCS 灯尾 300 和 FCB-2 延长线')]:
+        z=cuts[k]
+        z[4]=spec
+        z[5]=float(fixed[id][5])
+        z[10]='V02E '+id+' 穿台 → 机侧预留点'
+        free=int(z[8])-z[5]-float(z[6])-int(z[7])
+        assert free>0 and z[5]>float(base[k][5])
+        z.extend([0,0,round(free,3)])
     for k,z in cuts.items():
         if len(z)==12:z.extend([0,0,''])
         if k.startswith('48-'):assert int(z[8])==z[8]
@@ -131,7 +141,7 @@ def issue():
     allowance=sum(1000*v for k,v,*_ in EXTRA if k.isdigit())
     assert used<allowance
     summary=dict(scope='T1 and T2 tool-local dress excluded from moving mass. Positive span offsets, 10 mm per motor / tap route, P0 excluded, M8 pairs in CAD. Estimates are provisional mass targets. No connector or abrasion proof. Check mass distribution separately.',
-        altered_paths=len(change),physical_legs=len(det),total_lines=len(cuts),
+        vision_mast='V02E',fixed_vision_paths=2,altered_paths=len(change),physical_legs=len(det),total_lines=len(cuts),
         raw_changes=sum(1 for t in change if t[3]),stock_increments=[r[:7]for r in stock if r[6]],
         moving_g=round(used,4),lumped_g=allowance,remaining_g=round(allowance-used,4))
     write(D/'Stock.json',summary)

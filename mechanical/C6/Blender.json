@@ -1,0 +1,18 @@
+{
+  "file": "A350-C6.blend",
+  "images": 0,
+  "frames": 820,
+  "objects": 62,
+  "cameras": 8,
+  "camera_margin": [
+    0.10812458098157351,
+    0.10717112669589773
+  ],
+  "poses_checked": 111,
+  "max_position_delta_mm": 1.1920928955078125e-05,
+  "max_thread_delta_mm": 1.6791129167914587e-06,
+  "bodies": 37,
+  "moving": 31,
+  "service_groups": 8,
+  "scope": "CAD transforms, frame boundary, group lift order and nominal screw pitch. Local W01 coupon only. No hands, tool dynamics, thread contact or preload."
+}

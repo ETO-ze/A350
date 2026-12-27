@@ -9,8 +9,8 @@ sys.path.insert(0,str(Path(__file__).parent))
 from core import *
 from wiring import rope
 
-def transfer():
-    data=getdata('transfer');top=coll('A350    /    Under-table breakout')
+def transfer(which='transfer'):
+    data=getdata(which);top=coll('A350    /    Under-table breakout')
     body=coll('H01    |   Split guides',top);cable=coll('H02    |   Harness',top)
     for a in data['guides']:
         col=material('H | '+a['hex'],a['hex'],.36 if a['kind']=='guide-screw'else .02,.41,.06)
@@ -39,9 +39,11 @@ def cyclorama(art):
     o=solid('Infinite cove',v,f,'Sweep',art)
     o.hide_select=True
 
-def assemble():
-    bpy.ops.wm.open_mainfile(filepath=str(OUT/'A350-Station-Vision.blend'),load_ui=False,use_scripts=False)
-    sc=bpy.context.scene
+def assemble(sc=None):
+    integrated=sc is not None
+    if not integrated:
+        bpy.ops.wm.open_mainfile(filepath=str(OUT/'A350-Station-Vision.blend'),load_ui=False,use_scripts=False)
+        sc=bpy.context.scene
     sc.frame_set(1)
     old=next(c for c in sc.collection.children if c.name.endswith('Light and lens'))
     arm=next(c for c in sc.collection.children if c.name.endswith('Cell 01'))
@@ -73,7 +75,7 @@ def assemble():
              'FW6':'Nickel','FN8':'Nickel','S8':'Oxide','G-':'Rubber'}.get(code,'Basalt')
         t=solid(k+'   /   '+code,a['v'],a['f'],cmf,groups[kind],bevel=.0 if code in ('W30-F','G-')else (.106 if kind in ('panel','clamp')else .28))
         t['stand_id']=k;t['drawing']=code;t['kind']=kind;t['drawing_colour']=col
-    tray=transfer()
+    tray=transfer('transfer-q1'if integrated else'transfer')
     art=coll('91   |   Survey cameras & light')
     cyclorama(art)
     softbox(art,(0.,106.,58.),1140.,.88)

@@ -22,6 +22,8 @@ def inspect(cal,images,after=0):
     return _occupancy(fixture(cal),[observe(cal,im)for im in images],after=after)
 def test(profile):
     l=LAYOUTS[profile];alt=LAYOUTS['B99-S2'if l.name=='B99-FIO'else 'B99-FIO']
+    from .optical_test import render as raw_render
+    render=(lambda codes,seed=0:raw_render(codes,seed,np.array([-22.5,229.,762.])))if profile=='C6'else raw_render
     cal=setup();cal['fixture']=profile
     low=markers(l,{})
     blank=[render(low,k)for k in (1,3,9)]
@@ -86,8 +88,8 @@ FILES={'pick':'Input','drop':'Output','empty_pick':'OpenInput','empty_drop':'Ope
 def jitter(im,scale=1.):
     # Synthetic burst from one render. Do not assign independent hardware provenance.
     return [im,*[cv.convertScaleAbs(im,alpha=1+.035*j*scale,beta=j*1.5*scale)for j in (-1,1)]]
-def sample_cal(profile):
-    src=s.ROOT/'build'/'optical'/profile
+def sample_cal(profile,renders=None):
+    src=(renders or s.ROOT/'build'/'optical')/profile
     k=12.1/.00345
     cal=print_spec('B99-render',[[k,0.,1224.],[0.,k,1024.],[0.,0.,1.]],[0.]*5,'synthetic')
     cal['fixture']=profile
@@ -95,10 +97,11 @@ def sample_cal(profile):
     cal=fit(cal,jitter(blank))
     assert validate(cal,[blank])['status']=='empty'
     return cal
-def photo(profile,other=True):
-    renders=s.ROOT/'build'/'optical'
-    folder=s.ROOT/'vision'/profile;folder.mkdir(exist_ok=True,parents=True)
-    cal=sample_cal(profile)
+def photo(profile,other=True,*,renders=None,folder=None):
+    renders=renders or s.ROOT/'build'/'optical'
+    folder=folder or s.ROOT/'vision'/profile
+    folder.mkdir(exist_ok=True,parents=True)
+    cal=sample_cal(profile,renders)
     raw=renders/profile
     train=renders/(profile+'-ref')
     cal=bc.derive(cal,{k:jitter(image(train/(f+'.png')))for k,f in FILES.items()})
@@ -108,7 +111,8 @@ def photo(profile,other=True):
     assert job.tools==('T1','T2') and put['fixture']==profile
     done=validate(cal,jitter(dst),after=3)
     assert done['status']=='delivered'
-    print('pick',put['board_check'],'drop',done['board_check'],flush=True)
+    feature='lid_check'if profile=='C6'else'board_check'
+    print('pick',put[feature],'drop',done[feature],flush=True)
     for k in ('T1','T2'):
         for report,target in ((put,s.PICK),(done,s.DROP)):
             p=report['parts'][k]
@@ -128,7 +132,7 @@ def photo(profile,other=True):
         fail(key+'_mixed_carrier',lambda:validate(cal,[im,no],after=at))
         for t in (.78,1.,1.12):
             test=cv.GaussianBlur(cv.convertScaleAbs(im,alpha=t),(3,3),.81)
-            assert validate(cal,[test],after=at)['board_check']['windows_per_frame']==4
+            assert validate(cal,[test],after=at)[feature]['windows_per_frame']==4
         obs=observe(cal,im)
         regions=bc.windows(cal,im,obs)
         pos=bc.decode(cal['population'][key]['present'])

@@ -1,0 +1,20 @@
+{
+  "scope": "Skewed tetrahedral patch. Independent scikit-fem quadratic stiffness including all DOFs. Relative Frobenius error, pure bending energy residual.",
+  "vertices": 48,
+  "tetrahedra": 108,
+  "dof": 735,
+  "rows": [
+    [
+      1800.0,
+      0.38,
+      3.7233552873442933e-16,
+      2.9753977059954195e-14
+    ],
+    [
+      69000.0,
+      0.33,
+      3.6979597482376675e-16,
+      2.6423307986078726e-14
+    ]
+  ]
+}

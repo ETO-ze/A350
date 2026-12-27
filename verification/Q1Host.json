@@ -1,0 +1,435 @@
+{
+  "scope": "Simulated time. E optical samples, host plan_cycle, Q1-C screening and firmware plant. Deliberate emulated support acknowledgement, no controller, camera or motors connected. Empty flags indicate an adverse test frame. C6 checks lid or screw heads, not contents.",
+  "tests": [
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "delivered",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "P1",
+      "empty_pick": false,
+      "empty_drop": false,
+      "motor_enables": 6,
+      "recipe": [
+        -6,
+        -7,
+        -18,
+        3,
+        1,
+        -16,
+        -23,
+        -26,
+        16,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "delivered",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "B99-S2",
+      "empty_pick": false,
+      "empty_drop": false,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -15,
+        -2,
+        3,
+        0,
+        -14,
+        -13,
+        -17,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO"
+      ],
+      "commands": 13,
+      "reports": 22,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture"
+      ],
+      "actuator_responses": 288,
+      "outcome": "rejected before enable",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "B99-S2",
+      "empty_pick": true,
+      "empty_drop": false,
+      "motor_enables": 0,
+      "recipe": null
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "failed",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "B99-S2",
+      "empty_pick": false,
+      "empty_drop": true,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -15,
+        -2,
+        3,
+        0,
+        -14,
+        -13,
+        -17,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "delivered",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "B99-FIO",
+      "empty_pick": false,
+      "empty_drop": false,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -15,
+        -1,
+        3,
+        0,
+        -13,
+        -13,
+        -17,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO"
+      ],
+      "commands": 13,
+      "reports": 22,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture"
+      ],
+      "actuator_responses": 288,
+      "outcome": "rejected before enable",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "B99-FIO",
+      "empty_pick": true,
+      "empty_drop": false,
+      "motor_enables": 0,
+      "recipe": null
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "failed",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "B99-FIO",
+      "empty_pick": false,
+      "empty_drop": true,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -15,
+        -1,
+        3,
+        0,
+        -13,
+        -13,
+        -17,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "delivered",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": false,
+      "empty_drop": false,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -16,
+        -3,
+        3,
+        0,
+        -13,
+        -13,
+        -18,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO"
+      ],
+      "commands": 13,
+      "reports": 22,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture"
+      ],
+      "actuator_responses": 288,
+      "outcome": "rejected before enable",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": true,
+      "empty_drop": false,
+      "motor_enables": 0,
+      "recipe": null
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "failed",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": false,
+      "empty_drop": true,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -16,
+        -3,
+        3,
+        0,
+        -13,
+        -13,
+        -18,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO"
+      ],
+      "commands": 13,
+      "reports": 22,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture"
+      ],
+      "actuator_responses": 288,
+      "outcome": "rejected before enable",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": true,
+      "empty_drop": false,
+      "motor_enables": 0,
+      "recipe": null,
+      "absent_screw_image": "InBolt1.png"
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "failed",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": false,
+      "empty_drop": true,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -16,
+        -3,
+        3,
+        0,
+        -13,
+        -13,
+        -18,
+        17,
+        -11
+      ],
+      "absent_screw_image": "OutBolt4.png"
+    }
+  ]
+}

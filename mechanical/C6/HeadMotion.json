@@ -1,0 +1,97 @@
+{
+  "samples": 78702,
+  "plane": 625.0,
+  "scope": "Highest tessellated moving body and upper envelope of other 28 leads per 10 ms pose. All changes from the main C6 motion model are at or above plane. No allowance for dynamic whip or motion between samples.",
+  "cases": [
+    {
+      "path": 0,
+      "samples": 12186,
+      "highest": [
+        467.0000001790864,
+        "4",
+        7842
+      ],
+      "cable": [
+        509.1654567311362,
+        "P3",
+        4554
+      ],
+      "clear_to_plane": 115.8345
+    },
+    {
+      "path": 1,
+      "samples": 8698,
+      "highest": [
+        467.00000018466994,
+        "4",
+        2202
+      ],
+      "cable": [
+        505.34946090060254,
+        "P3",
+        2748
+      ],
+      "clear_to_plane": 119.6505
+    },
+    {
+      "path": 2,
+      "samples": 19850,
+      "highest": [
+        467.00000018466994,
+        "4",
+        13354
+      ],
+      "cable": [
+        509.1654567311362,
+        "P3",
+        4554
+      ],
+      "clear_to_plane": 115.8345
+    },
+    {
+      "path": 3,
+      "samples": 19850,
+      "highest": [
+        467.00000018469416,
+        "4",
+        17514
+      ],
+      "cable": [
+        509.17331682187387,
+        "P3",
+        4554
+      ],
+      "clear_to_plane": 115.8267
+    },
+    {
+      "path": 4,
+      "samples": 10897,
+      "highest": [
+        467.00000018466994,
+        "4",
+        7488
+      ],
+      "cable": [
+        509.1654567311362,
+        "P3",
+        2875
+      ],
+      "clear_to_plane": 115.8345
+    },
+    {
+      "path": 5,
+      "samples": 7221,
+      "highest": [
+        467.0000001790864,
+        "4",
+        4952
+      ],
+      "cable": [
+        502.3536159576232,
+        "M5",
+        1973
+      ],
+      "clear_to_plane": 122.6464
+    }
+  ]
+}

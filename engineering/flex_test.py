@@ -5,6 +5,7 @@ import io,contextlib
 import numpy as np
 from a350 import loom,flex,spec
 from a350.__main__ import main
+from a350 import fancheck,fan
 from a350.vision import write
 from a350.job import Job
 from .production_paths import TESTS
@@ -14,6 +15,15 @@ def must_reject(fn):
     except ValueError:return
     raise AssertionError('negative test did not reject')
 def validate():
+    local=fancheck.validate()
+    assert local['jig_positions']==209 and len(local['pairs'])==2
+    for name,ix,replace in [('FanShape',1,'1.0'),('FanShape',2,'0'),('FanShape',3,'500'),
+            ('FanGap',2,'nan'),('FanJig',2,'1.0'),('Ring',6,'-1'),('Ring',2,'AH3')]:
+        def wrong(k):
+            rows=fan.table(k)
+            if k==name:rows[0][ix]=replace
+            return rows
+        must_reject(lambda:fancheck.validate(wrong))
     rows=np.array([[0.,70.,c,d,-79.,0.]for c in range(-106,-52)for d in range(-12,21,4)])
     c,d=rows[:,2:4].T
     observed=set();report=[]
@@ -68,5 +78,5 @@ def validate():
                    samples=len(j.frames),gap_mm=check['P3_limit_margin_mm'],tick=check['P3_closest_tick']))
     assert sum(t['samples']for t in runs)==71481
     write(D/'Domain.json',dict(runs=runs,probe=r))
-    print('Q1-B',runs,'grid',len(rows),'coarse only',r['P3_chord_only'])
+    print('Q1-C',runs,'grid',len(rows),'coarse only',r['P3_chord_only'])
 if __name__=='__main__':validate()

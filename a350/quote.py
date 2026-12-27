@@ -11,7 +11,7 @@ import argparse,csv,hashlib,json,re,sys
 from .spec import ROOT
 
 BASE=ROOT/'procurement'
-VARIANTS=('P11','P11-2','P11-3','P11-4','100g','200g','300g','B99-S2','B99-FIO','KIT')
+VARIANTS=('P11','P11-2','P11-3','P11-4','100g','200g','300g','B99-S2','B99-FIO','C6','KIT')
 SAMPLES={'none':(0,0),'S2':(1,0),'FIO':(0,1),'both':(1,1)}
 EXTRA=('加一块S2样板','加一块FIO样板')
 FIELDS=('可用库存','处理','人民币单价','起订量','包装倍数','一次费','报价或库存凭据')

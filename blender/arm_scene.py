@@ -96,13 +96,14 @@ def graphics(sc,d,root,a,items):
     else:code(11,-24.,0.,-21.996,12.,a['loadT1'],True)
     code(12,0.,15.,.004,12.,a['loadT2'],True)
     # Contained artwork only. No light or contour changes to the collision geometry.
-    text('Bench / A350','A350   /   P1',(292.,-127.,.036),14.,'Silk',ink,a['0'])
+    series='A350   /   '+d.get('revision','P1')
+    text('Bench / A350',series,(292.,-127.,.036),14.,'Silk',ink,a['0'])
     for i,(x,u,des)in enumerate([(-267.,-214.,'01   /   GRIP'),(267.,214.,'02   /   VAC')]):
         text('Dock / '+str(i),des,(x,-110,.036),11.,'Silk',ink,a['0'])
         text('Destination / '+str(i),'T'+str(i+1)+'   /   OUT',(u,92,.036),8.,'Silk',ink,a['0'])
     # Small production markings on the full-width stock, clear of countersinks and windows.
     text('A350 series','A 3 5 0',(94,0.,10.84),7.8,'PaleGold',ink,items['K12'])
-    text('Stand serial','A350   /   P1',(0,-71.05,16.7),6.3,'PaleGold',ink,items['K02'],rotation=(pi/2,0,0))
+    text('Stand serial',series,(0,-71.05,16.7),6.3,'PaleGold',ink,items['K02'],rotation=(pi/2,0,0))
     text('V02 label','A 3 5 0',(20.05,0,631),13.,'PaleGold',ink,items['V02'],rotation=(pi/2,-pi/2,0))
     b=Body()
     b.tube('Optic',0.,0.,-40.52,16.,.12,72)
@@ -123,9 +124,9 @@ def graphics(sc,d,root,a,items):
             text('Apron %d'%uid,ch,(137.12*sin(a0),-137.12*cos(a0),34.3),11.8,'PaleGold',
                  ink,items['K21-'+str(uid)],rotation=(pi/2,0.,a0))
     b=Body()
-    for u in (-311.,-299.,-216.,-171.,-131.,-105.):
+    for u in (()if 'breakout'in d else(-311.,-299.,-216.,-171.,-131.,-105.)):
         b.tube('Champagne',u,-117.,56.,11.61,2.4,48,'X')
-    for v in (115.,360.,643.):
+    for v in (115.,360.,536.):
         b.tube('Champagne',-6.5,449.,v,3.24,7.,24)
         b.tube('Crimson',6.5,449.,v,3.24,7.,24)
     piece('Permanent lead bands',b,ink,a['0'],0.)
@@ -144,7 +145,10 @@ def looms(d,root,a):
     c=coll('18   |   Dress packs and instrument leads',root)
     for name,w in d['wires'].items():
         p=np.array(w['pt'])
-        o=rope('Line   |   '+name,p[0],w['r'],'Braid'if name.startswith('P')else w['material'],c,a[w['x']],4)
+        coat='Braid'if name.startswith('P')else w['material']
+        if name in d.get('breakout',{}):
+            coat='P0 | '+name;material(coat,d['breakout'][name]['color'],.06,.34,.15)
+        o=rope('Line   |   '+name,p[0],w['r'],coat,c,a[w['x']],4)
         o['harness_id']=name
         o['at_park_mm']=w['mm']
         o['endpoints']=w['nodes']
@@ -155,15 +159,23 @@ def looms(d,root,a):
                     u=p[:,i,ax]
                     if np.ptp(u)>1.e-5:
                         key(o.data,'splines[0].points[%d].co'%i,ax,t,u*K)
+    if 'breakout'in d:
+        p0=coll('18B  |   P0  •  22 paths',root)
+        for k,v in d['breakout'].items():
+            label='P0 | '+k
+            material(label,v['color'],.05,.37,.12)
+            o=rope('Breakout   |   '+k,v['v'],v['d']/2,label,p0,a['0'],3)
+            o['P0_id']=k;o['OD_mm']=v['d'];o['cold_mm']=v['mm']
     return c
 
-def service(root,a):
+def service(root,a,split=False):
     # Same fixed service-exit curves as wiring/Cell/Bench. Lower ends are behind the tabletop.
     sys.path.insert(0,str(ROOT))
     from a350.bench import PASS,tails
     c=coll('20   |   Bench feedthroughs',root)
     b=Body()
     for name,r,p in tails():
+        if split and name=='P0':continue
         m=rope('Fixed extension   |   '+name,p,r,'Braid' if name=='P0'else'Rubber',c,a['0'],4)
         m.hide_select=True
     for x,y,d,inner,lip in PASS.values():
@@ -183,7 +195,7 @@ def build(sc,d,save):
         items[row['id']]=o
     ink=graphics(sc,d,root,a,items)
     looms(d,root,a)
-    service(root,a)
+    service(root,a,'breakout'in d)
     l=coll('90   |   Light and lens')
     stage(sc,l,-86.06,70000,'Studio')
     softbox(l,(0.,75.,217.),816.,.83)

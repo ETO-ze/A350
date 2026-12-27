@@ -7,6 +7,7 @@ from .camera import open_camera
 from .vision import inspect
 from .teaching import replay,check_live,audit_captures,fresh_burst
 from .recipe import Recipe
+from .loom import check_job
 from .transport import Mode,Op,Receiver,request,stage_book
 
 @contextmanager
@@ -103,6 +104,14 @@ def supported():
     import select
     return bool(select.select([sys.stdin],[],[],0)[0])and sys.stdin.readline().strip()=="S"
 
+def plan_cycle(cal,taught,images,scale):
+    """One planning path for both the bench plant and the host worker."""
+    report,cycle=replay(cal,taught,images,scale)
+    if cycle is not None:
+        report['dress']=check_job(cycle)
+        if report['dress']['rejected']:report['status']='hold'
+    return report
+
 def operate(p,cam,cal,taught,profile,logfile,notify=print):
     checks=check_live(cal,taught,cam.meta())
     if profile.get("profile")!="unit"or not 2<=profile.get("scale",0)<=8:
@@ -111,8 +120,7 @@ def operate(p,cam,cal,taught,profile,logfile,notify=print):
     names=stage_book()
     seen=audit_captures(cal,taught)
     def prepare():
-        report,_=replay(cal,taught,fresh_burst(cam,cal,seen),profile["scale"])
-        return report
+        return plan_cycle(cal,taught,fresh_burst(cam,cal,seen),profile["scale"])
     def verify():
         return inspect(cal,fresh_burst(cam,cal,seen),checks,after=session.plan.index)
     def send(frame):

@@ -28,7 +28,7 @@
     "Dress": {
       "input": "wiring/Cell/A350-Dress.step",
       "solids": 29,
-      "sha256": "801fa1789498eaa4a78f17bb30c919f2c0e53c806d20ac585c53875b76180707"
+      "sha256": "896ad3aa3f2dd1e13d0ab927a1439c59d5968535f64429e9d6c5236b6280ceec"
     },
     "Arm": {
       "input": "mechanical/A350-Station.step",

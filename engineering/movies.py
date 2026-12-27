@@ -7,6 +7,7 @@ from a350.vision import write
 SOURCE=ROOT/'simulation'
 PROFILES={'cycle':(1600,900,30,1119,None,0,0),
           'studio':(1920,1080,25,1262,'edl.csv',21,21),
+          'C6':(1440,1440,25,820,'C6.csv',15,15),
           'B99':(1800,1440,25,742,'B99.csv',8,12)}
 def wms(s):
     a,b,c,d=map(int,re.split('[,:]',s))
@@ -56,6 +57,18 @@ def verify(k,path=None):
         with table.open(encoding='utf-8-sig')as s:rows=list(csv.DictReader(s))
         assert len(rows)==n and len(set(x['shot']for x in rows))==shots
         result.update(shots=shots,timeline_sha256=digest(table))
+        if k=='C6':
+            timing=sub.read_text(encoding='utf-8-sig').strip().split('\n\n')
+            for i,x in enumerate(rows):
+                assert (int(x['frame']),int(x['blend_frame']),float(x['film_s']))==(i,i+1,i/fps)
+                # The camera pull-back is sized against 0.396 of frame
+                # plus a 0.038 upward offset in blender/c6_motion.py.
+                assert float(x['margin'])>=.5-.396-.038-1.e-6 and float(x['width_mm'])>0
+                assert abs(sum(float(x['back_'+axis])**2 for axis in 'xyz')-1.)<1.e-5
+                j=int(x['shot'])
+                a,b=map(wms,timing[j-1].splitlines()[1].split(' --> '))
+                assert a<=1000*i/fps<b,(i,j,a,b)
+            result.update(min_frame_margin_pct=round(100*min(float(x['margin'])for x in rows),4))
         if k=='B99':
             from collections import Counter
             assert [int(x['frame'])for x in rows]==list(range(n))

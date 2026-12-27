@@ -1,473 +1,498 @@
-﻿SKU,分组,源表,位号或图号,说明,几何或补充依据,KIT净用量,P11,P11-2,P11-3,P11-4,100g,200g,300g,B99-S2,B99-FIO,KIT
-ACT-RS00,J1S ; J4S ; J5S,mechanical/Parts.csv,RS00-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,3,3,3,3,3,3,3,3,3,3,3
-ACT-RS03,J2S,mechanical/Parts.csv,RS03-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,1,1,1,1,1,1,1,1,1,1,1
-ACT-RS05,J6S,mechanical/Parts.csv,RS05-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,1,1,1,1,1,1,1,1,1,1,1
-ACT-RS06,J3S,mechanical/Parts.csv,RS06-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,1,1,1,1,1,1,1,1,1,1,1
-ATI-CLOSURE,,mechanical/Purchase-QC11.md,MC / T1 / T2,按 3、5、4 口询价，由原厂确认封闭方式与伸出。随件不重计。,,12,12,12,12,12,12,12,12,12,12,12
-ATI-M5-16,,mechanical/Purchase-QC11.md,SH5-16,两环各四。逐支核伸出 7.50–8.00，确认供货范围。,,8,8,8,8,8,8,8,8,8,8,8
-ATI-M8M,,mechanical/Purchase-QC11.md,M8M,8 针模块，含对应转接座。插合区示意避空。实测质量、线缆外廓待核。,,1,1,1,1,1,1,1,1,1,1,1
-ATI-M8T,,mechanical/Purchase-QC11.md,M8T,8 针模块，含对应转接座。插合区示意避空。实测质量、线缆外廓待核。,,2,2,2,2,2,2,2,2,2,2,2
-ATI-QC-M,,mechanical/Purchase-QC11.md,QC-M,yyyy 由原厂指定。安装侧到分离面 39.90，要求带公差图和装好接头的模型。,,1,1,1,1,1,1,1,1,1,1,1
-ATI-QC-T,,mechanical/Purchase-QC11.md,QC-T,QC-11 标准工具盘。配合内部结构简化。ISO 安装面，M5 有效深 8。,,2,2,2,2,2,2,2,2,2,2,2
-BOX-E-FOOT,,wiring/Rack/Parts.csv,E-FOOT,,,4,4,4,4,4,4,4,4,4,4,4
-BOX-HS10,,wiring/Rack/Parts.csv,HS10,两端 M3 有效螺纹各 ≥4.8 mm，机械包络用黄铜镀镍柱。,,8,8,8,8,8,8,8,8,8,8,8
-BOX-HS45,,wiring/Rack/Parts.csv,HS45,两端 M3 有效螺纹各 ≥4.8 mm，机械包络用黄铜镀镍柱。,,8,8,8,8,8,8,8,8,8,8,8
-BOX-N03,,wiring/Rack/Parts.csv,N03,,,8,8,8,8,8,8,8,8,8,8,8
-BOX-N04,,wiring/Rack/Parts.csv,N04,,,6,6,6,6,6,6,6,6,6,6,6
-BOX-W03,,wiring/Rack/Parts.csv,W03,此处 W03 是五金垫圈，勿与台面同号标记片混淆。,,8,8,8,8,8,8,8,8,8,8,8
-CAN-TERM,,wiring/Cell/README.md,M3 M5,预算上限两只。若对应关节内置，勿重复并联。,,0,2,2,2,2,2,2,2,2,2,2
-CP-CA3-L1,辅料,wiring/Cabinet/Purchase.csv,CA3-L1 CA3-L2 CA3-L3 CA3-1 CA3-2 CA3-3 CA3-4 CA3-5 CA3-6 CA3-7 CA3-8,螺钉扎线座。底座规格上限，按到货底厚改钉长,,11,11,11,11,11,11,11,11,11,11,11
-CP-DC12,导轨,wiring/Cabinet/Purchase.csv,DC12,触发用 12 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1
-CP-DSR,直流,wiring/Cabinet/Purchase.csv,DSR,制动耗能模块。核槽孔、散热和限压整定,,1,1,1,1,1,1,1,1,1,1,1
-CP-FL3,配气,wiring/Cabinet/Purchase.csv,FL3 FL4,真空过滤器。每只含一个支架，核实快插 Ø4 及气流方向,,2,2,2,2,2,2,2,2,2,2,2
-CP-FM0,导轨,wiring/Cabinet/Purchase.csv,FM0 FM1 FM2 FM3 FM4 FM5 FM6 FU1 FU2 FU3 FU4 FU5,10×38 直流熔断座。仅接口外廓，验收实物再定位,,12,12,12,12,12,12,12,12,12,12,12
-CP-PS24,导轨,wiring/Cabinet/Purchase.csv,PS24,控制供电 24 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1
-CP-PS48,导轨,wiring/Cabinet/Purchase.csv,PS48,关节供电 48 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1
-CP-RD,直流,wiring/Cabinet/Purchase.csv,RD,残压泄放。按底板散热降额，核绝缘和引线防护,,1,1,1,1,1,1,1,1,1,1,1
-FES-10773,配气,wiring/Cabinet/Purchase.csv,PS0 PS1 PS2,正压检测。含原厂 A 型 3+PE 插座，核线封和备用气口,,3,3,3,3,3,3,3,3,3,3,3
-FES-150261,配气,wiring/Cabinet/Purchase.csv,PS6A PS6B,真空检测。含原厂插座，接底口，核备用气口,,2,2,2,2,2,2,2,2,2,2,2
-FES-153128,气接,wiring/Cabinet/Purchase.csv,TL TU TV3 TV4,三通。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4
-FES-153129,气接,wiring/Cabinet/Purchase.csv,TE,三通。核密封和厂家扭矩，禁堵排气口,,1,1,1,1,1,1,1,1,1,1,1
-FES-186095,气接,wiring/Cabinet/Purchase.csv,MAN.1 V1.4 V1.2 V2.2 PS0.P PS1.P PS2.P PS6A.P PS6B.P EJ3.2 EJ4.2,直通。核密封和厂家扭矩，禁堵排气口,,11,11,11,11,11,11,11,11,11,11,11
-FES-186096,气接,wiring/Cabinet/Purchase.csv,MAN.4 MAN.3 MAN.2 V1.1 V2.1 V3.1 V3.2 EJ3.1 EJ4.1,直通。核密封和厂家扭矩，禁堵排气口,,9,9,9,9,9,9,9,9,9,9,9
-FES-186100,气接,wiring/Cabinet/Purchase.csv,MAN.IN,直通。核密封和厂家扭矩，禁堵排气口,,1,1,1,1,1,1,1,1,1,1,1
-FES-193508,配气,wiring/Cabinet/Purchase.csv,EJ3 EJ4,真空发生器。含消声排气，核两口螺纹,,2,2,2,2,2,2,2,2,2,2,2
-FES-2077,配气,wiring/Cabinet/Purchase.csv,MAN,分气块。第二 G3/8 口含堵头，四个闲置 G1/8 口另堵,,1,1,1,1,1,1,1,1,1,1,1
-FES-2307,气接,wiring/Cabinet/Purchase.csv,V1.3 V1.5 V2.3 V3.3,消声器。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4
-FES-3568,气接,wiring/Cabinet/Purchase.csv,MAN.PL1 MAN.PL2 MAN.PL3 MAN.PL4,堵头。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4
-FES-3577,气接,wiring/Cabinet/Purchase.csv,PS0.P PS1.P PS2.P,转接。核密封和厂家扭矩，禁堵排气口,,3,3,3,3,3,3,3,3,3,3,3
-FES-539712,配气,wiring/Cabinet/Purchase.csv,V1 V2 V3,阀插座。C 型，非 M12 圆形接头，含密封,,3,3,3,3,3,3,3,3,3,3,3
-FES-575264,配气,wiring/Cabinet/Purchase.csv,V1,锁紧解锁阀。24 V DC 机械弹簧，口 2 锁口 4 解,,1,1,1,1,1,1,1,1,1,1,1
-FES-575274,配气,wiring/Cabinet/Purchase.csv,V2 V3,夹爪、真空阀。24 V DC 常闭，核 2 口,,2,2,2,2,2,2,2,2,2,2,2
-FIX-FN8,,support/Parts.csv,FN8,按台架图配套。带等级要求，单独备料。,,16,16,16,16,16,16,16,16,16,16,16
-FIX-FS6,,support/Parts.csv,FS6,按台架图配套。带等级要求，单独备料。,,16,16,16,16,16,16,16,16,16,16,16
-FIX-FS8,,support/Parts.csv,FS8,按台架图配套。带等级要求，单独备料。,,16,16,16,16,16,16,16,16,16,16,16
-FIX-FW6,,support/Parts.csv,FW6,按台架图配套。带等级要求，单独备料。,,15,15,15,15,15,15,15,15,15,15,15
-FIX-FW6N,,support/Parts.csv,FW6N,按台架图配套。带等级要求，单独备料。,,1,1,1,1,1,1,1,1,1,1,1
-FIX-FW8,,support/Parts.csv,FW8,按台架图配套。带等级要求，单独备料。,,32,32,32,32,32,32,32,32,32,32,32
-FIX-HS4,,wiring/Transfer/Parts.csv,HS4,H 版背面导向件,,24,24,24,24,24,24,24,24,24,24,24
-FIX-HW4,,wiring/Transfer/Parts.csv,HW4,H 版背面导向件,,24,24,24,24,24,24,24,24,24,24,24
-FUSE-KLM-1,待核,wiring/Cabinet/Purchase.csv,FU1 FU3,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,2,2,2,2,2,2,2,2,2,2,2
-FUSE-KLM-1-2,待核,wiring/Cabinet/Purchase.csv,FU2 FU4 FU5,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,3,3,3,3,3,3,3,3,3,3,3
-FUSE-KLM-12,待核,wiring/Cabinet/Purchase.csv,FM0,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,1,1,1,1,1,1,1,1,1,1,1
-FUSE-KLM-2,待核,wiring/Cabinet/Purchase.csv,FM6,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,1,1,1,1,1,1,1,1,1,1,1
-FUSE-KLM-3,待核,wiring/Cabinet/Purchase.csv,FM1 FM4 FM5,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,3,3,3,3,3,3,3,3,3,3,3
-FUSE-KLM-5,待核,wiring/Cabinet/Purchase.csv,FM2 FM3,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,2,2,2,2,2,2,2,2,2,2,2
-IC-C110775,S2,hardware/S2/Assembly/BOM-All.csv,"R44, R46",YAGEO(国巨) / 贴片 · R_0805 · 10k 0.1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C113281,S2,hardware/S2/Assembly/BOM-All.csv,"U16, U18, U19",TI(德州仪器) / 贴片 · TSSOP20_PW · TI SN74LVC541APWR 双低有效 OE,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3
-IC-C131334,S2,hardware/S2/Assembly/BOM-All.csv,"J33, J43, J53, J63",JST / 直插 · PH_1x04_P2.0 · JST B4B-PH-K-S(LF)(SN) 立式,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C131337,FIO,hardware/FIO/Assembly/BOM.csv,J12 J13 J14 J15,JST / THT · J_Load · PH 2.00 mm 2P 立式,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C131339,S2,hardware/S2/Assembly/BOM-All.csv,"J21, J22, J23, J24, J25, J26, J27, J28",JST / 直插 · PH_1x03_P2.0 · JST B3B-PH-K-S(LF)(SN) 立式,hardware/S2/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8
-IC-C131339,FIO,hardware/FIO/Assembly/BOM.csv,J10 J11,JST / THT · J_Pilot · PH 2.00 mm 3P 立式,hardware/FIO/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C131342,FIO,hardware/FIO/Assembly/BOM.csv,J9,JST / THT · J_Serial · PH 2.00 mm 6P 立式,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C141836,S2,hardware/S2/Assembly/BOM-All.csv,U2,TI(德州仪器) / 贴片 · SOT23_5 · TI TLV62569DBVR 2A 1.5MHz,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C144394,FIO,hardware/FIO/Assembly/BOM.csv,J1 J2 J3 J4 J5 J6 J7 J8,JST / THT · J_PNP · XH 2.50 mm 3P 立式,hardware/FIO/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8
-IC-C14663,S2,hardware/S2/Assembly/BOM-All.csv,"C4, C13, C14, C15, C16, C17, C18, C20, C26, C33, C36, C37, C38, C39, C45, C57, C58, C64, C71, C78, C85",YAGEO(国巨) / 贴片 · C_0603 · 100nF 50V X7R,hardware/S2/Assembly/Placement.csv,21,21,21,21,21,21,21,21,21,21,21
-IC-C149504,S2,hardware/S2/Assembly/BOM-All.csv,"R7, R17",UNI-ROYAL(厚声) / 贴片 · R_0805 · 100k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C157993,S2,hardware/S2/Assembly/BOM-All.csv,"J31, J41, J51, J61",JST / 直插 · PH_1x05_P2.0 · JST B5B-PH-K-S(LF)(SN) 立式,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C160389,S2,hardware/S2/Assembly/BOM-All.csv,J7,JST / 贴片 · SH_1x03_V · JST BM03B-SRSS-TB(LF)(SN) SH 1.0mm 3针立式,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C160390,S2,hardware/S2/Assembly/BOM-All.csv,"J8, J10",JST / 贴片 · SH_1x04_V · JST BM04B-SRSS-TB(LF)(SN) SH 1.0mm 4针立式,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C160391,S2,hardware/S2/Assembly/BOM-All.csv,J2,JST / 贴片 · SH_1x05_V · JST BM05B-SRSS-TB(LF)(SN) SH 1.0mm 5针立式,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C160392,S2,hardware/S2/Assembly/BOM-All.csv,J9,JST / 贴片 · SH_1x06_V · JST BM06B-SRSS-TB(LF)(SN) SH 1.0mm 6针立式,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C160403,S2,hardware/S2/Assembly/BOM-All.csv,"J32, J42, J52, J62",JST / 贴片 · SH_1x03_R · JST SM03B-SRSS-TB(LF)(SN) SH 1.0mm 3针侧出,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C160404,S2,hardware/S2/Assembly/BOM-All.csv,"J11, J12, J34, J44, J54, J64",JST / 贴片 · SH_1x04_R · JST SM04B-SRSS-TB(LF)(SN) SH 1.0mm 4针侧出,hardware/S2/Assembly/Placement.csv,6,6,6,6,6,6,6,6,6,6,6
-IC-C1647,S2,hardware/S2/Assembly/BOM-All.csv,"C24, C25",SAMSUNG(三星) / 贴片 · C_0603 · 18pF 50V C0G,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C165948,S2,hardware/S2/Assembly/BOM-All.csv,J6,韩国韩荣 / 混装 · USB_TYPE_C_31_M_12 · HRO TYPE-C-31-M-12 数据设备口，双 CC 下拉,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C1710,S2,hardware/S2/Assembly/BOM-All.csv,"C46, C47, C48, C49, C50, C51, C52, C53",SAMSUNG(三星) / 贴片 · C_0805 · 10nF 50V X7R,hardware/S2/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8
-IC-C1713,S2,hardware/S2/Assembly/BOM-All.csv,"C9, C10, C32, C35",SAMSUNG(三星) / 贴片 · C_0805 · 10uF 16V X5R,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C17408,S2,hardware/S2/Assembly/BOM-All.csv,"R142, R143, R146, R147, R150, R151, R154, R155, R158, R159, R162, R163, R166, R167, R170, R171, R174, R175, R178, R179, R182, R183, R186, R187",UNI-ROYAL(厚声) / 贴片 · R_0805 · 100R 1% 125mW,hardware/S2/Assembly/Placement.csv,24,24,24,24,24,24,24,24,24,24,24
-IC-C17408,FIO,hardware/FIO/Assembly/BOM.csv,R41 R42 R43 R44,UNI-ROYAL / SMT · R0805 · 100 Ω 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C17414,S2,hardware/S2/Assembly/BOM-All.csv,"R8, R10, R12, R13, R18, R21, R24, R25, R26, R28, R30, R42, R61, R62, R63, R64, R73, R74, R75, R76, R77, R78, R79, R80",UNI-ROYAL(厚声) / 贴片 · R_0805 · 10k 1% 125mW,hardware/S2/Assembly/Placement.csv,24,24,24,24,24,24,24,24,24,24,24
-IC-C17414,FIO,hardware/FIO/Assembly/BOM.csv,R45 R46 R47 R52 R58 R64 R70,UNI-ROYAL / SMT · R0805 · 10 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,7,7,7,7,7,7,7,7,7,7,7
-IC-C17506,S2,hardware/S2/Assembly/BOM-All.csv,R3,UNI-ROYAL(厚声) / 贴片 · R_0805 · 18k 1% 125mW,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C17506,FIO,hardware/FIO/Assembly/BOM.csv,R53 R59 R65 R71 R72,UNI-ROYAL / SMT · R0805 · 18 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,5,5,5,5,5,5,5,5,5,5,5
-IC-C17513,S2,hardware/S2/Assembly/BOM-All.csv,"R5, R6, R14, R19, R20, R49, R50, R51, R52, R91, R94, R106, R109, R121, R124, R136, R139, R189, R190, R191, R192",UNI-ROYAL(厚声) / 贴片 · R_0805 · 1k 1% 125mW,hardware/S2/Assembly/Placement.csv,21,21,21,21,21,21,21,21,21,21,21
-IC-C17513,FIO,hardware/FIO/Assembly/BOM.csv,R5 R10 R15 R20 R25 R30 R35 R40,UNI-ROYAL / SMT · R0805 · 1 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8
-IC-C17663,S2,hardware/S2/Assembly/BOM-All.csv,R4,UNI-ROYAL(厚声) / 贴片 · R_0805 · 4.02k 1% 125mW,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C17673,S2,hardware/S2/Assembly/BOM-All.csv,"R81, R84, R87, R90, R93, R96, R99, R102, R105, R108, R111, R114, R117, R120, R123, R126, R129, R132, R135, R138, R144, R148, R152, R156, R160, R164, R168, R172, R176, R180, R184, R188",UNI-ROYAL(厚声) / 贴片 · R_0805 · 4.7k 1% 125mW,hardware/S2/Assembly/Placement.csv,32,32,32,32,32,32,32,32,32,32,32
-IC-C17673,FIO,hardware/FIO/Assembly/BOM.csv,R3 R4 R8 R9 R13 R14 R18 R19 R23 R24 R28 R29 R33 R34 R38 R39 R50 R56 R62 R68,UNI-ROYAL / SMT · R0805 · 4.70 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,20,20,20,20,20,20,20,20,20,20,20
-IC-C17710,S2,hardware/S2/Assembly/BOM-All.csv,"R82, R85, R88, R97, R100, R103, R112, R115, R118, R127, R130, R133",UNI-ROYAL(厚声) / 贴片 · R_0805 · 470R 1% 125mW,hardware/S2/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12
-IC-C17713,S2,hardware/S2/Assembly/BOM-All.csv,"R65, R66, R67, R68, R69, R70, R71, R72, R141, R145, R149, R153, R157, R161, R165, R169, R173, R177, R181, R185",UNI-ROYAL(厚声) / 贴片 · R_0805 · 47k 1% 125mW,hardware/S2/Assembly/Placement.csv,20,20,20,20,20,20,20,20,20,20,20
-IC-C17719,S2,hardware/S2/Assembly/BOM-All.csv,R29,UNI-ROYAL(厚声) / 贴片 · R_0805 · 49.9k 1% 125mW,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C17772,FIO,hardware/FIO/Assembly/BOM.csv,R51 R57 R63 R69,UNI-ROYAL / SMT · R0805 · 6.80 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C1790,S2,hardware/S2/Assembly/BOM-All.csv,"C59, C60, C61, C66, C67, C68, C73, C74, C75, C80, C81, C82",SAMSUNG(三星) / 贴片 · C_0805 · 100pF 50V C0G,hardware/S2/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12
-IC-C17909,S2,hardware/S2/Assembly/BOM-All.csv,"R37, R39, R41",UNI-ROYAL(厚声) / 贴片 · R_1206 · 120R 1% ≥0.25W,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3
-IC-C179171,S2,hardware/S2/Assembly/BOM-All.csv,U9,Winbond(华邦) / 贴片 · SOIC8_208 · Winbond W25Q64JVSSIQ 64Mbit SPI NOR,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C17948,S2,hardware/S2/Assembly/BOM-All.csv,"R53, R54, R55, R56, R57, R58, R59, R60",UNI-ROYAL(厚声) / 贴片 · R_1206 · 2.2k 1% ≥0.25W,hardware/S2/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8
-IC-C181881,FIO,hardware/FIO/Assembly/BOM.csv,U1 U2 U3 U4 U5 U6 U7 U8 U10 U11 U12 U13,Everlight / THT · DIP4_P7.62 · DIP-4 光耦，1 A / 2 K / 3 E / 4 C,hardware/FIO/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12
-IC-C1852061,S2,hardware/S2/Assembly/BOM-All.csv,"U4, U5",TI(德州仪器) / 贴片 · SOIC8_D · TI TCAN1044VDRQ1 5V+VIO,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C20917,S2,hardware/S2/Assembly/BOM-All.csv,"Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13",AOS / 贴片 · SOT23_3 · AOS AO3400A，G/S/D 信号开关,hardware/S2/Assembly/Placement.csv,13,13,13,13,13,13,13,13,13,13,13
-IC-C22459307,S2,hardware/S2/Assembly/BOM-All.csv,L2,Magnetsyc(元磁) / 贴片 · L_NR6045 · NR6045 屏蔽电感 2.2uH Irms 5.5A,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C2296,S2,hardware/S2/Assembly/BOM-All.csv,"D5, D20, D21, D22, D23",KENTO / 贴片 · LED_0805 · YELLOW 0805，1=A 2=K,hardware/S2/Assembly/Placement.csv,5,5,5,5,5,5,5,5,5,5,5
-IC-C2296,FIO,hardware/FIO/Assembly/BOM.csv,D29 D30 D31 D32,KENTO / SMT · LED0805 · 黄色，1 A / 2 K,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C2297,S2,hardware/S2/Assembly/BOM-All.csv,"D3, D4",KENTO / 贴片 · LED_0805 · GREEN 0805，1=A 2=K,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C2297,FIO,hardware/FIO/Assembly/BOM.csv,D9 D10 D11 D12 D13 D14 D15 D16 D35,KENTO / SMT · LED0805 · 绿色，1 A / 2 K,hardware/FIO/Assembly/Placement.csv,9,9,9,9,9,9,9,9,9,9,9
-IC-C22978,S2,hardware/S2/Assembly/BOM-All.csv,"R34, R35",UNI-ROYAL(厚声) / 贴片 · R_0603 · 3.3k 1% 0.1W,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C243087,FIO,hardware/FIO/Assembly/BOM.csv,Q1 Q2 Q3 Q4,onsemi / THT · TO220_GDS · 60 V NMOS，1 G / 2 D / 3 S，背板 D,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C25804,S2,hardware/S2/Assembly/BOM-All.csv,"R11, R31, R32, R33, R36, R38, R40",UNI-ROYAL(厚声) / 贴片 · R_0603 · 10k 1% 0.1W,hardware/S2/Assembly/Placement.csv,7,7,7,7,7,7,7,7,7,7,7
-IC-C26010,S2,hardware/S2/Assembly/BOM-All.csv,"R22, R23",UNI-ROYAL(厚声) / 贴片 · R_0805 · 3.3k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C26030,FIO,hardware/FIO/Assembly/BOM.csv,R1 R2 R6 R7 R11 R12 R16 R17 R21 R22 R26 R27 R31 R32 R36 R37 R48 R49 R54 R55 R60 R61 R66 R67,UNI-ROYAL / SMT · R1206 · 1.50 kΩ 1% 1/4 W,hardware/FIO/Assembly/Placement.csv,24,24,24,24,24,24,24,24,24,24,24
-IC-C2671345,S2,hardware/S2/Assembly/BOM-All.csv,U6,TI(德州仪器) / 贴片 · SOIC8_D · TI THVD1410DR 500kbit/s,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C2682775,S2,hardware/S2/Assembly/BOM-All.csv,Y1,YXC(扬兴晶振) / 贴片 · XTAL_3225 · YXC X32258MOB4SI 8MHz CL=12pF,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C27834,S2,hardware/S2/Assembly/BOM-All.csv,"R15, R16",UNI-ROYAL(厚声) / 贴片 · R_0805 · 5.1k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C28233,S2,hardware/S2/Assembly/BOM-All.csv,"C3, C56",SAMSUNG(三星) / 贴片 · C_0805 · 100nF 100V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C284012,S2,hardware/S2/Assembly/BOM-All.csv,"D2, D19",DOWO(东沃) / 贴片 · D_SMB · DOWO SMBJ28A 单向，1=K,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C284012,FIO,hardware/FIO/Assembly/BOM.csv,D34,DOWO / SMT · SMB · 28 V 单向 TVS，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C2848695,FIO,hardware/FIO/Assembly/BOM.csv,D33,GOODWORK / SMT · SMC · 60 V 电源防反，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C2864745,FIO,hardware/FIO/Assembly/BOM.csv,U9,Texas Instruments / SMT · SOIC16_D · SOIC-16 施密特并入串出,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C293966,S2,hardware/S2/Assembly/BOM-All.csv,D9,DOWO(东沃) / 贴片 · SOT23_3 · DOWO SM712，3 接地,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C309062,S2,hardware/S2/Assembly/BOM-All.csv,"C5, C6, C7",SAMSUNG(三星) / 贴片 · C_1210 · 22uF 25V X7R,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3
-IC-C37593,S2,hardware/S2/Assembly/BOM-All.csv,U11,TI(德州仪器) / 贴片 · VSSOP10_DGS · TI ADS1115IDGSR 16bit ΔΣ I2C4 0x48,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C380054,S2,hardware/S2/Assembly/BOM-All.csv,L1,COILMX(迈翔科技) / 贴片 · L_MS1040 · 屏蔽电感 MS1040 15uH Irms 4.5A Isat 6A,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C380327,S2,hardware/S2/Assembly/BOM-All.csv,"C21, C23",CCTC(三环) / 贴片 · C_0603 · 1uF 16V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C4153828,S2,hardware/S2/Assembly/BOM-All.csv,U17,"TOSHIBA(东芝) / 贴片 · SOP18_375 · Toshiba TBD62083AFG(Z,EL) 8路 DMOS 低边",hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C42379244,S2,hardware/S2/Assembly/BOM-All.csv,"U12, U13, U14, U15",EVERLIGHT(亿光) / 贴片 · SOP4_357 · Everlight EL357N(C)(TA)-G 现场输入,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C431632,S2,hardware/S2/Assembly/BOM-All.csv,U3,ST(意法半导体) / 贴片 · LQFP100_14x14_P0.5 · ST STM32G474VET6 LQFP100,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C4328,S2,hardware/S2/Assembly/BOM-All.csv,"R9, R27",UNI-ROYAL(厚声) / 贴片 · R_0805 · 20k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C44750835,S2,hardware/S2/Assembly/BOM-All.csv,U1,TI(德州仪器) / 贴片 · SOT23_6_DDC · TI LMR51625XDDCR 60V 2.5A 400kHz PFM,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C473217,S2,hardware/S2/Assembly/BOM-All.csv,C1,Rubycon(红宝石) / 直插 · RAD_D8_P3.5 · 47uF 50V 130°C 铝电解 D8 脚距3.5，1=正,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C474892,S2,hardware/S2/Assembly/BOM-All.csv,"J1, J20",KEFA(科发) / 直插 · KF_1x02_P3.5 · KF350-3.5-2P 螺钉端子,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C474892,FIO,hardware/FIO/Assembly/BOM.csv,J16,Cixi Kefa Elec / THT · J_DC · 3.5 mm 螺钉端子，导线从下边缘进入,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C474893,S2,hardware/S2/Assembly/BOM-All.csv,"J14, J16, J18",KEFA(科发) / 直插 · KF_1x03_P3.5 · KF350-3.5-3P 螺钉端子,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3
-IC-C47546,S2,hardware/S2/Assembly/BOM-All.csv,"D10, D11, D12, D13","Nexperia(安世) / 贴片 · SOT23_3 · Nexperia BAT54S,215 双肖特基钳位",hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C48391380,S2,hardware/S2/Assembly/BOM-All.csv,F1,BHFUSE(佰宏) / 贴片 · F_2920 · BSMD2920-150-60V 自恢复保险丝 1.5A/60V,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C49678,S2,hardware/S2/Assembly/BOM-All.csv,"C27, C28, C31, C34, C40, C41, C42, C43, C44, C55, C62, C63, C65, C69, C70, C72, C76, C77, C79, C83, C84, C86",YAGEO(国巨) / 贴片 · C_0805 · 100nF 50V X7R,hardware/S2/Assembly/Placement.csv,22,22,22,22,22,22,22,22,22,22,22
-IC-C49678,FIO,hardware/FIO/Assembly/BOM.csv,C1 C4,YAGEO / SMT · C0805 · 100 nF 50 V X7R,hardware/FIO/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C5189844,S2,hardware/S2/Assembly/BOM-All.csv,"C8, C19",SAMWHA(三和) / 贴片 · C_0805 · 4.7uF 16V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C5449052,S2,hardware/S2/Assembly/BOM-All.csv,"C2, C54",CCTC(三环) / 贴片 · C_1210 · 2.2uF 100V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C55266,S2,hardware/S2/Assembly/BOM-All.csv,"U7, U8",TI(德州仪器) / 贴片 · SOT23_6_DBV · TPS2553DBVR 高有效限流开关,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C57112,S2,hardware/S2/Assembly/BOM-All.csv,"C11, C12, C22, C29, C30",FH(风华) / 贴片 · C_0603 · 10nF 50V X7R,hardware/S2/Assembly/Placement.csv,5,5,5,5,5,5,5,5,5,5,5
-IC-C571378,FIO,hardware/FIO/Assembly/BOM.csv,D21 D22 D23 D24,High Diode / SMT · SOD123 · 10 V 栅极钳位，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C60580,S2,hardware/S2/Assembly/BOM-All.csv,"D14, D15, D16, D17",DIODES(美台) / 贴片 · SOD_323 · Diodes 1N4148WS-7-F 反并联，1=K,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C60580,FIO,hardware/FIO/Assembly/BOM.csv,D1 D2 D3 D4 D5 D6 D7 D8 D17 D18 D19 D20,Diodes Inc. / SMT · SOD323 · 快速反并联二极管，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12
-IC-C6197635,S2,hardware/S2/Assembly/BOM-All.csv,F2,FUZETEC(富致) / 贴片 · F_2920 · FSMD075-60-2920-R 0.75A/60V,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C720477,S2,hardware/S2/Assembly/BOM-All.csv,"SW1, SW2, SW3",XUNPU(讯普) / 贴片 · KEY_2P · TS-1088-AR02016 瞬时按键,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3
-IC-C728649,S2,hardware/S2/Assembly/BOM-All.csv,"R43, R45",YAGEO(国巨) / 贴片 · R_0805 · 30k 0.1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C728670,S2,hardware/S2/Assembly/BOM-All.csv,"R47, R48",YAGEO(国巨) / 贴片 · R_1206 · 100R 0.1% 250mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C7428237,S2,hardware/S2/Assembly/BOM-All.csv,"D1, D18",NH(纽航) / 贴片 · D_SMA · SS36(SMA) 60V，1=K,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C7428237,FIO,hardware/FIO/Assembly/BOM.csv,D25 D26 D27 D28,NH / SMT · SMA · 60 V 续流，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C7428603,S2,hardware/S2/Assembly/BOM-All.csv,"J13, J15, J17, J19",USAKRO(美韩) / 贴片 · DIP_SPST_127 · USAKRO DSHP-01-R 单位拨码开关，默认 OFF,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C75176,S2,hardware/S2/Assembly/BOM-All.csv,"D7, D8","Nexperia(安世) / 贴片 · SOT23_3 · Nexperia PESD2CAN,215 双线 TVS",hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2
-IC-C7519,S2,hardware/S2/Assembly/BOM-All.csv,D6,ST(意法半导体) / 贴片 · SOT23_6_DBV · ST USBLC6-2SC6，通道直通,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C7663,S2,hardware/S2/Assembly/BOM-All.csv,"U20, U21, U22, U23",TI(德州仪器) / 贴片 · TSSOP14_PW · TI SN74LVC14APWR 输入整形，3.3V 反相,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4
-IC-C861462,S2,hardware/S2/Assembly/BOM-All.csv,R1,YAGEO(国巨) / 贴片 · R_0603 · 52.3k 0.1% 0603,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C880382,FIO,hardware/FIO/Assembly/BOM.csv,C2,FH / SMT · C0805 · 4.7 µF 16 V X7R,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C95204,S2,hardware/S2/Assembly/BOM-All.csv,R2,YAGEO(国巨) / 贴片 · R_0603 · 10k 0.1% 0603,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-C967633,S2,hardware/S2/Assembly/BOM-All.csv,U10,ST(意法半导体) / 贴片 · LGA14_2.5x3_P0.5 · ST LSM6DS3TR-C 六轴惯性传感器 I2C4 0x6A,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-IC-EEUFR1H470,FIO,hardware/FIO/Assembly/BOM.csv,C3,Panasonic / THT · RADIAL63 · 47 µF 50 V Φ6.3 P2.5,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1
-ISO-SH2-6,柜装,wiring/Cabinet/Purchase.csv,RD-01 RD-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2
-ISO-SH2.5-10,B99 独立托框,mechanical/B99/Parts.csv,SH2.5-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,0,4,4,4
-ISO-SH3-10,上部常装,mechanical/Parts.csv,SH3-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,26,26,26,26,26,26,26,26,26,26,26
-ISO-SH3-10,P01 换装,mechanical/Options/VariantBOM.csv,SH3-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,0,0,0,0,0,0,0,0,4
-ISO-SH3-10,接线板,wiring/Rack/Parts.csv,SH3-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8
-ISO-SH3-12,上部常装,mechanical/Parts.csv,SH3-12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,30,30,30,30,30,30,30,30,30,30,30
-ISO-SH3-14,P01 换装,mechanical/Options/VariantBOM.csv,SH3-14,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,4,0,0,0,0,4
-ISO-SH3-14,柜装,wiring/Cabinet/Purchase.csv,CA7-01 CA7-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2
-ISO-SH3-16,上部常装,mechanical/Parts.csv,SH3-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,14,14,14,14,14,14,14,14,14,14,14
-ISO-SH3-16,P01 换装,mechanical/Options/VariantBOM.csv,SH3-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,4,0,0,0,0,0,0,0,4
-ISO-SH3-18,上部常装,mechanical/Parts.csv,SH3-18,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH3-18,P01 换装,mechanical/Options/VariantBOM.csv,SH3-18,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,0,0,0,0,0,4
-ISO-SH3-20,接线板,wiring/Rack/Parts.csv,SH3-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH3-20,柜装,wiring/Cabinet/Purchase.csv,TE-01 TE-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2
-ISO-SH3-22,上部常装,mechanical/Parts.csv,SH3-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH3-22,P01 换装,mechanical/Options/VariantBOM.csv,SH3-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,4,0,0,4,0,0,0,4
-ISO-SH3-25,柜装,wiring/Cabinet/Purchase.csv,TL-01 TL-02 TU-01 TU-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH3-28,P01 换装,mechanical/Options/VariantBOM.csv,SH3-28,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,4,0,0,0,0,0,4
-ISO-SH3-30,上部常装,mechanical/Parts.csv,SH3-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2
-ISO-SH3-30,P01 换装,mechanical/Options/VariantBOM.csv,SH3-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,4,0,0,4
-ISO-SH3-30,柜装,wiring/Cabinet/Purchase.csv,TV3-01 TV3-02 TV4-01 TV4-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH3-35,上部常装,mechanical/Parts.csv,SH3-35,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH3-5,接线板,wiring/Rack/Parts.csv,SH3-5,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8
-ISO-SH3-6,B99 独立托框,mechanical/B99/Parts.csv,SH3-6,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,0,4,4,4
-ISO-SH3-8,上部常装,mechanical/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,19,19,19,19,19,19,19,19,19,19,19
-ISO-SH3-8,P01 换装,mechanical/Options/VariantBOM.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,0,0,2
-ISO-SH3-8,B99 独立托框,mechanical/B99/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,0,0,0,0,0,0,0,2,2,2
-ISO-SH3-8,接线板,wiring/Rack/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,20,20,20,20,20,20,20,20,20,20,20
-ISO-SH3-8,柜装,wiring/Cabinet/Purchase.csv,CA3L-01 CA3L-02 CA3L-03 CA3-01 CA3-02 CA3-03 CA3-04 CA3-05 CA3-06 CA3-07 CA3-08,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,11,11,11,11,11,11,11,11,11,11,11
-ISO-SH4-10,上部常装,mechanical/Parts.csv,SH4-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8
-ISO-SH4-10,接线板,wiring/Rack/Parts.csv,SH4-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,6,6,6,6,6,6,6,6,6,6,6
-ISO-SH4-10,柜装,wiring/Cabinet/Purchase.csv,DSR-01 DSR-02 DSR-03 DSR-04,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH4-12,上部常装,mechanical/Parts.csv,SH4-12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,22,22,22,22,22,22,22,22,22,22,22
-ISO-SH4-16,上部常装,mechanical/Parts.csv,SH4-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,7,7,7,7,7,7,7,7,7,7,7
-ISO-SH4-20,上部常装,mechanical/Parts.csv,SH4-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,14,14,14,14,14,14,14,14,14,14,14
-ISO-SH4-20,柜装,wiring/Cabinet/Purchase.csv,R01-V-01 R01-V-02 R01-V-03 R01-V-04,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH4-22,上部常装,mechanical/Parts.csv,SH4-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8
-ISO-SH4-25,上部常装,mechanical/Parts.csv,SH4-25,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12
-ISO-SH4-25,柜装,wiring/Cabinet/Purchase.csv,V1-01 V1-02 V2-01 V2-02 V3-01 V3-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,6,6,6,6,6,6,6,6,6,6,6
-ISO-SH4-30,上部常装,mechanical/Parts.csv,SH4-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12
-ISO-SH4-32,柜装,wiring/Cabinet/Purchase.csv,EJ3-01 EJ3-02 EJ4-01 EJ4-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH4-35,上部常装,mechanical/Parts.csv,SH4-35,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH4-40,柜装,wiring/Cabinet/Purchase.csv,PS0-01 PS0-02 PS1-01 PS1-02 PS2-01 PS2-02 PS6A-01 PS6A-02 PS6B-01 PS6B-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,10,10,10,10,10,10,10,10,10,10,10
-ISO-SH4-6,柜装,wiring/Cabinet/Purchase.csv,CR1-01 CR1-02 CR1-03 CR2-01 CR2-02 CR2-03 CR3-01 CR3-02 CR4-01 CR4-02 CR4-03 CR5-01 CR5-02 CR5-03 CR6-01 CR6-02 C81-01 C81-02 C81-03 C81-04 C81-05 C82-01 C82-02 C82-03 C83-01 C83-02 C83-03 C84-01 C84-02 C84-03 C85-01 C85-02 C85-03 C86-01 C86-02 C86-03 C87-01 C87-02 C87-03 C88-01 C88-02 C88-03 C89-01 C89-02 C89-03 C89-04 C90-01 C90-02 C90-03 C90-04 FL3-01 FL3-02 FL4-01 FL4-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,54,54,54,54,54,54,54,54,54,54,54
-ISO-SH4-80,上部常装,mechanical/Parts.csv,SH4-80,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH5-16,上部常装,mechanical/Parts.csv,SH5-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12
-ISO-SH5-20,上部常装,mechanical/Parts.csv,SH5-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,20,20,20,20,20,20,20,20,20,20,20
-ISO-SH5-55,上部常装,mechanical/Parts.csv,SH5-55,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH6-16,上部常装,mechanical/Parts.csv,SH6-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8
-ISO-SH6-20,上部常装,mechanical/Parts.csv,SH6-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH6-22,上部常装,mechanical/Parts.csv,SH6-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH6-30,柜装,wiring/Cabinet/Purchase.csv,MAN-01 MAN-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2
-ISO-SH8-25,上部常装,mechanical/Parts.csv,SH8-25,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4
-ISO-SH8-25,台下入 W21,support/README.md,S8-01..12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12
-ISO-SH8-30,上部常装,mechanical/Parts.csv,SH8-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12
-JST-GHR-02V-S,,wiring/Cell/README.md,M2D,配 26 AWG，对插版次确认,,1,2,2,2,2,2,2,2,2,2,2
-JST-PHR-2,,wiring/Harness-BOM.csv,PHR-2,按线束表的含备件数备料。,,4,6,6,6,6,6,6,6,6,6,6
-JST-PHR-3,,wiring/Harness-BOM.csv,PHR-3,按线束表的含备件数备料。,,6,8,8,8,8,8,8,8,8,8,8
-JST-PHR-6,,wiring/Harness-BOM.csv,PHR-6,按线束表的含备件数备料。,,1,3,3,3,3,3,3,3,3,3,3
-JST-SHR-03V-S,,wiring/Harness-BOM.csv,SHR-03V-S,按线束表的含备件数备料。,,1,3,3,3,3,3,3,3,3,3,3
-JST-SHR-06V-S,,wiring/Harness-BOM.csv,SHR-06V-S,按线束表的含备件数备料。,,1,3,3,3,3,3,3,3,3,3,3
-JST-SPH-002T-P0.5S,,wiring/Harness-BOM.csv,SPH-002T-P0.5S,按线束表的含备件数备料。,,26,32,32,32,32,32,32,32,32,32,32
-JST-SPH-004T-P0.5S,,wiring/Harness-BOM.csv,SPH-004T-P0.5S,按线束表的含备件数备料。,,6,8,8,8,8,8,8,8,8,8,8
-JST-SSH-003T-P0.2-H,,wiring/Harness-BOM.csv,SSH-003T-P0.2-H,按线束表的含备件数备料。,,9,11,11,11,11,11,11,11,11,11,11
-JST-SSHL-002T-P0.2,,wiring/Cell/README.md,M2D,配 26 AWG，对插版次确认,,2,4,4,4,4,4,4,4,4,4,4
-JST-SXH-001T-P0.6,,wiring/Harness-BOM.csv,SXH-001T-P0.6,按线束表的含备件数备料。,,24,29,29,29,29,29,29,29,29,29,29
-JST-XHP-3,,wiring/Harness-BOM.csv,XHP-3,按线束表的含备件数备料。,,8,10,10,10,10,10,10,10,10,10,10
-LAB-ASSEMBLY,,assembly/README.md,总装,不含上游保护和现场安全验证，由集成方另报。,,1,1,1,1,1,1,1,1,1,1,1
-LAB-F,,support/A350-Support.pdf,F01–F18,型材、零件、板件用料另计。地脚锚固另行核定。,,1,1,1,1,1,1,1,1,1,1,1
-LAB-FIO,,hardware/FIO/Assembly/Placement.csv,FIO,包工不包料。计一次开线费时填批费，包价项目分项填随附。,,1,1,1,1,1,1,1,1,1,1,1
-LAB-PATCH,,wiring/Cabinet/Continuity.csv,双盒及柜装,不含材料。含成端实样、压接、路径核定与逐根验收记录。,,1,1,1,1,1,1,1,1,1,1,1
-LAB-S2,,hardware/S2/Assembly/Placement.csv,S2,包工不包料。计一次开线费时填批费，包价项目分项填随附。,,1,1,1,1,1,1,1,1,1,1,1
-LABEL-CAL,,vision/A350-Targets.pdf,checker,另含平整基板。按打印标尺复核，软件用实际节距。工位标贴按各件含印刷计算。,,1,1,1,1,1,1,1,1,1,1,1
-LEAD-20-11,,wiring/Harness-BOM.csv,20 AWG,按线束表的含备件数备料。,,0.365,1,1,1,1,1,1,1,1,1,1
-LEAD-20-12,,wiring/Harness-BOM.csv,20 AWG,按线束表的含备件数备料。,,0.365,1,1,1,1,1,1,1,1,1,1
-LEAD-24-13,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,1.18,2,2,2,2,2,2,2,2,2,2
-LEAD-24-14,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,0.855,2,2,2,2,2,2,2,2,2,2
-LEAD-24-15,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,0.93,2,2,2,2,2,2,2,2,2,2
-LEAD-24-16,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,1.675,3,3,3,3,3,3,3,3,3,3
-LEAD-24-17,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,0.855,2,2,2,2,2,2,2,2,2,2
-LEAD-24-18,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,1.75,3,3,3,3,3,3,3,3,3,3
-LEAD-28-19,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1
-LEAD-28-20,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1
-LEAD-28-21,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1
-LEAD-28-22,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1
-LEAD-28-23,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1
-LEAD-28-24,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1
-LINE-01,,wiring/Cabinet/Stock.csv,TX-20 TX-25 TX-30 DI-07 DI-11 VL-12 VL-13,一端实量后再修整,wiring/Cabinet/Cut.csv,5.845,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5
-LINE-02,,wiring/Cabinet/Stock.csv,LT-01 LT-02,一端实量后再修整,wiring/Cabinet/Cut.csv,1.915,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
-LINE-03,,wiring/Cabinet/Stock.csv,TX-05 TX-18,一端实量后再修整,wiring/Cabinet/Cut.csv,1.89,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
-LINE-04,,wiring/Cabinet/Stock.csv,TX-08 TX-10 TX-12 TX-14 DI-01 DI-02 VL-01 VL-02 VL-03 VL-04 VL-05 VL-06 VL-07,一端实量后再修整,wiring/Cabinet/Cut.csv,14.525,16,16,16,16,16,16,16,16,16,16
-LINE-05,,wiring/Cabinet/Stock.csv,TX-07 TX-33 LT-03,一端实量后再修整,wiring/Cabinet/Cut.csv,3.465,4,4,4,4,4,4,4,4,4,4
-LINE-06,,wiring/Cabinet/Stock.csv,TX-06 TX-19,一端实量后再修整,wiring/Cabinet/Cut.csv,2.73,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5
-LINE-07,,wiring/Cabinet/Stock.csv,TX-09 TX-11 TX-13 TX-15 TX-21 TX-23 TX-31 TX-35 DI-08 DI-12 VL-08 VL-09 VL-11 VL-18,一端实量后再修整,wiring/Cabinet/Cut.csv,11.395,13,13,13,13,13,13,13,13,13,13
-LINE-08,,wiring/Cabinet/Stock.csv,DC-08,一端实量后再修整,wiring/Cabinet/Cut.csv,0.42,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
-LINE-09,,wiring/Cabinet/Stock.csv,DC-09,一端实量后再修整,wiring/Cabinet/Cut.csv,0.45,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
-LINE-10,,wiring/Cabinet/Stock.csv,DC-10 DC-11 DC-12 DC-13 DC-14 DC-15,一端实量后再修整,wiring/Cabinet/Cut.csv,1.89,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
-LINE-11,,wiring/Cabinet/Stock.csv,LV-01 DC-05,一端实量后再修整,wiring/Cabinet/Cut.csv,0.68,1,1,1,1,1,1,1,1,1,1
-LINE-12,,wiring/Cabinet/Stock.csv,LV-02 DC-06 DC-07,一端实量后再修整,wiring/Cabinet/Cut.csv,2.53,3,3,3,3,3,3,3,3,3,3
-LINE-13,,wiring/Cabinet/Stock.csv,TX-01 TX-03 TX-16 LV-03 LV-04 LV-05 LV-06 LV-07 LV-08 LV-09,一端实量后再修整,wiring/Cabinet/Cut.csv,5.555,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5
-LINE-14,,wiring/Cabinet/Stock.csv,TX-02 TX-04 TX-17 LV-10,一端实量后再修整,wiring/Cabinet/Cut.csv,5.07,6,6,6,6,6,6,6,6,6,6
-LINE-15,,wiring/Cabinet/Stock.csv,DC-01 DC-02 DC-03,一端实量后再修整,wiring/Cabinet/Cut.csv,3.285,4,4,4,4,4,4,4,4,4,4
-LINE-16,,wiring/Cabinet/Stock.csv,DC-04,一端实量后再修整,wiring/Cabinet/Cut.csv,0.415,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
-LINE-17,,wiring/Cabinet/Stock.csv,C01-R C02-R,一端实量后再修整,wiring/Cabinet/Cut.csv,1.075,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5
-LINE-18,,wiring/Cabinet/Stock.csv,C01-S2,每对按一根双绞线采购,wiring/Cabinet/Cut.csv,0.125,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
-LINE-19,,wiring/Cabinet/Stock.csv,HA-V1 HA-V2 HA-V3,一端实量后再修整,wiring/Cabinet/Cut.csv,4.92,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5
-LINE-20,,wiring/Cabinet/Stock.csv,HA-PS0 HA-PS1 HA-PS2 HA-PS6A HA-PS6B,一端实量后再修整,wiring/Cabinet/Cut.csv,5.32,6,6,6,6,6,6,6,6,6,6
-LINE-21,,wiring/Cabinet/Stock.csv,C01-A C01-S1 C01-B C01-C C02-A C02-S1 C02-B C02-S2 C02-C,每对按一根双绞线采购,wiring/Cabinet/Cut.csv,6.655,7.5,7.5,7.5,7.5,7.5,7.5,7.5,7.5,7.5,7.5
-LINE-22,,wiring/Cabinet/Stock.csv,AA05 AP1A AP1B AP2A AP2B AV3A AV3F AV3B AV4A AV4F AV4B AHLOCK AHUNLOCK AH5 AH3 AH4 AT1 AT3 AT4,一端实量后再修整,wiring/Cabinet/Cut.csv,23.31,26,26,26,26,26,26,26,26,26,26
-LINE-23,,wiring/Cabinet/Stock.csv,AA06 AA07 AA08 AE1 AE3 AE4,一端实量后再修整,wiring/Cabinet/Cut.csv,2.37,3,3,3,3,3,3,3,3,3,3
-LINE-24,,wiring/Cabinet/Stock.csv,48-1 48-2 48-3 48-4 48-5 48-6,一端实量后再修整,wiring/Cabinet/Cut.csv,16.19,18,18,18,18,18,18,18,18,18,18
-LINE-25,,wiring/Cabinet/Stock.csv,48-1 48-2 48-3 48-4 48-5 48-6,一端实量后再修整,wiring/Cabinet/Cut.csv,16.19,18,18,18,18,18,18,18,18,18,18
-LINK-CAN,,firmware/README.md,CAN1 CAN2,可逐路复用，核终端，调试设备不留在工作总线上。,,1,1,1,1,1,1,1,1,1,1,1
-LINK-P04,,wiring/Conductors.csv,P04,配线端对接件。不引 VCC。核实工作参考与隔离，禁止接 5 V 或 RS-232。,,1,1,1,1,1,1,1,1,1,1,1
-LINK-SWD,,hardware/S2/Assembly/Mates.csv,J2,含 SHR-05V-S 与 5 个 SSH-003T-P0.2-H，按探针引脚核对 VTref。,,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A11,上部常装,mechanical/Parts.csv,A11,主图 11。底面与定子面垂直度 0.02/100。安装底面距肩轴 72,mechanical/STEP/A11.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A12,上部常装,mechanical/Parts.csv,A12,主图 12。两端面平行度 0.015。与输出盘同轴装配，避免压住静止凸缘,mechanical/STEP/A12.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A13,上部常装,mechanical/Parts.csv,A13,主图 13。沿口倒圆 1。与 K19 配合，压紧后复查回转行程，按实束加衬。,mechanical/STEP/A13.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A21,上部常装,mechanical/Parts.csv,A21,主图 14–15。两轴孔群同装夹。中心距 210 ±0.03。通窗与圆角按 STEP，去锐边,mechanical/STEP/A21.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A22,上部常装,mechanical/Parts.csv,A22,主图 16。两端面平行度 0.015。输出节圆名义 Ø24，供应商模型 Ø24.02,mechanical/STEP/A22.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A31,上部常装,mechanical/Parts.csv,A31,主图 17。肘端至 A32 横孔中心距 109.1。开窗保留两侧承力筋。,mechanical/STEP/A31.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A32,上部常装,mechanical/Parts.csv,A32,主图 18。先将端面电机装紧，测输出轴中心。用专用芯轴同轴找正 RU42。平行度 0.015。,mechanical/STEP/A32.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A33,上部常装,mechanical/Parts.csv,A33,主图 19。平垫 δ2.00 ±0.01，平面度 0.01。不得压到内圈、密封件或加油孔。,mechanical/STEP/A33.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A34,上部常装,mechanical/Parts.csv,A34,主图 20。面向 J4 输出。凸榫宽 4 h6，顶棱钝化。装机实测同轴度和背隙。,mechanical/STEP/A34.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A35,上部常装,mechanical/Parts.csv,A35,主图 21。正交槽宽 4.024 +0.01/0，各深 5.4。20 °C 配磨，脱开驱动后检查自由滑动。,mechanical/STEP/A35.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A41,上部常装,mechanical/Parts.csv,A41,主图 22。内圈压台 Φ35.6。凸榫宽 4 h6。内圈座面与梁安装面垂直度 0.02。,mechanical/STEP/A41.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A42,上部常装,mechanical/Parts.csv,A42,主图 23。,mechanical/STEP/A42.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A51,上部常装,mechanical/Parts.csv,A51,主图 24。,mechanical/STEP/A51.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A52,上部常装,mechanical/Parts.csv,A52,主图 25。,mechanical/STEP/A52.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A53,上部常装,mechanical/Parts.csv,A53,主图 26。,mechanical/STEP/A53.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A54,上部常装,mechanical/Parts.csv,A54,主图 27。斜臂转 45°。合孔轴心 X=-62.9325，Y=0，Z=62.9325。外形内角许 R0.8，配 K24。,mechanical/STEP/A54.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A61,上部常装,mechanical/Parts.csv,A61,主图 28。与 RS05 输出接触的背面凸台 Ø29.6 高 1.5。三销预留，按来料销高复核,mechanical/STEP/A61.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-A62,上部常装,mechanical/Parts.csv,A62,主图 29。合孔轴心 Y=97，Z=-89。先装半夹盖和线束，后装主盘。涂层避开定位面。,mechanical/STEP/A62.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-B01,上部常装,mechanical/Parts.csv,B01,主图 4。,mechanical/STEP/B01.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-B02,上部常装,mechanical/Parts.csv,B02,主图 5。四件配磨，等长差不大于 0.02,mechanical/STEP/B02.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-B03,上部常装,mechanical/Parts.csv,B03,主图 6–7。外圈支承面与电机安装面平行度 0.02。中心台阶 Ø94 深 1,mechanical/STEP/B03.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-B04,上部常装,mechanical/Parts.csv,B04,主图 8。榫宽 6 h6。顶角去毛刺，垂直度 0.02,mechanical/STEP/B04.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-B05,上部常装,mechanical/Parts.csv,B05,主图 9。两面开通槽 6.02 +0.01/0，深 6.4，正交度 0.03/40。20 °C 实测配磨并复测换向误差,mechanical/STEP/B05.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-B06,上部常装,mechanical/Parts.csv,B06,主图 10。上榫 6 h6，朝局部 Y。下凸台 Ø76 × 2。两配合面平行度 0.02,mechanical/STEP/B06.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-CA1,柜装,wiring/Cabinet/Fabricate.csv,CA1,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA1.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-CA2,柜装,wiring/Cabinet/Fabricate.csv,CA2,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA2.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-CA4,柜装,wiring/Cabinet/Fabricate.csv,CA4,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA4.step,5,5,5,5,5,5,5,5,5,5,5
-MAKE-CA5,柜装,wiring/Cabinet/Fabricate.csv,CA5,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA5.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-CA6,柜装,wiring/Cabinet/Fabricate.csv,CA6,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA6.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-CA7,柜装,wiring/Cabinet/Fabricate.csv,CA7,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA7.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-CP01,柜装,wiring/Cabinet/Fabricate.csv,CP01,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CP01.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-CP02,柜装,wiring/Cabinet/Fabricate.csv,CP02,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CP02.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-CR7,柜装,wiring/Cabinet/Fabricate.csv,CR7,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CR7.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-D01,上部常装,mechanical/Parts.csv,D01,主图 52。先锁支柱和传感器支架，再整体固定到基准台。中心与工具轴线重合,mechanical/STEP/D01.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-D02,上部常装,mechanical/Parts.csv,D02,主图 53。导柱 Ø5 h7，配对台肩等高差 0.02。工作支承面距台面 121.7，固定端 M5,mechanical/STEP/D02.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-D03,上部常装,mechanical/Parts.csv,D03,主图 54。立铣内 R4。Ø8.5 穿孔配 M8×1 传感器，供上下螺母调高,mechanical/STEP/D03.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-D05,上部常装,mechanical/Parts.csv,D05,主图 55。低碳钢含胶总厚 0.6。贴在工具托板下侧，开关间隙调至 0.7。验证重复动作,mechanical/STEP/D05.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E01,双盒,wiring/Rack/Parts.csv,E01,主图 82。黑色阳极。24 个扎带孔口倒圆 R0.4，背面留给脚垫和螺钉。,enclosure/STEP/E01.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E11,双盒,wiring/Rack/Parts.csv,E11,主图 83。喷金属深红和透明面漆。与 E01 边缘留 0.45 mm。外部端口开槽均向下脱出。,enclosure/STEP/E11.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E12,双盒,wiring/Rack/Parts.csv,E12,主图 84。喷金属深红和透明面漆。与 E01 边缘留 0.45 mm。外部端口开槽均向下脱出。,enclosure/STEP/E12.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E21,双盒,wiring/Rack/Parts.csv,E21,主图 85。透明 PC 1.5 mm，机械铣切。保护膜在终装前移除。,enclosure/STEP/E21.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E22,双盒,wiring/Rack/Parts.csv,E22,主图 86。铣削或水切割后去毛刺，边缘圆钝，拉丝香槟金阳极。,enclosure/STEP/E22.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E31,双盒,wiring/Rack/Parts.csv,E31,主图 87。黑色 95A。口宽 14，穿线中心高 19.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E31.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E32,双盒,wiring/Rack/Parts.csv,E32,主图 88。黑色 95A。口宽 21，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E32.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E33,双盒,wiring/Rack/Parts.csv,E33,主图 89。黑色 95A。口宽 20，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E33.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E34,双盒,wiring/Rack/Parts.csv,E34,主图 90。黑色 95A。口宽 22.5，穿线中心高 19.5，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E34.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E35,双盒,wiring/Rack/Parts.csv,E35,主图 91。黑色 95A。口宽 22，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E35.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E36,双盒,wiring/Rack/Parts.csv,E36,主图 92。黑色 95A。口宽 33，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E36.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E37,双盒,wiring/Rack/Parts.csv,E37,主图 93。黑色 95A。口宽 32，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E37.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E38,双盒,wiring/Rack/Parts.csv,E38,主图 94。黑色 95A。口宽 15，穿线中心高 19.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E38.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-E39,双盒,wiring/Rack/Parts.csv,E39,主图 95。黑色 95A。口宽 28，穿线中心高 22.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E39.step,3,3,3,3,3,3,3,3,3,3,3
-MAKE-E41,双盒,wiring/Rack/Parts.csv,E41,主图 96。凹槽向上。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E41.step,3,3,3,3,3,3,3,3,3,3,3
-MAKE-E42,双盒,wiring/Rack/Parts.csv,E42,主图 97。高边朝外。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E42.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E43,双盒,wiring/Rack/Parts.csv,E43,主图 98。高边朝板。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E43.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E44,双盒,wiring/Rack/Parts.csv,E44,主图 99。高边朝板。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E44.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-E45,双盒,wiring/Rack/Parts.csv,E45,主图 100。高边朝板。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E45.step,3,3,3,3,3,3,3,3,3,3,3
-MAKE-F10,F 支承,support/Parts.csv,F10,详见台架装焊和支承图,support/STEP/F10.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-F11,F 支承,support/Parts.csv,F11,详见台架装焊和支承图,support/STEP/F11.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-F12,F 支承,support/Parts.csv,F12,详见台架装焊和支承图,support/STEP/F12.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-F13,F 支承,support/Parts.csv,F13,详见台架装焊和支承图,support/STEP/F13.step,3,3,3,3,3,3,3,3,3,3,3
-MAKE-F14,F 支承,support/Parts.csv,F14,详见台架装焊和支承图,support/STEP/F14.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-F15,F 支承,support/Parts.csv,F15,详见台架装焊和支承图,support/STEP/F15.step,16,16,16,16,16,16,16,16,16,16,16
-MAKE-F16,F 支承,support/Parts.csv,F16,详见台架装焊和支承图,support/STEP/F16.step,16,16,16,16,16,16,16,16,16,16,16
-MAKE-F17,F 支承,support/Parts.csv,F17,详见台架装焊和支承图,support/STEP/F17.step,3,3,3,3,3,3,3,3,3,3,3
-MAKE-F18,F 支承,support/Parts.csv,F18,详见台架装焊和支承图,support/STEP/F18.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-G-D,上部穿台,mechanical/Drawings/Index.csv,G-D,主图 107。保留原 4 个开口护套,wiring/Cell/Bench/G-D.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-G-P0,上部穿台,mechanical/Drawings/Index.csv,G-P0,主图 106。保留原 4 个开口护套,wiring/Cell/Bench/G-P0.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-G-V,上部穿台,mechanical/Drawings/Index.csv,G-V,主图 108。保留原 4 个开口护套,wiring/Cell/Bench/G-V.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-H01,H 走线,wiring/Transfer/Parts.csv,H01,一面沉避，中心在理论分缝处,wiring/Transfer/STEP/H01.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-H02,H 走线,wiring/Transfer/Parts.csv,H02,一面沉避，中心在理论分缝处,wiring/Transfer/STEP/H02.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-H03,H 走线,wiring/Transfer/Parts.csv,H03,一面沉避，中心在理论分缝处,wiring/Transfer/STEP/H03.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-H04,H 走线,wiring/Transfer/Parts.csv,H04,,wiring/Transfer/STEP/H04.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-H05,H 走线,wiring/Transfer/Parts.csv,H05,,wiring/Transfer/STEP/H05.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-H06,H 走线,wiring/Transfer/Parts.csv,H06,槽两侧保留 0.5 高硬限位,wiring/Transfer/STEP/H06.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-H11,H 走线,wiring/Transfer/Parts.csv,H11,按实测外径调整。轴向受力由独立端固承担,wiring/Transfer/STEP/H11.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-H12,H 走线,wiring/Transfer/Parts.csv,H12,按实测外径调整。轴向受力由独立端固承担,wiring/Transfer/STEP/H12.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-H13,H 走线,wiring/Transfer/Parts.csv,H13,按实测外径调整。轴向受力由独立端固承担,wiring/Transfer/STEP/H13.step,8,8,8,8,8,8,8,8,8,8,8
-MAKE-K01,上部常装,mechanical/Parts.csv,K01,主图 30。层高 0.2，壁厚 3，耳片朝下。配线口加软护边。不得用于承力或安全防护,mechanical/STEP/K01.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K02,上部常装,mechanical/Parts.csv,K02,主图 31。层高 0.2，壁厚 3，耳片朝下。配线口加软护边。不得用于承力或安全防护,mechanical/STEP/K02.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K03,上部常装,mechanical/Parts.csv,K03,主图 32。95A，开口向下。线先插好，沿下槽侧入。,mechanical/STEP/K03.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K11,上部常装,mechanical/Parts.csv,K11,主图 33。板厚 1.5，切边倒钝 0.2，涂装后校平。夹在 A21 和 K12 之间。,mechanical/STEP/K11.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K12,上部常装,mechanical/Parts.csv,K12,主图 34。外侧高台二次遮喷金色。螺钉头下垫面保留本色。两端各 3 条斜透风口；装配前清粉。,mechanical/STEP/K12.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K13,上部常装,mechanical/Parts.csv,K13,主图 35。合孔 Ø24.8，半圆中心距梁背面 15。接缝消锐，按实束贴 EPDM 内衬。,mechanical/STEP/K13.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-K14,上部常装,mechanical/Parts.csv,K14,主图 36。合孔 Ø24.8，半圆中心距梁背面 15。接缝消锐，按实束贴 EPDM 内衬。,mechanical/STEP/K14.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-K15,上部常装,mechanical/Parts.csv,K15,主图 37。合孔 Ø20.8。按实束配衬，排气后方可开夹。,mechanical/STEP/K15.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K16,上部常装,mechanical/Parts.csv,K16,主图 38。合孔 Ø20.8。按实束配衬，排气后方可开夹。,mechanical/STEP/K16.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K17,上部常装,mechanical/Parts.csv,K17,主图 39。合孔 Ø26。表面抛顺，装 EPDM 衬片。先穿线，后扣盖。,mechanical/STEP/K17.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-K18,上部常装,mechanical/Parts.csv,K18,主图 40。合孔 Ø26。表面抛顺，装 EPDM 衬片。先穿线，后扣盖。,mechanical/STEP/K18.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-K19,上部常装,mechanical/Parts.csv,K19,主图 41。与 A13 配对。曲面入口通磨，按实际软束配衬。,mechanical/STEP/K19.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K21,上部常装,mechanical/Parts.csv,K21,主图 42。两件绕 Z 相差 90°。管槽表面打磨圆顺，槽内贴 0.5 厚可换耐磨衬带，实测配高。,mechanical/STEP/K21.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-K24,上部常装,mechanical/Parts.csv,K24,主图 43。合孔 Ø19.8，留滚动弧线偏移。内侧消锐 R1，按实际管束选非压溃内衬。,mechanical/STEP/K24.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-K26,上部常装,mechanical/Parts.csv,K26,主图 44。合孔 Ø19.8，留滚动弧线偏移。内侧消锐 R1，按实际管束选非压溃内衬。,mechanical/STEP/K26.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-M02,上部常装,mechanical/Parts.csv,M02,主图 45。两端面平行度 0.02。中心通孔 26 H7，供 M03 抽出后检修。M5 沉孔深须配合实测螺钉。,mechanical/STEP/M02.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-M03,上部常装,mechanical/Parts.csv,M03,主图 46。26 g6 导向段，25 g6 伸出端，外径以公差为准。装后核实不顶到原厂防尘盖。两 M2 供抽出。,mechanical/STEP/M03.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-P01,小件 / 试重,mechanical/Options/VariantBOM.csv,P01,主图 56。外周 M3 供工件定位架。二维码或视觉标贴贴于规定平面，避开通孔,mechanical/STEP/P01.step,1,1,1,1,1,1,1,1,0,0,1
-MAKE-P02,小件 / 试重,mechanical/Options/VariantBOM.csv,P02,主图 57。两侧铣入口袋深 2.4，沿 Y 长 16，高 10.5，R1.5。保留两端挡肩，净腰宽 8.6。两侧承力边按 R1 图局部 0.45×45°,mechanical/STEP/P02.step,1,1,1,1,1,1,1,1,0,0,1
-MAKE-P03,上部常装,mechanical/Parts.csv,P03,主图 58。光滑气密面，杯下无孔无台阶。以实测质量和泄漏决定允许速度,mechanical/STEP/P03.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-P11,小件 / 试重,mechanical/Options/VariantBOM.csv,P11,主图 59。净腔 21×36 深 10.5。装入干燥的机械小件。敏感器件另选静电耗散材料并验证。,mechanical/STEP/P11.step,1,1,1,1,1,0,0,0,0,0,1
-MAKE-P12,小件 / 试重,mechanical/Options/VariantBOM.csv,P12,主图 60。无色 PC 两面去毛边。轻锁防应力开裂。孔位兼作替代件模板。,mechanical/STEP/P12.step,1,1,1,1,1,0,0,0,0,0,1
-MAKE-P14,小件 / 试重,mechanical/Options/VariantBOM.csv,P14,主图 61。8±0.02。每条 49.95 到 50.00 g，按称量修整 Ø8 盲窝。每层前后各一条。,mechanical/Options/STEP/P14.step,6,0,0,0,0,2,4,6,0,0,6
-MAKE-P15,小件 / 试重,mechanical/Options/VariantBOM.csv,P15,主图 62。每叠最上层放一片，M3 螺钉按层数换长，板厚 2±0.03。,mechanical/Options/STEP/P15.step,2,0,0,0,0,2,2,2,0,0,2
-MAKE-P16,小件 / 试重,mechanical/Options/VariantBOM.csv,P16,主图 63。只配 P11。从一对起，按实测总成重心调整。每层前后各一片，最多四层。片厚 6±0.02。,mechanical/Options/STEP/P16.step,8,2,4,6,8,0,0,0,0,0,8
-MAKE-PB1,B99,mechanical/B99/Parts.csv,PB1,薄边对称去料。四角支承面共面。装板前检查背焊点与过孔。,mechanical/B99/STEP/PB1.step,1,0,0,0,0,0,0,0,1,1,1
-MAKE-PB2,B99,mechanical/B99/Parts.csv,PB2,沉孔向电路板，螺钉头不得露出。,mechanical/B99/STEP/PB2.step,1,0,0,0,0,0,0,0,1,1,1
-MAKE-PB3,B99,mechanical/B99/Parts.csv,PB3,两侧指槽向下贯出。面至台肩 7.4。有效牙 7.5。双肩外缘按 R1 图局部 0.45×45°。,mechanical/B99/STEP/PB3.step,1,0,0,0,0,0,0,0,1,1,1
-MAKE-R01-V,柜装,wiring/Cabinet/Fabricate.csv,R01-V,已含原接线板孔位,wiring/Cabinet/STEP/R01-V.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-R04,双盒,wiring/Rack/Parts.csv,R04,主图 104。配磨，亦可外购同尺寸。,wiring/Rack/STEP/R04.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-T11,上部常装,mechanical/Parts.csv,T11,主图 47。停放左圆孔、右长孔。两入口倒角 1×45°。托板底面距快换接缝 43.4,mechanical/STEP/T11.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-T12,上部常装,mechanical/Parts.csv,T12,主图 48。两件相同，对称安装。承托面距滑指端 14.4。R0.6 内角，抓取面细磨倒钝,mechanical/STEP/T12.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-T21,上部常装,mechanical/Parts.csv,T21,主图 49。停放左圆孔、右长孔。两入口倒角 1×45°。托板底面距快换接缝 43.4,mechanical/STEP/T21.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-T22,上部常装,mechanical/Parts.csv,T22,主图 50。等高差不大于 0.03,mechanical/STEP/T22.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-T23,上部常装,mechanical/Parts.csv,T23,主图 51。双吸盘轴距 30。上下螺母锁紧后校正两唇口共面度 0.1,mechanical/STEP/T23.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-V01,上部常装,mechanical/Parts.csv,V01,主图 74。,mechanical/STEP/V01.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-V02,上部常装,mechanical/Parts.csv,V02,主图 75。40 实心方料，两端精铣后制孔。调正与台面垂直，机架独立固定,mechanical/STEP/V02.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-V03,上部常装,mechanical/Parts.csv,V03,主图 76。,mechanical/STEP/V03.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-V04,上部常装,mechanical/Parts.csv,V04,主图 77。原点在镜头法兰中心投影。先由背面紧固相机，再固定悬梁。螺钉凸出不得超过 2.7,mechanical/STEP/V04.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-V05,上部常装,mechanical/Parts.csv,V05,主图 78。光轴过圆心。先接灯具，后与悬梁连接。出线侧朝立柱。,mechanical/STEP/V05.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-V06,上部常装,mechanical/Parts.csv,V06,主图 79。四件等高差 0.03,mechanical/STEP/V06.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-V07,上部常装,mechanical/Parts.csv,V07,主图 80。合孔 Ø7.8。套柔性衬带。左 USB 右灯线，禁止夹住接插件。,mechanical/STEP/V07.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-V08,上部常装,mechanical/Parts.csv,V08,主图 81。合孔 Ø7.8。套柔性衬带。左 USB 右灯线，禁止夹住接插件。,mechanical/STEP/V08.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-W01,上部常装,mechanical/Parts.csv,W01,主图 64–67。所有孔以底座中心为零点。上下基准面精铣，平面度 0.15/800。底部安装承重框架,mechanical/STEP/W01.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-W02,上部常装,mechanical/Parts.csv,W02,主图 68。哑光，贴合面去油。上表面 Z=0.2,mechanical/STEP/W02.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-W11,小件 / 试重,mechanical/Parts.csv,W11,主图 70。入料和出料各一件,mechanical/STEP/W11.step,2,2,2,2,2,2,2,2,0,0,2
-MAKE-W12,上部常装,mechanical/Parts.csv,W12,主图 71。输入和输出各一件。以料盘底面为基准加工口袋，净规格 66×54。支承面高 24.4。中心另沉 17 方形 R2 深 0.25，供 W03,mechanical/STEP/W12.step,2,2,2,2,2,2,2,2,2,2,2
-MAKE-W21,上部常装,mechanical/Parts.csv,W21,主图 72。十二件同批精车配磨，高度差 0.02 内。下端须与承重台架穿螺栓紧固，留 70 净高。,mechanical/STEP/W21.step,12,12,12,12,12,12,12,12,12,12,12
-MAKE-W22,上部常装,mechanical/Parts.csv,W22,主图 73。四件同高差不超过 0.05,mechanical/STEP/W22.step,4,4,4,4,4,4,4,4,4,4,4
-MAKE-W30-F,F 支承,support/Parts.csv,W30-F,反面另做 H 版 20 处 M4 盲孔。先装理线件。,support/STEP/W30-F.step,1,1,1,1,1,1,1,1,1,1,1
-MAKE-WB1,B99,mechanical/B99/Parts.csv,WB1,置换 W11。入料与出料各一件，槽底 13，标签座面 12.75。,mechanical/B99/STEP/WB1.step,2,0,0,0,0,0,0,0,2,2,2
-MARK-ID11,,vision/A350-Targets.pdf,11,贴于 P01，试重与小件共用,,1,1,1,1,1,1,1,1,0,0,1
-MARK-ID12,,vision/A350-Targets.pdf,12,贴于 P03，避开两个吸盘面,,1,1,1,1,1,1,1,1,1,1,1
-MARK-W03B,,mechanical/B99/Parts.csv,W03,厚度 0.20 含胶,mechanical/STEP/W03.step,2,0,0,0,0,0,0,0,2,2,2
-MARK-W03T1,,mechanical/Parts.csv,W03,厚度 0.20 含胶,mechanical/STEP/W03.step,2,2,2,2,2,2,2,2,0,0,2
-MARK-W03T2,,mechanical/Parts.csv,W03,厚度 0.20 含胶。参照 vision/A350-Targets.pdf,mechanical/STEP/W03.step,2,2,2,2,2,2,2,2,2,2,2
-OEM-AS,T1-C ; T1-O,mechanical/Parts.csv,AS,预留出槽空间。闭合与打开分别调节并固定，按实测执行件动作。,,2,2,2,2,2,2,2,2,2,2,2
-OEM-CAM,CAM,mechanical/Parts.csv,CAM,USB 3.0 全局快门。光轴朝下，相机安装面朝 +Y，镜头法兰 Z=755,,1,1,1,1,1,1,1,1,1,1,1
-OEM-D04,T1-SEN ; T2-SEN,mechanical/Parts.csv,D04,M8×1 接近开关，24 V PNP 常开，钢靶。有线缆尾端弯曲余量,,2,2,2,2,2,2,2,2,2,2,2
-OEM-LDR,LDR,mechanical/Parts.csv,LDR,灯珠最小通光筒 Ø56。PD4 控制器供电，严禁直接接 FIO。,,1,1,1,1,1,1,1,1,1,1,1
-OEM-MH16,MH16,mechanical/Parts.csv,MH16,气爪与滑块合计 115 g。确认后端螺孔及开口侧 M5 端口朝向,,1,1,1,1,1,1,1,1,1,1,1
-OEM-MP-XT22,M1 ; M3 ; M4 ; M5 ; M6,mechanical/Parts.csv,MP-XT22,电机配套线，尾套按占用包络。端子定义须对照铭牌及实物。,,5,5,5,5,5,5,5,5,5,5,5
-OEM-MP-XT30,M2V,mechanical/Parts.csv,MP-XT30,电机配套线，尾套按占用包络。端子定义须对照铭牌及实物。,,1,1,1,1,1,1,1,1,1,1,1
-OEM-N51,MC-LOCK ; MC-UNLOCK ; MC-3 ; MC-4 ; MC-5 ; T1-5 ; T1-A,mechanical/Parts.csv,N51,Festo，按拧入后 13.2 伸出，M5 密封垫，接管 Ø4。实测螺纹长度及密封面。,,7,7,7,7,7,7,7,7,7,7,7
-OEM-N53,T2-B3 ; T2-B4,mechanical/Parts.csv,N53,Festo，Ø4。外形按总高包络，拧紧后调整朝向，实物复测中心高和插深。,,2,2,2,2,2,2,2,2,2,2,2
-OEM-N55,T2-3 ; T2-4,mechanical/Parts.csv,N55,Festo，Ø4。外形按总高包络，拧紧后调整朝向，实物复测中心高和插深。,,2,2,2,2,2,2,2,2,2,2,2
-OEM-OPT,OPT,mechanical/Parts.csv,OPT,C 口。外廓含锁紧螺钉按 Ø39.2 × 39 保守预留,,1,1,1,1,1,1,1,1,1,1,1
-OEM-QDP,T1-D ; T2-D,mechanical/Parts.csv,QDP,固定端 m6，配合端磨至 g6。装配端单边导入 0.3,,2,2,2,2,2,2,2,2,2,2,2
-OEM-ZP16,pad-1 ; pad-2,mechanical/Parts.csv,ZP16,A5 调节螺纹 M5，供气内孔 M3。两只从同一基准调高。包络含吸盘,,2,2,2,2,2,2,2,2,2,2,2
-OPT-PD4,,wiring/Station/README.md,PD4,含配对触发插座，核对电源线和量测 12 V 触发。灯具与延长线单独领。,,1,1,1,1,1,1,1,1,1,1,1
-PAD-25,,wiring/Harness-BOM.csv,PA66,按线束表的含备件数备料。,,12,18,18,18,18,18,18,18,18,18,18
-PAD-26,,wiring/Harness-BOM.csv,承托衬,按线束表的含备件数备料。,,12,16,16,16,16,16,16,16,16,16,16
-PB4-13,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,1,1,1
-PB4-14,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,1,0,1
-PB4-15,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,0,1,1
-PCB-FIO,,hardware/FIO/Fabrication/A350-FIO1-Gerber.zip,PCB-FIO,计净用量。各工艺最小投板数、工程费和券按订单确认。,,1,1,1,1,1,1,1,1,1,1,1
-PCB-S2,,hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip,PCB-S2,计净用量。各工艺最小投板数、工程费和券按订单确认。,,1,1,1,1,1,1,1,1,1,1,1
-PHX-0801681,,wiring/Cabinet/Purchase.csv,CR4 CR5 CR1 CR2 CR6 CR3,同一批排料见 Rails.csv，集成双盒后的 NS35 余量 263 mm。,,1,1,1,1,1,1,1,1,1,1,1
-PHX-2966171,导轨,wiring/Cabinet/Purchase.csv,KY1 KY2,24 V 功率触点。用于阀支路，按到货件核直流切断能力，不混用。,,2,2,2,2,2,2,2,2,2,2,2
-PHX-2966265,导轨,wiring/Cabinet/Purchase.csv,K8 KX K4,24 V 镀金信号触点。只接信号。复核低电平负载，持续与浪涌各不超过 50 mA，不混用。,,3,3,3,3,3,3,3,3,3,3,3
-PHX-3022276,双盒,wiring/Rack/Parts.csv,PTC,型材以上占位。尾钩在 35 mm 导轨上卡合。,,12,12,12,12,12,12,12,12,12,12,12
-PHX-3022276,导轨,wiring/Cabinet/Purchase.csv,CS1L CS1R CS2L CS2R CS3L CS3R CS5L CS5R CS6L CS6R CS7L CS7R,端挡。仅接口外廓，验收实物再定位,,12,12,12,12,12,12,12,12,12,12,12
-PHX-3208100,双盒,wiring/Rack/Parts.csv,PT15,型材以上占位。尾钩在 35 mm 导轨上卡合。,,44,44,44,44,44,44,44,44,44,44,44
-PHX-3208100,导轨,wiring/Cabinet/Purchase.csv,X51.01 X51.02 X51.03 X51.04 X51.05 X51.06 X51.07 X51.08 X51.09 X51.10 X51.11 X51.12 X51.13 X51.14 X51.15 X51.16 REF1 REF2,直通端子。仅接口外廓，验收实物再定位,,18,18,18,18,18,18,18,18,18,18,18
-PHX-3208142,双盒,wiring/Rack/Parts.csv,PTE,型材以上占位。尾钩在 35 mm 导轨上卡合。,,6,6,6,6,6,6,6,6,6,6,6
-PHX-3208142,导轨,wiring/Cabinet/Purchase.csv,RF-E,端盖。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1
-PHX-3240303,,wiring/Cabinet/Purchase.csv,C84 C86 C83 C85,已计端损 10 和每锯 3，余 1028 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1
-PHX-3240310,,wiring/Cabinet/Purchase.csv,C81 C89 C90 C87,已计端损 10 和每锯 3，余 78 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1
-PHX-3240310,,wiring/Cabinet/Purchase.csv,C88 C82,已计端损 10 和每锯 3，余 1409 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1
-PHX-3273014,导轨,wiring/Cabinet/Purchase.csv,BD1 BD2 BU+ BU- B8 BT,六点分线块。仅接口外廓，验收实物再定位,,6,6,6,6,6,6,6,6,6,6,6
-PHX-3273092,导轨,wiring/Cabinet/Purchase.csv,BD VM+ BP,正端分配。仅接口外廓，验收实物再定位,,3,3,3,3,3,3,3,3,3,3,3
-PHX-3273102,导轨,wiring/Cabinet/Purchase.csv,B0 VM0,回线分配。仅接口外廓，验收实物再定位,,2,2,2,2,2,2,2,2,2,2,2
-PN3,,mechanical/B99/Parts.csv,PN3,Ettinger 003.10.030。上下各一片，测厚后配组,,8,0,0,0,0,0,0,0,8,8,8
-RU42-O,,mechanical/Parts.csv,RU42-O,含内外圈，游隙和接口同图核对,,1,1,1,1,1,1,1,1,1,1,1
-RU85-O,,mechanical/Parts.csv,RU85-O,含内外圈，游隙和接口同图核对,,1,1,1,1,1,1,1,1,1,1,1
-SHIM-T13,,mechanical/Grip/Setting.csv,T13,估价上限两片。可不装。左右各一整片，不按七档累加。,mechanical/Grip/T13.dxf,0,2,2,2,2,2,2,2,2,2,2
-SHS-600,,support/Stock.csv,L4,按端损 20 和每锯 4。600 可用合格余料。,,1,1,1,1,1,1,1,1,1,1,1
-SHS-6000,,support/Stock.csv,L1 L2 L3,按端损 20 和每锯 4。600 可用合格余料。,,3,3,3,3,3,3,3,3,3,3,3
-SITE-AC,,wiring/Cabinet/README.md,上游配电,PS48、PS24、DDR 和 PD4 分项。现场电源入口和检修方式由集成方设计。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-AIR,,wiring/Cabinet/TubeList.csv,现场气源,含四段现场 Ø8 管、合规接头、监控和排气区。核供气流量、保压、失压和余压。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-ANCHOR,,support/Anchors.csv,地脚,八孔位按现场基材、载荷与边距复核，配锚栓、调平件。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-CONSUME,,assembly/README.md,工艺材料,按逐件工艺采购。处理好与塑料、气阀和真空回路的相容性。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-GUARD,,support/README.md,围护与防坠,独立设计装配及验证。包含断电、失压、工具意外释放情形。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-HOLD,,mechanical/Grip/Loads/README.md,重力支承,按最不利姿态、掉电和解除装配力设计。无随附制动器承诺。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-LOGISTICS,,support/README.md,包装物流,重型台架分批估算。含税口径统一，不再叠加分项已含的运费。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-PC,,vision/README.md,主机,可用现有设备，另评估实际端口与线长。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-PE,,wiring/Cabinet/Bonding.csv,联结,含额外暴露金属件。柜内阀及开关自带的保护芯已计入多芯电缆。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-PWR,,wiring/Cabinet/README.md,直流保护,含故障电流与线束温升校验。DSR、RD、熔座和候选熔芯另列。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-SHOP,,assembly/README.md,装配工具,含 M03 起拔所需 M2 配件、独立托持、首件量具。实有则标自备。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-STOP,,wiring/Cabinet/README.md,保护功能,功能触点与安全功能分开，按现场风险和当地标准独立设计。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-TEST,,verification/README.md,测量与验证,实物验收需另立记录，含真实现场标定及方案调整。,,1,1,1,1,1,1,1,1,1,1,1
-SITE-WIRE,,wiring/Cell/README.md,配线辅材,扣除单列领料。按认可电缆外径配齐。核每段允许弯曲和拖动寿命。,,1,1,1,1,1,1,1,1,1,1,1
-SPLICE-T1,,wiring/Cabinet/WireList.csv,YT+ YT- YTC YTO,按实际线径与间距错开，核手指行程和应力释放。,,4,4,4,4,4,4,4,4,4,4,4
-SPLICE-Y,,wiring/Cell/README.md,Y11 Y12 Y21 Y22,含 24 / 26 AWG 混接，按截面及受力核实压接工法。,,8,8,8,8,8,8,8,8,8,8,8
-TAG-E,,wiring/Cabinet/TagData.csv,E,柜装版共 261 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,464,464,464,464,464,464,464,464,464,464,464
-TAG-P,,wiring/Cabinet/TagData.csv,P,柜装版共 261 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,58,58,58,58,58,58,58,58,58,58,58
-TAIL-CAM-USB,,wiring/Cabinet/Cut.csv,CAM-USB,V1 穿台 → 机侧预留点。路径名 V1，勿与电磁阀 V1 混接。接口和最小弯曲半径依成品核对,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TAIL-EM,,wiring/Cabinet/Cut.csv,EM,按最远端子备料。插头外径及成型尾套先试配。多余长度留在柜端,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TAIL-ET,,wiring/Cabinet/Cut.csv,ET,沿用原路径。线端留给分接与绝缘。夹具上禁止盘余线,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TAIL-ET2,,wiring/Cabinet/Cut.csv,ET2,单独带尾套密封。不可与 T1 对调,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TAIL-LDR-24,,wiring/Cabinet/Cut.csv,LDR-24,V2 穿台 → 机侧预留点。路径名 V2。含灯上自带 300 和拟用 2 m 延长线，核实外径和固定插接点,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TAIL-SQ,,wiring/Cabinet/Cut.csv,SL7,按最远端子备料。插头外径及成型尾套先试配。多余长度留在柜端,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TAIL-SQ,,wiring/Cabinet/Cut.csv,SL8,按最远端子备料。插头外径及成型尾套先试配。多余长度留在柜端,wiring/Cell/README.md,1,1,1,1,1,1,1,1,1,1,1
-TIE-CA3,,wiring/Cabinet/Purchase.csv,CA3,每处一根，另备四根。固定护套，禁止压扁气管。,,11,15,15,15,15,15,15,15,15,15,15
+﻿SKU,分组,源表,位号或图号,说明,几何或补充依据,KIT净用量,P11,P11-2,P11-3,P11-4,100g,200g,300g,B99-S2,B99-FIO,C6,KIT
+ACT-RS00,J1S ; J4S ; J5S,mechanical/Parts.csv,RS00-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,3,3,3,3,3,3,3,3,3,3,3,3
+ACT-RS03,J2S,mechanical/Parts.csv,RS03-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,1,1,1,1,1,1,1,1,1,1,1,1
+ACT-RS05,J6S,mechanical/Parts.csv,RS05-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,1,1,1,1,1,1,1,1,1,1,1,1
+ACT-RS06,J3S,mechanical/Parts.csv,RS06-S,含驱动与输出盘。核型号版本、安装止口、线序及热条件。,verification/ActuatorFits.csv,1,1,1,1,1,1,1,1,1,1,1,1
+ATI-CLOSURE,,mechanical/Purchase-QC11.md,MC / T1 / T2,按 3、5、4 口询价，由原厂确认封闭方式与伸出。随件不重计。,,12,12,12,12,12,12,12,12,12,12,12,12
+ATI-M5-16,,mechanical/Purchase-QC11.md,SH5-16,两环各四。逐支核伸出 7.50–8.00，确认供货范围。,,8,8,8,8,8,8,8,8,8,8,8,8
+ATI-M8M,,mechanical/Purchase-QC11.md,M8M,8 针模块，含对应转接座。插合区示意避空。实测质量、线缆外廓待核。,,1,1,1,1,1,1,1,1,1,1,1,1
+ATI-M8T,,mechanical/Purchase-QC11.md,M8T,8 针模块，含对应转接座。插合区示意避空。实测质量、线缆外廓待核。,,2,2,2,2,2,2,2,2,2,2,2,2
+ATI-QC-M,,mechanical/Purchase-QC11.md,QC-M,yyyy 由原厂指定。安装侧到分离面 39.90，要求带公差图和装好接头的模型。,,1,1,1,1,1,1,1,1,1,1,1,1
+ATI-QC-T,,mechanical/Purchase-QC11.md,QC-T,QC-11 标准工具盘。配合内部结构简化。ISO 安装面，M5 有效深 8。,,2,2,2,2,2,2,2,2,2,2,2,2
+BOX-E-FOOT,,wiring/Rack/Parts.csv,E-FOOT,,,4,4,4,4,4,4,4,4,4,4,4,4
+BOX-HS10,,wiring/Rack/Parts.csv,HS10,两端 M3 有效螺纹各 ≥4.8 mm，机械包络用黄铜镀镍柱。,,8,8,8,8,8,8,8,8,8,8,8,8
+BOX-HS45,,wiring/Rack/Parts.csv,HS45,两端 M3 有效螺纹各 ≥4.8 mm，机械包络用黄铜镀镍柱。,,8,8,8,8,8,8,8,8,8,8,8,8
+BOX-N03,腕端,mechanical/Interface/Changes.csv,QN3,对边 5.5，高 2.4。复核防松。,,2,2,2,2,2,2,2,2,2,2,2,2
+BOX-N03,,wiring/Rack/Parts.csv,N03,,,8,8,8,8,8,8,8,8,8,8,8,8
+BOX-N04,,wiring/Rack/Parts.csv,N04,,,6,6,6,6,6,6,6,6,6,6,6,6
+BOX-W03,,wiring/Rack/Parts.csv,W03,此处 W03 是五金垫圈，勿与台面同号标记片混淆。,,8,8,8,8,8,8,8,8,8,8,8,8
+CAN-TERM,,wiring/Cell/README.md,M3 M5,预算上限两只。若对应关节内置，勿重复并联。,,0,2,2,2,2,2,2,2,2,2,2,2
+CP-CA3-L1,辅料,wiring/Cabinet/Purchase.csv,CA3-L1 CA3-L2 CA3-L3 CA3-1 CA3-2 CA3-3 CA3-4 CA3-5 CA3-6 CA3-7 CA3-8,螺钉扎线座。底座规格上限，按到货底厚改钉长,,11,11,11,11,11,11,11,11,11,11,11,11
+CP-DC12,导轨,wiring/Cabinet/Purchase.csv,DC12,触发用 12 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
+CP-DSR,直流,wiring/Cabinet/Purchase.csv,DSR,制动耗能模块。核槽孔、散热和限压整定,,1,1,1,1,1,1,1,1,1,1,1,1
+CP-FL3,配气,wiring/Cabinet/Purchase.csv,FL3 FL4,真空过滤器。每只含一个支架，核实快插 Ø4 及气流方向,,2,2,2,2,2,2,2,2,2,2,2,2
+CP-FM0,导轨,wiring/Cabinet/Purchase.csv,FM0 FM1 FM2 FM3 FM4 FM5 FM6 FU1 FU2 FU3 FU4 FU5,10×38 直流熔断座。仅接口外廓，验收实物再定位,,12,12,12,12,12,12,12,12,12,12,12,12
+CP-PS24,导轨,wiring/Cabinet/Purchase.csv,PS24,控制供电 24 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
+CP-PS48,导轨,wiring/Cabinet/Purchase.csv,PS48,关节供电 48 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
+CP-RD,直流,wiring/Cabinet/Purchase.csv,RD,残压泄放。按底板散热降额，核绝缘和引线防护,,1,1,1,1,1,1,1,1,1,1,1,1
+FES-10773,配气,wiring/Cabinet/Purchase.csv,PS0 PS1 PS2,正压检测。含原厂 A 型 3+PE 插座，核线封和备用气口,,3,3,3,3,3,3,3,3,3,3,3,3
+FES-150261,配气,wiring/Cabinet/Purchase.csv,PS6A PS6B,真空检测。含原厂插座，接底口，核备用气口,,2,2,2,2,2,2,2,2,2,2,2,2
+FES-153128,气接,wiring/Cabinet/Purchase.csv,TL TU TV3 TV4,三通。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4,4
+FES-153129,气接,wiring/Cabinet/Purchase.csv,TE,三通。核密封和厂家扭矩，禁堵排气口,,1,1,1,1,1,1,1,1,1,1,1,1
+FES-186095,气接,wiring/Cabinet/Purchase.csv,MAN.1 V1.4 V1.2 V2.2 PS0.P PS1.P PS2.P PS6A.P PS6B.P EJ3.2 EJ4.2,直通。核密封和厂家扭矩，禁堵排气口,,11,11,11,11,11,11,11,11,11,11,11,11
+FES-186096,气接,wiring/Cabinet/Purchase.csv,MAN.4 MAN.3 MAN.2 V1.1 V2.1 V3.1 V3.2 EJ3.1 EJ4.1,直通。核密封和厂家扭矩，禁堵排气口,,9,9,9,9,9,9,9,9,9,9,9,9
+FES-186100,气接,wiring/Cabinet/Purchase.csv,MAN.IN,直通。核密封和厂家扭矩，禁堵排气口,,1,1,1,1,1,1,1,1,1,1,1,1
+FES-193508,配气,wiring/Cabinet/Purchase.csv,EJ3 EJ4,真空发生器。含消声排气，核两口螺纹,,2,2,2,2,2,2,2,2,2,2,2,2
+FES-2077,配气,wiring/Cabinet/Purchase.csv,MAN,分气块。第二 G3/8 口含堵头，四个闲置 G1/8 口另堵,,1,1,1,1,1,1,1,1,1,1,1,1
+FES-2307,气接,wiring/Cabinet/Purchase.csv,V1.3 V1.5 V2.3 V3.3,消声器。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4,4
+FES-3568,气接,wiring/Cabinet/Purchase.csv,MAN.PL1 MAN.PL2 MAN.PL3 MAN.PL4,堵头。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4,4
+FES-3577,气接,wiring/Cabinet/Purchase.csv,PS0.P PS1.P PS2.P,转接。核密封和厂家扭矩，禁堵排气口,,3,3,3,3,3,3,3,3,3,3,3,3
+FES-539712,配气,wiring/Cabinet/Purchase.csv,V1 V2 V3,阀插座。C 型，非 M12 圆形接头，含密封,,3,3,3,3,3,3,3,3,3,3,3,3
+FES-575264,配气,wiring/Cabinet/Purchase.csv,V1,锁紧解锁阀。24 V DC 机械弹簧，口 2 锁口 4 解,,1,1,1,1,1,1,1,1,1,1,1,1
+FES-575274,配气,wiring/Cabinet/Purchase.csv,V2 V3,夹爪、真空阀。24 V DC 常闭，核 2 口,,2,2,2,2,2,2,2,2,2,2,2,2
+FIX-FN8,,support/Parts.csv,FN8,按台架图配套。带等级要求，单独备料。,,16,16,16,16,16,16,16,16,16,16,16,16
+FIX-FS6,,support/Parts.csv,FS6,按台架图配套。带等级要求，单独备料。,,16,16,16,16,16,16,16,16,16,16,16,16
+FIX-FS8,,support/Parts.csv,FS8,按台架图配套。带等级要求，单独备料。,,16,16,16,16,16,16,16,16,16,16,16,16
+FIX-FW6,,support/Parts.csv,FW6,按台架图配套。带等级要求，单独备料。,,15,15,15,15,15,15,15,15,15,15,15,15
+FIX-FW6N,,support/Parts.csv,FW6N,按台架图配套。带等级要求，单独备料。,,1,1,1,1,1,1,1,1,1,1,1,1
+FIX-FW8,,support/Parts.csv,FW8,按台架图配套。带等级要求，单独备料。,,32,32,32,32,32,32,32,32,32,32,32,32
+FIX-HS4,,wiring/Transfer/Parts.csv,HS4,H 版背面导向件,,24,24,24,24,24,24,24,24,24,24,24,24
+FIX-HW4,,wiring/Transfer/Parts.csv,HW4,H 版背面导向件,,24,24,24,24,24,24,24,24,24,24,24,24
+FUSE-KLM-1,待核,wiring/Cabinet/Purchase.csv,FU1 FU3,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,2,2,2,2,2,2,2,2,2,2,2,2
+FUSE-KLM-1-2,待核,wiring/Cabinet/Purchase.csv,FU2 FU4 FU5,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,3,3,3,3,3,3,3,3,3,3,3,3
+FUSE-KLM-12,待核,wiring/Cabinet/Purchase.csv,FM0,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,1,1,1,1,1,1,1,1,1,1,1,1
+FUSE-KLM-2,待核,wiring/Cabinet/Purchase.csv,FM6,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,1,1,1,1,1,1,1,1,1,1,1,1
+FUSE-KLM-3,待核,wiring/Cabinet/Purchase.csv,FM1 FM4 FM5,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,3,3,3,3,3,3,3,3,3,3,3,3
+FUSE-KLM-5,待核,wiring/Cabinet/Purchase.csv,FM2 FM3,补充保护候选。10×38，依据实测故障电流、熔断曲线与配合复选,,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C110775,S2,hardware/S2/Assembly/BOM-All.csv,"R44, R46",YAGEO(国巨) / 贴片 · R_0805 · 10k 0.1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C113281,S2,hardware/S2/Assembly/BOM-All.csv,"U16, U18, U19",TI(德州仪器) / 贴片 · TSSOP20_PW · TI SN74LVC541APWR 双低有效 OE,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3,3
+IC-C131334,S2,hardware/S2/Assembly/BOM-All.csv,"J33, J43, J53, J63",JST / 直插 · PH_1x04_P2.0 · JST B4B-PH-K-S(LF)(SN) 立式,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C131337,FIO,hardware/FIO/Assembly/BOM.csv,J12 J13 J14 J15,JST / THT · J_Load · PH 2.00 mm 2P 立式,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C131339,S2,hardware/S2/Assembly/BOM-All.csv,"J21, J22, J23, J24, J25, J26, J27, J28",JST / 直插 · PH_1x03_P2.0 · JST B3B-PH-K-S(LF)(SN) 立式,hardware/S2/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8,8
+IC-C131339,FIO,hardware/FIO/Assembly/BOM.csv,J10 J11,JST / THT · J_Pilot · PH 2.00 mm 3P 立式,hardware/FIO/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C131342,FIO,hardware/FIO/Assembly/BOM.csv,J9,JST / THT · J_Serial · PH 2.00 mm 6P 立式,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C141836,S2,hardware/S2/Assembly/BOM-All.csv,U2,TI(德州仪器) / 贴片 · SOT23_5 · TI TLV62569DBVR 2A 1.5MHz,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C144394,FIO,hardware/FIO/Assembly/BOM.csv,J1 J2 J3 J4 J5 J6 J7 J8,JST / THT · J_PNP · XH 2.50 mm 3P 立式,hardware/FIO/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8,8
+IC-C14663,S2,hardware/S2/Assembly/BOM-All.csv,"C4, C13, C14, C15, C16, C17, C18, C20, C26, C33, C36, C37, C38, C39, C45, C57, C58, C64, C71, C78, C85",YAGEO(国巨) / 贴片 · C_0603 · 100nF 50V X7R,hardware/S2/Assembly/Placement.csv,21,21,21,21,21,21,21,21,21,21,21,21
+IC-C149504,S2,hardware/S2/Assembly/BOM-All.csv,"R7, R17",UNI-ROYAL(厚声) / 贴片 · R_0805 · 100k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C157993,S2,hardware/S2/Assembly/BOM-All.csv,"J31, J41, J51, J61",JST / 直插 · PH_1x05_P2.0 · JST B5B-PH-K-S(LF)(SN) 立式,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C160389,S2,hardware/S2/Assembly/BOM-All.csv,J7,JST / 贴片 · SH_1x03_V · JST BM03B-SRSS-TB(LF)(SN) SH 1.0mm 3针立式,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C160390,S2,hardware/S2/Assembly/BOM-All.csv,"J8, J10",JST / 贴片 · SH_1x04_V · JST BM04B-SRSS-TB(LF)(SN) SH 1.0mm 4针立式,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C160391,S2,hardware/S2/Assembly/BOM-All.csv,J2,JST / 贴片 · SH_1x05_V · JST BM05B-SRSS-TB(LF)(SN) SH 1.0mm 5针立式,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C160392,S2,hardware/S2/Assembly/BOM-All.csv,J9,JST / 贴片 · SH_1x06_V · JST BM06B-SRSS-TB(LF)(SN) SH 1.0mm 6针立式,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C160403,S2,hardware/S2/Assembly/BOM-All.csv,"J32, J42, J52, J62",JST / 贴片 · SH_1x03_R · JST SM03B-SRSS-TB(LF)(SN) SH 1.0mm 3针侧出,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C160404,S2,hardware/S2/Assembly/BOM-All.csv,"J11, J12, J34, J44, J54, J64",JST / 贴片 · SH_1x04_R · JST SM04B-SRSS-TB(LF)(SN) SH 1.0mm 4针侧出,hardware/S2/Assembly/Placement.csv,6,6,6,6,6,6,6,6,6,6,6,6
+IC-C1647,S2,hardware/S2/Assembly/BOM-All.csv,"C24, C25",SAMSUNG(三星) / 贴片 · C_0603 · 18pF 50V C0G,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C165948,S2,hardware/S2/Assembly/BOM-All.csv,J6,韩国韩荣 / 混装 · USB_TYPE_C_31_M_12 · HRO TYPE-C-31-M-12 数据设备口，双 CC 下拉,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C1710,S2,hardware/S2/Assembly/BOM-All.csv,"C46, C47, C48, C49, C50, C51, C52, C53",SAMSUNG(三星) / 贴片 · C_0805 · 10nF 50V X7R,hardware/S2/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8,8
+IC-C1713,S2,hardware/S2/Assembly/BOM-All.csv,"C9, C10, C32, C35",SAMSUNG(三星) / 贴片 · C_0805 · 10uF 16V X5R,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C17408,S2,hardware/S2/Assembly/BOM-All.csv,"R142, R143, R146, R147, R150, R151, R154, R155, R158, R159, R162, R163, R166, R167, R170, R171, R174, R175, R178, R179, R182, R183, R186, R187",UNI-ROYAL(厚声) / 贴片 · R_0805 · 100R 1% 125mW,hardware/S2/Assembly/Placement.csv,24,24,24,24,24,24,24,24,24,24,24,24
+IC-C17408,FIO,hardware/FIO/Assembly/BOM.csv,R41 R42 R43 R44,UNI-ROYAL / SMT · R0805 · 100 Ω 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C17414,S2,hardware/S2/Assembly/BOM-All.csv,"R8, R10, R12, R13, R18, R21, R24, R25, R26, R28, R30, R42, R61, R62, R63, R64, R73, R74, R75, R76, R77, R78, R79, R80",UNI-ROYAL(厚声) / 贴片 · R_0805 · 10k 1% 125mW,hardware/S2/Assembly/Placement.csv,24,24,24,24,24,24,24,24,24,24,24,24
+IC-C17414,FIO,hardware/FIO/Assembly/BOM.csv,R45 R46 R47 R52 R58 R64 R70,UNI-ROYAL / SMT · R0805 · 10 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,7,7,7,7,7,7,7,7,7,7,7,7
+IC-C17506,S2,hardware/S2/Assembly/BOM-All.csv,R3,UNI-ROYAL(厚声) / 贴片 · R_0805 · 18k 1% 125mW,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C17506,FIO,hardware/FIO/Assembly/BOM.csv,R53 R59 R65 R71 R72,UNI-ROYAL / SMT · R0805 · 18 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,5,5,5,5,5,5,5,5,5,5,5,5
+IC-C17513,S2,hardware/S2/Assembly/BOM-All.csv,"R5, R6, R14, R19, R20, R49, R50, R51, R52, R91, R94, R106, R109, R121, R124, R136, R139, R189, R190, R191, R192",UNI-ROYAL(厚声) / 贴片 · R_0805 · 1k 1% 125mW,hardware/S2/Assembly/Placement.csv,21,21,21,21,21,21,21,21,21,21,21,21
+IC-C17513,FIO,hardware/FIO/Assembly/BOM.csv,R5 R10 R15 R20 R25 R30 R35 R40,UNI-ROYAL / SMT · R0805 · 1 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8,8
+IC-C17663,S2,hardware/S2/Assembly/BOM-All.csv,R4,UNI-ROYAL(厚声) / 贴片 · R_0805 · 4.02k 1% 125mW,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C17673,S2,hardware/S2/Assembly/BOM-All.csv,"R81, R84, R87, R90, R93, R96, R99, R102, R105, R108, R111, R114, R117, R120, R123, R126, R129, R132, R135, R138, R144, R148, R152, R156, R160, R164, R168, R172, R176, R180, R184, R188",UNI-ROYAL(厚声) / 贴片 · R_0805 · 4.7k 1% 125mW,hardware/S2/Assembly/Placement.csv,32,32,32,32,32,32,32,32,32,32,32,32
+IC-C17673,FIO,hardware/FIO/Assembly/BOM.csv,R3 R4 R8 R9 R13 R14 R18 R19 R23 R24 R28 R29 R33 R34 R38 R39 R50 R56 R62 R68,UNI-ROYAL / SMT · R0805 · 4.70 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,20,20,20,20,20,20,20,20,20,20,20,20
+IC-C17710,S2,hardware/S2/Assembly/BOM-All.csv,"R82, R85, R88, R97, R100, R103, R112, R115, R118, R127, R130, R133",UNI-ROYAL(厚声) / 贴片 · R_0805 · 470R 1% 125mW,hardware/S2/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12,12
+IC-C17713,S2,hardware/S2/Assembly/BOM-All.csv,"R65, R66, R67, R68, R69, R70, R71, R72, R141, R145, R149, R153, R157, R161, R165, R169, R173, R177, R181, R185",UNI-ROYAL(厚声) / 贴片 · R_0805 · 47k 1% 125mW,hardware/S2/Assembly/Placement.csv,20,20,20,20,20,20,20,20,20,20,20,20
+IC-C17719,S2,hardware/S2/Assembly/BOM-All.csv,R29,UNI-ROYAL(厚声) / 贴片 · R_0805 · 49.9k 1% 125mW,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C17772,FIO,hardware/FIO/Assembly/BOM.csv,R51 R57 R63 R69,UNI-ROYAL / SMT · R0805 · 6.80 kΩ 1% 1/8 W,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C1790,S2,hardware/S2/Assembly/BOM-All.csv,"C59, C60, C61, C66, C67, C68, C73, C74, C75, C80, C81, C82",SAMSUNG(三星) / 贴片 · C_0805 · 100pF 50V C0G,hardware/S2/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12,12
+IC-C17909,S2,hardware/S2/Assembly/BOM-All.csv,"R37, R39, R41",UNI-ROYAL(厚声) / 贴片 · R_1206 · 120R 1% ≥0.25W,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3,3
+IC-C179171,S2,hardware/S2/Assembly/BOM-All.csv,U9,Winbond(华邦) / 贴片 · SOIC8_208 · Winbond W25Q64JVSSIQ 64Mbit SPI NOR,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C17948,S2,hardware/S2/Assembly/BOM-All.csv,"R53, R54, R55, R56, R57, R58, R59, R60",UNI-ROYAL(厚声) / 贴片 · R_1206 · 2.2k 1% ≥0.25W,hardware/S2/Assembly/Placement.csv,8,8,8,8,8,8,8,8,8,8,8,8
+IC-C181881,FIO,hardware/FIO/Assembly/BOM.csv,U1 U2 U3 U4 U5 U6 U7 U8 U10 U11 U12 U13,Everlight / THT · DIP4_P7.62 · DIP-4 光耦，1 A / 2 K / 3 E / 4 C,hardware/FIO/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12,12
+IC-C1852061,S2,hardware/S2/Assembly/BOM-All.csv,"U4, U5",TI(德州仪器) / 贴片 · SOIC8_D · TI TCAN1044VDRQ1 5V+VIO,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C20917,S2,hardware/S2/Assembly/BOM-All.csv,"Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13",AOS / 贴片 · SOT23_3 · AOS AO3400A，G/S/D 信号开关,hardware/S2/Assembly/Placement.csv,13,13,13,13,13,13,13,13,13,13,13,13
+IC-C22459307,S2,hardware/S2/Assembly/BOM-All.csv,L2,Magnetsyc(元磁) / 贴片 · L_NR6045 · NR6045 屏蔽电感 2.2uH Irms 5.5A,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C2296,S2,hardware/S2/Assembly/BOM-All.csv,"D5, D20, D21, D22, D23",KENTO / 贴片 · LED_0805 · YELLOW 0805，1=A 2=K,hardware/S2/Assembly/Placement.csv,5,5,5,5,5,5,5,5,5,5,5,5
+IC-C2296,FIO,hardware/FIO/Assembly/BOM.csv,D29 D30 D31 D32,KENTO / SMT · LED0805 · 黄色，1 A / 2 K,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C2297,S2,hardware/S2/Assembly/BOM-All.csv,"D3, D4",KENTO / 贴片 · LED_0805 · GREEN 0805，1=A 2=K,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C2297,FIO,hardware/FIO/Assembly/BOM.csv,D9 D10 D11 D12 D13 D14 D15 D16 D35,KENTO / SMT · LED0805 · 绿色，1 A / 2 K,hardware/FIO/Assembly/Placement.csv,9,9,9,9,9,9,9,9,9,9,9,9
+IC-C22978,S2,hardware/S2/Assembly/BOM-All.csv,"R34, R35",UNI-ROYAL(厚声) / 贴片 · R_0603 · 3.3k 1% 0.1W,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C243087,FIO,hardware/FIO/Assembly/BOM.csv,Q1 Q2 Q3 Q4,onsemi / THT · TO220_GDS · 60 V NMOS，1 G / 2 D / 3 S，背板 D,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C25804,S2,hardware/S2/Assembly/BOM-All.csv,"R11, R31, R32, R33, R36, R38, R40",UNI-ROYAL(厚声) / 贴片 · R_0603 · 10k 1% 0.1W,hardware/S2/Assembly/Placement.csv,7,7,7,7,7,7,7,7,7,7,7,7
+IC-C26010,S2,hardware/S2/Assembly/BOM-All.csv,"R22, R23",UNI-ROYAL(厚声) / 贴片 · R_0805 · 3.3k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C26030,FIO,hardware/FIO/Assembly/BOM.csv,R1 R2 R6 R7 R11 R12 R16 R17 R21 R22 R26 R27 R31 R32 R36 R37 R48 R49 R54 R55 R60 R61 R66 R67,UNI-ROYAL / SMT · R1206 · 1.50 kΩ 1% 1/4 W,hardware/FIO/Assembly/Placement.csv,24,24,24,24,24,24,24,24,24,24,24,24
+IC-C2671345,S2,hardware/S2/Assembly/BOM-All.csv,U6,TI(德州仪器) / 贴片 · SOIC8_D · TI THVD1410DR 500kbit/s,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C2682775,S2,hardware/S2/Assembly/BOM-All.csv,Y1,YXC(扬兴晶振) / 贴片 · XTAL_3225 · YXC X32258MOB4SI 8MHz CL=12pF,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C27834,S2,hardware/S2/Assembly/BOM-All.csv,"R15, R16",UNI-ROYAL(厚声) / 贴片 · R_0805 · 5.1k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C28233,S2,hardware/S2/Assembly/BOM-All.csv,"C3, C56",SAMSUNG(三星) / 贴片 · C_0805 · 100nF 100V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C284012,S2,hardware/S2/Assembly/BOM-All.csv,"D2, D19",DOWO(东沃) / 贴片 · D_SMB · DOWO SMBJ28A 单向，1=K,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C284012,FIO,hardware/FIO/Assembly/BOM.csv,D34,DOWO / SMT · SMB · 28 V 单向 TVS，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C2848695,FIO,hardware/FIO/Assembly/BOM.csv,D33,GOODWORK / SMT · SMC · 60 V 电源防反，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C2864745,FIO,hardware/FIO/Assembly/BOM.csv,U9,Texas Instruments / SMT · SOIC16_D · SOIC-16 施密特并入串出,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C293966,S2,hardware/S2/Assembly/BOM-All.csv,D9,DOWO(东沃) / 贴片 · SOT23_3 · DOWO SM712，3 接地,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C309062,S2,hardware/S2/Assembly/BOM-All.csv,"C5, C6, C7",SAMSUNG(三星) / 贴片 · C_1210 · 22uF 25V X7R,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3,3
+IC-C37593,S2,hardware/S2/Assembly/BOM-All.csv,U11,TI(德州仪器) / 贴片 · VSSOP10_DGS · TI ADS1115IDGSR 16bit ΔΣ I2C4 0x48,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C380054,S2,hardware/S2/Assembly/BOM-All.csv,L1,COILMX(迈翔科技) / 贴片 · L_MS1040 · 屏蔽电感 MS1040 15uH Irms 4.5A Isat 6A,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C380327,S2,hardware/S2/Assembly/BOM-All.csv,"C21, C23",CCTC(三环) / 贴片 · C_0603 · 1uF 16V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C4153828,S2,hardware/S2/Assembly/BOM-All.csv,U17,"TOSHIBA(东芝) / 贴片 · SOP18_375 · Toshiba TBD62083AFG(Z,EL) 8路 DMOS 低边",hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C42379244,S2,hardware/S2/Assembly/BOM-All.csv,"U12, U13, U14, U15",EVERLIGHT(亿光) / 贴片 · SOP4_357 · Everlight EL357N(C)(TA)-G 现场输入,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C431632,S2,hardware/S2/Assembly/BOM-All.csv,U3,ST(意法半导体) / 贴片 · LQFP100_14x14_P0.5 · ST STM32G474VET6 LQFP100,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C4328,S2,hardware/S2/Assembly/BOM-All.csv,"R9, R27",UNI-ROYAL(厚声) / 贴片 · R_0805 · 20k 1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C44750835,S2,hardware/S2/Assembly/BOM-All.csv,U1,TI(德州仪器) / 贴片 · SOT23_6_DDC · TI LMR51625XDDCR 60V 2.5A 400kHz PFM,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C473217,S2,hardware/S2/Assembly/BOM-All.csv,C1,Rubycon(红宝石) / 直插 · RAD_D8_P3.5 · 47uF 50V 130°C 铝电解 D8 脚距3.5，1=正,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C474892,S2,hardware/S2/Assembly/BOM-All.csv,"J1, J20",KEFA(科发) / 直插 · KF_1x02_P3.5 · KF350-3.5-2P 螺钉端子,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C474892,FIO,hardware/FIO/Assembly/BOM.csv,J16,Cixi Kefa Elec / THT · J_DC · 3.5 mm 螺钉端子，导线从下边缘进入,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C474893,S2,hardware/S2/Assembly/BOM-All.csv,"J14, J16, J18",KEFA(科发) / 直插 · KF_1x03_P3.5 · KF350-3.5-3P 螺钉端子,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3,3
+IC-C47546,S2,hardware/S2/Assembly/BOM-All.csv,"D10, D11, D12, D13","Nexperia(安世) / 贴片 · SOT23_3 · Nexperia BAT54S,215 双肖特基钳位",hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C48391380,S2,hardware/S2/Assembly/BOM-All.csv,F1,BHFUSE(佰宏) / 贴片 · F_2920 · BSMD2920-150-60V 自恢复保险丝 1.5A/60V,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C49678,S2,hardware/S2/Assembly/BOM-All.csv,"C27, C28, C31, C34, C40, C41, C42, C43, C44, C55, C62, C63, C65, C69, C70, C72, C76, C77, C79, C83, C84, C86",YAGEO(国巨) / 贴片 · C_0805 · 100nF 50V X7R,hardware/S2/Assembly/Placement.csv,22,22,22,22,22,22,22,22,22,22,22,22
+IC-C49678,FIO,hardware/FIO/Assembly/BOM.csv,C1 C4,YAGEO / SMT · C0805 · 100 nF 50 V X7R,hardware/FIO/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C5189844,S2,hardware/S2/Assembly/BOM-All.csv,"C8, C19",SAMWHA(三和) / 贴片 · C_0805 · 4.7uF 16V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C5449052,S2,hardware/S2/Assembly/BOM-All.csv,"C2, C54",CCTC(三环) / 贴片 · C_1210 · 2.2uF 100V X7R,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C55266,S2,hardware/S2/Assembly/BOM-All.csv,"U7, U8",TI(德州仪器) / 贴片 · SOT23_6_DBV · TPS2553DBVR 高有效限流开关,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C57112,S2,hardware/S2/Assembly/BOM-All.csv,"C11, C12, C22, C29, C30",FH(风华) / 贴片 · C_0603 · 10nF 50V X7R,hardware/S2/Assembly/Placement.csv,5,5,5,5,5,5,5,5,5,5,5,5
+IC-C571378,FIO,hardware/FIO/Assembly/BOM.csv,D21 D22 D23 D24,High Diode / SMT · SOD123 · 10 V 栅极钳位，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C60580,S2,hardware/S2/Assembly/BOM-All.csv,"D14, D15, D16, D17",DIODES(美台) / 贴片 · SOD_323 · Diodes 1N4148WS-7-F 反并联，1=K,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C60580,FIO,hardware/FIO/Assembly/BOM.csv,D1 D2 D3 D4 D5 D6 D7 D8 D17 D18 D19 D20,Diodes Inc. / SMT · SOD323 · 快速反并联二极管，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,12,12,12,12,12,12,12,12,12,12,12,12
+IC-C6197635,S2,hardware/S2/Assembly/BOM-All.csv,F2,FUZETEC(富致) / 贴片 · F_2920 · FSMD075-60-2920-R 0.75A/60V,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C720477,S2,hardware/S2/Assembly/BOM-All.csv,"SW1, SW2, SW3",XUNPU(讯普) / 贴片 · KEY_2P · TS-1088-AR02016 瞬时按键,hardware/S2/Assembly/Placement.csv,3,3,3,3,3,3,3,3,3,3,3,3
+IC-C728649,S2,hardware/S2/Assembly/BOM-All.csv,"R43, R45",YAGEO(国巨) / 贴片 · R_0805 · 30k 0.1% 125mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C728670,S2,hardware/S2/Assembly/BOM-All.csv,"R47, R48",YAGEO(国巨) / 贴片 · R_1206 · 100R 0.1% 250mW,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C7428237,S2,hardware/S2/Assembly/BOM-All.csv,"D1, D18",NH(纽航) / 贴片 · D_SMA · SS36(SMA) 60V，1=K,hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C7428237,FIO,hardware/FIO/Assembly/BOM.csv,D25 D26 D27 D28,NH / SMT · SMA · 60 V 续流，1 K / 2 A,hardware/FIO/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C7428603,S2,hardware/S2/Assembly/BOM-All.csv,"J13, J15, J17, J19",USAKRO(美韩) / 贴片 · DIP_SPST_127 · USAKRO DSHP-01-R 单位拨码开关，默认 OFF,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C75176,S2,hardware/S2/Assembly/BOM-All.csv,"D7, D8","Nexperia(安世) / 贴片 · SOT23_3 · Nexperia PESD2CAN,215 双线 TVS",hardware/S2/Assembly/Placement.csv,2,2,2,2,2,2,2,2,2,2,2,2
+IC-C7519,S2,hardware/S2/Assembly/BOM-All.csv,D6,ST(意法半导体) / 贴片 · SOT23_6_DBV · ST USBLC6-2SC6，通道直通,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C7663,S2,hardware/S2/Assembly/BOM-All.csv,"U20, U21, U22, U23",TI(德州仪器) / 贴片 · TSSOP14_PW · TI SN74LVC14APWR 输入整形，3.3V 反相,hardware/S2/Assembly/Placement.csv,4,4,4,4,4,4,4,4,4,4,4,4
+IC-C861462,S2,hardware/S2/Assembly/BOM-All.csv,R1,YAGEO(国巨) / 贴片 · R_0603 · 52.3k 0.1% 0603,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C880382,FIO,hardware/FIO/Assembly/BOM.csv,C2,FH / SMT · C0805 · 4.7 µF 16 V X7R,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C95204,S2,hardware/S2/Assembly/BOM-All.csv,R2,YAGEO(国巨) / 贴片 · R_0603 · 10k 0.1% 0603,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-C967633,S2,hardware/S2/Assembly/BOM-All.csv,U10,ST(意法半导体) / 贴片 · LGA14_2.5x3_P0.5 · ST LSM6DS3TR-C 六轴惯性传感器 I2C4 0x6A,hardware/S2/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+IC-EEUFR1H470,FIO,hardware/FIO/Assembly/BOM.csv,C3,Panasonic / THT · RADIAL63 · 47 µF 50 V Φ6.3 P2.5,hardware/FIO/Assembly/Placement.csv,1,1,1,1,1,1,1,1,1,1,1,1
+ISO-SH2-6,柜装,wiring/Cabinet/Purchase.csv,RD-01 RD-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH2.5-10,B99 独立托框,mechanical/B99/Parts.csv,SH2.5-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,0,4,4,0,4
+ISO-SH2.5-10,C6 独立托框,mechanical/C6/Parts.csv,SH2.5-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,0,0,0,4,4
+ISO-SH3-10,上部常装,mechanical/Parts.csv,SH3-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,26,26,26,26,26,26,26,26,26,26,26,26
+ISO-SH3-10,P01 换装,mechanical/Options/VariantBOM.csv,SH3-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,0,0,0,0,0,0,0,0,0,4
+ISO-SH3-10,接线板,wiring/Rack/Parts.csv,SH3-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8,8
+ISO-SH3-12,上部常装,mechanical/Parts.csv,SH3-12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,30,30,30,30,30,30,30,30,30,30,30,30
+ISO-SH3-12,腕端,mechanical/Interface/Changes.csv,SH3-12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH3-12,C6 独立托框,mechanical/C6/Parts.csv,SH3-12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,0,0,0,4,4
+ISO-SH3-14,P01 换装,mechanical/Options/VariantBOM.csv,SH3-14,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,4,0,0,0,0,0,4
+ISO-SH3-14,柜装,wiring/Cabinet/Purchase.csv,CA7-01 CA7-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH3-16,上部常装,mechanical/Parts.csv,SH3-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,14,14,14,14,14,14,14,14,14,14,14,14
+ISO-SH3-16,P01 换装,mechanical/Options/VariantBOM.csv,SH3-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,4,0,0,0,0,0,0,0,0,4
+ISO-SH3-18,上部常装,mechanical/Parts.csv,SH3-18,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH3-18,P01 换装,mechanical/Options/VariantBOM.csv,SH3-18,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,0,0,0,0,0,0,4
+ISO-SH3-20,接线板,wiring/Rack/Parts.csv,SH3-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH3-20,柜装,wiring/Cabinet/Purchase.csv,TE-01 TE-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH3-22,上部常装,mechanical/Parts.csv,SH3-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH3-22,腕端,mechanical/Interface/Changes.csv,SH3-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH3-22,P01 换装,mechanical/Options/VariantBOM.csv,SH3-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,4,0,0,4,0,0,0,0,4
+ISO-SH3-25,柜装,wiring/Cabinet/Purchase.csv,TL-01 TL-02 TU-01 TU-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH3-28,P01 换装,mechanical/Options/VariantBOM.csv,SH3-28,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,4,0,0,0,0,0,0,4
+ISO-SH3-30,上部常装,mechanical/Parts.csv,SH3-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH3-30,P01 换装,mechanical/Options/VariantBOM.csv,SH3-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,4,0,0,0,4
+ISO-SH3-30,柜装,wiring/Cabinet/Purchase.csv,TV3-01 TV3-02 TV4-01 TV4-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH3-35,上部常装,mechanical/Parts.csv,SH3-35,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH3-5,接线板,wiring/Rack/Parts.csv,SH3-5,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8,8
+ISO-SH3-6,B99 独立托框,mechanical/B99/Parts.csv,SH3-6,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,0,0,0,0,0,0,0,4,4,0,4
+ISO-SH3-8,上部常装,mechanical/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,19,19,19,19,19,19,19,19,19,19,19,19
+ISO-SH3-8,P01 换装,mechanical/Options/VariantBOM.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,0,0,0,2
+ISO-SH3-8,B99 独立托框,mechanical/B99/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,0,0,0,0,0,0,0,2,2,0,2
+ISO-SH3-8,C6 独立托框,mechanical/C6/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,0,0,0,0,0,0,0,0,0,2,2
+ISO-SH3-8,接线板,wiring/Rack/Parts.csv,SH3-8,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,20,20,20,20,20,20,20,20,20,20,20,20
+ISO-SH3-8,柜装,wiring/Cabinet/Purchase.csv,CA3L-01 CA3L-02 CA3L-03 CA3-01 CA3-02 CA3-03 CA3-04 CA3-05 CA3-06 CA3-07 CA3-08,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,11,11,11,11,11,11,11,11,11,11,11,11
+ISO-SH4-10,上部常装,mechanical/Parts.csv,SH4-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8,8
+ISO-SH4-10,接线板,wiring/Rack/Parts.csv,SH4-10,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,6,6,6,6,6,6,6,6,6,6,6,6
+ISO-SH4-10,柜装,wiring/Cabinet/Purchase.csv,DSR-01 DSR-02 DSR-03 DSR-04,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH4-12,上部常装,mechanical/Parts.csv,SH4-12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,22,22,22,22,22,22,22,22,22,22,22,22
+ISO-SH4-14,光学支架,mechanical/C6/Parts.csv,SH4-14,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH4-16,上部常装,mechanical/Parts.csv,SH4-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,7,7,7,7,7,7,7,7,7,7,7,7
+ISO-SH4-20,上部常装,mechanical/Parts.csv,SH4-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,14,14,14,14,14,14,14,14,14,14,14,14
+ISO-SH4-20,柜装,wiring/Cabinet/Purchase.csv,R01-V-01 R01-V-02 R01-V-03 R01-V-04,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH4-22,上部常装,mechanical/Parts.csv,SH4-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8,8
+ISO-SH4-25,上部常装,mechanical/Parts.csv,SH4-25,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12,12
+ISO-SH4-25,柜装,wiring/Cabinet/Purchase.csv,V1-01 V1-02 V2-01 V2-02 V3-01 V3-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,6,6,6,6,6,6,6,6,6,6,6,6
+ISO-SH4-30,上部常装,mechanical/Parts.csv,SH4-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12,12
+ISO-SH4-32,柜装,wiring/Cabinet/Purchase.csv,EJ3-01 EJ3-02 EJ4-01 EJ4-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH4-35,上部常装,mechanical/Parts.csv,SH4-35,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH4-35,光学支架,mechanical/C6/Parts.csv,SH4-35,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH4-40,柜装,wiring/Cabinet/Purchase.csv,PS0-01 PS0-02 PS1-01 PS1-02 PS2-01 PS2-02 PS6A-01 PS6A-02 PS6B-01 PS6B-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,10,10,10,10,10,10,10,10,10,10,10,10
+ISO-SH4-6,柜装,wiring/Cabinet/Purchase.csv,CR1-01 CR1-02 CR1-03 CR2-01 CR2-02 CR2-03 CR3-01 CR3-02 CR4-01 CR4-02 CR4-03 CR5-01 CR5-02 CR5-03 CR6-01 CR6-02 C81-01 C81-02 C81-03 C81-04 C81-05 C82-01 C82-02 C82-03 C83-01 C83-02 C83-03 C84-01 C84-02 C84-03 C85-01 C85-02 C85-03 C86-01 C86-02 C86-03 C87-01 C87-02 C87-03 C88-01 C88-02 C88-03 C89-01 C89-02 C89-03 C89-04 C90-01 C90-02 C90-03 C90-04 FL3-01 FL3-02 FL4-01 FL4-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,54,54,54,54,54,54,54,54,54,54,54,54
+ISO-SH4-80,上部常装,mechanical/Parts.csv,SH4-80,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH5-16,上部常装,mechanical/Parts.csv,SH5-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12,12
+ISO-SH5-20,上部常装,mechanical/Parts.csv,SH5-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,20,20,20,20,20,20,20,20,20,20,20,20
+ISO-SH5-55,上部常装,mechanical/Parts.csv,SH5-55,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH6-16,上部常装,mechanical/Parts.csv,SH6-16,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,8,8,8,8,8,8,8,8,8,8,8,8
+ISO-SH6-20,上部常装,mechanical/Parts.csv,SH6-20,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH6-22,上部常装,mechanical/Parts.csv,SH6-22,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH6-30,柜装,wiring/Cabinet/Purchase.csv,MAN-01 MAN-02,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,2,2,2,2,2,2,2,2,2,2,2,2
+ISO-SH8-25,上部常装,mechanical/Parts.csv,SH8-25,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,4,4,4,4,4,4,4,4,4,4,4,4
+ISO-SH8-25,台下入 W21,support/README.md,S8-01..12,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12,12
+ISO-SH8-30,上部常装,mechanical/Parts.csv,SH8-30,逐处核对强度等级、表面、实测长度及扭矩。M02 的八颗 M5×16 单列。,,12,12,12,12,12,12,12,12,12,12,12,12
+JST-GHR-02V-S,,wiring/Cell/README.md,M2D,配 26 AWG，对插版次确认,,1,2,2,2,2,2,2,2,2,2,2,2
+JST-PHR-2,,wiring/Harness-BOM.csv,PHR-2,按线束表的含备件数备料。,,4,6,6,6,6,6,6,6,6,6,6,6
+JST-PHR-3,,wiring/Harness-BOM.csv,PHR-3,按线束表的含备件数备料。,,6,8,8,8,8,8,8,8,8,8,8,8
+JST-PHR-6,,wiring/Harness-BOM.csv,PHR-6,按线束表的含备件数备料。,,1,3,3,3,3,3,3,3,3,3,3,3
+JST-SHR-03V-S,,wiring/Harness-BOM.csv,SHR-03V-S,按线束表的含备件数备料。,,1,3,3,3,3,3,3,3,3,3,3,3
+JST-SHR-06V-S,,wiring/Harness-BOM.csv,SHR-06V-S,按线束表的含备件数备料。,,1,3,3,3,3,3,3,3,3,3,3,3
+JST-SPH-002T-P0.5S,,wiring/Harness-BOM.csv,SPH-002T-P0.5S,按线束表的含备件数备料。,,26,32,32,32,32,32,32,32,32,32,32,32
+JST-SPH-004T-P0.5S,,wiring/Harness-BOM.csv,SPH-004T-P0.5S,按线束表的含备件数备料。,,6,8,8,8,8,8,8,8,8,8,8,8
+JST-SSH-003T-P0.2-H,,wiring/Harness-BOM.csv,SSH-003T-P0.2-H,按线束表的含备件数备料。,,9,11,11,11,11,11,11,11,11,11,11,11
+JST-SSHL-002T-P0.2,,wiring/Cell/README.md,M2D,配 26 AWG，对插版次确认,,2,4,4,4,4,4,4,4,4,4,4,4
+JST-SXH-001T-P0.6,,wiring/Harness-BOM.csv,SXH-001T-P0.6,按线束表的含备件数备料。,,24,29,29,29,29,29,29,29,29,29,29,29
+JST-XHP-3,,wiring/Harness-BOM.csv,XHP-3,按线束表的含备件数备料。,,8,10,10,10,10,10,10,10,10,10,10,10
+LAB-ASSEMBLY,,assembly/README.md,总装,不含上游保护和现场安全验证，由集成方另报。,,1,1,1,1,1,1,1,1,1,1,1,1
+LAB-F,,support/A350-Support.pdf,F01–F18,型材、零件、板件用料另计。地脚锚固另行核定。,,1,1,1,1,1,1,1,1,1,1,1,1
+LAB-FIO,,hardware/FIO/Assembly/Placement.csv,FIO,包工不包料。计一次开线费时填批费，包价项目分项填随附。,,1,1,1,1,1,1,1,1,1,1,1,1
+LAB-PATCH,,wiring/Cabinet/Continuity.csv,双盒及柜装,不含材料。含成端实样、压接、路径核定与逐根验收记录。,,1,1,1,1,1,1,1,1,1,1,1,1
+LAB-S2,,hardware/S2/Assembly/Placement.csv,S2,包工不包料。计一次开线费时填批费，包价项目分项填随附。,,1,1,1,1,1,1,1,1,1,1,1,1
+LABEL-CAL,,vision/A350-Targets.pdf,checker,另含平整基板。按打印标尺复核，软件用实际节距。工位标贴按各件含印刷计算。,,1,1,1,1,1,1,1,1,1,1,1,1
+LEAD-20-11,,wiring/Harness-BOM.csv,20 AWG,按线束表的含备件数备料。,,0.365,1,1,1,1,1,1,1,1,1,1,1
+LEAD-20-12,,wiring/Harness-BOM.csv,20 AWG,按线束表的含备件数备料。,,0.365,1,1,1,1,1,1,1,1,1,1,1
+LEAD-24-13,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,1.18,2,2,2,2,2,2,2,2,2,2,2
+LEAD-24-14,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,0.855,2,2,2,2,2,2,2,2,2,2,2
+LEAD-24-15,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,0.93,2,2,2,2,2,2,2,2,2,2,2
+LEAD-24-16,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,1.675,3,3,3,3,3,3,3,3,3,3,3
+LEAD-24-17,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,0.855,2,2,2,2,2,2,2,2,2,2,2
+LEAD-24-18,,wiring/Harness-BOM.csv,24 AWG,按线束表的含备件数备料。,,1.75,3,3,3,3,3,3,3,3,3,3,3
+LEAD-28-19,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1,1
+LEAD-28-20,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1,1
+LEAD-28-21,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1,1
+LEAD-28-22,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1,1
+LEAD-28-23,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1,1
+LEAD-28-24,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1,1
+LINE-01,,wiring/Wrist/Stock.csv,TX-20 TX-25 TX-30 DI-07 DI-11 VL-12 VL-13,一端实量后再修整,wiring/Wrist/Cut.csv,5.845,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5
+LINE-02,,wiring/Wrist/Stock.csv,LT-01 LT-02,一端实量后再修整,wiring/Wrist/Cut.csv,1.915,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
+LINE-03,,wiring/Wrist/Stock.csv,TX-05 TX-18,一端实量后再修整,wiring/Wrist/Cut.csv,1.89,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
+LINE-04,,wiring/Wrist/Stock.csv,TX-08 TX-10 TX-12 TX-14 DI-01 DI-02 VL-01 VL-02 VL-03 VL-04 VL-05 VL-06 VL-07,一端实量后再修整,wiring/Wrist/Cut.csv,14.525,16,16,16,16,16,16,16,16,16,16,16
+LINE-05,,wiring/Wrist/Stock.csv,TX-07 TX-33 LT-03,一端实量后再修整,wiring/Wrist/Cut.csv,3.465,4,4,4,4,4,4,4,4,4,4,4
+LINE-06,,wiring/Wrist/Stock.csv,TX-06 TX-19,一端实量后再修整,wiring/Wrist/Cut.csv,2.73,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5
+LINE-07,,wiring/Wrist/Stock.csv,TX-09 TX-11 TX-13 TX-15 TX-21 TX-23 TX-31 TX-35 DI-08 DI-12 VL-08 VL-09 VL-11 VL-18,一端实量后再修整,wiring/Wrist/Cut.csv,11.395,13,13,13,13,13,13,13,13,13,13,13
+LINE-08,,wiring/Wrist/Stock.csv,DC-08,一端实量后再修整,wiring/Wrist/Cut.csv,0.42,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+LINE-09,,wiring/Wrist/Stock.csv,DC-09,一端实量后再修整,wiring/Wrist/Cut.csv,0.45,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+LINE-10,,wiring/Wrist/Stock.csv,DC-10 DC-11 DC-12 DC-13 DC-14 DC-15,一端实量后再修整,wiring/Wrist/Cut.csv,1.89,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
+LINE-11,,wiring/Wrist/Stock.csv,LV-01 DC-05,一端实量后再修整,wiring/Wrist/Cut.csv,0.68,1,1,1,1,1,1,1,1,1,1,1
+LINE-12,,wiring/Wrist/Stock.csv,LV-02 DC-06 DC-07,一端实量后再修整,wiring/Wrist/Cut.csv,2.53,3,3,3,3,3,3,3,3,3,3,3
+LINE-13,,wiring/Wrist/Stock.csv,TX-01 TX-03 TX-16 LV-03 LV-04 LV-05 LV-06 LV-07 LV-08 LV-09,一端实量后再修整,wiring/Wrist/Cut.csv,5.555,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5
+LINE-14,,wiring/Wrist/Stock.csv,TX-02 TX-04 TX-17 LV-10,一端实量后再修整,wiring/Wrist/Cut.csv,5.07,6,6,6,6,6,6,6,6,6,6,6
+LINE-15,,wiring/Wrist/Stock.csv,DC-01 DC-02 DC-03,一端实量后再修整,wiring/Wrist/Cut.csv,3.285,4,4,4,4,4,4,4,4,4,4,4
+LINE-16,,wiring/Wrist/Stock.csv,DC-04,一端实量后再修整,wiring/Wrist/Cut.csv,0.415,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+LINE-17,,wiring/Wrist/Stock.csv,C01-R C02-R,一端实量后再修整,wiring/Wrist/Cut.csv,1.075,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5
+LINE-18,,wiring/Wrist/Stock.csv,C01-S2,每对按一根双绞线采购,wiring/Wrist/Cut.csv,0.14,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+LINE-19,,wiring/Wrist/Stock.csv,HA-V1 HA-V2 HA-V3,一端实量后再修整,wiring/Wrist/Cut.csv,4.92,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5
+LINE-20,,wiring/Wrist/Stock.csv,HA-PS0 HA-PS1 HA-PS2 HA-PS6A HA-PS6B,一端实量后再修整,wiring/Wrist/Cut.csv,5.32,6,6,6,6,6,6,6,6,6,6,6
+LINE-21,,wiring/Wrist/Stock.csv,C01-A C01-S1 C01-B C01-C C02-A C02-S1 C02-B C02-S2 C02-C,每对按一根双绞线采购,wiring/Wrist/Cut.csv,6.905,8,8,8,8,8,8,8,8,8,8,8
+LINE-22,,wiring/Wrist/Stock.csv,AA05 AP1A AP1B AP2A AP2B AV3A AV3F AV3B AV4A AV4F AV4B AHLOCK AHUNLOCK AH5 AH3 AH4 AT1 AT3 AT4,一端实量后再修整,wiring/Wrist/Cut.csv,23.525,26,26,26,26,26,26,26,26,26,26,26
+LINE-23,,wiring/Wrist/Stock.csv,AA06 AA07 AA08 AE1 AE3 AE4,一端实量后再修整,wiring/Wrist/Cut.csv,2.37,3,3,3,3,3,3,3,3,3,3,3
+LINE-24,,wiring/Wrist/Stock.csv,48-1 48-2 48-3 48-4 48-5 48-6,一端实量后再修整,wiring/Wrist/Cut.csv,16.295,18,18,18,18,18,18,18,18,18,18,18
+LINE-25,,wiring/Wrist/Stock.csv,48-1 48-2 48-3 48-4 48-5 48-6,一端实量后再修整,wiring/Wrist/Cut.csv,16.295,18,18,18,18,18,18,18,18,18,18,18
+LINK-CAN,,firmware/README.md,CAN1 CAN2,可逐路复用，核终端，调试设备不留在工作总线上。,,1,1,1,1,1,1,1,1,1,1,1,1
+LINK-P04,,wiring/Conductors.csv,P04,配线端对接件。不引 VCC。核实工作参考与隔离，禁止接 5 V 或 RS-232。,,1,1,1,1,1,1,1,1,1,1,1,1
+LINK-SWD,,hardware/S2/Assembly/Mates.csv,J2,含 SHR-05V-S 与 5 个 SSH-003T-P0.2-H，按探针引脚核对 VTref。,,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A11,上部常装,mechanical/Parts.csv,A11,主图 11。底面与定子面垂直度 0.02/100。安装底面距肩轴 72,mechanical/STEP/A11.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A12,上部常装,mechanical/Parts.csv,A12,主图 12。两端面平行度 0.015。与输出盘同轴装配，避免压住静止凸缘,mechanical/STEP/A12.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A13,上部常装,mechanical/Parts.csv,A13,主图 13。沿口倒圆 1。与 K19 配合，压紧后复查回转行程，按实束加衬。,mechanical/STEP/A13.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A21,上部常装,mechanical/Parts.csv,A21,主图 14–15。两轴孔群同装夹。中心距 210 ±0.03。通窗与圆角按 STEP，去锐边,mechanical/STEP/A21.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A22,上部常装,mechanical/Parts.csv,A22,主图 16。两端面平行度 0.015。输出节圆名义 Ø24，供应商模型 Ø24.02,mechanical/STEP/A22.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A31,上部常装,mechanical/Parts.csv,A31,主图 17。肘端至 A32 横孔中心距 109.1。开窗保留两侧承力筋。,mechanical/STEP/A31.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A32,上部常装,mechanical/Parts.csv,A32,主图 18。先将端面电机装紧，测输出轴中心。用专用芯轴同轴找正 RU42。平行度 0.015。,mechanical/STEP/A32.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A33,上部常装,mechanical/Parts.csv,A33,主图 19。平垫 δ2.00 ±0.01，平面度 0.01。不得压到内圈、密封件或加油孔。,mechanical/STEP/A33.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A34,上部常装,mechanical/Parts.csv,A34,主图 20。面向 J4 输出。凸榫宽 4 h6，顶棱钝化。装机实测同轴度和背隙。,mechanical/STEP/A34.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A35,上部常装,mechanical/Parts.csv,A35,主图 21。正交槽宽 4.024 +0.01/0，各深 5.4。20 °C 配磨，脱开驱动后检查自由滑动。,mechanical/STEP/A35.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A41,上部常装,mechanical/Parts.csv,A41,主图 22。内圈压台 Φ35.6。凸榫宽 4 h6。内圈座面与梁安装面垂直度 0.02。,mechanical/STEP/A41.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A42,上部常装,mechanical/Parts.csv,A42,主图 23。,mechanical/STEP/A42.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A51,上部常装,mechanical/Parts.csv,A51,主图 24。,mechanical/STEP/A51.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A52,上部常装,mechanical/Parts.csv,A52,主图 25。,mechanical/STEP/A52.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A53,上部常装,mechanical/Parts.csv,A53,主图 26。,mechanical/STEP/A53.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A54,上部常装,mechanical/Parts.csv,A54,主图 27。斜臂转 45°。合孔轴心 X=-62.9325，Y=0，Z=62.9325。外形内角许 R0.8，配 K24。,mechanical/STEP/A54.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A61,上部常装,mechanical/Parts.csv,A61,主图 28。与 RS05 输出接触的背面凸台 Ø29.6 高 1.5。三销预留，按来料销高复核,mechanical/STEP/A61.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-A62Q,腕端,mechanical/Interface/Changes.csv,A62Q,合孔轴心 Y=97，Z=-89。先装半夹盖和线束，后装主盘。涂层避开定位面。 增 2-M3 通螺纹，装 Q61。替代 A62。,mechanical/Interface/STEP/A62Q.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-B01,上部常装,mechanical/Parts.csv,B01,主图 4。,mechanical/STEP/B01.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-B02,上部常装,mechanical/Parts.csv,B02,主图 5。四件配磨，等长差不大于 0.02,mechanical/STEP/B02.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-B03,上部常装,mechanical/Parts.csv,B03,主图 6–7。外圈支承面与电机安装面平行度 0.02。中心台阶 Ø94 深 1,mechanical/STEP/B03.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-B04,上部常装,mechanical/Parts.csv,B04,主图 8。榫宽 6 h6。顶角去毛刺，垂直度 0.02,mechanical/STEP/B04.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-B05,上部常装,mechanical/Parts.csv,B05,主图 9。两面开通槽 6.02 +0.01/0，深 6.4，正交度 0.03/40。20 °C 实测配磨并复测换向误差,mechanical/STEP/B05.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-B06,上部常装,mechanical/Parts.csv,B06,主图 10。上榫 6 h6，朝局部 Y。下凸台 Ø76 × 2。两配合面平行度 0.02,mechanical/STEP/B06.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-C61,六槽盒,mechanical/C6/Parts.csv,C61,C61M 打印一件，清粉和修面后按 C61 完工。不重复采购。,mechanical/C6/Stock/C61M.step,1,0,0,0,0,0,0,0,0,0,1,1
+MAKE-C62,六槽盒,mechanical/C6/Parts.csv,C62,透明实心 PC 板，冷加工，去毛刺。四角压紧，不计为独立防跌落装置。,mechanical/C6/STEP/C62.step,1,0,0,0,0,0,0,0,0,0,1,1
+MAKE-C63,六槽盒,mechanical/C6/Parts.csv,C63,C6-A 至 D 各一枚，哑白底黑图案。贴在透明盖上，含胶 0.20。,mechanical/C6/A350-C6-Labels.pdf,4,0,0,0,0,0,0,0,0,0,4,4
+MAKE-CA1,柜装,wiring/Cabinet/Fabricate.csv,CA1,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA1.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-CA2,柜装,wiring/Cabinet/Fabricate.csv,CA2,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA2.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-CA4,柜装,wiring/Cabinet/Fabricate.csv,CA4,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA4.step,5,5,5,5,5,5,5,5,5,5,5,5
+MAKE-CA5,柜装,wiring/Cabinet/Fabricate.csv,CA5,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA5.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-CA6,柜装,wiring/Cabinet/Fabricate.csv,CA6,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA6.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-CA7,柜装,wiring/Cabinet/Fabricate.csv,CA7,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CA7.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-CP01,柜装,wiring/Cabinet/Fabricate.csv,CP01,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CP01.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-CP02,柜装,wiring/Cabinet/Fabricate.csv,CP02,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CP02.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-CR7,柜装,wiring/Cabinet/Fabricate.csv,CR7,柜装图及现场安装基准配作,wiring/Cabinet/STEP/CR7.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-D01,上部常装,mechanical/Parts.csv,D01,主图 52。先锁支柱和传感器支架，再整体固定到基准台。中心与工具轴线重合,mechanical/STEP/D01.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-D02,上部常装,mechanical/Parts.csv,D02,主图 53。导柱 Ø5 h7，配对台肩等高差 0.02。工作支承面距台面 121.7，固定端 M5,mechanical/STEP/D02.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-D03,上部常装,mechanical/Parts.csv,D03,主图 54。立铣内 R4。Ø8.5 穿孔配 M8×1 传感器，供上下螺母调高,mechanical/STEP/D03.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-D05,上部常装,mechanical/Parts.csv,D05,主图 55。低碳钢含胶总厚 0.6。贴在工具托板下侧，开关间隙调至 0.7。验证重复动作,mechanical/STEP/D05.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E01,双盒,wiring/Rack/Parts.csv,E01,主图 82。黑色阳极。24 个扎带孔口倒圆 R0.4，背面留给脚垫和螺钉。,enclosure/STEP/E01.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E11,双盒,wiring/Rack/Parts.csv,E11,主图 83。喷金属深红和透明面漆。与 E01 边缘留 0.45 mm。外部端口开槽均向下脱出。,enclosure/STEP/E11.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E12,双盒,wiring/Rack/Parts.csv,E12,主图 84。喷金属深红和透明面漆。与 E01 边缘留 0.45 mm。外部端口开槽均向下脱出。,enclosure/STEP/E12.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E21,双盒,wiring/Rack/Parts.csv,E21,主图 85。透明 PC 1.5 mm，机械铣切。保护膜在终装前移除。,enclosure/STEP/E21.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E22,双盒,wiring/Rack/Parts.csv,E22,主图 86。铣削或水切割后去毛刺，边缘圆钝，拉丝香槟金阳极。,enclosure/STEP/E22.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E31,双盒,wiring/Rack/Parts.csv,E31,主图 87。黑色 95A。口宽 14，穿线中心高 19.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E31.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E32,双盒,wiring/Rack/Parts.csv,E32,主图 88。黑色 95A。口宽 21，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E32.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E33,双盒,wiring/Rack/Parts.csv,E33,主图 89。黑色 95A。口宽 20，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E33.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E34,双盒,wiring/Rack/Parts.csv,E34,主图 90。黑色 95A。口宽 22.5，穿线中心高 19.5，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E34.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E35,双盒,wiring/Rack/Parts.csv,E35,主图 91。黑色 95A。口宽 22，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E35.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E36,双盒,wiring/Rack/Parts.csv,E36,主图 92。黑色 95A。口宽 33，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E36.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E37,双盒,wiring/Rack/Parts.csv,E37,主图 93。黑色 95A。口宽 32，穿线中心高 21.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E37.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E38,双盒,wiring/Rack/Parts.csv,E38,主图 94。黑色 95A。口宽 15，穿线中心高 19.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E38.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-E39,双盒,wiring/Rack/Parts.csv,E39,主图 95。黑色 95A。口宽 28，穿线中心高 22.0，下开槽 1.08。试片先测卡槽 3.55。,enclosure/STEP/E39.step,3,3,3,3,3,3,3,3,3,3,3,3
+MAKE-E41,双盒,wiring/Rack/Parts.csv,E41,主图 96。凹槽向上。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E41.step,3,3,3,3,3,3,3,3,3,3,3,3
+MAKE-E42,双盒,wiring/Rack/Parts.csv,E42,主图 97。高边朝外。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E42.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E43,双盒,wiring/Rack/Parts.csv,E43,主图 98。高边朝板。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E43.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E44,双盒,wiring/Rack/Parts.csv,E44,主图 99。高边朝板。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E44.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-E45,双盒,wiring/Rack/Parts.csv,E45,主图 100。高边朝板。面向线束的上下棱去毛刺。梳齐后垫软衬，用 2.5 mm 穿板扎带固定。保留接插件服务环。,enclosure/STEP/E45.step,3,3,3,3,3,3,3,3,3,3,3,3
+MAKE-F10,F 支承,support/Parts.csv,F10,详见台架装焊和支承图,support/STEP/F10.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-F11,F 支承,support/Parts.csv,F11,详见台架装焊和支承图,support/STEP/F11.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-F12,F 支承,support/Parts.csv,F12,详见台架装焊和支承图,support/STEP/F12.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-F13,F 支承,support/Parts.csv,F13,详见台架装焊和支承图,support/STEP/F13.step,3,3,3,3,3,3,3,3,3,3,3,3
+MAKE-F14,F 支承,support/Parts.csv,F14,详见台架装焊和支承图,support/STEP/F14.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-F15,F 支承,support/Parts.csv,F15,详见台架装焊和支承图,support/STEP/F15.step,16,16,16,16,16,16,16,16,16,16,16,16
+MAKE-F16,F 支承,support/Parts.csv,F16,详见台架装焊和支承图,support/STEP/F16.step,16,16,16,16,16,16,16,16,16,16,16,16
+MAKE-F17,F 支承,support/Parts.csv,F17,详见台架装焊和支承图,support/STEP/F17.step,3,3,3,3,3,3,3,3,3,3,3,3
+MAKE-F18,F 支承,support/Parts.csv,F18,详见台架装焊和支承图,support/STEP/F18.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-G-D,上部穿台,mechanical/Drawings/Index.csv,G-D,主图 107。保留原 4 个开口护套,wiring/Cell/Bench/G-D.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-G-P0,上部穿台,mechanical/Drawings/Index.csv,G-P0,主图 106。保留原 4 个开口护套,wiring/Cell/Bench/G-P0.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-G-V,上部穿台,mechanical/Drawings/Index.csv,G-V,主图 108。保留原 4 个开口护套,wiring/Cell/Bench/G-V.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-H01,H 走线,wiring/Transfer/Parts.csv,H01,一面沉避，中心在理论分缝处,wiring/Transfer/STEP/H01.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-H02,H 走线,wiring/Transfer/Parts.csv,H02,一面沉避，中心在理论分缝处,wiring/Transfer/STEP/H02.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-H03,H 走线,wiring/Transfer/Parts.csv,H03,一面沉避，中心在理论分缝处,wiring/Transfer/STEP/H03.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-H04,H 走线,wiring/Transfer/Parts.csv,H04,,wiring/Transfer/STEP/H04.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-H05,H 走线,wiring/Transfer/Parts.csv,H05,,wiring/Transfer/STEP/H05.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-H06,H 走线,wiring/Transfer/Parts.csv,H06,槽两侧保留 0.5 高硬限位,wiring/Transfer/STEP/H06.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-H11,H 走线,wiring/Transfer/Parts.csv,H11,按实测外径调整。轴向受力由独立端固承担,wiring/Transfer/STEP/H11.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-H12,H 走线,wiring/Transfer/Parts.csv,H12,按实测外径调整。轴向受力由独立端固承担,wiring/Transfer/STEP/H12.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-H13,H 走线,wiring/Transfer/Parts.csv,H13,按实测外径调整。轴向受力由独立端固承担,wiring/Transfer/STEP/H13.step,8,8,8,8,8,8,8,8,8,8,8,8
+MAKE-K01,上部常装,mechanical/Parts.csv,K01,主图 30。层高 0.2，壁厚 3，耳片朝下。配线口加软护边。不得用于承力或安全防护,mechanical/STEP/K01.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K02,上部常装,mechanical/Parts.csv,K02,主图 31。层高 0.2，壁厚 3，耳片朝下。配线口加软护边。不得用于承力或安全防护,mechanical/STEP/K02.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K03,上部常装,mechanical/Parts.csv,K03,主图 32。95A，开口向下。线先插好，沿下槽侧入。,mechanical/STEP/K03.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K11,上部常装,mechanical/Parts.csv,K11,主图 33。板厚 1.5，切边倒钝 0.2，涂装后校平。夹在 A21 和 K12 之间。,mechanical/STEP/K11.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K12,上部常装,mechanical/Parts.csv,K12,主图 34。外侧高台二次遮喷金色。螺钉头下垫面保留本色。两端各 3 条斜透风口；装配前清粉。,mechanical/STEP/K12.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K13,上部常装,mechanical/Parts.csv,K13,主图 35。合孔 Ø24.8，半圆中心距梁背面 15。接缝消锐，按实束贴 EPDM 内衬。,mechanical/STEP/K13.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-K14,上部常装,mechanical/Parts.csv,K14,主图 36。合孔 Ø24.8，半圆中心距梁背面 15。接缝消锐，按实束贴 EPDM 内衬。,mechanical/STEP/K14.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-K15,上部常装,mechanical/Parts.csv,K15,主图 37。合孔 Ø20.8。按实束配衬，排气后方可开夹。,mechanical/STEP/K15.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K16,上部常装,mechanical/Parts.csv,K16,主图 38。合孔 Ø20.8。按实束配衬，排气后方可开夹。,mechanical/STEP/K16.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K17,上部常装,mechanical/Parts.csv,K17,主图 39。合孔 Ø26。表面抛顺，装 EPDM 衬片。先穿线，后扣盖。,mechanical/STEP/K17.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-K18,上部常装,mechanical/Parts.csv,K18,主图 40。合孔 Ø26。表面抛顺，装 EPDM 衬片。先穿线，后扣盖。,mechanical/STEP/K18.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-K19,上部常装,mechanical/Parts.csv,K19,主图 41。与 A13 配对。曲面入口通磨，按实际软束配衬。,mechanical/STEP/K19.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K21,上部常装,mechanical/Parts.csv,K21,主图 42。两件绕 Z 相差 90°。管槽表面打磨圆顺，槽内贴 0.5 厚可换耐磨衬带，实测配高。,mechanical/STEP/K21.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-K24,上部常装,mechanical/Parts.csv,K24,主图 43。合孔 Ø19.8，留滚动弧线偏移。内侧消锐 R1，按实际管束选非压溃内衬。,mechanical/STEP/K24.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-K26,上部常装,mechanical/Parts.csv,K26,主图 44。合孔 Ø19.8，留滚动弧线偏移。内侧消锐 R1，按实际管束选非压溃内衬。,mechanical/STEP/K26.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-M02,上部常装,mechanical/Parts.csv,M02,主图 45。两端面平行度 0.02。中心通孔 26 H7，供 M03 抽出后检修。M5 沉孔深须配合实测螺钉。,mechanical/STEP/M02.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-M03,上部常装,mechanical/Parts.csv,M03,主图 46。26 g6 导向段，25 g6 伸出端，外径以公差为准。装后核实不顶到原厂防尘盖。两 M2 供抽出。,mechanical/STEP/M03.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-P01,小件 / 试重,mechanical/Options/VariantBOM.csv,P01,主图 56。外周 M3 供工件定位架。二维码或视觉标贴贴于规定平面，避开通孔,mechanical/STEP/P01.step,1,1,1,1,1,1,1,1,0,0,0,1
+MAKE-P02,小件 / 试重,mechanical/Options/VariantBOM.csv,P02,主图 57。两侧铣入口袋深 2.4，沿 Y 长 16，高 10.5，R1.5。保留两端挡肩，净腰宽 8.6。两侧承力边按 R1 图局部 0.45×45°,mechanical/STEP/P02.step,1,1,1,1,1,1,1,1,0,0,0,1
+MAKE-P03,上部常装,mechanical/Parts.csv,P03,主图 58。光滑气密面，杯下无孔无台阶。以实测质量和泄漏决定允许速度,mechanical/STEP/P03.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-P11,小件 / 试重,mechanical/Options/VariantBOM.csv,P11,主图 59。净腔 21×36 深 10.5。装入干燥的机械小件。敏感器件另选静电耗散材料并验证。,mechanical/STEP/P11.step,1,1,1,1,1,0,0,0,0,0,0,1
+MAKE-P12,小件 / 试重,mechanical/Options/VariantBOM.csv,P12,主图 60。无色 PC 两面去毛边。轻锁防应力开裂。孔位兼作替代件模板。,mechanical/STEP/P12.step,1,1,1,1,1,0,0,0,0,0,0,1
+MAKE-P14,小件 / 试重,mechanical/Options/VariantBOM.csv,P14,主图 61。8±0.02。每条 49.95 到 50.00 g，按称量修整 Ø8 盲窝。每层前后各一条。,mechanical/Options/STEP/P14.step,6,0,0,0,0,2,4,6,0,0,6,6
+MAKE-P15,小件 / 试重,mechanical/Options/VariantBOM.csv,P15,主图 62。每叠最上层放一片，M3 螺钉按层数换长，板厚 2±0.03。,mechanical/Options/STEP/P15.step,2,0,0,0,0,2,2,2,0,0,0,2
+MAKE-P16,小件 / 试重,mechanical/Options/VariantBOM.csv,P16,主图 63。只配 P11。从一对起，按实测总成重心调整。每层前后各一片，最多四层。片厚 6±0.02。,mechanical/Options/STEP/P16.step,8,2,4,6,8,0,0,0,0,0,0,8
+MAKE-PB1,B99,mechanical/B99/Parts.csv,PB1,薄边对称去料。四角支承面共面。装板前检查背焊点与过孔。,mechanical/B99/STEP/PB1.step,1,0,0,0,0,0,0,0,1,1,0,1
+MAKE-PB1,C6 独立托框,mechanical/C6/Parts.csv,PB1,薄边对称去料。四角支承面共面。装板前检查背焊点与过孔。,mechanical/B99/STEP/PB1.step,1,0,0,0,0,0,0,0,0,0,1,1
+MAKE-PB2,B99,mechanical/B99/Parts.csv,PB2,沉孔向电路板，螺钉头不得露出。,mechanical/B99/STEP/PB2.step,1,0,0,0,0,0,0,0,1,1,0,1
+MAKE-PB2L,六槽盒,mechanical/C6/Parts.csv,PB2L,仅背面铣两处减重盲腔，余厚 1.30。提手沉孔也从背面加工。替换 PB2。,mechanical/C6/STEP/PB2L.step,1,0,0,0,0,0,0,0,0,0,1,1
+MAKE-PB3,B99,mechanical/B99/Parts.csv,PB3,两侧指槽向下贯出。面至台肩 7.4。有效牙 7.5。双肩外缘按 R1 图局部 0.45×45°。,mechanical/B99/STEP/PB3.step,1,0,0,0,0,0,0,0,1,1,0,1
+MAKE-PB3,C6 独立托框,mechanical/C6/Parts.csv,PB3,两侧指槽向下贯出。面至台肩 7.4。有效牙 7.5。双肩外缘按 R1 图局部 0.45×45°。,mechanical/B99/STEP/PB3.step,1,0,0,0,0,0,0,0,0,0,1,1
+MAKE-Q61,腕端,mechanical/Interface/Changes.csv,Q61,后处理后配钻，开口朝 +u。仅夹持两只配合插头的直段。不可夹传感器软线。,mechanical/Interface/STEP/Q61.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-Q62,腕端,mechanical/Interface/Changes.csv,Q62,分缝面贴合限位，槽口倒钝，核实插拔空间后装入。,mechanical/Interface/STEP/Q62.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-Q63,腕端,mechanical/Interface/Changes.csv,Q63,按直段实测直径配内衬。模型留隙未计压缩，厚度、硬度和防拔力由样件试装。,mechanical/Interface/STEP/Q63.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-R01-V,柜装,wiring/Cabinet/Fabricate.csv,R01-V,已含原接线板孔位,wiring/Cabinet/STEP/R01-V.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-R04,双盒,wiring/Rack/Parts.csv,R04,主图 104。配磨，亦可外购同尺寸。,wiring/Rack/STEP/R04.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-T11,上部常装,mechanical/Parts.csv,T11,主图 47。停放左圆孔、右长孔。两入口倒角 1×45°。托板底面距快换接缝 43.4,mechanical/STEP/T11.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-T12,上部常装,mechanical/Parts.csv,T12,主图 48。两件相同，对称安装。承托面距滑指端 14.4。R0.6 内角，抓取面细磨倒钝,mechanical/STEP/T12.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-T21,上部常装,mechanical/Parts.csv,T21,主图 49。停放左圆孔、右长孔。两入口倒角 1×45°。托板底面距快换接缝 43.4,mechanical/STEP/T21.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-T22,上部常装,mechanical/Parts.csv,T22,主图 50。等高差不大于 0.03,mechanical/STEP/T22.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-T23,上部常装,mechanical/Parts.csv,T23,主图 51。双吸盘轴距 30。上下螺母锁紧后校正两唇口共面度 0.1,mechanical/STEP/T23.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V01,上部常装,mechanical/Parts.csv,V01,主图 74。,mechanical/STEP/V01.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V02E,光学支架,mechanical/C6/Parts.csv,V02E,40 实心方料。保持下端螺孔和两夹孔位，顶部四孔上移 12。 +Y 面追加线夹孔 13 / 14，基准同下端面。,mechanical/C6/STEP/V02E.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V03E,光学支架,mechanical/C6/Parts.csv,V03E,原点在立柱安装面中心，光轴偏左 22.5，灯与相机同移。 增装 V09 和 V10 开口承座。13/14 从 +Y，15/16 从 −Y。,mechanical/C6/STEP/V03E.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V04,上部常装,mechanical/Parts.csv,V04,主图 77。原点在镜头法兰中心投影。先由背面紧固相机，再固定悬梁。螺钉凸出不得超过 2.7,mechanical/STEP/V04.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V05,上部常装,mechanical/Parts.csv,V05,主图 78。光轴过圆心。先接灯具，后与悬梁连接。出线侧朝立柱。,mechanical/STEP/V05.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V06,上部常装,mechanical/Parts.csv,V06,主图 79。四件等高差 0.03,mechanical/STEP/V06.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-V07,上部常装,mechanical/Parts.csv,V07,主图 80。合孔 Ø7.8。套柔性衬带。左 USB 右灯线，禁止夹住接插件。,mechanical/STEP/V07.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-V07,光学支架,mechanical/C6/Parts.csv,V07,主图 80。第三组增量，两种立柱均需。两组原夹照装。,mechanical/STEP/V07.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V08,上部常装,mechanical/Parts.csv,V08,主图 81。合孔 Ø7.8。套柔性衬带。左 USB 右灯线，禁止夹住接插件。,mechanical/STEP/V08.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-V08,光学支架,mechanical/C6/Parts.csv,V08,主图 81。第三组增量，两种立柱均需。两组原夹照装。,mechanical/STEP/V08.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V09,光学支架,mechanical/C6/Parts.csv,V09,黑色 PA12，去粉并圆滑槽口。装衬带。扎带横穿槽，不压端子或插头。,wiring/Light/V09.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-V10,光学支架,mechanical/C6/Parts.csv,V10,黑色 PA12，去粉并圆滑槽口。装衬带。扎带横穿槽，不压端子或插头。,wiring/Light/V10.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-W01E,上部常装,mechanical/Reach/Holes.csv,W01E,W01 的 66 项特征外，追加 67–70 四处 M4。生产位与 R350 试验位共用入料座。,mechanical/Reach/W01E.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-W02,上部常装,mechanical/Parts.csv,W02,主图 68。哑光，贴合面去油。上表面 Z=0.2,mechanical/STEP/W02.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-W11,小件 / 试重,mechanical/Parts.csv,W11,主图 70。入料和出料各一件,mechanical/STEP/W11.step,2,2,2,2,2,2,2,2,0,0,0,2
+MAKE-W12,上部常装,mechanical/Parts.csv,W12,主图 71。输入和输出各一件。以料盘底面为基准加工口袋，净规格 66×54。支承面高 24.4。中心另沉 17 方形 R2 深 0.25，供 W03,mechanical/STEP/W12.step,2,2,2,2,2,2,2,2,2,2,2,2
+MAKE-W21,上部常装,mechanical/Parts.csv,W21,主图 72。十二件同批精车配磨，高度差 0.02 内。下端须与承重台架穿螺栓紧固，留 70 净高。,mechanical/STEP/W21.step,12,12,12,12,12,12,12,12,12,12,12,12
+MAKE-W22,上部常装,mechanical/Parts.csv,W22,主图 73。四件同高差不超过 0.05,mechanical/STEP/W22.step,4,4,4,4,4,4,4,4,4,4,4,4
+MAKE-W30-F,F 支承,support/Parts.csv,W30-F,反面另做 H 版 20 处 M4 盲孔。先装理线件。,support/STEP/W30-F.step,1,1,1,1,1,1,1,1,1,1,1,1
+MAKE-WB1,B99 / 共用宽口座,mechanical/B99/Parts.csv,WB1,置换 W11。入料与出料各一件，槽底 13，标签座面 12.75。,mechanical/B99/STEP/WB1.step,2,0,0,0,0,0,0,0,2,2,2,2
+MARK-ID11,,vision/A350-Targets.pdf,11,贴于 P01，试重与小件共用,,1,1,1,1,1,1,1,1,0,0,0,1
+MARK-ID12,,vision/A350-Targets.pdf,12,贴于 P03，避开两个吸盘面,,1,1,1,1,1,1,1,1,1,1,1,1
+MARK-W03B,,mechanical/B99/Parts.csv,W03,厚度 0.20 含胶,mechanical/STEP/W03.step,2,0,0,0,0,0,0,0,2,2,2,2
+MARK-W03T1,,mechanical/Parts.csv,W03,厚度 0.20 含胶,mechanical/STEP/W03.step,2,2,2,2,2,2,2,2,0,0,0,2
+MARK-W03T2,,mechanical/Parts.csv,W03,厚度 0.20 含胶。参照 vision/A350-Targets.pdf,mechanical/STEP/W03.step,2,2,2,2,2,2,2,2,2,2,2,2
+OEM-AS,T1-C ; T1-O,mechanical/Parts.csv,AS,预留出槽空间。闭合与打开分别调节并固定，按实测执行件动作。,,2,2,2,2,2,2,2,2,2,2,2,2
+OEM-CAM,CAM,mechanical/Parts.csv,CAM,USB 3.0 全局快门。光轴朝下，相机安装面朝 +Y，镜头法兰 Z=755,,1,1,1,1,1,1,1,1,1,1,1,1
+OEM-D04,T1-SEN ; T2-SEN,mechanical/Parts.csv,D04,M8×1 接近开关，24 V PNP 常开，钢靶。有线缆尾端弯曲余量,,2,2,2,2,2,2,2,2,2,2,2,2
+OEM-LDR,LDR,mechanical/Parts.csv,LDR,灯珠最小通光筒 Ø56。PD4 控制器供电，严禁直接接 FIO。,,1,1,1,1,1,1,1,1,1,1,1,1
+OEM-MH16,MH16,mechanical/Parts.csv,MH16,气爪与滑块合计 115 g。确认后端螺孔及开口侧 M5 端口朝向,,1,1,1,1,1,1,1,1,1,1,1,1
+OEM-MP-XT22,M1 ; M3 ; M4 ; M5 ; M6,mechanical/Parts.csv,MP-XT22,电机配套线，尾套按占用包络。端子定义须对照铭牌及实物。,,5,5,5,5,5,5,5,5,5,5,5,5
+OEM-MP-XT30,M2V,mechanical/Parts.csv,MP-XT30,电机配套线，尾套按占用包络。端子定义须对照铭牌及实物。,,1,1,1,1,1,1,1,1,1,1,1,1
+OEM-N51,MC-LOCK ; MC-UNLOCK ; MC-3 ; MC-4 ; MC-5 ; T1-5 ; T1-A,mechanical/Parts.csv,N51,Festo，按拧入后 13.2 伸出，M5 密封垫，接管 Ø4。实测螺纹长度及密封面。,,7,7,7,7,7,7,7,7,7,7,7,7
+OEM-N53,T2-B3 ; T2-B4,mechanical/Parts.csv,N53,Festo，Ø4。外形按总高包络，拧紧后调整朝向，实物复测中心高和插深。,,2,2,2,2,2,2,2,2,2,2,2,2
+OEM-N55,T2-3 ; T2-4,mechanical/Parts.csv,N55,Festo，Ø4。外形按总高包络，拧紧后调整朝向，实物复测中心高和插深。,,2,2,2,2,2,2,2,2,2,2,2,2
+OEM-OPT,OPT,mechanical/Parts.csv,OPT,C 口。外廓含锁紧螺钉按 Ø39.2 × 39 保守预留,,1,1,1,1,1,1,1,1,1,1,1,1
+OEM-QDP,T1-D ; T2-D,mechanical/Parts.csv,QDP,固定端 m6，配合端磨至 g6。装配端单边导入 0.3,,2,2,2,2,2,2,2,2,2,2,2,2
+OEM-ZP16,pad-1 ; pad-2,mechanical/Parts.csv,ZP16,A5 调节螺纹 M5，供气内孔 M3。两只从同一基准调高。包络含吸盘,,2,2,2,2,2,2,2,2,2,2,2,2
+OPT-PD4,,wiring/Station/README.md,PD4,含配对触发插座，核对电源线和量测 12 V 触发。灯具与延长线单独领。,,1,1,1,1,1,1,1,1,1,1,1,1
+PAD-25,,wiring/Harness-BOM.csv,PA66,按线束表的含备件数备料。,,12,18,18,18,18,18,18,18,18,18,18,18
+PAD-26,,wiring/Harness-BOM.csv,承托衬,按线束表的含备件数备料。,,12,16,16,16,16,16,16,16,16,16,16,16
+PB4-13,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,1,1,0,1
+PB4-13,,mechanical/C6/Parts.csv,PB4,C6 只配 13 和 16。四片盖签另列 C63。,mechanical/C6/A350-C6-Labels.pdf,1,0,0,0,0,0,0,0,0,0,1,1
+PB4-14,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,1,0,0,1
+PB4-15,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,0,1,0,1
+PB4-16,,mechanical/C6/Parts.csv,PB4,C6 只配 13 和 16。四片盖签另列 C63。,mechanical/C6/A350-C6-Labels.pdf,1,0,0,0,0,0,0,0,0,0,1,1
+PCB-FIO,,hardware/FIO/Fabrication/A350-FIO1-Gerber.zip,PCB-FIO,计净用量。各工艺最小投板数、工程费和券按订单确认。,,1,1,1,1,1,1,1,1,1,1,1,1
+PCB-S2,,hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip,PCB-S2,计净用量。各工艺最小投板数、工程费和券按订单确认。,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-0801681,,wiring/Cabinet/Purchase.csv,CR4 CR5 CR1 CR2 CR6 CR3,同一批排料见 Rails.csv，集成双盒后的 NS35 余量 263 mm。,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-2966171,导轨,wiring/Cabinet/Purchase.csv,KY1 KY2,24 V 功率触点。用于阀支路，按到货件核直流切断能力，不混用。,,2,2,2,2,2,2,2,2,2,2,2,2
+PHX-2966265,导轨,wiring/Cabinet/Purchase.csv,K8 KX K4,24 V 镀金信号触点。只接信号。复核低电平负载，持续与浪涌各不超过 50 mA，不混用。,,3,3,3,3,3,3,3,3,3,3,3,3
+PHX-3022276,双盒,wiring/Rack/Parts.csv,PTC,型材以上占位。尾钩在 35 mm 导轨上卡合。,,12,12,12,12,12,12,12,12,12,12,12,12
+PHX-3022276,导轨,wiring/Cabinet/Purchase.csv,CS1L CS1R CS2L CS2R CS3L CS3R CS5L CS5R CS6L CS6R CS7L CS7R,端挡。仅接口外廓，验收实物再定位,,12,12,12,12,12,12,12,12,12,12,12,12
+PHX-3208100,双盒,wiring/Rack/Parts.csv,PT15,型材以上占位。尾钩在 35 mm 导轨上卡合。,,44,44,44,44,44,44,44,44,44,44,44,44
+PHX-3208100,导轨,wiring/Cabinet/Purchase.csv,X51.01 X51.02 X51.03 X51.04 X51.05 X51.06 X51.07 X51.08 X51.09 X51.10 X51.11 X51.12 X51.13 X51.14 X51.15 X51.16 REF1 REF2,直通端子。仅接口外廓，验收实物再定位,,18,18,18,18,18,18,18,18,18,18,18,18
+PHX-3208142,双盒,wiring/Rack/Parts.csv,PTE,型材以上占位。尾钩在 35 mm 导轨上卡合。,,6,6,6,6,6,6,6,6,6,6,6,6
+PHX-3208142,导轨,wiring/Cabinet/Purchase.csv,RF-E,端盖。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-3240303,,wiring/Cabinet/Purchase.csv,C84 C86 C83 C85,已计端损 10 和每锯 3，余 1028 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-3240310,,wiring/Cabinet/Purchase.csv,C81 C89 C90 C87,已计端损 10 和每锯 3，余 78 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-3240310,,wiring/Cabinet/Purchase.csv,C88 C82,已计端损 10 和每锯 3，余 1409 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-3273014,导轨,wiring/Cabinet/Purchase.csv,BD1 BD2 BU+ BU- B8 BT,六点分线块。仅接口外廓，验收实物再定位,,6,6,6,6,6,6,6,6,6,6,6,6
+PHX-3273092,导轨,wiring/Cabinet/Purchase.csv,BD VM+ BP,正端分配。仅接口外廓，验收实物再定位,,3,3,3,3,3,3,3,3,3,3,3,3
+PHX-3273102,导轨,wiring/Cabinet/Purchase.csv,B0 VM0,回线分配。仅接口外廓，验收实物再定位,,2,2,2,2,2,2,2,2,2,2,2,2
+PN3,,mechanical/B99/Parts.csv,PN3,Ettinger 003.10.030。上下各一片，测厚后配组,,8,0,0,0,0,0,0,0,8,8,0,8
+PN3,,mechanical/C6/Parts.csv,PN3,每角上表面各一片，复用 B99。,,4,0,0,0,0,0,0,0,0,0,4,4
+RU42-O,,mechanical/Parts.csv,RU42-O,含内外圈，游隙和接口同图核对,,1,1,1,1,1,1,1,1,1,1,1,1
+RU85-O,,mechanical/Parts.csv,RU85-O,含内外圈，游隙和接口同图核对,,1,1,1,1,1,1,1,1,1,1,1,1
+SHIM-T13,,mechanical/Grip/Setting.csv,T13,估价上限两片。可不装。左右各一整片，不按七档累加。,mechanical/Grip/T13.dxf,0,2,2,2,2,2,2,2,2,2,2,2
+SHS-600,,support/Stock.csv,L4,按端损 20 和每锯 4。600 可用合格余料。,,1,1,1,1,1,1,1,1,1,1,1,1
+SHS-6000,,support/Stock.csv,L1 L2 L3,按端损 20 和每锯 4。600 可用合格余料。,,3,3,3,3,3,3,3,3,3,3,3,3
+SITE-AC,,wiring/Cabinet/README.md,上游配电,PS48、PS24、DDR 和 PD4 分项。现场电源入口和检修方式由集成方设计。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-AIR,,wiring/Cabinet/TubeList.csv,现场气源,含四段现场 Ø8 管、合规接头、监控和排气区。核供气流量、保压、失压和余压。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-ANCHOR,,support/Anchors.csv,地脚,八孔位按现场基材、载荷与边距复核，配锚栓、调平件。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-CONSUME,,assembly/README.md,工艺材料,按逐件工艺采购。处理好与塑料、气阀和真空回路的相容性。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-GUARD,,support/README.md,围护与防坠,独立设计装配及验证。包含断电、失压、工具意外释放情形。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-HOLD,,mechanical/Grip/Loads/README.md,重力支承,按最不利姿态、掉电和解除装配力设计。无随附制动器承诺。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-LOGISTICS,,support/README.md,包装物流,重型台架分批估算。含税口径统一，不再叠加分项已含的运费。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-PC,,vision/README.md,主机,可用现有设备，另评估实际端口与线长。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-PE,,wiring/Cabinet/Bonding.csv,联结,含额外暴露金属件。柜内阀及开关自带的保护芯已计入多芯电缆。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-PWR,,wiring/Cabinet/README.md,直流保护,含故障电流与线束温升校验。DSR、RD、熔座和候选熔芯另列。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-SHOP,,assembly/README.md,装配工具,含 M03 起拔所需 M2 配件、独立托持、首件量具。实有则标自备。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-STOP,,wiring/Cabinet/README.md,保护功能,功能触点与安全功能分开，按现场风险和当地标准独立设计。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-TEST,,verification/README.md,测量与验证,实物验收需另立记录，含真实现场标定及方案调整。,,1,1,1,1,1,1,1,1,1,1,1,1
+SITE-WIRE,,wiring/Cell/README.md,配线辅材,扣除单列领料。按认可电缆外径配齐。核每段允许弯曲和拖动寿命。,,1,1,1,1,1,1,1,1,1,1,1,1
+SPLICE-T1,,wiring/Cabinet/WireList.csv,YT+ YT- YTC YTO,按实际线径与间距错开，核手指行程和应力释放。,,4,4,4,4,4,4,4,4,4,4,4,4
+SPLICE-Y,,wiring/Cell/README.md,Y11 Y12 Y21 Y22,含 24 / 26 AWG 混接，按截面及受力核实压接工法。,,8,8,8,8,8,8,8,8,8,8,8,8
+TAG-E,,wiring/Cabinet/TagData.csv,E,柜装版共 261 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,464,464,464,464,464,464,464,464,464,464,464,464
+TAG-P,,wiring/Cabinet/TagData.csv,P,柜装版共 261 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,58,58,58,58,58,58,58,58,58,58,58,58
+TAIL-CAM-USB,,wiring/Wrist/Cut.csv,CAM-USB,V02E V1 穿台 → 机侧预留点。路径名 V1，勿与电磁阀 V1 混接。接口和最小弯曲半径依成品核对,wiring/Light/A350-Light.pdf,1,1,1,1,1,1,1,1,1,1,1,1
+TAIL-EM,,wiring/Wrist/Cut.csv,EM,量至活动线末端出胶处，计柜内最长芯。5 m 为插头护套以外的线长。按针号通断，不靠颜色猜。,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1
+TAIL-ET,,wiring/Wrist/Cut.csv,ET,T1 工具侧，加 10 mm 修形。最终按实配出线位置复切。线端留给分接与绝缘。夹具上禁止盘余线,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1
+TAIL-ET2,,wiring/Wrist/Cut.csv,ET2,单独带尾套密封。不可与 T1 对调,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1
+TAIL-LDR-24,,wiring/Wrist/Cut.csv,LDR-24,V02E V2 穿台 → 机侧预留点。路径名 V2。含灯上自带 300 和拟用 2 m 延长线，核实外径和固定插接点,wiring/Light/A350-Light.pdf,1,1,1,1,1,1,1,1,1,1,1,1
+TAIL-SQ,,wiring/Wrist/Cut.csv,SL7,量至活动线末端出胶处，计柜内最长芯。5 m 为插头护套以外的线长。按针号通断，不靠颜色猜。,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1
+TAIL-SQ,,wiring/Wrist/Cut.csv,SL8,量至活动线末端出胶处，计柜内最长芯。5 m 为插头护套以外的线长。按针号通断，不靠颜色猜。,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1
+TIE-CA3,,wiring/Cabinet/Purchase.csv,CA3,每处一根，另备四根。固定护套，禁止压扁气管。,,11,15,15,15,15,15,15,15,15,15,15,15
+TIE-V,,wiring/Light/Saddles.csv,V07–V10,两条约 4.8×1.2×140。开槽支承 2 处，立柱 3 对 6 处，按实测护套配衬。,wiring/Light/A350-Light.pdf,1,1,1,1,1,1,1,1,1,1,1,1

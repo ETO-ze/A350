@@ -1,6 +1,8 @@
 # A350 · 接线与端接
 
-**台下装柜**　请先读 [柜装手册](Cabinet/)。柜装版用 R01-V 和四只隔套替换 R01，增加 X51 作为 8 条气动电缆的交接排。控制盒内压接不变，盒外按 [柜装下料表](Cabinet/Cut.csv) 和 [柜装线标](Cabinet/A350-Cabinet-Tags.pdf) 备料。
+**新制工位先读 [总装](../assembly/Q1C/) 与 [Q1-C 配线](Wrist/)。** 上层 W01E、下层 W30-F，机上腕部用 Q1-C，光学线用 [V02E](Light/)。
+
+**台下装柜**　请先读 [柜装手册](Cabinet/)。柜装版用 R01-V 和四只隔套替换 R01，增加 X51 作为 8 条气动电缆的交接排。控制盒内压接不变，盒外按 [Q1-C 唯一的整站下料表](Wrist/Cut.csv) 和 [柜装线标](Cabinet/A350-Cabinet-Tags.pdf) 备料。
 
 ![端子托盘](../docs/images/Patch.png)
 

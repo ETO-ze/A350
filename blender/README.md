@@ -1,5 +1,9 @@
 # Blender 工程
 
+**新制全站** 打开 [A350-Q1C.blend](A350-Q1C.blend)。钢架、双柜、穿台导向、22 条 P0、六条随动路径、十条腕端分线和 C6 统一在同一工程。设 25 fps，1–2725 帧。保存时位于第 1017 帧，回到第 1 帧从观察位开始。31 个相机中的 Q1Cell、Q1Bench、Q1Wrist、Q1Fan、Q1Camera、Q1Carrier、Q1Comb、Q1Rear 为新工位细节。[独立重开记录](A350-Q1C-Checks.json) · [STEP 对照与尺寸界限](../assembly/Q1C/)。
+
+[六槽盒装配工程](A350-C6.blend)与[装盒影片](../simulation/A350-C6.mp4)单列拆装、装载和吊起。其余早期文件供查看共同工序，外形与线束以 Q1-C 为准。
+
 ![机械臂与腕部布线](../docs/images/Arm.png)
 
 [落地版 A350-Workcell.blend](A350-Workcell.blend)把机架、台面、桌面机械臂、视觉模组、两块柜板和管线放在同一个坐标系。沿用桌面版 2725 帧时间轴，机柜保持闭盖。切到 Cell / Workcell 看全站，FFront 和 FSide 查看控制与配气。整站共 23 个机位。HRoute、HPower、HGuide 展示穿台接线与台下分路，HVideo 展示相机与照明成品线的中段承托。对应[十页装配图](../wiring/Transfer/A350-Transfer.pdf)。内嵌 PCB 贴图，可单独打开。另见[空目录重开检查](A350-Workcell-Checks.json)与[台架尺寸和重建方式](../support/)。装配图里的隐藏件由渲染脚本按机位切换，源场景默认保留全部装机件。

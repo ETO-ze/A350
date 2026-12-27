@@ -17,8 +17,8 @@ class Sample:
     def meta(self):return self.info
     def grab(self,n):return self.images[:n]
 
-def check(folder,profile):
-    root=s.ROOT/'vision'/profile
+def check(folder,profile,sample='baseline'):
+    root=s.ROOT/'vision'/profile if sample=='baseline'else s.ROOT/'vision'/sample/profile
     cal=read(root/'Synthetic.json')
     assert cal['source']=='synthetic'
     meta=dict(emulated=True,serial=cal['serial'],model='synthetic fixture')
@@ -88,12 +88,13 @@ def check(folder,profile):
     assert len(audit_captures(fcal,record))==39
     reject('no_record',lambda:audit_captures(result,record),'incomplete')
     reject('cross_stage',lambda:audit_captures(fcal,dict(record,teaching_frames=ids[2:5])),'must differ')
-    return dict(name=profile,synthetic_holdout=v['counts'],max_error_mm=v['max_mm'],
+    return dict(name=profile,sample=sample,synthetic_holdout=v['counts'],max_error_mm=v['max_mm'],
                 max_error_deg=v['max_deg'],rejected=refused)
 def main():
     cv.setNumThreads(2)
     with tempfile.TemporaryDirectory(prefix='A350-check-')as tmp:
-        records=[check(Path(tmp),'B99-'+k)for k in RIGHT]
+        records=[check(Path(tmp),name,sample)for sample in ('baseline','E')
+                 for name in (*('B99-'+k for k in RIGHT),'C6')]
     print([(r['name'],len(r['rejected']))for r in records],flush=True)
     write(s.ROOT/'verification'/'SiteImages.json',
           dict(scope='Local simulated metadata and exposure variants of renders. No live admission and no camera or actuator I/O.',tests=records))

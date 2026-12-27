@@ -1,0 +1,127 @@
+{
+  "scope": "Nominal P14 distribution and separate surrogate eccentricity probes, fixed 409.3 g with scaled inertia. Q1-C nominal wire budget. Two 0.35 adjustment shims. Bilinear positive point load solution on both T1 ledges. No friction measurement, impacts, contents migration, power loss, rotor inertia, drive or thermal qualification.",
+  "held_points": 703098,
+  "contact_points_mm": [
+    [
+      -5.4,
+      -4.4
+    ],
+    [
+      -5.4,
+      4.4
+    ],
+    [
+      5.4,
+      -4.4
+    ],
+    [
+      5.4,
+      4.4
+    ]
+  ],
+  "grip_offsets": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      -0.36,
+      -0.36,
+      -0.4
+    ],
+    [
+      -0.36,
+      -0.36,
+      0.4
+    ],
+    [
+      -0.36,
+      0.36,
+      -0.4
+    ],
+    [
+      -0.36,
+      0.36,
+      0.4
+    ],
+    [
+      0.36,
+      -0.36,
+      -0.4
+    ],
+    [
+      0.36,
+      -0.36,
+      0.4
+    ],
+    [
+      0.36,
+      0.36,
+      -0.4
+    ],
+    [
+      0.36,
+      0.36,
+      0.4
+    ]
+  ],
+  "max_residual": 1.7763568394002505e-15,
+  "flat_edge_mm": 0.4100000000000002,
+  "nominal": {
+    "cases": 15,
+    "pressure": {
+      "abs_x_mm": 0.9217638,
+      "abs_y_mm": 0.889051,
+      "fz_max_N": 4.0289295,
+      "fz_min_N": 1.9402706,
+      "shear_normal_max": 0.0378535,
+      "one_hook_min_N": 0.8277857,
+      "one_hook_max_N": 2.3083338,
+      "point_min_N": 0.3385644,
+      "shear_N": 0.1492759,
+      "twist_Nmm": 0.076078
+    },
+    "limiting": {
+      "path": "R350",
+      "setup": "6xP14",
+      "axis": "J2",
+      "peak_Nm": 13.47246,
+      "rms_Nm": 8.62765,
+      "scaled": 18.86145,
+      "reference": 20.0,
+      "ratio": 1.06036,
+      "spare_Nm": 1.13855,
+      "event": "test_lift",
+      "time_s": 32.96
+    }
+  },
+  "all": {
+    "cases": 55,
+    "pressure": {
+      "abs_x_mm": 3.0945083,
+      "abs_y_mm": 3.0506054,
+      "fz_max_N": 4.1007944,
+      "fz_min_N": 1.9402706,
+      "shear_normal_max": 0.0378535,
+      "one_hook_min_N": 0.8277857,
+      "one_hook_max_N": 3.1570169,
+      "point_min_N": 0.1395817,
+      "shear_N": 0.1519385,
+      "twist_Nmm": 0.5065706
+    },
+    "limiting": {
+      "path": "R350",
+      "setup": "E-2+2-24",
+      "axis": "J2",
+      "peak_Nm": 13.50843,
+      "rms_Nm": 8.63505,
+      "scaled": 18.9118,
+      "reference": 20.0,
+      "ratio": 1.05754,
+      "spare_Nm": 1.0882,
+      "event": "test_lift",
+      "time_s": 32.96
+    }
+  }
+}

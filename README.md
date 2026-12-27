@@ -1,14 +1,23 @@
 # A350 · 桌面六轴视觉分拣工作站
 
-A350 面向桌面电子件分拣。T1 常闭钩指搬运小件盒，也能提起专用托框中的一块 99 mm 方板。T2 双吸盘拾取轻薄试片。机械臂在两个固定工位自动换工具。上位机负责视觉和任务规划，RoboBridge G4 S2 用两条 CAN 总线分别连接底座至肘和前臂至末轴。
+A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖六槽盒，或一块装在托框内的 99 mm 方板。T2 双吸盘拾取轻薄试片。机械臂在两个固定工位自动换工具。上位机负责视觉和任务规划，RoboBridge G4 S2 用两条 CAN 总线分别连接底座至肘和前臂至末轴。
 
-**P1 为工程原型，T1 按 R1 补充图配装。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
+**工程原型 P1，当前新制版本取 Q1-C 总装、E 光学架、R1 钩指。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
-![A350 全站和相机](docs/images/Station.png)
+![A350 Q1-C 台上机构](docs/images/Q1Bench.png)
+
+**新制从这里开始**　[装配次序](assembly/Q1C/) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
+
+[整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,959 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
+
+<details>
+<summary>早期场景、离线观看和通用动作影片</summary>
 
 [小件盒版整机 STEP](mechanical/Options/A350-R1-P11.step.zip) · [电路板托框与整机](mechanical/B99/) · [两档装载 Blender](blender/A350-R1-Station.blend) · [含台架和配气的整站 STEP](support/A350-Workcell.step.zip) · [整站 Blender](blender/A350-Workcell.blend) · [桌面版 Blender](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [桌面版装配 STEP](mechanical/A350-Station.step)
 
-双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。以上视频均由模型生成。早期全站动画保留 462 件安装基准。实际装载方式以 R1 或 B99 配套图为准。
+双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。以上视频均由模型生成。早期全站动画保留 462 件安装基准。实际装载用 P11、B99 或 C6 各自图纸，腕部和台架以 Q1-C 为准。
+
+</details>
 
 ### 先选要搬的工件
 
@@ -18,18 +27,24 @@ A350 面向桌面电子件分拣。T1 常闭钩指搬运小件盒，也能提起
 | [P11 小件盒](mechanical/Options/)内腔 21 × 36 × 10.5 mm，左侧配平。独立验证 300 g 时整套换成对称试重条 | [B99 托框](mechanical/B99/)将一块断电样板固定在四角。图中是两种装配，一次运一副 |
 | [钩口与配平图册](mechanical/Grip/A350-Grip.pdf) · [分步装配](blender/A350-Balance.blend) | [加工与装配图册](mechanical/B99/A350-B99.pdf) · [装板及搬运影片](simulation/A350-B99.mp4) · [字幕](simulation/A350-B99.zh.srt) |
 
-第三种工件是 T2 的 64 × 52 mm 密封试片。日常 P11 与 B99 互换 T1 载具和前后两座，T2 不动。两块控制用 PCB 留在控制盒里。试件板单独准备。
+| 六槽盒 C6 | T2 双吸盘 |
+|---|---|
+| ![六槽盒](docs/images/Q1Carrier.png) | ![双吸盘](docs/images/Vacuum.png) |
+| [六槽盒](mechanical/C6/)每槽净空 70 × 12.8 × 8.65 mm。六条试重件净重约 299.842 g，整副约 402.127 g。与 B99 共用两座，换右侧标签和识别配置 | 64 × 52 mm 平整密封试片，两吸盘间距 30 mm。先确认表面、密封和失压承托。T1 工装变化时 T2 不动 |
+
+P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。两块控制用 PCB 留在控制盒里。试件板单独准备。
 
 ### 先做哪几件
 
 快换主盘的原厂接口是首件依赖。先看 [六页快换图](mechanical/Interface/RFQ/A350-QC11.pdf) 与 [厂家交流包](mechanical/Interface/A350-Q1C-RFQ.zip)。其中只含本机配套的客户侧几何和空白表。收到订单版安装图后，按 [回件说明](mechanical/Interface/) 核对相关孔位和接头，避免提前加工相连的零件。
 
-[分批试制](procurement/)把控制板、气爪和钩指、两类单座工装分开。先验证接口和配合，再做受快换尺寸影响的金属件。完整落地站的[报价工作簿](procurement/A350-Procurement.xlsx)可按台数、配置、样板、库存和包装计算。命令行可直接运行 `python -m a350.quote B99-S2 --samples S2`。当前有 436 个采购项，现场保护、安装和试验共 14 项独立列价。
+[分批试制](procurement/)把控制板、气爪和钩指、三类 T1 工装分开。先验证接口和配合，再做受快换尺寸影响的金属件。完整落地站的[报价工作簿](procurement/A350-Procurement.xlsx)可按台数、配置、样板、库存和包装计算。命令行可直接运行 `python -m a350.quote B99-S2 --samples S2`。当前共 448 个采购项。默认 KIT 的 434 项暂估 8.82 万至 24.64 万元，另 14 项现场保护、安装和试验需独立报价。这是工业外购件配首件外协的估算，详见[分项与计价口径](procurement/)。
 
 ### 设计资料
 
 | 入口 | 内容 |
 |---|---|
+| [九组总装](assembly/Q1C/) · [台上 290 条紧固记录](assembly/Q1C/Fasteners.csv) | 新制采用 W01E、[E 版视觉安装](wiring/Light/)、[Q1-C 机上分线](wiring/Wrist/) 和 [六槽盒](mechanical/C6/)。下列资料保留共同工序和早期安装参考 |
 | [31 页装配手册](assembly/A350-Assembly.pdf) · [分步 Blender](blender/A350-Assembly.blend) · [实测模板](assembly/Fastener-Record.csv) | 24 组分解图，含工序、图号、批头尺寸与 76 组紧固记录。第 1 页目录可点选 |
 | [装配工序与检修](assembly/) · [逐颗紧固件](assembly/arm-tools.csv) | 整站 64 步，控制盒和导轨 9 步。按子装配核对 322 颗螺钉，另查 106 段装入路径 |
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
@@ -41,14 +56,14 @@ A350 面向桌面电子件分拣。T1 常闭钩指搬运小件盒，也能提起
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
-| [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。整站 STEP 解压后按八组展开 |
+| [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。原版八组，现版九组 |
 | [穿台与台下走线](wiring/Transfer/) · [10 页安装图](wiring/Transfer/A350-Transfer.pdf) · [反面孔位](wiring/Transfer/Taps.csv) | 20 个反面螺孔，分体导向和相机吊夹。21 段线束走到柜槽或机侧预留点。38 个线号逐芯核长。先装理线件再挂柜板 |
-| [柜装版](wiring/Cabinet/) · [32 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、173 条接线、37 条气路与排气要求。选用柜装版时用本目录的下料表和线标 |
+| [柜装版](wiring/Cabinet/) · [32 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、173 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 Q1-C |
 | [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
-| [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
-| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧、10 个镜头，控制盒和底板另有 230 帧拆盖动画 |
+| [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 早期 29 段管线供对照。现版已合入整站，无需叠加 |
+| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 现版整站 2,725 帧、31 个机位，控制盒和底板另有 230 帧拆盖动画 |
 | [控制固件](firmware/) · [J7 协议](firmware/Protocol.md) · [只读固件](firmware/bin/) | 两路 CAN 六关节、换头反馈和握手流程。可重建。运动版须匹配本机标定与独立保护 |
-| [识别与示教](vision/) · [打印标定板](vision/A350-Targets.pdf) · [CLI](a350/__main__.py) | 12 mm 镜头、P1 或 B99 配置，记录出料目标，逐次识别来料，送达后复查。B99 用双标记和四个板面窗口识别空框 |
+| [识别与示教](vision/) · [打印标定板](vision/A350-Targets.pdf) · [CLI](a350/__main__.py) | 12 mm 镜头、P1、B99 或 C6 配置，记录出料目标，逐次识别来料，送达后复查。B99 用双标记和四个板面窗口识别空框 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
 | [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
 | [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |
@@ -62,7 +77,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指搬运小件盒，也能提起
 
 ![机座下的配电与气路](docs/images/CabinetPair.png)
 
-按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。[柜版裁线表](wiring/Cabinet/Cut.csv)已计入柜内转接与穿台段。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。两套下料表请勿叠加。F 版台面加工另读 [H 02 的反面盲孔](wiring/Transfer/A350-Transfer.pdf#page=2)。线长最紧的 AX-11 先试走再裁。
+按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。仅用 [Q1-C 裁线表](wiring/Wrist/Cut.csv)的 Q1C每根备料_mm 列领料，已计入柜内、穿台、随臂和两路固定光学线。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。F 版台面加工另读 [H 02 的反面盲孔](wiring/Transfer/A350-Transfer.pdf#page=2)。线管先按实际护套和接头试走，核长再裁。
 
 ### 桌面和落地两种安装
 
@@ -75,7 +90,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指搬运小件盒，也能提起
 [Q1 腕部改件](mechanical/Interface/) 与 [Q1-C 配线](wiring/Wrist/) 增加独立插头支承、十条末端线管与离线检查。柜装打样取 [Q1-C 裁线](wiring/Wrist/Cut.csv)，替代早期下料表。要在实物上留出外圈试验位，先看 [R350 四页改孔与动作图](mechanical/Reach/A350-R350.pdf)。沿用原台板时只增加四孔，左入料座移到 (−210, 280)。试验轨迹的装配、间隙与线束另算，未开放现场运行。
 
 
-T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。三级试重件在 [R350 试验](mechanical/Reach/) 中直提 22 mm，再斜向收臂。肩轴试提峰值估算为 13.47 N·m，乘 1.4 后为 18.86 N·m，接近 20 N·m 选型参考。另见 [Q1 内圈 36 组关节计算及静载比较](wiring/Wrist/Loads/)。
+T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。三级试重件在 [R350 试验](mechanical/Reach/) 中直提 22 mm，再斜向收臂。使用 C6、409.3 g 总重上界和偏心假设时，[55 个工况](mechanical/C6/Loads/Limits.json)中肩轴最紧，试提峰值估算为 13.51 N·m，乘 1.4 后为 18.91 N·m，距 20 N·m 选型参考仅 1.09 N·m。另见 [Q1 内圈 36 组关节计算及静载比较](wiring/Wrist/Loads/)。
 
 | 夹取托片 | 吸取薄片 |
 |---|---|
@@ -84,10 +99,11 @@ T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平�
 
 ### 无硬件试跑
 
-安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。板框版执行 `python -m a350 demo --fixture B99-S2` 或 `python -m a350 demo --fixture B99-FIO`。量出支点反力后用 [balance 命令](mechanical/Grip/#称量命令) 复核重心。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
+安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。板框版执行 `python -m a350 demo --fixture B99-S2` 或 `python -m a350 demo --fixture B99-FIO`。六槽盒用 `python -m a350 demo --fixture C6`。默认读取 E 版合成图，`--head baseline` 复看早期分项示例。量出支点反力后用 [balance 命令](mechanical/Grip/#称量命令) 复核重心。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
 
 | 任务 | 数据 |
 |---|---|
+| [E 版视线](verification/Q1Sight.json) · [识别](verification/Q1Vision.json) · [主机与固件联调](verification/Q1Host.json) | 10 种装载，39,852 条标记视线。4 类图像配置交叉测试 24 次，均拦截。虚拟联调 4 次送达、4 次使能前拒绝、4 次送达复查失败，均与预期一致 |
 | [R1 钩指与提手](mechanical/Grip/) | 含偏移、角度和钩指实配误差的 1,728 个局部姿态。另以全开外廓检查 71,481 个整机位置 |
 | [载板识别](mechanical/B99/Vision.json) · [主控联调](mechanical/B99/HostLoop.json) | 两种载板、六个仿真场景。入料空框不使能，出料空框报告送达失败 |
 | [控制器轨迹与线束复核](verification/ProductionPaths.json) | 4 组运行条件，间隔 10 ms，共 60,584 个状态。包含一次带视觉修正的双工具循环 |
@@ -98,7 +114,7 @@ T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平�
 
 ### 查看与修改
 
-完整解压仓库。先打开机械装配 STEP，按零件代号查材料和工艺。在仓库根目录运行以下命令可检查主要装配关系。CAD 环境使用 Python 3.14、NumPy 与 cadquery-ocp-novtk 7.9.3.1.1。
+完整解压仓库。先打开 [Q1-C 整站](assembly/Q1C/)，按零件代号查材料和工艺。在仓库根目录运行以下命令可检查主要装配关系。CAD 环境使用 Python 3.14、NumPy 与 cadquery-ocp-novtk 7.9.3.1.1。
 
 ~~~sh
 python -m engineering.validation

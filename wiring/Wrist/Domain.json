@@ -37,7 +37,29 @@
     }
   ],
   "probe": {
-    "revision": "Q1-B",
+    "revision": "Q1-C",
+    "elbow": "Q1-B",
+    "wrist": {
+      "frame": "J6",
+      "static_paths": 10,
+      "jig_positions": 209,
+      "max_jig_interpolation_mm": 0.0003301,
+      "tabulated_min_bend_margin_mm": 3.5,
+      "tabulated_min_gap_mm": 0.08023,
+      "pairs": [
+        [
+          "SL8",
+          "AHLOCK"
+        ],
+        [
+          "SL7",
+          "AH3"
+        ]
+      ],
+      "tabulated_min_P5_mm": 2.9628,
+      "near_P5": "AHUNLOCK",
+      "scope": "Fixed local cold forms only. Length, OD, sampled radii and jig positions recalculated. Pair and P5 lower bounds read from FanGap and Ring, not recomputed here."
+    },
     "samples": 486,
     "scope": "Cold loop screening at supplied samples only. No collision, motion or safety clearance.",
     "range_deg": [

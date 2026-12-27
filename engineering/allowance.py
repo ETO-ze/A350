@@ -40,11 +40,11 @@ def main():
         group('成套预留',label,pick(*cats.split()),'套',1,lo,hi,desc)
     def make(label,keys,lo,hi,reason):
         group('加工预留',label,keys,'件',sum(D(all_items[k]['KIT'])for k in keys),lo,hi,reason)
-    make('大板精铣',['MAKE-W01','MAKE-W30-F'],1600,4500,'含板料、基准精铣及孔。双工位台面按两块平均。')
+    make('大板精铣',['MAKE-W01E','MAKE-W30-F'],1600,4500,'含板料、基准精铣及孔。双工位台面按两块平均。')
     make('柜板制孔',['MAKE-CP01','MAKE-CP02','MAKE-R01-V'],500,1500,'两块柜板和柜装接线板，含材料及表处。')
-    for method,lo,hi in [('CNC',130,440),('车铣',55,190),('机加工',50,150),('切割',22,90),('FDM',12,55),('SLS',40,160),('按实测厚度选配',20,80)]:
+    for method,lo,hi in [('CNC',130,440),('车铣',55,190),('机加工',50,150),('切割',22,90),('FDM',12,55),('SLS',40,160),('MJF',180,550),('按实测厚度选配',20,80)]:
         keys=[k for k in pick('加工件')if all_items[k]['名称或规格'].endswith(' · '+method)]
-        make(method if method!='按实测厚度选配'else'T13 调整片',keys,lo,hi,'按本工艺件数分摊材料、编程、加工和表处，含首件。复杂度差异以逐图询价替换。')
+        make(method if method!='按实测厚度选配'else'T13 调整片',keys,lo,hi,'承盒按一件含 MJF、清粉和精修。'if method=='MJF'else'按本工艺件数分摊材料、编程、加工和表处，含首件。复杂度差异以逐图询价替换。')
     group('工时预留','台架装焊',['LAB-F'],'批',1,1800,5500,'含下料钻孔、装焊、找平、涂装和检验。')
     group('工时预留','线束和接线',['LAB-PATCH'],'小时',48,75,200,'按 6 个工日，含下料、成端、线标与逐芯验收。')
     group('工时预留','机构和柜板总装',['LAB-ASSEMBLY'],'小时',80,90,240,'按 10 个工日，含分组装配、配磨和记录。')

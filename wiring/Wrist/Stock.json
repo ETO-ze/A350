@@ -1,5 +1,7 @@
 {
   "scope": "T1 and T2 tool-local dress excluded from moving mass. Positive span offsets, 10 mm per motor / tap route, P0 excluded, M8 pairs in CAD. Estimates are provisional mass targets. No connector or abrasion proof. Check mass distribution separately.",
+  "vision_mast": "V02E",
+  "fixed_vision_paths": 2,
   "altered_paths": 25,
   "physical_legs": 31,
   "total_lines": 136,

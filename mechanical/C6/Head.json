@@ -1,0 +1,18 @@
+{
+  "changed": 42,
+  "rigid_parts": 57,
+  "V1_to_V2_mm": 6.7,
+  "added_mass_kg": 0.279717,
+  "bolt_count": 290,
+  "jacket_hits": [],
+  "head_readback": [
+    "C6-Head.step",
+    59,
+    59,
+    2344847.689,
+    2344847.689,
+    "PASS"
+  ],
+  "identical_below_mm": 625.0,
+  "scope": "Nominal cold forms. Cutting plane applies to alternate vs baseline mast and ring only. No claim for cable compliance, clips or connector service."
+}

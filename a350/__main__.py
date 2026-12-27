@@ -20,13 +20,14 @@ def parse(argv=None):
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
     d.add_argument("--out",type=Path)
     d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
+    d.add_argument('--head',choices=('E','baseline'),default='E',help='E 使用现版集成模型，baseline 读取原分项示例')
     d=commands.add_parser("capture",help="指定 Basler 序列号采图")
     d.add_argument("serial");d.add_argument("folder",type=Path);d.add_argument("--frames",type=int,default=5)
     d=commands.add_parser("calibrate",help="棋盘格多视角内参与空料槽基准")
     d.add_argument("--checker",nargs="+",required=True);d.add_argument("--empty",nargs="+",required=True)
     d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
     d.add_argument("--pitch",type=float,default=18.);d.add_argument("--save",required=True)
-    d=commands.add_parser('board-reference',help='B99 记录入料位和出料位各自的有板及空框样本')
+    d=commands.add_parser('board-reference',help='记录两工位 B99 有板及空框，或 C6 带盖及无盖样本')
     d.add_argument('cal');d.add_argument('--save',required=True)
     for key in ('pick','drop','empty-pick','empty-drop'):
         d.add_argument('--'+key,type=Path,required=True)
@@ -40,7 +41,7 @@ def parse(argv=None):
         if k=="replay":
             d.add_argument("teach");d.add_argument("--out",type=Path,required=True)
             d.add_argument("--scale",type=int,choices=range(2,9),default=2)
-        if k=="inspect":d.add_argument("--after",type=int,choices=NAMES,default=0)
+        if k=="inspect":d.add_argument("--after",type=int,choices=(0,*NAMES),default=0,help="0 入料，1 单 T1，2 单 T2，3 双件送达")
         d.add_argument("images",nargs="+")
         if k!="replay":d.add_argument("--save",required=k=="teach")
     d=commands.add_parser("watch",help="仅读 J7 状态，串口不发送")
@@ -49,9 +50,10 @@ def parse(argv=None):
     d.add_argument("port");d.add_argument("cal");d.add_argument("teach");d.add_argument("profile")
     d.add_argument("--log",required=True);d.add_argument("--start-one-cycle",action="store_true",required=True)
     return p.parse_args(argv)
-def demo(out=None,fixture='P1'):
+def demo(out=None,fixture='P1',head='E'):
+    if head not in ('E','baseline') or fixture not in LAYOUTS:raise ValueError('unknown optical example')
     out=out or spec.ROOT/'build'/('demo'if fixture=='P1'else fixture)
-    src=spec.ROOT/'vision'/('example'if fixture=='P1'else fixture)
+    src=spec.ROOT/'vision'/('example'if fixture=='P1'else fixture) if head=='baseline'else spec.ROOT/'vision'/'E'/fixture
     cal=read(src/"Synthetic.json")
     if cal.get('fixture','P1')!=fixture:raise ValueError('demo fixture mismatch')
     teach=learn(cal,frames([src/"Output.png"]))
@@ -60,14 +62,14 @@ def demo(out=None,fixture='P1'):
     delivered=inspect(cal,frames([src/"Output.png"]),teach["destination"],after=3)
     assert j and plan["status"]=="ready"and delivered["status"]=="delivered"
     check=loom.check_job(j)
-    if check['rejected']:raise ValueError(('Q1-B',check['first']))
+    if check['rejected']:raise ValueError((check['revision'],check['first']))
     j.write(out)
-    log={"dress":check,"mode":"synthetic","picked":plan,"delivered":delivered,"trajectory":str(out/"cycle.csv")}
+    log={"sample_set":head,"fixture":fixture,"dress":check,"mode":"synthetic","picked":plan,"delivered":delivered,"trajectory":str(out/"cycle.csv")}
     write(out/"Report.json",log)
     return log
 def main(argv=None):
     a=parse(argv);k=a.action
-    if k=="demo":d=demo(a.out,a.fixture)
+    if k=="demo":d=demo(a.out,a.fixture,a.head)
     elif k=='dress':
         d=loom.screen(loom.load(a.cycle) if a.cycle else [a.pose])
         if a.save:

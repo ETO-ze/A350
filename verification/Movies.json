@@ -30,6 +30,24 @@
     "timeline_sha256": "84b16584648633b99b0fb168169cffd1b289eaea449f19fd0c5e7e14ea144f94"
   },
   {
+    "name": "A350-C6.mp4",
+    "resolution": [
+      1440,
+      1440
+    ],
+    "fps": 25,
+    "decoded": 820,
+    "seconds": 32.8,
+    "min_sample_stddev": 42.895,
+    "median_consecutive_diff": 0.3228,
+    "sha256": "66b35fff2aa3ba865a5091c8113d32339125ecdde3fe35b74694fde3ec39a7a6",
+    "cues": 15,
+    "subtitle_sha256": "7f6262ab2415324506f206af96ec5e46d85ad77cae37202cf48d18957b4e8908",
+    "shots": 15,
+    "timeline_sha256": "d9b3773285715edcfcd30d165ce19786b127c06b1bdc71d0e1cc60d4e9da6a30",
+    "min_frame_margin_pct": 6.6
+  },
+  {
     "name": "A350-B99.mp4",
     "resolution": [
       1800,

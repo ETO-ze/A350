@@ -1,0 +1,506 @@
+{
+  "scope": "Synthetic only. Three-frame bursts are brightness variants. Poses and 4x4 IDs are separate from four independent printed lid regions. Presence of an adhesive label is not evidence of fastener torque, contents, mass or restraint. Four visible head profiles tested independently. NoContent and missing Weight frames are deliberate blind spots.",
+  "ids": {
+    "fixture": "C6",
+    "pick": {
+      "seat_screen": {
+        "T1": {
+          "seat": "WB1",
+          "observed_lower_mm": 0.831862,
+          "planned_drop_lower_mm": 0.795597
+        },
+        "T2": {
+          "seat": "W12",
+          "observed_lower_mm": 0.479641,
+          "planned_drop_lower_mm": 0.438104
+        }
+      },
+      "fixture": "C6",
+      "status": "ready",
+      "recipe": {
+        "index": 3,
+        "values": [
+          166,
+          -101,
+          190,
+          -114,
+          110,
+          -269,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": {
+        "T1": [
+          -55.83438038343661,
+          216.89922147427563,
+          0.19035085334827756
+        ],
+        "T2": [
+          54.885501239776275,
+          239.11046670343165,
+          -0.26852143218308855
+        ]
+      },
+      "frames": 3,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        16,
+        22,
+        23
+      ],
+      "max_rms_px": 0.0982059521254556,
+      "min_edge_px": 34.929489036339874
+    },
+    "after": {
+      "seat_screen": {
+        "T1": {
+          "seat": "WB1",
+          "observed_lower_mm": 1.146368
+        },
+        "T2": {
+          "seat": "W12",
+          "observed_lower_mm": 0.693355
+        }
+      },
+      "fixture": "C6",
+      "status": "delivered",
+      "recipe": null,
+      "parts": {
+        "T1": [
+          -213.99729412217215,
+          155.00008247534655,
+          -0.0015208608561481593
+        ],
+        "T2": [
+          214.00276995480172,
+          155.00540345818123,
+          -0.055993906626589644
+        ]
+      },
+      "frames": 3,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        16,
+        32,
+        33
+      ],
+      "max_rms_px": 0.0993881113412912,
+      "min_edge_px": 34.922647899367576
+    },
+    "error_mm": [
+      0.004846346083911212,
+      0.00961378053851425
+    ],
+    "error_deg": [
+      0.010350853348277567,
+      -0.03852143218308854
+    ],
+    "wrong_config_or_occupancy": {
+      "missing_1": "missing anchors [1]",
+      "missing_2": "missing anchors [2]",
+      "missing_3": "missing anchors [3]",
+      "missing_4": "missing anchors [4]",
+      "missing_23": "output not positively identified T1",
+      "missing_13": "incomplete B99 marker pair",
+      "missing_16": "incomplete B99 marker pair",
+      "missing_22": "output not positively identified T2",
+      "missing_12": "input not positively identified T2",
+      "wrong_label": "unexpected code 15",
+      "old_carrier": "unexpected code 11",
+      "old_empty": "unexpected code 31",
+      "unexpected_witness": "input not positively identified T1",
+      "width": "B99 marker separation or alignment",
+      "mirrored_code": "B99 marker separation or alignment",
+      "offset": "T1 rotated piece outside pocket allowance",
+      "yaw": "T1 rotated piece outside pocket allowance",
+      "duplicate": "duplicate code 13",
+      "already_placed": "input not positively identified T1",
+      "not_delivered": "delivery out of tolerance T1",
+      "unverified_occupancy": "missing board reference, run board-reference for this camera and fixture",
+      "mixed_inputs": "inconsistent occupancy",
+      "unknown": "unknown carrier fixture",
+      "simulation_not_a_site": "measured camera, serial and ROI required",
+      "old_camera_config": "unexpected code 16",
+      "wrong_post_config": "unexpected code 16"
+    }
+  },
+  "rendered": {
+    "fixture": "C6",
+    "pick": {
+      "seat_screen": {
+        "T1": {
+          "seat": "WB1",
+          "observed_lower_mm": 1.131569,
+          "planned_drop_lower_mm": 0.777597
+        },
+        "T2": {
+          "seat": "W12",
+          "observed_lower_mm": 0.71569,
+          "planned_drop_lower_mm": 0.427104
+        }
+      },
+      "fixture": "C6",
+      "status": "ready",
+      "recipe": {
+        "index": 3,
+        "values": [
+          -2,
+          -16,
+          -4,
+          3,
+          1,
+          -14,
+          -13,
+          -18,
+          17,
+          -11
+        ]
+      },
+      "parts": {
+        "T1": [
+          -56.00151050215684,
+          216.9843698342495,
+          -0.00350841069589744
+        ],
+        "T2": [
+          55.00297373975902,
+          239.00050346039106,
+          -0.014316240344931593
+        ]
+      },
+      "frames": 3,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        16,
+        22,
+        23
+      ],
+      "max_rms_px": 0.5610123402298267,
+      "min_edge_px": 52.750895875663446,
+      "lid_check": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.99745,
+        "least_advantage_over_empty": 0.94871
+      },
+      "screw_head_check": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.94614,
+        "least_advantage_over_empty": 0.6681
+      },
+      "unobserved": [
+        "weight",
+        "contents",
+        "thread engagement",
+        "preload"
+      ],
+      "controller_scale": 2,
+      "seconds_without_settling": 197.54,
+      "peak_deg_s": [
+        19.6033,
+        12.4367,
+        17.1312,
+        0.0,
+        18.463,
+        19.6025
+      ],
+      "peak_deg_s2": [
+        12.9146,
+        14.4465,
+        19.173,
+        0.0,
+        23.1437,
+        12.9146
+      ]
+    },
+    "after": {
+      "seat_screen": {
+        "T1": {
+          "seat": "WB1",
+          "observed_lower_mm": 1.127009
+        },
+        "T2": {
+          "seat": "W12",
+          "observed_lower_mm": 0.712506
+        }
+      },
+      "fixture": "C6",
+      "status": "delivered",
+      "recipe": null,
+      "parts": {
+        "T1": [
+          -214.01294738094782,
+          154.9821947624515,
+          0.0061464736027449125
+        ],
+        "T2": [
+          214.01679087420254,
+          154.98920407999424,
+          0.009877863525717673
+        ]
+      },
+      "frames": 3,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        16,
+        32,
+        33
+      ],
+      "max_rms_px": 0.5567042606254672,
+      "min_edge_px": 52.749639277420556,
+      "lid_check": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.99775,
+        "least_advantage_over_empty": 0.90312
+      },
+      "screw_head_check": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.98295,
+        "least_advantage_over_empty": 0.62847
+      },
+      "unobserved": [
+        "weight",
+        "contents",
+        "thread engagement",
+        "preload"
+      ]
+    },
+    "negative_checks": {
+      "other_configuration": "teaching belongs to another calibration",
+      "synthetic_interlock": "measured camera, serial and ROI required",
+      "pick_open_carrier": "C6 pick: presence or texture mismatch [(0.03722, 0.98505, -0.94783, 19.1), (0.07637, 0.99114, -0.91477, 22.74), (0.04507, 0.98848, -0.9",
+      "pick_mixed_carrier": "C6 pick: presence or texture mismatch [(0.03722, 0.98505, -0.94783, 19.1), (0.07637, 0.99114, -0.91477, 22.74), (0.04507, 0.98848, -0.9",
+      "drop_open_carrier": "C6 drop: presence or texture mismatch [(0.0125, 0.993, -0.9805, 16.18), (0.02909, 0.99287, -0.96378, 15.33), (0.08457, 0.99418, -0.9096",
+      "drop_mixed_carrier": "C6 drop: presence or texture mismatch [(0.0125, 0.993, -0.9805, 16.18), (0.02909, 0.99287, -0.96378, 15.33), (0.08457, 0.99418, -0.9096"
+    },
+    "synthetic_brightness_levels": [
+      0.78,
+      1.0,
+      1.12
+    ],
+    "single_window_obstructions": 8
+  },
+  "lid_trials": {
+    "OneMissing": {
+      "pass_appearance": false,
+      "stage": "lid",
+      "reason": "C6 pick: presence or texture mismatch [(0.99799, 0.03798, 0.96001, 45.99), (0.9975, 0.04644, 0.95106, 37.97), (0.00876, 0.81232, -0.80356, 7.21), (0.99806, 0.03648, 0.96158, 45.19)]"
+    },
+    "Swapped": {
+      "pass_appearance": false,
+      "stage": "lid",
+      "reason": "C6 pick: presence or texture mismatch [(0.4397, 0.05064, 0.38906, 47.61), (0.34423, 0.02889, 0.31534, 35.84), (0.998, 0.04925, 0.94875, 47.98), (0.99807, 0.03649, 0.96158, 45.19)]"
+    },
+    "Offset": {
+      "pass_appearance": false,
+      "stage": "lid",
+      "reason": "C6 pick: presence or texture mismatch [(0.99797, 0.03799, 0.95998, 45.99), (0.10126, 0.03338, 0.06788, 35.06), (0.998, 0.04925, 0.94875, 47.98), (0.99807, 0.03647, 0.9616, 45.19)]"
+    },
+    "NoContent": {
+      "pass_appearance": true,
+      "score": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.99468,
+        "least_advantage_over_empty": 0.94194
+      },
+      "heads": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.94647,
+        "least_advantage_over_empty": 0.66829
+      },
+      "outside_scope": true
+    },
+    "NoScrews": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 pick: screw head mismatch [(0.18121, 0.13994, 0.04127, 5.8), (0.12549, 0.15362, -0.02813, 11.59), (0.25435, 0.07447, 0.17988, 6.46), (0.21843, 0.72925, -0.51082, 17.38)]"
+    },
+    "BareOutput": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 drop: screw head mismatch [(0.29651, 0.62908, -0.33257, 15.87), (0.34312, 0.41974, -0.07662, 6.99), (0.22017, 0.29758, -0.07741, 7.06), (0.33778, 0.40498, -0.0672, 7.69)]"
+    },
+    "InBolt1": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 pick: screw head mismatch [(0.45058, 0.5583, -0.10772, 34.68), (0.98096, 0.28803, 0.69293, 21.12), (0.98712, 0.30947, 0.67765, 19.65), (0.94669, 0.16277, 0.78392, 19.73)]"
+    },
+    "InBolt2": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 pick: screw head mismatch [(0.98881, 0.3207, 0.66811, 20.09), (0.12545, 0.15345, -0.028, 11.59), (0.98709, 0.30946, 0.67763, 19.65), (0.94667, 0.16278, 0.78389, 19.73)]"
+    },
+    "InBolt3": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 pick: screw head mismatch [(0.98869, 0.32095, 0.66774, 20.1), (0.98097, 0.28804, 0.69293, 21.12), (0.42204, 0.53718, -0.11514, 34.28), (0.94669, 0.16277, 0.78392, 19.73)]"
+    },
+    "InBolt4": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 pick: screw head mismatch [(0.98881, 0.3207, 0.66811, 20.09), (0.98096, 0.28803, 0.69293, 21.12), (0.98709, 0.30945, 0.67764, 19.65), (0.21837, 0.72925, -0.51088, 17.38)]"
+    },
+    "InWeight1": {
+      "pass_appearance": true,
+      "score": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.99546,
+        "least_advantage_over_empty": 0.94664
+      },
+      "heads": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.94613,
+        "least_advantage_over_empty": 0.66823
+      },
+      "outside_scope": true
+    },
+    "InWeight3": {
+      "pass_appearance": true,
+      "score": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.99745,
+        "least_advantage_over_empty": 0.94871
+      },
+      "heads": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.94614,
+        "least_advantage_over_empty": 0.66816
+      },
+      "outside_scope": true
+    },
+    "OutBolt1": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 drop: screw head mismatch [(0.35666, 0.6623, -0.30564, 35.71), (0.98665, 0.31572, 0.67093, 20.31), (0.98306, 0.32275, 0.66031, 20.33), (0.98472, 0.34853, 0.63619, 19.44)]"
+    },
+    "OutBolt2": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 drop: screw head mismatch [(0.98761, 0.35887, 0.62874, 24.39), (0.34312, 0.41974, -0.07662, 6.99), (0.98305, 0.32277, 0.66028, 20.34), (0.98471, 0.34856, 0.63615, 19.44)]"
+    },
+    "OutBolt3": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 drop: screw head mismatch [(0.98762, 0.35877, 0.62885, 24.39), (0.98665, 0.31573, 0.67092, 20.31), (0.37093, 0.62488, -0.25395, 35.06), (0.98472, 0.34853, 0.63619, 19.44)]"
+    },
+    "OutBolt4": {
+      "pass_appearance": false,
+      "stage": "head",
+      "reason": "C6 drop: screw head mismatch [(0.98761, 0.35881, 0.6288, 24.39), (0.98665, 0.31573, 0.67092, 20.31), (0.98305, 0.32277, 0.66028, 20.34), (0.33777, 0.4051, -0.06733, 7.69)]"
+    },
+    "OutWeight1": {
+      "pass_appearance": true,
+      "score": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.9939,
+        "least_advantage_over_empty": 0.89856
+      },
+      "heads": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.98297,
+        "least_advantage_over_empty": 0.62851
+      },
+      "outside_scope": true
+    },
+    "OutWeight3": {
+      "pass_appearance": true,
+      "score": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.99775,
+        "least_advantage_over_empty": 0.90312
+      },
+      "heads": {
+        "windows_per_frame": 4,
+        "frames": 3,
+        "lowest_match": 0.98295,
+        "least_advantage_over_empty": 0.62847
+      },
+      "outside_scope": true
+    }
+  },
+  "park_rays": [
+    {
+      "mode": "before",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        -22.5,
+        230.0,
+        762.0
+      ],
+      "lid_casts": 1180,
+      "head_casts": 484
+    },
+    {
+      "mode": "before",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        -20.5,
+        229.0,
+        762.0
+      ],
+      "lid_casts": 1180,
+      "head_casts": 484
+    },
+    {
+      "mode": "after",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        -22.5,
+        230.0,
+        762.0
+      ],
+      "lid_casts": 1180,
+      "head_casts": 484
+    },
+    {
+      "mode": "after",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        -20.5,
+        229.0,
+        762.0
+      ],
+      "lid_casts": 1180,
+      "head_casts": 484
+    }
+  ]
+}

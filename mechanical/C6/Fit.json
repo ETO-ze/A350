@@ -1,0 +1,37 @@
+{
+  "note": "Body volume checks for changed parts in two poses. P14 insertion from +Z with crossbeam and lid removed. Screw axes for carrier install only. Nominal dimensions. No clamp preload or press fit verification.",
+  "count": 509,
+  "fasteners": 290,
+  "carrier_fasteners": 10,
+  "contacts_tested": {
+    "seated": 144,
+    "carrying": 140
+  },
+  "approach_mm": {
+    "C61_to_PB1": 3.13518,
+    "C61_ears_to_posts": 1.0,
+    "C62_to_posts": 1.0,
+    "C62_to_PB2L": 2.0,
+    "P14_to_cover": 0.65,
+    "P14_to_wall": 0.4
+  },
+  "case_to_WB1_mm": 1.8,
+  "hook": {
+    "samples": 162,
+    "penetrations": [],
+    "seats": [
+      [
+        "hook-L",
+        0.0,
+        0.0
+      ],
+      [
+        "hook-R",
+        0.0,
+        0.0
+      ]
+    ],
+    "min_open_mm": 1.25,
+    "min_close_mm": 0.65
+  }
+}

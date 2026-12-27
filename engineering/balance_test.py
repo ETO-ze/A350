@@ -12,7 +12,7 @@ from .pcb_carrier import frame
 
 def weights(name,x,y,payload):
     m=TARE[name]+sum(payload)
-    a,b=ARM['B99'if name.startswith('B99')else 'P1']
+    a,b=ARM['B99'if name.startswith('B99')or name=='C6'else 'P1']
     return dict(setup=name,gross=m,load=payload,
                 x=[m*(1-x/a)*.5,m*(1+x/a)*.5],
                 y=[m*(1-y/b)*.5,m*(1+y/b)*.5],error_g=.01,error_mm=.15)
@@ -34,7 +34,7 @@ def contacts():
     return len(results)
 def main():
     pads=contacts();nominal={};rejections=[]
-    for k,name in enumerate(NAMES):
+    for k,name in enumerate(n for n in NAMES if n!='C6'):  # C6 has a separate dossier
         payload=([2.469,24.100,45.731,67.362][k:k+1] if name in BOXES else
                  [49.975]*(2*(TESTS.index(name)+1))if name in TESTS else [153.2])
         for x,y in product((-1.8,0.,1.8),repeat=2):

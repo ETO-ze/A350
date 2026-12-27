@@ -1,0 +1,38 @@
+{
+  "scope": "Geometric sensitivity on zero distortion, 2448x2048, 12.1 mm, 3.45 um. Includes screw head 10 mm square ROIs, placement allowance and T2 target margins. Selected corners only. Always verify actual distortion, field and focus.",
+  "design": -22.5,
+  "nominal_z": 762.0,
+  "selected_min_px": 42.02522,
+  "rounding_cost_px": 0.0,
+  "corners": 256,
+  "columns": [
+    "roll_deg",
+    "tilt_deg",
+    "yaw_deg",
+    "x_mm",
+    "y_mm",
+    "z_mm",
+    "cx_px",
+    "f_relative"
+  ],
+  "changes": [
+    0.04,
+    0.04,
+    0.25,
+    0.45,
+    0.45,
+    1.0,
+    1.5,
+    0.001
+  ],
+  "worst": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+  ]
+}

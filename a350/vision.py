@@ -136,6 +136,15 @@ def rays(P,z,K,D,r,t):
 def sweep_bounds(K,D,r,t,layout=STANDARD):
     allp=[code_points(k,layout=layout)for k in layout.allowed]
     allp.extend([code_points(k,(*s.DROP[u][:2],0),layout)for k,(u,*_)in layout.pieces.items()])
+    if layout.name=='C6':
+        # Include each 10 mm screw ROI and its positioning allowance.
+        # Baseline V03 cuts off both -X heads at the drop pocket.
+        for src in (s.PICK,s.DROP):
+            x,y,_=src['T1']
+            allp.append(square((x,y),29.5,105.6,0.))
+            u,v,_=src['T2']
+            allp.append(square((u,v+15.),26.,18.6,0.))
+            allp.append(square((u,v),s.FLOOR['T2']-.05,16.,0.))
     uv=project(np.vstack(allp),K,D,r,t)
     return float(np.min([uv.min(),(np.array(SIZE)-uv).min()]))
 def locate(data,found,*,baseline=False):
@@ -259,9 +268,16 @@ def inspect(data,frames,drops=None,*,after=0):
         obs.append(o)
     result=_occupancy(layout,obs,drops,after)
     if results:
-        result['board_check']={'windows_per_frame':4,'frames':len(results),
-            'lowest_match':min(r[0]for v in results for r in v),
-            'least_advantage_over_empty':min(r[2]for v in results for r in v)}
+        def scores(index):
+            block=[row for decision in results for row in decision[index:index+4]]
+            if len(block)!=4*len(results):raise ValueError('missing windows')
+            return {'windows_per_frame':4,'frames':len(results),'lowest_match':min(r[0]for r in block),
+                    'least_advantage_over_empty':min(r[2]for r in block)}
+        if layout.name=='C6':
+            result['lid_check']=scores(0)
+            result['screw_head_check']=scores(4)
+            result['unobserved']=['weight','contents','thread engagement','preload']
+        else:result['board_check']=scores(0)
     return result
 def _occupancy(layout,obs,drops=None,after=0):
     if not obs:raise ValueError("missing frames")

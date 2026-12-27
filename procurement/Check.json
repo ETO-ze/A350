@@ -1,6 +1,24 @@
 {
   "station_reference": 462,
   "station_per_configuration": {
+    "P11": 494,
+    "P11-2": 496,
+    "P11-3": 498,
+    "P11-4": 500,
+    "100g": 490,
+    "200g": 492,
+    "300g": 494,
+    "B99-S2": 868,
+    "B99-FIO": 646,
+    "C6": 509
+  },
+  "geometry_increments": {
+    "Q1": 12,
+    "SQ_pairs": 2,
+    "V": 10,
+    "T13_example": 2
+  },
+  "reference_before_changes": {
     "P11": 468,
     "P11-2": 470,
     "P11-3": 472,
@@ -9,7 +27,8 @@
     "200g": 466,
     "300g": 468,
     "B99-S2": 842,
-    "B99-FIO": 620
+    "B99-FIO": 620,
+    "C6": 483
   },
   "CP_screws": 109,
   "rail_left_mm": 263,
@@ -31,21 +50,24 @@
   "CP_bulk_ids": 125,
   "CP_tail_ids": 11,
   "CP_tag_pairs": 261,
-  "scope": "One F+H+CP workcell. Commissioning scopes included as lump sum lines. No sales offer, order or physical validation.",
+  "cut_file": "wiring/Wrist/Cut.csv",
+  "mast": "V02E + V03E",
+  "scope": "One F+H+CP workcell with Q1-C, W01E and the V02E head. Commissioning scopes included as lump sum lines. No sales offer, order or physical validation.",
   "lines_by_setup": {
-    "P11": 422,
-    "P11-2": 422,
-    "P11-3": 422,
-    "P11-4": 423,
-    "100g": 421,
-    "200g": 421,
-    "300g": 421,
-    "B99-S2": 424,
-    "B99-FIO": 424,
-    "KIT": 436
+    "P11": 429,
+    "P11-2": 429,
+    "P11-3": 429,
+    "P11-4": 430,
+    "100g": 428,
+    "200g": 428,
+    "300g": 428,
+    "B99-S2": 431,
+    "B99-FIO": 431,
+    "C6": 434,
+    "KIT": 448
   },
   "listed_items_only": {
     "USD": "920",
-    "EUR": "1198"
+    "EUR": "1188"
   }
 }

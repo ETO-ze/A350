@@ -210,13 +210,13 @@ def place_part(row,D,meshes,c,parent):
     if d['note']:a['note']=d['note']
     if code in ('E11','E12'):bevel=.18
     elif code in ('E21','E22'):bevel=.155
-    elif code in ('W01',):bevel=.83
+    elif code in ('W01','W01E'):bevel=.83
     elif d['cmf']in('Ruby','Crimson','Champagne','Basalt'):bevel=.32
     elif code.startswith('SH'):bevel=.09
     elif code.endswith('-PCB'):bevel=.0
     elif code in ('B01','E01','V01'):bevel=.42
     else:bevel=.12
-    if code in ('E01','E11','E12','E21','E22','W01','W02','K21','R01','R02','R03','PT15','PTE','PTC'):bevel=.0
+    if code in ('E01','E11','E12','E21','E22','W01','W01E','W02','K21','R01','R02','R03','PT15','PTE','PTC'):bevel=.0
     if bevel:rounds(a,bevel,3)
     return a
 def stage(sc,c,z,size,mat='Ground'):

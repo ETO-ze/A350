@@ -1,0 +1,83 @@
+{
+  "file": "A350-Q1C.step.zip",
+  "bytes": 10360897,
+  "step_sha256": "5a19963fb4869328a47eb8f65bafee1c9e8271b8325ad99d771f99443e2f455e",
+  "solids": 1959,
+  "name": "A350-Q1C-C6",
+  "BB_mm": [
+    [
+      -600.0,
+      -330.0,
+      -900.0
+    ],
+    [
+      600.0,
+      638.0,
+      910.15
+    ]
+  ],
+  "checks": {
+    "Q1C-01-Arm": {
+      "count": 512,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0002168
+    },
+    "Q1C-02-Dress": {
+      "count": 29,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-03-Support": {
+      "count": 193,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-04-DC": {
+      "count": 952,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-05-Air": {
+      "count": 126,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-06-Tubes": {
+      "count": 22,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-07-Field": {
+      "count": 8,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-08-Transfer": {
+      "count": 95,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q1C-09-P0": {
+      "count": 22,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    }
+  },
+  "inputs": {
+    "Arm": "72f72dda4897a8214f9e7ff7fc6a52087c9931f9238889f77b871b389413fe6e",
+    "Dress": "37dd7f810496ff89cf4f7dcf31ef8ce9b552de65ed9eda2e143113539f4fe402",
+    "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
+    "DC": "62b2de6ab5f20ce032352e85034c1abde0130a2c6c5bd7a3cd3277d1ac298fd4",
+    "Air": "5436411c921e65f0b601008c6a80687baeec769ef0beec35624d6f850d1ffc33",
+    "Tubes": "dabfe8122614ded980161f5c825e8a35e578333fbaeeb73ed1ded9bf03596710",
+    "Field": "69bf60e964c1eb4702fcbf4720385ff64e118052b2a24710784099bf08baf077",
+    "Transfer": "a9050f65074af1103dd5e2c95af0ad66c90ae1ba49f1bf534c516f78de0026fd",
+    "P0": "2fb1c236ba0a87cf4e98841b2f925b1cc57146955191e4571fb6b610a9076947"
+  },
+  "note": "Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests. 509 top instances plus three connector volumes. M01 axial marker only. C6 dressed at a 32 mm lift. P0 split into 22 paths. Terminal and inlet volumes are for layout. No Y splice internals.",
+  "excluded": {
+    "Support": [
+      "Through-P0"
+    ]
+  }
+}

@@ -7,10 +7,10 @@ from .b99_book import Plan
 import numpy as np
 import json,math
 
-def hlr_view(name,view):
+def hlr_view(name,view,folder=None):
     from .projection import read_step,hlr
-    path=RF/(name+'.step')
-    if not path.is_file():path=DEST/'STEP'/(name+'.step')
+    path=(RF if folder is None else Path(folder))/(name+'.step')
+    if folder is None and not path.is_file():path=DEST/'STEP'/(name+'.step')
     cache=ROOT/'build'/'q1-images'/f'{name}-{view}-{sha(path)[:15]}.json'
     if not cache.exists():
         o=hlr(read_step(path,False),view)
@@ -24,7 +24,7 @@ def vector(q,curves,x,y,s,color=BK,hidden=False,sw=.24):
             pts=[(x+t*s,y-v*s)for t,v in loop]
             q.lines(pts,c,w,dash=d)
 def within(q,name,view,x,y,w,h,c=BK,**kw):
-    cur=hlr_view(name,view)
+    cur=hlr_view(name,view,kw.pop("folder",None))
     (a,b),(u,v)=cur['bounds']
     s=min(w/(u-a),h/(v-b))
     ox=x+w*.5-(a+u)*.5*s

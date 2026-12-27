@@ -4,6 +4,7 @@ from . import spec as s
 
 RIGHT={'S2':14,'FIO':15}
 TAG_X=(-19.,29.)
+C6_TAG=16
 @dataclass(frozen=True)
 class Layout:
     name:str
@@ -24,6 +25,9 @@ def pcb(kind):
            {13:('T1',12.,TAG_X[0],0.,32.8),RIGHT[kind]:('T1',12.,TAG_X[1],0.,32.8),12:s.PIECES[12]},
            (33,32),(23,22))
 LAYOUTS={'P1':STANDARD,**{'B99-'+k:pcb(k)for k in RIGHT}}
+LAYOUTS['C6']=Layout('C6',dict(LAYOUTS['B99-S2'].witness),
+          {13:('T1',12.,TAG_X[0],0.,32.8),C6_TAG:('T1',12.,TAG_X[1],0.,32.8),12:s.PIECES[12]},
+          (33,32),(23,22))
 def fixture(cal):
     if not isinstance(cal,dict):raise ValueError('missing fixture information')
     key=cal.get('fixture','P1')

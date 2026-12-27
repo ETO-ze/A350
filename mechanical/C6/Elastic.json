@@ -1,0 +1,37 @@
+{
+  "scope": "Linear elastic, four separate load cases with total downward 3 g each, including body weight. Q995 is the 99.5% volume quantile of maxima among 4 Gauss points per tet. Rigid bilateral seats. No impact, thread, preload, slip or creep qualification. Peaks are mesh dependent.",
+  "rows": 12,
+  "results": {
+    "PB2": {
+      "down_mm": 0.022612888420042762,
+      "last_pct": -0.006456016444766899,
+      "equiv_g": 410.0,
+      "q995_MPa": 4.074136488484363,
+      "max_vm_MPa": 7.343548281455082
+    },
+    "PB2L": {
+      "down_mm": 0.044695414712120796,
+      "last_pct": -0.01705012966095598,
+      "equiv_g": 410.0,
+      "q995_MPa": 7.461217451402846,
+      "max_vm_MPa": 10.36998767768069
+    },
+    "PB1": {
+      "down_mm": 0.09293645469550237,
+      "last_pct": 0.4874413656990706,
+      "equiv_g": 375.0,
+      "q995_MPa": 9.426578045410514,
+      "max_vm_MPa": 24.37148620968858
+    },
+    "C61": {
+      "down_mm": 0.057147099723365555,
+      "last_pct": -0.042161272023366614,
+      "equiv_g": 345.0,
+      "q995_MPa": 0.6243083331290677,
+      "max_vm_MPa": 2.1861620620285467
+    }
+  },
+  "bridge_displacement_ratio": 1.9765460246336932,
+  "bridge_saved_g": 14.69352,
+  "max_final_abs_change_pct": 0.4874413656990706
+}

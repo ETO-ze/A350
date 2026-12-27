@@ -2,12 +2,15 @@
 from .plant import Plant,C,Mode
 from firmware import build
 from a350 import spec
-from a350.live import Session
+from a350.live import Session,plan_cycle
 from a350.transport import Receiver
-from a350.teaching import replay,learn,frames,check_live
+from a350.teaching import learn,frames,check_live
 from a350.vision import inspect,read,write
 
-def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False):
+def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False,head=False):
+    assert not head or (src.name=='C6' and empty_pick!=empty_drop)
+    reason='screw head mismatch' if head else 'presence or texture mismatch'
+    bad_in,bad_out=('InBolt1.png','OutBolt4.png') if head else ('OpenInput.png','OpenOutput.png')
     cal=read(src/"Synthetic.json")
     rec=learn(cal,frames([src/"Output.png"]))
     try:check_live(cal,rec,{"emulated":True})
@@ -31,19 +34,19 @@ def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False):
         if not phases or phases[-1]!=prev:phases.append(prev)
         result=None
         if prev=="capture":
-            images=frames([src/("OpenInput.png" if empty_pick else "Input.png")]*3)
-            try:result,j=replay(cal,rec,images,scale=2)
+            images=frames([src/(bad_in if empty_pick else "Input.png")]*3)
+            try:result=plan_cycle(cal,rec,images,2)
             except ValueError as e:
-                assert empty_pick and 'board presence' in str(e),e
+                assert empty_pick and reason in str(e),e
                 # Same STOP path as the live sequencer on a rejected pickup.
                 p.lib.cmd(base.stop())
                 continue
-            assert not empty_pick and result["recipe"]["index"]==3 and j
+            assert not empty_pick and result["recipe"]["index"]==3 and not result["dress"]["rejected"]
         if prev=="verify":
-            images=frames([src/("OpenOutput.png"if empty_drop else "Output.png")]*3)
+            images=frames([src/(bad_out if empty_drop else "Output.png")]*3)
             try:result=inspect(cal,images,rec['destination'],after=3)
             except ValueError as e:
-                assert empty_drop and 'board presence'in str(e),e
+                assert empty_drop and reason in str(e),e
                 result={'status':'failed','reason':str(e)}
         if prev=='supported':assert report.mode==Mode.HOLD and report.outputs==0
         command=base.advance(report,result,released=prev=="supported")
@@ -64,6 +67,7 @@ def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False):
     if src.name!='example':
         stats.update(fixture=src.name,empty_pick=empty_pick,empty_drop=empty_drop,
                      motor_enables=p.enables,recipe=None if not base.plan else list(base.plan.values))
+    if head:stats['absent_screw_image']=bad_in if empty_pick else bad_out
     print(src.name,outcome,p.acks,flush=True)
     return stats
 
@@ -77,4 +81,15 @@ def main():
         for args in ({},{'empty_pick':True},{'empty_drop':True}):
             variants.append(exercise(src,lib,tag,**args))
     write(root/'mechanical'/'B99'/'HostLoop.json',variants)
+    samples=[]
+    for key in ('P1','B99-S2','B99-FIO','C6'):
+        cases=[{}]
+        if key!='P1':cases.extend(({'empty_pick':True},{'empty_drop':True}))
+        if key=='C6':cases.extend(({'empty_pick':True,'head':True},{'empty_drop':True,'head':True}))
+        for args in cases:
+            samples.append(exercise(root/'vision'/'E'/key,lib,tag,**args))
+    assert len(samples)==12
+    write(root/'verification'/'Q1Host.json',dict(
+        scope='Simulated time. E optical samples, host plan_cycle, Q1-C screening and firmware plant. Deliberate emulated support acknowledgement, no controller, camera or motors connected. Empty flags indicate an adverse test frame. C6 checks lid or screw heads, not contents.',
+        tests=samples))
 if __name__=="__main__":main()

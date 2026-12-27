@@ -22,6 +22,22 @@ class Path:
     ends:str
     @property
     def length(self):return float(np.linalg.norm(np.diff(self.p,axis=0),axis=1).sum())
+# FCB-2 minimum reference radius 28.8 mm. The nominal 300 mm SM
+# junction falls on a vertical tangent between the two retaining jaws.
+LAMP_BEND=36.
+def camera_nodes(shift=0.,rise=0.):
+    # ace USB rear: Micro-B lies 7.6 from bottom of a 29 square.
+    # The mounting (bottom) face is against V04, i.e. towards +Y.
+    return [(shift,236.9,796.3+rise),(shift,236.9,895.+rise),
+            (-6.5,449.,895.+rise),(-6.5,449.,62.),(-6.5,496.,62.)]
+
+def lamp_nodes(shift=0.,rise=0.):
+    if (shift,rise) not in ((0.,0.),(-22.5,12.)):raise ValueError('unknown lamp pose')
+    a,b=(46.,42.)if shift else(61.,33.)
+    z=724.25+rise
+    return [(shift,290.,z),(shift,344.,z),(a,379.,z),(a,449.,z),
+            (6.5,449.,z-b),(6.5,449.,78.),(6.5,496.,78.)]
+
 def round_path(nodes,radius,n=10):
     a=np.array(nodes,float)
     v=np.diff(a,axis=0)
@@ -118,10 +134,8 @@ def routes(q,F=None,*,only=None,n=10):
     for tag,x in [('D1',-313.),('D2',313.)]:
         dep=-47. if tag=='D1' else -60.
         cable(tag,1.85,0,[(x,-46.,78.4),(x,-46.,dep),(-424.,-46.,dep)],21.,'D04 ↔ CAB')
-    cable('V1',3.15,0,[(0.,230.,796.3),(0.,230.,865.),(-6.5,449.,865.),
-        (-6.5,449.,62.),(-6.5,496.,62.)],42.,'CAM ↔ PC')
-    cable('V2',3.15,0,[(0.,290.,724.25),(0.,331.,724.25),(45.,365.,724.25),
-        (45.,449.,724.25),(6.5,449.,724.25),(6.5,449.,78.),(6.5,496.,78.)],23.,'LDR ↔ PD4')
+    cable('V1',3.15,0,camera_nodes(),42.,'CAM ↔ PC')
+    cable('V2',3.15,0,lamp_nodes(),LAMP_BEND,'LDR ↔ PD4')
     # Wrist loom. P4 through P6 are kept separate from the two CAN trunks.
     wrist(q,cable,put,slack,q5,n)
     nodes(cable)
