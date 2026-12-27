@@ -1,0 +1,4 @@
+﻿assemblage,bodies,DX,DY,DZ,pass2,interferences,envelope_gap_mm,moving,fixed
+DC,952,0,-550,0,9,0,4.7,CP01/CP01,T01-bolt
+Air,126,-530,0,0,6,0,4.2426,CP02/CP02,Flange-Y-LB
+top,1,0,0,200,0,0,0.0,W30-F,座面

@@ -6,7 +6,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 ![A350 全站和相机](docs/images/Station.png)
 
-[完整 Blender 工作站](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
+[含台架和配气的整站 STEP](support/A350-Workcell.step.zip) · [整站 Blender](blender/A350-Workcell.blend) · [桌面版 Blender](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [桌面版装配 STEP](mechanical/A350-Station.step)
 
 双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。两部视频均由模型生成。
 
@@ -23,6 +23,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
+| [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。整站 STEP 解压后按七组展开 |
 | [柜装版](wiring/Cabinet/) · [32 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、173 条接线、37 条气路与排气要求。选用柜装版时用本目录的下料表和线标 |
 | [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
@@ -43,6 +44,12 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 ![机座下的配电与气路](docs/images/CabinetPair.png)
 
 按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。[柜版裁线表](wiring/Cabinet/Cut.csv)已计入柜内转接与穿台段。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。两套下料表请勿叠加。
+
+### 桌面和落地两种安装
+
+已有工作台时取[台面孔位模板](wiring/Cell/Bench/)，按原支柱与四个穿线口配作。需要整站时用 [F 选件](support/)替换原台面，采用柜装版接线。框架和台面等新增件约 110.44 kg，地脚、承载、防护与现场保护由集成方按实测条件确认。
+
+![台下配电与配气](docs/images/Chassis.png)
 
 ### 350 mm 与 300 g 的含义
 

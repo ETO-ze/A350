@@ -1,0 +1,24 @@
+{
+  "file": "A350-Workcell.blend",
+  "objects": 2393,
+  "stand_meshes": 189,
+  "cabinet_parts": 279,
+  "cabinet_curves": 30,
+  "points_checked": 168734,
+  "max_mm": 7.51e-05,
+  "packed_maps": 12,
+  "pcb_components": 510,
+  "external_libraries": 0,
+  "cameras": 19,
+  "frames": 2725,
+  "reference_ticks": 10897,
+  "max_joint_delta_deg": [
+    7.01e-06,
+    3.89e-06,
+    3.91e-06,
+    1.35e-06,
+    3.88e-06,
+    7.01e-06
+  ],
+  "note": "Stand, panels and cabinet ropes compared to mesh inputs. Joint F-curves compared to cycle.csv. No load or physical test."
+}
