@@ -1,0 +1,22 @@
+concept/** -text
+hardware/S2/** -text
+*.png binary
+*.jpg binary
+*.zip binary
+*.pdf binary
+*.step binary
+*.stp binary
+*.svg binary
+*.mp4 binary
+*.webm binary
+*.bin binary
+*.elf binary
+*.stl binary
+*.glb binary
+*.html -diff
+*.py text eol=lf
+*.md text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+concept/** -text
+hardware/S2/** -text
