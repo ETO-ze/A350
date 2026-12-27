@@ -1,9 +1,9 @@
 {
   "timestep_s": 0.01,
   "sample_count": 10897,
-  "triangles": 373958,
-  "groups": 39,
-  "narrow_phase": 186900,
+  "triangles": 546414,
+  "groups": 35,
+  "narrow_phase": 157606,
   "accepted_interfaces": [
     "Nest-T1-1 / P01",
     "P02 / hook-L",
@@ -11,15 +11,7 @@
     "P03 / pad-1",
     "P03 / pad-2",
     "QC-M / T1-QC",
-    "QC-M / T2-QC",
-    "QC-M.1 / T1-QC",
-    "QC-M.1 / T2-QC",
-    "QC-M.2 / T1-QC",
-    "QC-M.2 / T2-QC",
-    "QC-M.3 / T1-QC",
-    "QC-M.3 / T2-QC",
-    "QC-M.4 / T1-QC",
-    "QC-M.4 / T2-QC"
+    "QC-M / T2-QC"
   ],
   "other_contacts": {}
 }

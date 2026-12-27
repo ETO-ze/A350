@@ -60,6 +60,21 @@ def main():
             for name,M in expected.items():
                 actual=bpy.data.objects[name].matrix_world
                 worst=max(worst,max(abs(actual[i][j]-M[i][j])for i in range(3)for j in range(4)))
+        W=json.loads((root/'blender'/'WireAudit.json').read_text(encoding='utf8'))
+        wire=0.
+        for f,g in W.items():
+            t=float(f);sc.frame_set(int(t),subframe=t-int(t))
+            for k,ref in g.items():
+                o=bpy.data.objects['Line   |   '+k]
+                pt=o.data.splines[0].points
+                for pos,x in zip((0,len(pt)//2,-1),ref):
+                    wire=max(wire,(Vector(pt[pos].co[:3])-.01*Vector(x)).length)
+        assert wire<1.e-4,wire
+        d['wire_pose_error_BU']=round(wire,8)
+        d['machined_and_bought']=sum('ref'in o for o in bpy.data.objects)
+        d['harnesses']=sum('harness_id'in o for o in bpy.data.objects)
+        d['moving_harnesses']=sum('harness_id'in o and o.data.animation_data is not None for o in bpy.data.objects)
+        assert d['harnesses']>=28 and d['moving_harnesses']>=6
         d['key_pose_error_BU']=round(worst,8)
         assert worst<1e-4
         d['camera_ndc']=project(objects(bpy.data.objects),list(range(1,sc.frame_end+1,26))+[sc.frame_end])

@@ -10,10 +10,12 @@ RADIUS = 350.0
 WRIST_BACK = 44.0
 FACE = WRIST_BACK + 44.0
 HUB = FACE + 11.0
-MASTER = HUB + 29.0
-SEAM = MASTER + 10.9
-COUPLER = SEAM + 6.0
-CARRIER = COUPLER + 29.4
+# ATI QC-11. The complete ordered master plus the SIP and adapter must span
+# 39.90 from A61 to its mating plane. The cell datums remain unchanged.
+MASTER = HUB + 24.4
+SEAM = MASTER + 15.5
+COUPLER = SEAM + 20.6
+CARRIER = COUPLER + 14.8
 GRIP = CARRIER + 8.0
 FINGERTIP = GRIP + 67.3
 TCP = {"none": SEAM, "T1": FINGERTIP + 14.4, "T2": 239.0}

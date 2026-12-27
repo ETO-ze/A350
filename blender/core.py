@@ -180,6 +180,17 @@ def loadmeshes(D):
     meshes={}
     for code,d in D['parts'].items():
         m=mesh(code+' | '+d['title'],[(x*1e-6,y*1e-6,z*1e-6)for x,y,z in d['v']],d['f'],[d['cmf']])
+        if code=='K21':
+            # Preserve analytic cylinder normals on trimmed triangulated panels.
+            n=[tuple(z.vector)for z in m.corner_normals]
+            for p in m.polygons:
+                cc=[m.vertices[v].co for v in p.vertices]
+                for r,sg in [(1.370,1),(1.340,-1),(1.010,1),(.980,-1)]:
+                    if all(abs(q.xy.length-r)<.000015 for q in cc):
+                        for i,q in zip(p.loop_indices,cc):
+                            n[i]=(sg*q.x/r,sg*q.y/r,0.)
+                        break
+            m.normals_split_custom_set(n)
         if code.endswith('-PCB'):
             uv=m.uv_layers.new(name='CAM | SW datum')
             label=code.split('-')[0]
@@ -205,7 +216,7 @@ def place_part(row,D,meshes,c,parent):
     elif code.endswith('-PCB'):bevel=.0
     elif code in ('B01','E01','V01'):bevel=.42
     else:bevel=.12
-    if code in ('E01','E11','E12','E21','E22','W01','W02','R01','R02','R03','PT15','PTE','PTC'):bevel=.0
+    if code in ('E01','E11','E12','E21','E22','W01','W02','K21','R01','R02','R03','PT15','PTE','PTC'):bevel=.0
     if bevel:rounds(a,bevel,3)
     return a
 def stage(sc,c,z,size,mat='Ground'):

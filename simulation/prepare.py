@@ -6,6 +6,9 @@ from a350 import spec as s
 from a350.job import Job,DT,TOOLS
 from engineering.station import build_station
 from engineering.export import triangles
+from engineering.dress_test import FIXED
+from a350.dress import routes
+from blender.finish import COLORS,finish
 
 HERE=Path(__file__).resolve().parent
 WORK=s.ROOT/"build"/"scene"
@@ -15,7 +18,7 @@ def chunks(A):
     for k,p in A.parts.items():
         v,f=triangles(p.solid,.065,.30)
         parts[k]=dict(v=np.rint(v*1000).astype(int).reshape(-1).tolist(),i=f.flatten().tolist(),
-            title=p.desc,color="#"+p.color,kg=round(p.data[3],6),stock=p.material,kind=p.method,
+            title=p.desc,color="#"+COLORS[finish(p)][0],kg=round(p.data[3],6),stock=p.material,kind=p.method,
             box=p.data[2].round(4).tolist(),note=p.note)
     objects=[]
     for n,a in A.items.items():
@@ -27,6 +30,13 @@ def bake():
     j=Job()
     mem={}
     mem["parts"],mem["objects"]=chunks(A)
+    samples=mem["wires"]={}
+    for t in range(0,len(j.frames),8):
+        for k,w in routes(j.frames[t].q,only=(set(samples)-FIXED) if t else None,n=7).items():
+            if not t:
+                col="23272d" if k.startswith("P") else COLORS[w.mat][0]
+                samples[k]=dict(g=w.frame,r=w.radius,color="#"+col,pts=[])
+            samples[k]["pts"].append(np.rint(w.p*100).astype(int).flatten().tolist())
     mem["dt"]=DT
     mem["stages"]=j.stages
     mem["joints"]=[s.SHOULDER_Z,s.ARM,s.FORE]

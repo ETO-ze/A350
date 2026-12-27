@@ -15,14 +15,18 @@ from .export import writecsv
 from .station import build_station
 
 OUT=s.ROOT/"verification"
-EXTRA=[("2",.085,[0,108,0],"上臂线束"),("3",.085,[14,53,0],"肘部线束"),
-       ("4",.072,[-5,155,0],"前臂线束"),("5",.050,[0,40,0],"腕部线束"),
-       ("6",.074,[0,110,0],"主盘气管与配件"),("T1",.043,[8,174,0],"夹具配件"),
-       ("T2",.047,[8,184,0],"吸具配件")]
+EXTRA=[("1",.135,[0,-112,132],"回转活动段和肩轴分支"),
+       ("2",.130,[-48,78,28],"肩出口至上臂，含支承套"),
+       ("3",.139,[-35,49,42],"肘部与分支线"),
+       ("4",.079,[-62,153,0],"前臂与分支线"),
+       ("5",.089,[-51,50,28],"腕部回转前半"),
+       ("6",.118,[15,101,-21],"腕部回转后半，主盘气管与尾线"),
+       ("T1",.043,[8,174,0],"夹具配件和传感线"),
+       ("T2",.028,[8,184,0],"吸具配件")]
 def rotate(R,v):return (R@v[...,None])[...,0]
 def shift(r,m):
     return m*(np.eye(3)*(r@r)-np.outer(r,r))
-def body_data(A,load_offset=20.,t1=.300):
+def body_data(A,load_offset=24.,t1=.300):
     rows={g:[] for g in ("1","2","3","4","5","6","T1","T2","loadT1","loadT2")}
     cache={}
     for i in A.items.values():
@@ -38,7 +42,7 @@ def body_data(A,load_offset=20.,t1=.300):
         centre=(R@c+i.T[:3,3])*1e-3
         rows[k].append((m,centre,R@cache[p.code]@R.T))
     for k,m,r,_ in EXTRA:rows[k].append((m,np.array(r)*1e-3,np.zeros((3,3))))
-    # Carrier mass comes from P01 + P02 and bolts. The workpiece is additional.
+    # Carrier mass comes from P01, P02, P11, P12 and bolts. The workpiece is additional.
     rows["loadT1"].append((t1,np.array([load_offset,0,-10])*1e-3,np.eye(3)*t1*.025**2))
     rows["loadT2"].append((s.PAYLOAD_KG["T2"],np.array([5,0,-1])*1e-3,np.eye(3)*.06*.016**2))
     out={}
@@ -57,6 +61,8 @@ def norm(X):return np.linalg.norm(X,axis=-1)
 def dot(X,Y):return np.sum(X*Y,axis=-1)
 def dynamics(A,j):
     bodies=body_data(A)
+    writecsv(OUT/'HarnessMass.csv','frame kg X_mm Y_mm Z_mm allowance'.split(),
+             [[g,m,*p,what]for g,m,p,what in EXTRA])
     N=len(j.frames)
     fs=np.array([frames(x.q)for x in j.frames])
     coord={str(i):fs[:,i] for i in range(1,7)}
@@ -85,6 +91,26 @@ def dynamics(A,j):
             F[b]+=force
             T[b]+=np.cross(p-pts[b],force)+spin*act[k]
             TG[b]+=np.cross(p-pts[b],grav*m)*act[k]
+    # Translate the wrench from each kinematic reference to the real support.
+    # For independent bearings include the whole moving group (even input hub
+    # and slider). Separate motor bearing load paths require physical tests.
+    report=[]
+    for i,label,dist,dp,c0 in [(0,"RU85",-99.5,85.,29500.),(1,"RS03",8.5,None,None),
+            (2,"RS06",27.5,None,None),(3,"RU42",122.1,41.5,8350.),
+            (4,"RS00",26.1,None,None),(5,"RS05",88.,None,None),(6,"QC-11",0.,None,None)]:
+        u=axes[i]
+        w=T[i]-np.cross(u*dist*.001,F[i])
+        mom=norm(w-u*dot(w,u)[:,None])
+        af=abs(dot(F[i],u))
+        rf=norm(F[i]-u*dot(F[i],u)[:,None])
+        p0=rf+2000*mom/dp+.44*af if dp else None
+        jmax=int(np.argmax(p0 if dp else mom))
+        report.append([f"J{i+1}" if i<6 else "QC",label,dist,
+          *np.round([max(mom),max(rf),max(af)],5),
+          dp or "",c0 or "",round(max(p0),4) if dp else "",
+          round(c0/(1.4*max(p0)),4) if dp else "",round(jmax*DT,3),j.frames[jmax].action])
+    writecsv(OUT/"Supports.csv",
+       "axis interface offset_along_axis_mm bend_Nm radial_N axial_N dp_mm C0_N P0_peak_N C0_over_scaled_1.4_P0 time_P0_or_M_s event".split(),report)
     data=[];all_tau=[];all_reaction=[]
     for i,(u,origin) in enumerate(zip(axes,pts)):
         tau=dot(T[i],u);stat=dot(TG[i],u);axial=dot(F[i],u)
@@ -92,8 +118,8 @@ def dynamics(A,j):
         bend=norm(T[i]-u*tau[:,None])
         peak=max(abs(tau));t=np.argmax(abs(tau))
         rms=np.sqrt(np.mean(tau*tau))
-        rating=s.REFERENCE_NM[i] if i<6 else 1.15
-        data.append([f"J{i+1}" if i<6 else "QC",s.MODELS[i] if i<6 else "ATI QC-1",
+        rating=s.REFERENCE_NM[i] if i<6 else 12.42
+        data.append([f"J{i+1}" if i<6 else "QC",s.MODELS[i] if i<6 else "ATI QC-11",
               *np.round([max(abs(stat)),peak,rms,1.4*peak,rating,
                 rating/(1.4*peak+1e-12),max(bend),max(radial),max(abs(axial)),t*DT],5),
                 j.frames[t].action])

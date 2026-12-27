@@ -1,6 +1,6 @@
 """Station frame, keyed tool sockets, process trays, rear optical mast."""
 from .geometry import *
-from .tooling import cone,STUD
+from .tooling import cone,STUD,ROW
 from a350 import spec as s
 
 def shroud(A):
@@ -9,17 +9,23 @@ def shroud(A):
     ring=cut(rect(-71,71,-71,71,20,0,69.4),rect(-68,68,-68,68,17,-1,70),
              box(-75,75,-.25,75,-1,70))
     ring=join(ring,rect(-84,-69,-47,-29,4,0,5),rect(69,84,-47,-29,4,0,5))
-    for x in [-44,-32,-20,-8,4,16,28,40]:
-        vent=rect(x-2.6,x+2.6,31,58,2.6,-2,7)
-        ring=cut(ring,move(vent,offset(y=-67)@YP))
     for side,angle in [(1,0),(2,180)]:
         raw=ring
-        if side==1:raw=cut(raw,move(rect(-27,27,-4,22,4,-1,7),offset(y=-67)@YP))
+        for x in [-42,-30,-18,-6,6,18,30,42]:
+            vent=rect(x-2.6,x+2.6,41 if side==1 and abs(x)<24 else 31,58,2.6,-2,7)
+            raw=cut(raw,move(vent,offset(y=-67)@YP))
+        if side==1:raw=cut(raw,move(rect(-16,16,-4,36,4,-1,7),offset(y=-67)@YP))
         panel=Part("K0"+str(side),"底座"+("出线半罩" if side==1 else "后半罩"),
                    raw,"PETG",GRAPHITE,"FDM","层高 0.2，壁厚 3，耳片朝下。配线口加软护边。不得用于承力或安全防护")
         panel.drill([(-77,-38),(77,-38)],3.6,start=5,depth=5,through=True)
         a=A.put(panel,0,offset(z=10)@rz(angle*1.))
         A.bolts(a,range(2),3,12,"B01",limit=10)
+    # Indexed directly in front of J1S XT30 2+2. Pigtail centre ~35.2 mm above W01.
+    mid=rect(-15.7,15.7,.4,35.7,4,-1.82,1.82)
+    q=join(mid,rect(-17.55,17.55,.4,37.5,4.5,1.72,3.18),rect(-17.55,17.55,.4,37.5,4.5,-3.18,-1.72))
+    q=cut(q,rect(-8.,8.,19.7,30.7,4.5,-4,4),box(-.7,.7,0.,24.,-5,5))
+    A.put(Part("K03","第一轴软线口",q,"TPU","292c31","FDM","95A，开口向下。线先插好，沿下槽侧入。"),
+        0,offset(0.,-69.5,10.)@YP)
 
 def plate_station(A):
     A.stage="11"
@@ -35,9 +41,16 @@ def plate_station(A):
             dx,dy=(49,37) if k=="T1" else (42,34)
             bench.drill(pairs(dx,dy,x,y),tap=4)
     bench.drill(pairs(45,24,0,410),tap=6)
-    bench.drill([(x,y) for x in (-370,370) for y in (-120,0,120,240,360,420)],9,note="穿板锁固至外部承重框架")
+    from .armor import FEET,cleats,CLEATS
+    bench.drill(FEET,9,note="W21 等高支柱")
+    bench.drill([(u,-117+v)for u in CLEATS for v in (-19.,19.)],tap=4,note="K17 K18 电缆支座")
+    bench.drill([(-313.,-46.),(313.,-46.)],12.,note="各穿一根传感器引线，倒圆保护，加护套")
     bench.drill([(x,y) for x in (-320,-220,-120,120,220,320) for y in (340,410)],tap=6,note="扩展安装")
-    A.put(bench)
+    from .guide import SHOES,track
+    bench.drill(SHOES,4.5,cb=8.5,cd=4.4,face='-Z',note='W22 从背面上螺钉')
+    w=A.put(bench)
+    track(A,w)
+    cleats(A,w)
     A.bolts(A.items["B01"],range(4),8,25,"W01",limit=16,note="装壳前交叉锁紧")
     # Four 32 mm decals. Black code bounding square is 24 mm.
     label=Part("W02","标定贴片",plate(32,32,.2,1.8),"PETG",WHITE,"切割","哑光，贴合面去油。上表面 Z=0.2")
@@ -63,8 +76,9 @@ def docks(A):
     pad=Part("D01","工具座底板",plate(156,66,10,6),"6061-T6",EDGE,"CNC",
              "先锁支柱和传感器支架，再整体固定到基准台。中心与工具轴线重合")
     pad.drill(pairs(32,21),5.5,cb=9.6,cd=5.4)
-    pad.drill([(-STUD,-6),(STUD,-6)],5.5,face="-Z",cb=9.6,cd=5.4)
-    pad.drill([(66,9.5),(66,18.5)],4.5,face="-Z",cb=8.2,cd=4.3)
+    pad.drill([(-STUD,ROW),(STUD,ROW)],5.5,face="-Z",cb=9.6,cd=5.4)
+    pad.drill([(x,y) for x in (66,-66) for y in (9.5,18.5)],4.5,face="-Z",cb=8.2,cd=4.3)
+    pad.drill([(-46.,14.),(46.,14.)],12.,note="穿工具座传感器尾线，按左右位置选孔")
     h=s.STAND_Z-10
     raw=join(cyl(10,0,h),cyl(2.5,h,h+3.5),cone(2.5,1.15,h+3.5,h+6.5))
     pst=Part("D02","带导入销的支承柱",raw,"SUS304",ALU,"车铣",
@@ -89,14 +103,17 @@ def docks(A):
         A.bolts(a,range(4),5,16,"W01",limit=16)
         for n,u in enumerate([-STUD,STUD]):
             code=k+"-pin"+str(n)
-            A.put(pst,0,base@offset(u,-6,10),code)
+            A.put(pst,0,base@offset(u,ROW,10),code)
             A.bolts(a,n+4,5,16,code,limit=14)
         # Rotate the upright outboard of both tool envelopes.
-        A.put(holder,0,base@offset(66,5,10)@rz(180)@YP,k+"-eye")
-        A.bolts(a,[6,7],4,16,k+"-eye",limit=12)
-        A.put(sen,0,base@offset(46,14,78.4),k+"-SEN")
-        for j,z0 in enumerate((102,114)):A.put(nut,0,base@offset(46,14,z0),k+"-nut"+str(j))
-        A.put(tab,k,offset(46,s.GRIP+.6,14)@YP,k+"-flag")
+        left=k=="T1"
+        sx=-46 if left else 46
+        plate_frame=offset(-66,23,10) if left else offset(66,5,10)@rz(180)
+        A.put(holder,0,base@plate_frame@YP,k+"-eye")
+        A.bolts(a,[8,9] if left else [6,7],4,16,k+"-eye",limit=12)
+        A.put(sen,0,base@offset(sx,14,78.4),k+"-SEN")
+        for j,z0 in enumerate((102,114)):A.put(nut,0,base@offset(sx,14,z0),k+"-nut"+str(j))
+        A.put(tab,k,offset(sx,s.GRIP+.6,14)@YP,k+"-flag")
 
 def camera(A):
     A.stage="13"
@@ -131,6 +148,8 @@ def camera(A):
     lens=Part("OPT","Basler C23-1628-16M 16 mm",join(cyl(19.4,-40.5,-8),cyl(14.5,-8,0)),
               "成品",BLACK,"外购","C 口。外廓按锁紧螺钉最大 Ø38.8 预留",.078)
     A.put(lens,0,offset(*s.CAMERA))
+    from .optics import add
+    add(A,beam,mast)
 
 def build_station():
     from .assembly import assembly

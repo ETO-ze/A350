@@ -14,7 +14,7 @@ let zoom=1,yaw=32,pitch=24,span=742,at=V(2,120,240),look="home",focus=null,width
 const Z=V(0,0,1),markPlane={};
 const filters=[
  ["整机联接","按传动顺序拆分",()=>true],
- ["回转底座","双轴承座与浮动联轴盘",p=>["01","10"].includes(p.stage)],
+ ["回转底座","回转支承与浮动联轴盘",p=>["01","10"].includes(p.stage)],
  ["肩部与上臂","固定环、隔套和承力梁",p=>["02","03"].includes(p.stage)],
  ["肘与前臂","肘轴与旋转轴接口",p=>["03","04"].includes(p.stage)||p.code=="A21"],
  ["腕部与末轴","J5、J6 及腕侧快换",p=>["05","06","07"].includes(p.stage)],
@@ -22,8 +22,8 @@ const filters=[
  ["T1 · 托片夹具","常闭指与提手",p=>p.stage=="08"],
  ["T2 · 真空吸具","吸盘与可调支架",p=>p.stage=="09"],
  ["停放与感应","导入销及接近开关",p=>p.stage=="12"&&p.name.startsWith("T1")||p.code=="T11"],
- ["视觉支架","底座、悬梁和相机",p=>p.stage=="13"],
- ["底座外罩","透气槽和双侧安装耳",p=>["K01","K02","B01"].includes(p.code)]];
+ ["视觉支架","悬梁、环形灯和相机",p=>p.stage=="13"],
+ ["底座外罩","透气槽和双侧安装耳",p=>["K01","K02","K03","B01"].includes(p.code)]];
 function matrix(a){return mt().set(...a,0,0,0,1)}
 function setWorld(m,A){m.matrixAutoUpdate=false;m.matrix.copy(A);m.matrixWorldNeedsUpdate=true}
 function getmat(col,method,n){
@@ -57,9 +57,9 @@ function labeling(){
   m.forEach((v,i)=>{if(!v)b.fillRect((i%6)*16,Math.floor(i/6)*16,16,16)});
   let g=new T.Mesh(new T.PlaneGeometry(24,24),new T.MeshBasicMaterial({map:texture(e)}));g.position.set(...xy,.29);extras.add(g)
  }
- badge(extras,"A 3 5 0   /   01",0,-115,.1,114,18,"#eef5fa","#2a4051");
- badge(extras,"T1   •   GRIP",-267,-102,.1,74,14,"#fff","#be522b");
- badge(extras,"T2   •   VAC",267,-102,.1,74,14,"#fff","#255b72");
+ badge(extras,"A 3 5 0   /   P1",289,-128,.1,114,18,"#eef5fa","#2a4051");
+ badge(extras,"T1   •   GRIP",-267,-102,.1,74,14,"#fff","#951524");
+ badge(extras,"T2   •   VAC",267,-102,.1,74,14,"#fff","#795325");
  badge(extras,"01    OUT",-214,88,.1,70,14,"#324a60","#ffffff80");
  badge(extras,"02    OUT",214,88,.1,70,14,"#324a60","#ffffff80");
  sprite("T1   夹爪位",[-267,-70,193]);sprite("T2   吸具位",[267,-70,193]);
@@ -88,8 +88,8 @@ function addEnvironment(){
  let map=texture(env);map.mapping=T.EquirectangularReflectionMapping;world.environment=map;world.environmentIntensity=.58;
  let [e,b]=gradient(768,640);b.shadowOffsetX=4;b.shadowOffsetY=14;b.shadowBlur=30;b.shadowColor="#27354490";b.fillStyle="#131b23";b.beginPath();b.roundRect(104,110,560,420,20);b.fill();
  let plane=new T.Mesh(new T.PlaneGeometry(1097,914),new T.MeshBasicMaterial({map:texture(e),transparent:true,depthWrite:false}));
- plane.position.set(0,150,-16.4);extras.add(plane);
- const shadow=new T.Mesh(new T.PlaneGeometry(2500,2400),new T.ShadowMaterial({opacity:.09}));shadow.position.z=-16.8;shadow.receiveShadow=true;extras.add(shadow);
+ plane.position.set(0,150,-86.4);extras.add(plane);
+ const shadow=new T.Mesh(new T.PlaneGeometry(2500,2400),new T.ShadowMaterial({opacity:.09}));shadow.position.z=-86.8;shadow.receiveShadow=true;extras.add(shadow);
 }
 function geometry(){
  for(let [code,item]of Object.entries(data.parts)){
@@ -97,14 +97,56 @@ function geometry(){
  }
  for(const [name,code,g,arr,stage] of data.objects){
   let p=data.parts[code],paint=p.color;
-  if(code==="W01")paint="#a1afbb";
-  if(code==="W11"||code==="W12")paint="#415165";
-  if(code==="B06"||["A21","A31","A42","A52"].includes(code))paint="#f3f3ef";
+
   let mat=getmat(paint,p.kind,code);
   let mesh=new T.Mesh(geos[code],mat);mesh.castShadow=mesh.receiveShadow=true;
   const model=matrix(arr),center=mesh.geometry.boundingBox.getCenter(V()).applyMatrix4(model);
   let record={name,code,g,stage,model,mesh,mat,center,extra:V()};
   mesh.userData.item=record;parts.push(record);field.add(mesh)
+ }
+}
+const looms=[],ring=10,toolsigns=[];
+function cables(){
+ for(let [k,id,size,xyz]of [["loadT1",11,18,[-24,0,-21.954]],["loadT2",12,12,[0,15,.046]]]){
+  let [e,b]=gradient(128,128);b.fillStyle="#ffffff";b.fillRect(0,0,128,128);b.fillStyle="#10161b";
+  data.codes[id].forEach((v,i)=>{if(!v)b.fillRect(16+(i%6)*16,16+Math.floor(i/6)*16,16,16)});
+  let g=new T.Mesh(new T.PlaneGeometry(size*4/3,size*4/3),new T.MeshBasicMaterial({map:texture(e)}));
+  toolsigns.push([k,g,move(...xyz)]);extras.add(g)
+ }
+ for(const [key,d]of Object.entries(data.wires)){
+  const n=d.pts[0].length/3,g=new T.BufferGeometry(),idx=[];
+  for(let i=0;i<n-1;i++)for(let j=0;j<ring;j++){
+   let a=i*ring+j,b=i*ring+(j+1)%ring;idx.push(a,b,a+ring,b,b+ring,a+ring)
+  }
+  g.setIndex(idx);
+  for(let k of ["position","normal"])g.setAttribute(k,new T.BufferAttribute(new Float32Array(n*ring*3),3));
+  const mesh=new T.Mesh(g,getmat(d.color,"线束","W"));mesh.castShadow=mesh.receiveShadow=true;
+  mesh.frustumCulled=false;extras.add(mesh);
+  looms.push({key,mesh,d,n,p:Array.from({length:n},()=>V())})
+ }
+}
+function bend(t){
+ for(let [k,g,tr]of toolsigns)setWorld(g,mul(F[k],tr));
+ for(let h of looms){
+  const {key,mesh,d,n,p}=h;
+  mesh.visible=key!=="V1"&&key!=="V2"||["cell","front"].includes(look);
+  setWorld(mesh,F[d.g]);
+  if(!mesh.visible||h.done&&d.pts.length===1)continue;
+  let step=t/8,index=d.pts.length===1?0:Math.floor(step),u=step-Math.floor(step),a=d.pts[index],b=d.pts[index+1]||a;
+  for(let i=0;i<n;i++)for(let l=0;l<3;l++){let j=i*3+l;p[i].setComponent(l,(a[j]+(b[j]-a[j])*u)/100)}
+  let attrs=mesh.geometry.attributes,dir=V(),v=V(),w=V(),nn=V(),pt=V();
+  for(let i=0;i<n;i++){
+   dir.subVectors(p[Math.min(i+1,n-1)],p[Math.max(i-1,0)]).normalize();
+   if(i===0)v.copy(Math.abs(dir.z)<.8?Z:V(1,0,0));
+   v.addScaledVector(dir,-v.dot(dir)).normalize();w.crossVectors(dir,v);
+   for(let j=0;j<ring;j++){
+    let phi=j*2*Math.PI/ring;
+    nn.copy(v).multiplyScalar(Math.cos(phi)).addScaledVector(w,Math.sin(phi));
+    pt.copy(p[i]).addScaledVector(nn,d.r);
+    attrs.position.setXYZ(i*ring+j,pt.x,pt.y,pt.z);attrs.normal.setXYZ(i*ring+j,nn.x,nn.y,nn.z)
+   }
+  }
+  attrs.normal.needsUpdate=attrs.position.needsUpdate=true;h.done=true
  }
 }
 function derive(s){
@@ -137,7 +179,7 @@ function fmt(x){
  return String(Math.floor(x/6000)).padStart(2,"0")+":"+String(Math.floor(x/100)%60).padStart(2,"0")+"."+String(Math.floor(x)%100).padStart(2,"0")
 }
 function setFrame(tick){
- phase=Math.max(0,Math.min(data.timing,tick));let frame=data.samples[Math.round(phase)];row=frame;F=derive(frame);
+ phase=Math.max(0,Math.min(data.timing,tick));let frame=data.samples[Math.round(phase)];row=frame;F=derive(frame);if(!mode)bend(Math.round(phase));
  for(let p of parts){if(!p.mesh.visible)continue;let mat=mul(F[p.g],p.model);if(mode===1)mat.premultiply(move(...exploded(p).toArray()));setWorld(p.mesh,mat)}
  if(!mode){
   let cur=sections.findLastIndex(s=>s.start<=phase);
@@ -305,10 +347,10 @@ async function boot(){
  render=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:"high-performance",preserveDrawingBuffer:true});
  render.setPixelRatio(Math.min(2,window.devicePixelRatio||1));render.shadowMap.enabled=true;render.shadowMap.type=T.PCFShadowMap;
  render.outputColorSpace=T.SRGBColorSpace;render.toneMapping=T.ACESFilmicToneMapping;render.toneMappingExposure=.98;
- panel.prepend(render.domElement);addEnvironment();geometry();labeling();events();$("hint").hidden=true;
+ panel.prepend(render.domElement);addEnvironment();geometry();cables();labeling();events();$("hint").hidden=true;
  const seek=+(new URL(location.href).searchParams.get("tick")||8370);
  cycle(seek);window.A350={seek:t=>{pause();update(t)},assembly,cycle,view,pause,sections,
- state:()=>({tick:Math.round(phase),parts:parts.length,mode,visible:parts.filter(x=>x.mesh.visible).length,name:$("stage").textContent,q:row.slice(0,6),pos:V(0,data.tcp[codes[row[6]]],0).applyMatrix4(F[6]).toArray(),playing:anim}),
+ state:()=>({tick:Math.round(phase),parts:parts.length,leads:looms.length,mode,visible:parts.filter(x=>x.mesh.visible).length,name:$("stage").textContent,q:row.slice(0,6),pos:V(0,data.tcp[codes[row[6]]],0).applyMatrix4(F[6]).toArray(),playing:anim}),
  clean:(enabled=true)=>{document.body.classList.toggle("clean",enabled);resize();renderScene()},
  photo:(t,how,shadow=true)=>{pause();zoom=1;clearSelection();render.shadowMap.enabled=shadow;setFrame(t);renderScene(how)},
  film:(t,how)=>{setFrame(t);renderScene(how);return render.domElement.toDataURL("image/jpeg",.94).split(",")[1]}}

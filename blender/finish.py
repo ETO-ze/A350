@@ -12,11 +12,11 @@ COLORS={
  'Lens':('c5d9e1',.0,.105,.33),'Copper':('be783e',.82,.22,.18),'Tin':('c5c9ca',.86,.31,.22),
  'Gold':('d5a13c',.93,.28,.12),'Amber':('ef9222',.2,.32,.18),'GlassGreen':('72b873',.06,.30,.30),
  'Polar':('49607b',.16,.29,.35),'Ceramic':('b99467',.10,.40,.04),'Silk':('f2ecd7',.0,.55,.0)}
-SCHEME={'Ruby':'E11 E12 A11 A21 A31 A41 A52 M01 D01 V04 K01 K02',
- 'Crimson':'A32 M02 V01 B03 A53','Champagne':'A12 A22 A51 A61 B06 D02 T11 T21 E22',
- 'PaleGold':'HS45 HS10 ZP-N E-BADGE','Basalt':'B01 A42 T22 T23 V02 V03 E01 D03 R01 CAM MH16',
- 'Ivory':'PT15 PTE','Ash':'PTC B02 T12 B04 MH16-J','Nickel':'R02 R03 R04 N04 RU85-I RU85-O D04 D04N QC-M QC-T QDP W03 N03 D05',
- 'Ink':'OPT B05','Table':'W01','Rubber':'E-FOOT ZP16','Tray':'W11 W12','Lens':'E21','Flag':'W02',
+SCHEME={'Ruby':'K12 K14 K16 K18 K19 K21 K24 K26 V08 E11 E12 A11 A21 A31 A41 A52 M01 D01 V04 K01 K02',
+ 'Crimson':'A32 M02 V01 B03 A53','Champagne':'V06 K11 MP-XT22 MP-XT30 A34 A12 A22 A51 A61 B06 D02 T11 T21 E22',
+ 'PaleGold':'HS45 HS10 ZP-N E-BADGE','Basalt':'LDR V05 V07 A13 A54 A62 K13 K15 K17 W21 B01 A42 T22 T23 V02 V03 E01 D03 R01 CAM MH16',
+ 'Ivory':'PT15 PTE','Ash':'M8M M8T PTC B02 T12 B04 MH16-J','Nickel':'W22 N51 A33 RU42-I RU42-O M03 R02 R03 R04 N04 RU85-I RU85-O D04 D04N QC-M QC-T QDP W03 N03 D05',
+ 'Ink':'AS N53 N55 MP-GH2 OPT B05 A35','Table':'W01','Rubber':'AT1 AT3 AT4 K03 M8-W E-FOOT ZP16','Tray':'P11 W11 W12','Lens':'P12 E21','Flag':'W02',
  'Marine':'P03 S2-PCB','White':'P02','BlackPCB':'P01','CrimsonBoard':'FIO-PCB'}
 def finish(p):
     code=p.code

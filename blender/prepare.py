@@ -30,25 +30,36 @@ def geometry(which,A):
             packet['boards'][label]=[dict(p,**pkg[p['Designator']])for p in rows]
             if not (ROOT/'build/uv'/label/'Top.png').exists():generate(label)
         if which=='patch':
-            from engineering.rack import breakout,terminals,spec
+            from engineering.rack import breakout,terminals,spec as wire_spec
             from engineering.pinlist import colours
             packet['terminals']={v['ref']:v for v in terminals().values()}
             packet['wires']={k+'-'+str(p):dict(t=t['ref'],r=r,q=pts.round(5).tolist(),ink=colours(k)[p-1])
-            for k,p,t,r,pts,_,__ in breakout(spec(),terminals())}
+            for k,p,t,r,pts,_,__ in breakout(wire_spec(),terminals())}
     else:
         j=Job()
         packet['steps']=j.stages
+        packet['targets']=spec.MARKS
         packet['dims']=[spec.SHOULDER_Z,spec.ARM,spec.FORE]
         packet['limits']=spec.LIMITS
         packet['animation']=[]
-        ticks=set(range(0,len(j.frames),5))|{0,len(j.frames)-1,8370}
+        ticks=set(range(len(j.frames)))
         for item in j.stages:ticks.update([item['start'],item['end']])
         for tick in sorted(ticks):
             sample=j.frames[tick]
             F=sample.group_frames()
             loc={k:F[k][:3,3].round(6).tolist() for k in ['T1','T2','loadT1','loadT2']}
             packet['animation'].append([tick,[round(x,7)for x in sample.q],loc,sample.jaw])
-        packet['poses']={str(t):{k:m.round(8).tolist()for k,m in j.frames[t].group_frames().items()}for t in (0,2350,3500,8370,10896)}
+        packet['poses']={str(t):{k:m.round(8).tolist()for k,m in j.frames[t].group_frames().items()}for t in sorted({0,2350,3500,8370,10896}|{s[k]for s in j.stages for k in ['start','end']})}
+        from a350.dress import routes
+        from engineering.dress_test import FIXED
+        rows=routes(j.frames[0].q)
+        packet['wires']={k:dict(x=c.frame,material=c.mat,r=c.radius,nodes=c.ends,mm=round(c.length,3),
+                 pt=[c.p.round(5).tolist()]) for k,c in rows.items()}
+        packet['wire_time']=sorted(set(range(0,len(j.frames),8))|set(map(int,packet['poses'])))
+        active=set(rows)-FIXED
+        for tick in packet['wire_time'][1:]:
+            for k,c in routes(j.frames[tick].q,only=active).items():
+                packet['wires'][k]['pt'].append(c.p.round(5).tolist())
         markers=cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
         packet['markers']={str(i):cv2.aruco.generateImageMarker(markers,i,6).astype(bool).astype(int).tolist()for i in (1,2,3,4,11,12)}
     OUT.mkdir(parents=True,exist_ok=True)

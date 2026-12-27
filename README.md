@@ -4,21 +4,23 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 **P1 为工程原型。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
-![离线三维工作站](docs/images/Studio.jpg)
+![A350 全站和相机](docs/images/Station.png)
 
-[直接看分拣视频](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
+[完整 Blender 工作站](blender/A350-Station.blend) · [直接看分拣视频](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
 
 双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算，视频为约三倍速的三维演示。
 
 | 入口 | 内容 |
 |---|---|
-| [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。交叉滚子支承，六个一体式 CAN 关节，气动自动快换 |
+| [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
+| [快换订货与接口确认](mechanical/Purchase-QC11.md) | M01 为含位置反馈的原厂配套件，认可图未到。与分离面关联的零件先核图再投料 |
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
-| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 板上元件、线束和接线排分组，230 帧拆盖动画 |
+| [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
+| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧、10 个镜头，控制盒和底板另有 230 帧拆盖动画 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
 | [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
 | [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |
@@ -33,6 +35,11 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 ### 350 mm 与 300 g 的含义
 
 T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。详细计算见 [边界位姿](verification/Edge350.csv)。
+
+| 夹取托片 | 吸取薄片 |
+|---|---|
+| ![钩指与提手](docs/images/Grip.png) | ![双吸盘](docs/images/Vacuum.png) |
+| 常闭气爪从提手两侧扣入。小件盒和提手随托片共约 109 g | 吸盘中心距 30 mm。试片需同时盖住两只吸盘 |
 
 ### 查看与修改
 

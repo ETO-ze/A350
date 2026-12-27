@@ -19,8 +19,8 @@ FILES={"RS00":("20261117","61b95d61e2c570a61ed0b0164358ec4d5d582467"),
 ALIGN={"RS00":rx(180)@offset(z=5),"RS03":rx(180)@offset(z=-2.5),
        "RS06":rx(180),"RS05":offset(z=-30.5)}
 FACES=[("J1S",["B03"]),("J1R",["B04"]),("J2S",["A11"]),("J2R",["A12"]),
-       ("J3S",["A21"]),("J3R",["A22"]),("J4S",["A32"]),("J4R",["A41"]),
-       ("J5S",["A42"]),("J5R",["A51"]),("J6S",["A53"]),("J6R",["A61"])]
+       ("J3S",["A21"]),("J3R",["A22"]),("J4S",["A32"]),("J4R",["A34"]),
+       ("J5S",["A42"]),("J5R",["A51"]),("J6S",["A53","A54","A54.01","A54.02"]),("J6R",["A61","A62","A62.01","A62.02"])]
 def load(root,code):
     ver,sha=FILES[code]
     file=root/f"{code}-{ver}.stp"
@@ -35,12 +35,14 @@ def main(root):
     silent()
     A=build()
     results=[];lib={}
+    from .plugs import PLUGS
     for joint,plate in FACES:
         m=A.items[joint]
         code=m.part.code[:4]
         if code not in lib:lib[code]=load(root,code)
         sh=lib[code]
         names=plate+[b["id"]for b in A.screws if b["target"]==joint]
+        names+=[tag for tag,num,*_ in PLUGS if f'J{num}S'==joint]
         for u in names:
             i=A.items[u]
             assert i.group==m.group

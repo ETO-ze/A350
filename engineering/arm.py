@@ -20,7 +20,7 @@ def base(A):
     deck.drill(s.POSTS,6.6,cb=11.5,cd=6.5)
     deck.drill(circle(52.5,8),tap=5)
     deck.drill((0,0),39,start=11,depth=11,through=True)
-    deck.drill(circle(25,6),3.4,start=11,depth=11,through=True,cb=6.5,cd=3.4)
+    deck.drill(circle(25,6,-90),3.4,start=11,depth=11,through=True,cb=6.5,cd=3.4)
     table=A.put(deck,0,offset(z=80))
     for i in range(4):A.bolts(table,i,6,16,f"B02-{i+1}",limit=15)
     A.bolts(table,range(13,19),3,12,"J1S",limit=5)
@@ -54,6 +54,9 @@ def upper(A):
     bracket.drill((0,0),72)
     bracket.drill(circle(49,8,22.5),4.5,cb=8.4,cd=4.5)
     bracket.drill([(i,5) for i in [-19,19,-48,48]],tap=5,face="-Y",depth=18,note="底面攻入，有效牙 15")
+    from .armor import brace,SHOULDER
+    bracket.drill(SHOULDER,tap=4,note='A13 回转线束导向')
+    brace(A)
     cheek=A.put(bracket,1,offset(x=6,z=s.SHOULDER_Z)@XP)
     A.bolts(cheek,range(1,9),4,12,"J2S",limit=8)
     shoulder=Part("A12","肩输出隔套",tube(22,9,0,17.5),"7075-T6",ORANGE,"车铣",
@@ -72,6 +75,10 @@ def upper(A):
     arm.drill((0,0),14)
     arm.drill((L,0),54.5)
     arm.drill(circle(41,8,22.5,L,0),3.4,cb=6.5,cd=3.4)
+    from .armor import armor,FIX,CLAMP
+    arm.drill(FIX,tap=3,note="K12 护甲")
+    arm.drill(CLAMP,tap=3,face="-Z",note="K13/K14 线夹")
+    armor(A)
     a=A.put(arm,2,offset(x=26)@XP)
     A.bolts(a,range(6),4,25,"J2R",grip=20.5,limit=6,note="贯穿 A12")
     A.stage="03"
@@ -80,39 +87,34 @@ def upper(A):
                "两端面平行度 0.015。输出节圆名义 Ø24，供应商模型 Ø24.02")
     elbow.drill(circle(12,6,30),4.5)
     A.put(elbow,3,offset(x=27.5)@XP)
-    fore=Part("A31","前臂近端侧板",cut(path((0,-25),[(64,-30),(74,-30),
-                  (76.828427,-28.828427,78,-26),(78,26),(76.828427,28.828427,74,30),
-                  (64,30),(0,25),(-25,0,0,-25)],0,8),rect(27,60,-15,15,10,-1,9)),
-                  "7075-T6",CLOUD)
+    fore=Part("A31","前臂承力侧板",cut(path((0,-25),[(54,-30),(110.1,-30),
+                (112.928427,-28.828427,114.1,-26),(114.1,26),(112.928427,28.828427,110.1,30),
+                (54,30),(0,25),(-25,0,0,-25)],0,8),rect(29,96,-16,16,12,-1,9)),
+              "7075-T6",CLOUD,"CNC","肘端至 A32 横孔中心距 109.1。开窗保留两侧承力筋。")
     fore.drill(circle(12,6,30),4.5,cb=8.3,cd=4.3)
     fore.drill((0,0),12.)
-    fore.drill([(73,i) for i in [-22,0,22]],4.5,cb=8.3,cd=4.3)
+    fore.drill([(109.1,i) for i in [-22,-8,8,22]],4.5,cb=8.3,cd=4.3)
     side=A.put(fore,3,offset(x=39)@XP)
     A.bolts(side,range(6),4,20,"J3R",grip=15.2,limit=6,note="贯穿 A22")
-    A.bolts(side,range(7,10),4,14,"A32",limit=12)
+    A.bolts(side,range(7,11),4,12,"A32",limit=9.5)
 
 def wrist(A):
+    from .roll import support
     A.stage="04"
-    cross=Part("A32","前臂旋转电机尾座",rect(-30,39,-30,30,4,0,10),"7075-T6",GRAPHITE)
-    cross.drill(circle(19,4,45),3.4,cb=6.3,cd=3.3)
-    cross.drill([(z,5) for z in [-22,0,22]],tap=4,face="+X",depth=14,note="有效牙 12")
-    a=A.put(cross,3,offset(y=78)@YP)
-    A.bolts(a,range(4),3,10,"J4S",limit=4)
-    flange=Part("A41","前臂旋转输出座",rect(-26,26,-29,29,4,0,9.9),"7075-T6",ORANGE)
-    # YP mirrors Z on Rx(-90) where the motor rotor is measured.
-    flange.drill(circle(13.5,6,30),3.4,face="-Z",cb=6.1,cd=3.5)
-    flange.drill([(z,4.95) for z in [-18,0,18]],tap=4,face="-X",depth=13,note="有效牙 10")
-    f=A.put(flange,4,offset(y=140)@YP)
-    A.bolts(f,range(6),3,10,"J4R",limit=5)
+    support(A)
     A.stage="05"
     end=s.FORE
-    left=Part("A42","腕俯仰背梁",cut(rect(130.1,end+31,-29,29,4,0,8),
+    left=Part("A42","腕俯仰背梁",cut(path((134.1,-29),[(end,-29),(end+29,0,end,29),(134.1,29),
+            (131.2715729,27.8284271,130.1,25),(130.1,-25),(131.2715729,-27.8284271,134.1,-29)],0,8),
             rect(145,end-24,-17,17,8,-1,9)),"7075-T6",CLOUD)
     left.drill([(135.05,z) for z in [-18,0,18]],4.5,face="-Z",cb=8.2,cd=4.3)
     left.drill(circle(19,4,45,end,0),3.4,face="-Z",cb=6.2,cd=3.3)
+    left.drill([(154.,z)for z in (-22.5,22.5)],tap=3,face="-Z",note="K15/K16")
     v=A.put(left,4,offset(x=-34)@XP)
     A.bolts(v,range(3),4,12,"A41",limit=10)
     A.bolts(v,range(3,7),3,8,"J5S",limit=4)
+    from .armor import wrist_clip
+    wrist_clip(A)
     sh=Part("A51","腕输出避让环",tube(17,6,0,3),"7075-T6",ORANGE,"车铣").drill(circle(13.5,6,30),3.4)
     A.put(sh,5,offset(x=26.1)@XP)
     side=Part("A52","腕俯仰输出侧板",
@@ -127,15 +129,20 @@ def wrist(A):
     last=Part("A53","末轴尾座",rect(-23.5,29.1,-27,27,4,0,10),"7075-T6",GRAPHITE)
     last.drill(circle(19.25,4,-37),3.4)
     last.drill([(z,5)for z in [-20,0,20]],tap=4,face="+X",depth=12,note="有效牙 10")
+    from . import guide
+    last.drill(guide.BRIDGE,tap=3,face="-X",depth=8.,note="A54 有效 6.5")
     a=A.put(last,5,offset(y=s.WRIST_BACK)@YP)
     A.bolts(a,range(4),3,18,"J6S",limit=10)
-    head=Part("A61","末轴定位法兰",join(cyl(28,0,9.5),cyl(14.8,9.5,11)),"7075-T6",ORANGE,"车铣",
+    head=Part("A61","末轴定位法兰",join(cyl(34,0,9.5),cyl(14.8,9.5,11)),"7075-T6",ORANGE,"车铣",
               "与 RS05 输出接触的背面凸台 Ø29.6 高 1.5。三销预留，按来料销高复核")
     head.drill(circle(12,6),4.5,start=0,face="-Z",depth=11,cb=7.7,cd=4.1,through=True)
     head.drill(circle(9.5,3,-30),4.16,start=11,depth=4.0,note="三销避让，不以三孔过定位")
-    head.drill(pairs(21,7),tap=3,start=0,face="-Z",depth=8.5,note="有效牙 7")
+    head.drill(circle(28.5,4,45),tap=4,start=0,face="-Z",depth=8.4,note="SIP 安装，螺纹有效 7.0。深孔底不许穿出")
+    head.drill([(-26,0),(26,0)],3.,start=0,face="-Z",depth=4.,note="H7，SIP 插入圆销及削边销各一，露出 3")
+    head.drill(guide.WRAP,tap=3,start=9.5,depth=7.5,note="A62 有效 6")
     a=A.put(head,6,offset(y=s.HUB)@YP)
     A.bolts(a,range(6),4,10,"J6R",limit=3.5,note="实测螺钉露出 3.0 至 3.2")
+    guide.wrist(A)
 
 def build():
     A=Assembly()
@@ -143,6 +150,8 @@ def build():
     base(A)
     upper(A)
     wrist(A)
+    from .plugs import connectors
+    connectors(A)
     return A
 
 if __name__=="__main__":

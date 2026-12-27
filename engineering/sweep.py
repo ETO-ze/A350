@@ -23,7 +23,6 @@ for k in ["T1","T2"]:
         permit(f"{k}-pin{n}",k+"1")
         permit(f"Nest-{k}-{n+1}","P01" if k=="T1" else "P03")
     permit("QC-M",k+"-QC")
-    for u in range(1,5):permit(f"QC-M.{u}",k+"-QC")
 for hand in ["L","R"]:
     permit("MH16","slide-"+hand)
     permit("hook-"+hand,"P02")

@@ -14,7 +14,7 @@ async function run(){
   await p.waitForFunction(()=>window.A350,undefined,{timeout:20000});
   const state=()=>p.evaluate(()=>A350.state());
   const photo=(name)=>p.screenshot({path:path.join(build,name+'.jpg'),type:'jpeg',quality:92});
-  console.log(await state());await photo('home');
+  console.log(await state());assert.equal((await state()).parts,458);assert.equal((await state()).leads,29);await photo('home');
   if(process.argv.includes('--brief'))return;
   await p.locator('#playTab').click();assert.equal((await state()).tick,0);
   await p.locator('#go').click();await p.waitForFunction(()=>A350.state().tick>12);

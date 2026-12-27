@@ -18,7 +18,7 @@ def servo(code):
     if code=="RS00":
         raw=join(cyl(28.5,-51.1,-48),cyl(27.6,-48,-42),cyl(28.5,-42,-18),
                  cyl(28.3,-18,-16),cyl(28.5,-16,0))
-        raw=cut(raw,cyl(18,-5.5,1),box(-29,29,-6.0,6.0,-48,-41.9))
+        raw=cut(raw,cyl(18,-5.5,1),box(-29,29,-7.6,7.6,-48,-41.9))
         stator=body(raw).drill(circle(25,6),tap=3,depth=5)
         stator.drill(circle(19,4,45),tap=3,face="-Z",depth=4)
         stator.drill([(25*math.cos(a),25*math.sin(a)) for a in np.radians([15,195])],3,depth=5)
@@ -33,14 +33,16 @@ def servo(code):
                     cyl(stud,-h,0,x,y) for x,y in circle(rim,8,22.5)])
         raw=cut(raw,cyl(hub+.35,-6.5,ext+.1))
         if big:
-            raw=join(raw,box(-7,7,43,51,-38.5,-1.5))
+            raw=join(raw,box(-7,7,-51,-43,-38.5,-1.5))
+            raw=cut(raw,box(-42,-38.22,-13,11,-55,-46))
+        else:raw=cut(raw,box(-7.2,7.2,33.05,38,-42,-36))
         stator=body(raw).drill(circle(rim,8,22.5),tap=hole,start=0,depth=depth)
         rotor=output(cyl(hub,-6.4,ext)).drill(circle(pcd/2,6,deg),tap=4,depth=6)
         rotor.drill(circle(pcd/2,3,30 if big else 0),4.02,depth=7 if big else 4)
         rotor.drill((0.,0.),20.2 if big else 14.,depth=3.5)
     elif code=="RS05":
         raw=join(cyl(23,-44,-39),cyl(22.5,-39,-5),cyl(23,-5,0))
-        raw=cut(raw,cyl(15.8,-6,1),box(-24,-18,-7,7,-41.4,-35.4))
+        raw=cut(raw,cyl(15.8,-6,1),box(-24,-18,-7,7,-41.4,-33.66))
         stator=body(raw).drill(circle(19.25,4,37),tap=3,face="-Z",depth=10)
         stator.drill(circle(20.75,8,22.5),tap=3,depth=7)
         rotor=output(join(cyl(15,-5.9,0),*[cyl(2,0,3.3,x,y) for x,y in circle(9.5,3,30)]))
@@ -52,10 +54,10 @@ def servo(code):
 def motors(A):
     Y=rx(-90)
     for n,prior,post,stage in [
-        (1,offset(z=80),offset(z=80),"01"),
+        (1,offset(z=80)@rz(-90),offset(z=80),"01"),
         (2,offset(x=6,z=s.SHOULDER_Z)@XP,offset(x=6)@XP,"02"),
         (3,offset(x=26,y=s.ARM)@XP,offset(x=26)@XP,"03"),
-        (4,offset(y=129.1)@Y@rz(90),offset(y=129.1)@Y,"04"),
+        (4,offset(y=104.1)@Y@rz(90),offset(y=104.1)@Y,"04"),
         (5,offset(x=25.1,y=s.FORE)@XP,offset(x=25.1)@XP,"05"),
         (6,offset(y=s.FACE)@Y,offset(y=s.FACE)@Y,"06")]:
         A.stage=stage
