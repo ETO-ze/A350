@@ -14,16 +14,19 @@ def carrying(k="T1",lift=32):
     return F
 
 def main(A=None):
-    if A is None:A=assembly()
+    if A is None:
+        from .station import build_station
+        A=build_station()
     F=carrying()
     folder=OUT
     export(A,F,folder,assembly=False)
-    group=[("A350-Arm",lambda i:i.group in ["0","1","2","3","4","5","6","T1","L","R","loadT1"]),
+    group=[("A350-Station",lambda i:True),
+           ("A350-Arm",lambda i:(i.group in ["0","1","2","3","4","5","6","T1","L","R","loadT1"] and int(i.stage)<=10)),
            ("A350-T1",lambda i:i.group in ["T1","L","R"]),
            ("A350-T2",lambda i:i.group=="T2")]
     with (folder/"StepReadback.csv").open("a",newline="",encoding="utf8") as stream:
         for name,chosen in group:
-            if name=="A350-Arm":P=F
+            if name in ("A350-Arm","A350-Station"):P=F
             else:
                 k=name[-2:]
                 P={g:np.linalg.inv(F[k])@H for g,H in F.items()}

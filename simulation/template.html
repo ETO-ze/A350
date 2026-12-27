@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A350 · 六轴视觉工作站</title>
+<!-- %%LICENSE%% -->
+<style>
+:root{--ink:#172330;--mute:#677583;--line:#dbe1e5;--accent:#e6602f;--green:#14736e;--panel:#fbfcfd;--mono:'Cascadia Mono',Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:14px "Segoe UI","Microsoft YaHei",sans-serif;background:#f4f6f8;letter-spacing:.01em}
+button,input,select{font:inherit;color:inherit;cursor:pointer;accent-color:var(--accent)}button{border:0;background:none;padding:0;border-radius:7px}button:focus-visible,select:focus-visible{outline:2px solid #ed672c;outline-offset:2px}
+button:hover{background:#e9eef1}button:disabled{opacity:.45;cursor:default}svg{display:block}
+header,.h,.tools,.switch,.transport,.strip,.tabs,.joint,.time{display:flex;align-items:center}
+header{height:70px;justify-content:space-between;background:var(--panel);border-bottom:1px solid var(--line);padding:0 26px}
+.brand{gap:15px}.logo{font:750 26px/1 "Segoe UI",sans-serif;letter-spacing:-.065em}.brand>i{width:1px;height:20px;background:#d1d7db}.brand>b{font-weight:600;font-size:15px}
+.flag{letter-spacing:.05em;font:12px var(--mono);color:#657481;gap:9px}.flag em{display:block;width:7px;height:7px;border-radius:50%;background:#25877d}
+main{height:calc(100dvh - 70px);min-height:641px;display:grid;grid-template-columns:minmax(0,1fr) 330px;grid-template-rows:minmax(450px,1fr) 113px;grid-template-areas:"scene aside" "transport aside"}
+#scene{position:relative;isolation:isolate;overflow:hidden;grid-area:scene;background:radial-gradient(ellipse at 51% 46%,#fcfcfc 4%,#e9edf0 67%,#dce2e7)}
+#scene>canvas{display:block;position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}#scene>canvas:active{cursor:grabbing}
+.over{position:absolute;z-index:2}.status{left:27px;top:24px;pointer-events:none}.eyebrow{font:11px var(--mono);letter-spacing:.085em;color:#647689;display:flex;align-items:center;gap:8px}
+#stage{font-size:24px;letter-spacing:.01em;font-weight:700;margin:6px 0 7px;line-height:1.32}
+#stageSub{font-size:12px;color:#546574}#stageSub b{font-family:var(--mono);color:#243748;font-weight:500}
+.tools{top:24px;right:22px;gap:5px;padding:4px;background:#fffE;border:1px solid #dce1e4;border-radius:10px;box-shadow:0 2px 8px #14233008}
+.tools button{width:57px;height:30px;font-size:12px}.tools button.active{background:var(--ink);color:white}
+.corner{left:24px;bottom:20px;display:flex;align-items:center;gap:13px;font-size:12px;color:#687682}.corner button,.extras button{display:flex;align-items:center;justify-content:center;background:#fffe;border:1px solid #d9dfe3;width:35px;height:35px;box-shadow:0 2px 9px #10294106}
+.corner button:hover,.extras button:hover{background:white;color:var(--accent)}
+.extras{right:22px;bottom:20px;display:flex;gap:7px}.extras button.on{background:var(--ink);color:white}
+#note{display:none;bottom:67px;right:22px;width:min(312px,80%);background:#fffffff5;border:1px solid #d5dde3;border-radius:12px;padding:15px;box-shadow:0 12px 34px #0f253c12}#note.show{display:block}#noteHead{font-size:14px}#noteBody{font-size:12px;color:#667583;margin:8px 0 0;line-height:1.65}
+#note button{float:right;font-size:19px;width:26px;height:24px;margin:-5px -6px 0 0}#hint{top:50%;left:50%;transform:translate(-50%,-50%);color:#576574;text-align:center;line-height:1.8;pointer-events:none}
+aside{grid-area:aside;border-left:1px solid var(--line);background:var(--panel);padding:22px 22px 16px;display:flex;flex-direction:column;overflow:hidden;gap:16px}
+.tabs{background:#e9edf0;padding:4px;border-radius:10px;gap:2px}.tabs button{height:33px;font-weight:500;flex:1;color:#687686;font-size:13px}
+.tabs button.active{color:var(--ink);font-weight:600;background:#fff;box-shadow:0 1px 4px #21334414}
+.asideTitle{display:flex;align-items:center;justify-content:space-between;font-weight:650;font-size:14px}.asideTitle small{color:#82909e;font:11px var(--mono);letter-spacing:.045em}
+#chapters{min-height:120px;flex:1;display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:thin;margin:0 -7px;gap:3px;padding:0 1px 2px}
+.chapter{align-items:center;gap:12px;display:flex;flex:1 0 34px;min-height:34px;max-height:50px;width:100%;padding:4px 10px;font-size:13px;text-align:left}
+.chapter small,.chapter time{font:11px var(--mono);color:#7c8b98}.chapter b{font-weight:500}.chapter time{margin-left:auto}
+.chapter.active{background:#feece3;color:#a83a11}.chapter.active b{font-weight:650}.chapter.active small,.chapter.active time{color:#b94b1d}.chapter.active small{font-weight:700}
+#angles{border-top:1px solid var(--line);padding-top:15px}
+#angles .asideTitle{margin:0 0 13px}.joint{gap:13px;font:12px var(--mono);height:28px}.joint b{font-weight:550}.joint>span:last-child{width:66px;text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:4px;border-radius:3px;background:#e2e8ea;flex:1;position:relative}
+.bar i{position:absolute;top:0;height:4px;border-radius:3px;background:#2a8b84}.bar:after{content:"";width:1px;height:10px;position:absolute;top:-3px;background:#9caab4;left:var(--zero)}
+.disclaimer{font-size:11px;color:#7f8c99;line-height:1.55;border-top:1px solid var(--line);padding-top:12px}
+footer{grid-area:transport;border-top:1px solid var(--line);padding:17px 27px;background:var(--panel)}
+.strip{position:relative;height:22px}.strip div{position:absolute;left:0;top:9px;right:0;height:5px;border-radius:3px;background:#dce3e8;overflow:hidden}
+#played{background:var(--accent);right:auto;width:0;height:5px}#ticks{position:absolute;inset:0;pointer-events:none}
+#ticks i{background:#fff;position:absolute;top:8px;height:7px;width:2px;display:block}
+.strip input{appearance:none;-webkit-appearance:none;background:transparent;width:100%;height:22px;margin:0;z-index:1;position:relative;cursor:ew-resize}
+input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;background:var(--accent);border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px #2b36414a;width:15px;height:15px}
+.transport{gap:13px;justify-content:space-between;margin-top:10px}.switch{gap:11px}.switch button{height:40px;min-width:36px;display:grid;place-items:center}
+button.primary{width:43px;height:43px;background:var(--ink);color:#fff;border-radius:50%}button.primary:hover{background:var(--accent)}
+.time{font:13px var(--mono);gap:8px}.time em{color:#87939d;font-style:normal}
+select{min-width:72px;height:32px;font:12px var(--mono);padding:4px 6px;border:1px solid var(--line);background:#fff;border-radius:7px}
+.spacer{flex:1}.readout{color:#4b626f;font:12px var(--mono);padding-left:10px}#explodePanel{display:none;gap:9px;font-size:12px;color:var(--mute);align-items:center}
+#explodePanel input{width:100%;min-width:50px}#explodePanel span{white-space:nowrap}
+body.assembly #explodePanel{display:flex}
+body.assembly #angles{display:none}
+body.assembly #timeline{opacity:.58}
+body.assembly .chapter{max-height:53px}
+body.clean header,body.clean aside,body.clean footer,body.clean .over{display:none}
+body.clean main{min-height:0;position:fixed;inset:0;display:block;height:100dvh}
+body.clean #scene{height:100%}
+@media(max-height:820px){aside{gap:10px;padding-top:15px}.joint{height:23px}#angles{padding-top:10px}#angles .asideTitle{margin-bottom:7px}.disclaimer{padding-top:9px}}
+@media(max-width:1100px){main{grid-template-columns:minmax(0,1fr) 292px}.readout{display:none}aside{padding-left:16px;padding-right:16px}.tools{top:auto;right:auto;left:24px;bottom:18px}.corner{display:none}}
+@media(max-width:760px){header{padding:0 16px;height:58px}.brand{gap:10px}.brand>b{font-size:13px}.flag{font-size:10px}.flag .full{display:none}.logo{font-size:22px}main{display:flex;flex-direction:column;height:auto;min-height:0}#scene{height:clamp(380px,55dvh,680px);flex:none;order:0}
+footer{order:1;padding:6px 15px 10px}.switch{gap:3px}.time{font-size:12px;gap:4px}.transport{gap:7px;margin-top:3px}.tools{left:12px;bottom:10px;gap:2px}.tools button{width:43px;height:27px}.extras{right:12px;bottom:12px;gap:4px}.extras button{width:31px;height:31px}.extras button:last-child{display:none}
+aside{order:2;border:0;border-top:1px solid var(--line);gap:12px;overflow:visible}#chapters{min-height:0;max-height:240px;flex:auto}.chapter{flex:1 0 36px}.status{top:12px;left:15px}#stage{font-size:20px;margin:3px 0}#stageSub{font-size:11px}.joint{height:25px}#note{bottom:53px}.disclaimer{font-size:12px}.time .fraction{display:none}}
+@media(max-width:545px){[data-view=front]{display:none}.tools button{width:40px}.switch button:not(.primary){min-width:29px}.switch button.primary{width:34px;height:34px}.switch{gap:1px}.time{font-size:11px}.spacer{display:none}select{min-width:55px;width:59px;font-size:11px}.flag{gap:5px}}
+@media(max-width:370px){.flag{display:none}.time em{display:none}.extras{gap:3px}.transport{gap:4px}.brand{gap:8px}.tools button{width:39px}}
+</style>
+<body>
+<header><div class="brand h"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="9" fill="#192a38"/><g fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="round"><path d="M8 26h12m-7-1-2-7 8-8 7 5v6"/><circle cx="11" cy="18" r="2.8" fill="#192a38"/></g><circle cx="19" cy="10" r="3.5" fill="#ff8651"/></svg><span class="logo">A350</span><i></i><b>六轴视觉工作站</b></div>
+<div class="flag h"><em></em><span>离线仿真</span><span class="full"> &nbsp;/&nbsp; ENGINEERING PROTOTYPE &nbsp; P1</span></div></header>
+<main><section id="scene" aria-label="可旋转的机械臂三维视图">
+<div class="over status"><div class="eyebrow" id="index">A350 &nbsp;/&nbsp; P1</div><div id="stage">抓取托片</div><div id="stageSub"></div></div>
+<div id="hint" class="over">正在载入装配实体与轨迹…</div>
+<div class="over tools"><button data-view="home" class="active">主臂</button><button data-view="cell">全站</button><button data-view="front">正视</button><button data-view="top">俯视</button><button data-view="wrist">腕部</button></div>
+<div class="over corner"><button id="reset" aria-label="复位视角" title="复位视角"></button>拖动旋转 · 滚轮缩放 · 点选零件</div>
+<div class="over extras"><button id="trail" aria-label="显示轨迹" title="显示或隐藏工具轨迹"></button><button id="labels" aria-label="工位标注" title="显示工位编号"></button><button id="full" aria-label="全屏" title="全屏"></button></div>
+<div class="over" id="note"><button id="deselect" aria-label="取消选择">×</button><b id="noteHead"></b><div id="noteBody"></div></div>
+</section>
+<aside><div class="tabs"><button id="playTab" class="active">分拣循环</button><button id="partsTab">装配拆解</button></div>
+<div class="asideTitle"><span id="chapterName">任务步骤</span><small id="chapterMeta"></small></div>
+<div id="explodePanel"><span>拆分距离</span><input type="range" id="explode" min="0" max="100" value="48" aria-label="拆分距离"><span id="explValue">48%</span></div><div id="chapters"></div>
+<div id="angles"><div class="asideTitle"><span>关节位置</span><small>° &nbsp; ANGLE</small></div><div id="jointList"></div></div>
+<div class="disclaimer">P1 采用名义几何。快换内部、气管与线束已简化。页面仅作装配和动作检查，不连接设备。</div>
+</aside>
+<footer><div id="timeline" class="strip"><div></div><div id="played"></div><span id="ticks"></span><input aria-label="仿真时间" type="range" id="scrub" min="0" max="1000" value="0" step="1"></div>
+<div class="transport"><div class="switch"><button id="prev" title="上一步" aria-label="上一步"></button><button class="primary" id="go" title="播放或暂停" aria-label="播放或暂停"></button><button id="next" title="下一步" aria-label="下一步"></button></div>
+<div class="time"><span id="clock"></span><em>/</em><em id="end"></em></div><div class="spacer"></div><span class="readout" id="xyz"></span>
+<select id="speed" aria-label="播放速度"><option value=".5">0.5×</option><option value="1">1×</option><option value="2">2×</option><option value="4" selected>4×</option><option value="8">8×</option></select>
+</div></footer>
+</main>
+<script id="dataset" type="application/octet-stream">%%DATA%%</script><script>%%JS%%</script></body></html>

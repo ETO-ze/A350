@@ -1,0 +1,75 @@
+﻿tick,stage,action,tool,carried,shapes,screws,filter,volume_hits_over_0.001mm3
+0,待机与识别,park,none,none,299,202,all,0
+50,待机与识别,expose,none,none,299,202,different frames,0
+95,待机与识别,locate,none,none,299,202,different frames,0
+255,空腕姿态演示,inspect,none,none,299,202,different frames,0
+415,空腕姿态演示,inspect,none,none,299,202,different frames,0
+575,空腕姿态演示,inspect,none,none,299,202,different frames,0
+641,接合 T1,raise,none,none,299,202,different frames,0
+1686,接合 T1,dock_arc,none,none,299,202,different frames,0
+1808,接合 T1,approach,none,none,299,202,different frames,0
+1853,接合 T1,unlock_empty,none,none,299,202,different frames,0
+2039,接合 T1,insert,none,none,299,202,different frames,0
+2094,接合 T1,seat_T1,none,none,299,202,different frames,0
+2119,接合 T1,confirm_id,T1,none,299,202,different frames,0
+2254,接合 T1,proof_lift,T1,none,299,202,different frames,0
+2270,接合 T1,confirm_clear,T1,none,299,202,different frames,0
+2453,接合 T1,raise,T1,none,299,202,different frames,0
+2875,抓取托片,pick_arc,T1,none,299,202,different frames,0
+3037,抓取托片,pre_pick,T1,none,299,202,different frames,0
+3073,抓取托片,open,T1,none,299,202,different frames,0
+3239,抓取托片,capture,T1,none,299,202,different frames,0
+3281,抓取托片,close,T1,none,299,202,different frames,0
+3309,抓取托片,take_up,T1,none,299,202,different frames,0
+3329,抓取托片,verify_grip,T1,T1,299,202,different frames,0
+3444,抓取托片,test_lift,T1,T1,299,202,different frames,0
+3629,抓取托片,raise,T1,T1,299,202,different frames,0
+3840,放置托片,place_arc,T1,T1,299,202,different frames,0
+4016,放置托片,pre_place,T1,T1,299,202,different frames,0
+4153,放置托片,place,T1,T1,299,202,different frames,0
+4181,放置托片,unload,T1,none,299,202,different frames,0
+4221,放置托片,release,T1,none,299,202,different frames,0
+4324,放置托片,depart,T1,none,299,202,different frames,0
+4358,放置托片,close_empty,T1,none,299,202,different frames,0
+4525,放置托片,raise,T1,none,299,202,different frames,0
+4758,归还 T1,return_arc,T1,none,299,202,different frames,0
+4984,归还 T1,over_stand,T1,none,299,202,different frames,0
+5203,归还 T1,lower_stand,T1,none,299,202,different frames,0
+5233,归还 T1,check_stand,T1,none,299,202,different frames,0
+5281,归还 T1,uncouple,T1,none,299,202,different frames,0
+5451,归还 T1,withdraw,none,none,299,202,different frames,0
+5486,归还 T1,reset_lock,none,none,299,202,different frames,0
+5583,归还 T1,raise,none,none,299,202,different frames,0
+6565,接合 T2,dock_arc,none,none,299,202,different frames,0
+6687,接合 T2,approach,none,none,299,202,different frames,0
+6732,接合 T2,unlock_empty,none,none,299,202,different frames,0
+6918,接合 T2,insert,none,none,299,202,different frames,0
+6973,接合 T2,seat_T2,none,none,299,202,different frames,0
+6998,接合 T2,confirm_id,T2,none,299,202,different frames,0
+7133,接合 T2,proof_lift,T2,none,299,202,different frames,0
+7149,接合 T2,confirm_clear,T2,none,299,202,different frames,0
+7332,接合 T2,raise,T2,none,299,202,different frames,0
+7761,吸取试片,pick_arc,T2,none,299,202,different frames,0
+7971,吸取试片,pre_pick,T2,none,299,202,different frames,0
+8163,吸取试片,touch,T2,none,299,202,different frames,0
+8223,吸取试片,vac_on,T2,none,299,202,different frames,0
+8243,吸取试片,verify_grip,T2,T2,299,202,different frames,0
+8358,吸取试片,test_lift,T2,T2,299,202,different frames,0
+8606,吸取试片,raise,T2,T2,299,202,different frames,0
+8829,放置试片,place_arc,T2,T2,299,202,different frames,0
+9065,放置试片,pre_place,T2,T2,299,202,different frames,0
+9202,放置试片,place,T2,T2,299,202,different frames,0
+9250,放置试片,vent,T2,none,299,202,different frames,0
+9350,放置试片,depart,T2,none,299,202,different frames,0
+9557,放置试片,raise,T2,none,299,202,different frames,0
+9790,归还 T2,return_arc,T2,none,299,202,different frames,0
+10016,归还 T2,over_stand,T2,none,299,202,different frames,0
+10235,归还 T2,lower_stand,T2,none,299,202,different frames,0
+10265,归还 T2,check_stand,T2,none,299,202,different frames,0
+10313,归还 T2,uncouple,T2,none,299,202,different frames,0
+10483,归还 T2,withdraw,none,none,299,202,different frames,0
+10518,归还 T2,reset_lock,none,none,299,202,different frames,0
+10615,归还 T2,raise,none,none,299,202,different frames,0
+10750,返回观察位,park_arc,none,none,299,202,different frames,0
+10816,返回观察位,park_home,none,none,299,202,different frames,0
+10896,返回观察位,complete,none,none,299,202,different frames,0

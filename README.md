@@ -4,13 +4,25 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 **P1 为工程原型。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
+![离线三维工作站](docs/images/Studio.jpg)
+
+[直接看分拣视频](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
+
+双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算，视频为约三倍速的三维演示。
+
 | 入口 | 内容 |
 |---|---|
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。交叉滚子支承，六个一体式 CAN 关节，气动自动快换 |
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
+| [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
+| [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |
 | [最初的概念包](https://github.com/ETO-ze/A350/releases/tag/concept-01) · [五页方案](concept/A350-Design.pdf) | 独立保存原版 30 项资料。概念版的尺寸、预算和轨迹只用于追溯 |
+
+### 350 mm 与 300 g 的含义
+
+T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。详细计算见 [边界位姿](verification/Edge350.csv)。
 
 ### 查看与修改
 

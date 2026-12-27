@@ -57,12 +57,12 @@ def changer(A):
         for n,x in enumerate((-10,10)):
             A.put(pin,k,offset(x,s.COUPLER+5,0)@YP,k+"-D"+str(n+1))
         # Circular hole and a short slot prevent double-constraint of the two rack pins.
-        raw=cut(plate(110,42,8,7),rect(STUD-4,STUD+4,-2.7,2.7,2.7,-1,9),
+        raw=cut(plate(110,42,8,7),rect(STUD-4,STUD+4,-8.7,-3.3,2.7,-1,9),
                 *[rect(sign*34-4.0,sign*34+4.0,-13,13,4,-1,9) for sign in (-1,1)])
         paddle=Part(k+"1","工具托板 "+k,raw,"7075-T6",ORANGE if j==0 else BLUE,"CNC",
                "停放左圆孔、右长孔。两入口倒角 1×45°。托板底面距快换接缝 43.4")
         paddle.drill(EARS,3.4,face="-Z",cb=6.4,cd=3.3)
-        paddle.drill((-STUD,0),5.40,note="停放孔，右槽 8×5.4，X 中心距 92")
+        paddle.drill((-STUD,-6),5.40,note="停放孔，右槽 8×5.4，X 中心距 92，Y=-6")
         if j==0:
             paddle.drill(T1_HOLES,4.5,cb=8.2,cd=4.4)
         else:

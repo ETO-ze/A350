@@ -8,6 +8,7 @@ def base(A):
     bottom=Part("B01","基座底板",plate(172,172,10,13),color=GRAPHITE)
     bottom.drill(s.BASE_HOLES,9,note="M8 穿板，按台面图固定")
     bottom.drill(s.POSTS,6.6,face="-Z",cb=11.5,cd=6.5)
+    bottom.drill(pairs(77,38),tap=3,note="分体外壳")
     foot=A.put(bottom)
     post=Part("B02","基座支柱",cyl(9,0,70),color=ALU,method="车铣",note="四件配磨，等长差不大于 0.02")
     for face in ["+Z","-Z"]:post.drill((0,0),tap=6,face=face,depth=18,note="有效牙 15")
@@ -123,7 +124,7 @@ def wrist(A):
     A.bolts(a,range(6),3,12,"J5R",grip=7.6,limit=5,note="贯穿 A51")
     A.bolts(a,range(6,9),4,12,"A53",limit=10)
     A.stage="06"
-    last=Part("A53","末轴尾座",rect(-26,29.1,-27,27,4,0,10),"7075-T6",GRAPHITE)
+    last=Part("A53","末轴尾座",rect(-23.5,29.1,-27,27,4,0,10),"7075-T6",GRAPHITE)
     last.drill(circle(19.25,4,-37),3.4)
     last.drill([(z,5)for z in [-20,0,20]],tap=4,face="+X",depth=12,note="有效牙 10")
     a=A.put(last,5,offset(y=s.WRIST_BACK)@YP)
