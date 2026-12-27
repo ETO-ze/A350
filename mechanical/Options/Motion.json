@@ -1,0 +1,186 @@
+{
+  "note": "P1 with original P11 box plus two 72 x 12 x 33 keep-in volumes at (0,+/-23,-9.5) in loadT1. Seven alternatives, held frames rigid. R1 finish, T13 fitted to nominal closed position. 10 ms discrete checks. Open stroke tolerances evaluated separately at the handle.",
+  "inside": 66,
+  "visibility": [
+    {
+      "mode": "before",
+      "casts": 648,
+      "blocked": {},
+      "pupil": [
+        0.0,
+        230.0,
+        750.0
+      ]
+    },
+    {
+      "mode": "before",
+      "casts": 648,
+      "blocked": {},
+      "pupil": [
+        2.0,
+        229.0,
+        750.0
+      ]
+    },
+    {
+      "mode": "after",
+      "casts": 648,
+      "blocked": {},
+      "pupil": [
+        0.0,
+        230.0,
+        750.0
+      ]
+    },
+    {
+      "mode": "after",
+      "casts": 648,
+      "blocked": {},
+      "pupil": [
+        2.0,
+        229.0,
+        750.0
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "timestep_s": 0.01,
+      "sample_count": 12186,
+      "triangles": 548854,
+      "groups": 35,
+      "narrow_phase": 199144,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "QC-M / T1-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "program": 1,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 8698,
+      "triangles": 548854,
+      "groups": 35,
+      "narrow_phase": 123760,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "program": 2,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 19850,
+      "triangles": 548854,
+      "groups": 35,
+      "narrow_phase": 306992,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T1-QC",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "program": 3,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 19850,
+      "triangles": 548854,
+      "groups": 35,
+      "narrow_phase": 307075,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T1-QC",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "program": 3,
+      "correction": [
+        80,
+        -45,
+        715,
+        310,
+        390,
+        -288,
+        -237,
+        199,
+        240,
+        320
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 10897,
+      "triangles": 548854,
+      "groups": 35,
+      "narrow_phase": 157988,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T1-QC",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "program": "film",
+      "correction": null
+    }
+  ]
+}

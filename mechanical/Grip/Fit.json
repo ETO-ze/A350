@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "fits": 24,
+    "pairs": 1263,
+    "thread_min_mm": 3.65,
+    "dxf_mm2": 86.737125,
+    "readback": 8
+  },
+  "contact": {
+    "unrelieved_corner_volume_mm3": 0.0262198,
+    "cases": {
+      "P02": {
+        "tested": 864,
+        "bearing": 108,
+        "max_overlap_mm3": 0.0,
+        "min_flat_area_per_hook_mm2": 8.97639,
+        "gap_mm": {
+          "open": 0.8008,
+          "close": 0.21247,
+          "rise": 0.05
+        }
+      },
+      "PB3": {
+        "tested": 864,
+        "bearing": 108,
+        "max_overlap_mm3": 0.0,
+        "min_flat_area_per_hook_mm2": 8.97639,
+        "gap_mm": {
+          "open": 0.8008,
+          "close": 0.21247,
+          "rise": 0.05
+        }
+      }
+    },
+    "note": "Nominal solid geometry. Parameter limits X/Y +/-0.36 mm each, yaw +/-0.40 deg and fingertip radial fit +/-0.04 mm. Samples only. Tilt, differential height, finish, wear and pressure excluded."
+  }
+}

@@ -4,7 +4,7 @@ U right, V down, N outward, all in mm from the upper-left exposed face.
 N is positive towards the installer. Local STEP X=U, Y=-V, Z=N.
 """
 from pathlib import Path
-from dataclasses import dataclass
+from dataclasses import dataclass,replace
 import math,csv
 import numpy as np
 from a350.spec import ROOT
@@ -104,6 +104,21 @@ def din():
             x+=w
     return out
 DIN=din()
+# 'PLC' is the common mechanical envelope (6.2 x 80, plus DIN and clearance).
+# Order the two different contact types by circuit, not by the STEP envelope.
+SIGNAL={'K8','KX','K4'}
+def ordered(n,k):
+    if k!='PLC':return T[k]
+    if n in SIGNAL:
+        return replace(T[k],product='Phoenix Contact PLC-RSC-24DC/21AU 2966265',title='24 V 镀金信号触点')
+    assert n in ('KY1','KY2')
+    return replace(T[k],title='24 V 功率触点')
+def write_din():
+    data=[]
+    for n,(r,k,x,v)in DIN.items():
+        p=ordered(n,k)
+        data.append([n,r,k,p.product,p.title,x,v,p.w,p.h,p.n,FUSES.get(n,'')])
+    write('DIN.csv','器件 导轨 代号 料号 标称用途 中线U_mm 轨中V_mm 宽_mm 预留高_mm 预留深_mm 熔芯候选_A',data)
 # DSR coordinates refer to its envelope center. Slot layout is asymmetric.
 DSR=(122.,482.)
 RD=(41.,468.)

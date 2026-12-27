@@ -3,19 +3,30 @@ from pathlib import Path
 import argparse,json,sys
 from . import spec
 from .vision import inspect,read,write
-from .teaching import frames,learn,replay,commissioned,holdout
+from .teaching import frames,learn,replay,commissioned,holdout,measured_views
 from .recipe import NAMES
+from .fixtures import LAYOUTS
 def dump(d):print(json.dumps(d,indent=2,ensure_ascii=False,allow_nan=False))
 def parse(argv=None):
     p=argparse.ArgumentParser(prog="python -m a350",description="A350 / 所有命令默认离线，capture、watch、run 访问指定设备。")
     commands=p.add_subparsers(dest="action",required=True)
+    from .balance import command
+    command(commands)
+    from .seating import command as seat_command
+    seat_command(commands)
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
-    d.add_argument("--out",type=Path,default=spec.ROOT/"build"/"demo")
+    d.add_argument("--out",type=Path)
+    d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
     d=commands.add_parser("capture",help="指定 Basler 序列号采图")
     d.add_argument("serial");d.add_argument("folder",type=Path);d.add_argument("--frames",type=int,default=5)
     d=commands.add_parser("calibrate",help="棋盘格多视角内参与空料槽基准")
     d.add_argument("--checker",nargs="+",required=True);d.add_argument("--empty",nargs="+",required=True)
+    d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
     d.add_argument("--pitch",type=float,default=18.);d.add_argument("--save",required=True)
+    d=commands.add_parser('board-reference',help='B99 记录入料位和出料位各自的有板及空框样本')
+    d.add_argument('cal');d.add_argument('--save',required=True)
+    for key in ('pick','drop','empty-pick','empty-drop'):
+        d.add_argument('--'+key,type=Path,required=True)
     d=commands.add_parser("holdout",help="独立测量对照")
     d.add_argument("cal");d.add_argument("measurements");d.add_argument("--save",required=True)
     for k,desc in [("inspect","检查一组照片的占位和工件姿态"),
@@ -35,13 +46,15 @@ def parse(argv=None):
     d.add_argument("port");d.add_argument("cal");d.add_argument("teach");d.add_argument("profile")
     d.add_argument("--log",required=True);d.add_argument("--start-one-cycle",action="store_true",required=True)
     return p.parse_args(argv)
-def demo(out):
-    src=spec.ROOT/"vision"/"example"
+def demo(out=None,fixture='P1'):
+    out=out or spec.ROOT/'build'/('demo'if fixture=='P1'else fixture)
+    src=spec.ROOT/'vision'/('example'if fixture=='P1'else fixture)
     cal=read(src/"Synthetic.json")
+    if cal.get('fixture','P1')!=fixture:raise ValueError('demo fixture mismatch')
     teach=learn(cal,frames([src/"Output.png"]))
     write(out/"Teaching.json",teach)
     plan,j=replay(cal,teach,frames([src/"Input.png"]))
-    delivered=inspect(cal,frames([src/"Output.png"]),after=3)
+    delivered=inspect(cal,frames([src/"Output.png"]),teach["destination"],after=3)
     assert j and plan["status"]=="ready"and delivered["status"]=="delivered"
     j.write(out)
     log={"mode":"synthetic","picked":plan,"delivered":delivered,"trajectory":str(out/"cycle.csv")}
@@ -49,14 +62,34 @@ def demo(out):
     return log
 def main(argv=None):
     a=parse(argv);k=a.action
-    if k=="demo":d=demo(a.out)
+    if k=="demo":d=demo(a.out,a.fixture)
+    elif k=='seat':
+        from .seating import screen
+        d=screen(a.name,a.pose,a.error,part=a.part,pocket=a.pocket)
+        if a.save:write(a.save,d)
+        dump(d)
+        return 0 if d['status']=='clear' else 2
+    elif k=='balance':
+        from .balance import calculate
+        d=calculate(a.setup,a.gross,a.load,a.x,a.y,a.error_g,a.error_mm)
+        if a.save:write(a.save,d)
+        dump(d)
+        return 0 if d['status']=='within_screen'else 2
     elif k=="capture":
         from .camera import capture
         d=capture(a.serial,a.folder,a.frames)
-    elif k=="calibrate":d=commissioned(a.checker,a.empty,a.pitch)
+    elif k=="calibrate":d=commissioned(a.checker,a.empty,a.pitch,a.fixture)
+    elif k=="board-reference":
+        from .boardcheck import commissioned_reference
+        d=commissioned_reference(read(a.cal),{n:getattr(a,n)for n in ('pick','drop','empty_pick','empty_drop')})
+        write(a.save,d)
+        dump({'saved':str(a.save),'fixture':d['fixture'],'counts':{n:d['population'][n]['counts']for n in ('pick','drop')}})
+        return 0
     elif k=="holdout":d=holdout(read(a.cal),a.measurements)
     elif k=="inspect":d=inspect(read(a.cal),frames(a.images),after=a.after)
-    elif k=="teach":d=learn(read(a.cal),frames(a.images))
+    elif k=="teach":
+        cal=read(a.cal)
+        d=learn(cal,measured_views(cal,a.images))
     elif k=="replay":
         d,j=replay(read(a.cal),read(a.teach),frames(a.images),a.scale)
         if j:j.write(a.out)
@@ -70,7 +103,7 @@ def main(argv=None):
         d=run(a.port,read(a.cal),read(a.teach),read(a.profile),a.log)
         if d.get("status")!="delivered":dump(d);return 2
     if getattr(a,"save",None):write(a.save,d)
-    dump(d)
+    dump({k:v for k,v in d.items()if k!="population"})
     return 0
 if __name__=="__main__":
     try:sys.exit(main())

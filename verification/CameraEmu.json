@@ -37,6 +37,18 @@
       "BinningVertical": 1,
       "DecimationHorizontal": null,
       "DecimationVertical": null
+    },
+    "exposure": {
+      "ExposureTime": 10000.0,
+      "ExposureTimeAbs": 10000.0,
+      "ExposureAuto": "Off",
+      "Gain": 0.0,
+      "GainRaw": 192,
+      "GainAuto": "Off",
+      "BlackLevel": 0.0,
+      "BlackLevelRaw": null,
+      "Gamma": 1.0,
+      "GammaEnable": null
     }
   }
 }

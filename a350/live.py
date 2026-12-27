@@ -5,7 +5,7 @@ import json,sys,time,secrets
 from pathlib import Path
 from .camera import open_camera
 from .vision import inspect
-from .teaching import replay,check_live
+from .teaching import replay,check_live,audit_captures,fresh_burst
 from .recipe import Recipe
 from .transport import Mode,Op,Receiver,request,stage_book
 
@@ -109,11 +109,12 @@ def operate(p,cam,cal,taught,profile,logfile,notify=print):
         raise ValueError("use the .json record of the deployed unit image")
     session=Session(int(profile["recipe_tag"],16))
     names=stage_book()
+    seen=audit_captures(cal,taught)
     def prepare():
-        report,_=replay(cal,taught,cam.grab(5),profile["scale"])
+        report,_=replay(cal,taught,fresh_burst(cam,cal,seen),profile["scale"])
         return report
     def verify():
-        return inspect(cal,cam.grab(5),checks,after=session.plan.index)
+        return inspect(cal,fresh_burst(cam,cal,seen),checks,after=session.plan.index)
     def send(frame):
         if frame is not None and p.write(frame)!=len(frame):raise IOError("short serial write")
     rx=Receiver();last=time.monotonic();stage=None;analysis=None;prompt=False
@@ -169,5 +170,6 @@ def operate(p,cam,cal,taught,profile,logfile,notify=print):
                 except Exception:pass  # External hardware must cover actual loss of communication.
 def run(name,cal,taught,profile,path):
     if not sys.stdin.isatty():raise ValueError("supervised terminal required")
+    check_live(cal,taught,cal.get('camera',{}))
     with open_camera(cal["serial"])as cam,port(name)as link:
         return operate(link,cam,cal,taught,profile,path)

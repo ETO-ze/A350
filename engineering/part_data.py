@@ -62,7 +62,7 @@ class Item:
     def size(self):return np.ptp(self.limits,axis=0)
     @property
     def group(self):
-        return ('选配工装'if self.code=='P13'else'台架接口'if 'Bench'in self.file.parts
+        return ('选配工装'if self.code in ('P14','P15','P16')else'台架接口'if 'Bench'in self.file.parts
                else'控制盒'if self.code.startswith('E')else'底板与导轨'if self.code.startswith('R')
                else'工位与视觉'if self.code.startswith(('W','V'))else'工具与物料'if self.code[0]in 'MTPD'
                else'线夹与外覆件'if self.code.startswith('K')else'基座'if self.code.startswith('B')else'机械臂')

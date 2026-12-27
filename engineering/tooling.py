@@ -81,8 +81,10 @@ def gripper(A):
     core=plate(13.4,26,27,1.5,z=-22)
     opening=rect(-8,8,-10.5,0,1.5,4.3,8)
     core=cut(core,move(opening,XP),move(opening,rz(180)@XP))
+    from .relief import finish
+    core=finish(core,0.)
     block=Part("P02","防滑脱托片提手",core,"6061-T6",ALU,"CNC",
-               "两侧铣入口袋深 2.4，沿 Y 长 16，高 10.5，R1.5。保留两端挡肩，净腰宽 8.6")
+               "两侧铣入口袋深 2.4，沿 Y 长 16，高 10.5，R1.5。保留两端挡肩，净腰宽 8.6。两侧承力边按 R1 图局部 0.45×45°")
     block.drill([(0,-7),(0,7)],tap=3,face="-Z",depth=11,note="有效牙 9")
     A.put(block,"loadT1")
     A.bolts(t,[0,1],3,8,"P02",limit=9)

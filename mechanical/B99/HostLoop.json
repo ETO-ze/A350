@@ -1,0 +1,216 @@
+[
+  {
+    "test": "synthetic camera images, host serial protocol and simulated drives",
+    "states": [
+      "IDLE",
+      "PHOTO",
+      "CONFIGURE",
+      "EXECUTE",
+      "HOLD"
+    ],
+    "commands": 5035,
+    "reports": 5044,
+    "host_phases": [
+      "idle",
+      "prepare",
+      "capture",
+      "started",
+      "busy",
+      "light",
+      "verify",
+      "supported"
+    ],
+    "actuator_responses": 120846,
+    "outcome": "delivered",
+    "motor_control": "STOP",
+    "synthetic_live_profile_rejected": true,
+    "fixture": "B99-S2",
+    "empty_pick": false,
+    "empty_drop": false,
+    "motor_enables": 6,
+    "recipe": [
+      0,
+      2,
+      -2,
+      12,
+      19,
+      -16,
+      -6,
+      -4,
+      12,
+      4
+    ]
+  },
+  {
+    "test": "synthetic camera images, host serial protocol and simulated drives",
+    "states": [
+      "IDLE",
+      "PHOTO"
+    ],
+    "commands": 13,
+    "reports": 22,
+    "host_phases": [
+      "idle",
+      "prepare",
+      "capture"
+    ],
+    "actuator_responses": 288,
+    "outcome": "rejected before enable",
+    "motor_control": "STOP",
+    "synthetic_live_profile_rejected": true,
+    "fixture": "B99-S2",
+    "empty_pick": true,
+    "empty_drop": false,
+    "motor_enables": 0,
+    "recipe": null
+  },
+  {
+    "test": "synthetic camera images, host serial protocol and simulated drives",
+    "states": [
+      "IDLE",
+      "PHOTO",
+      "CONFIGURE",
+      "EXECUTE",
+      "HOLD"
+    ],
+    "commands": 5035,
+    "reports": 5044,
+    "host_phases": [
+      "idle",
+      "prepare",
+      "capture",
+      "started",
+      "busy",
+      "light",
+      "verify",
+      "supported"
+    ],
+    "actuator_responses": 120846,
+    "outcome": "failed",
+    "motor_control": "STOP",
+    "synthetic_live_profile_rejected": true,
+    "fixture": "B99-S2",
+    "empty_pick": false,
+    "empty_drop": true,
+    "motor_enables": 6,
+    "recipe": [
+      0,
+      2,
+      -2,
+      12,
+      19,
+      -16,
+      -6,
+      -4,
+      12,
+      4
+    ]
+  },
+  {
+    "test": "synthetic camera images, host serial protocol and simulated drives",
+    "states": [
+      "IDLE",
+      "PHOTO",
+      "CONFIGURE",
+      "EXECUTE",
+      "HOLD"
+    ],
+    "commands": 5035,
+    "reports": 5044,
+    "host_phases": [
+      "idle",
+      "prepare",
+      "capture",
+      "started",
+      "busy",
+      "light",
+      "verify",
+      "supported"
+    ],
+    "actuator_responses": 120846,
+    "outcome": "delivered",
+    "motor_control": "STOP",
+    "synthetic_live_profile_rejected": true,
+    "fixture": "B99-FIO",
+    "empty_pick": false,
+    "empty_drop": false,
+    "motor_enables": 6,
+    "recipe": [
+      0,
+      2,
+      -2,
+      12,
+      19,
+      -16,
+      -5,
+      -3,
+      12,
+      4
+    ]
+  },
+  {
+    "test": "synthetic camera images, host serial protocol and simulated drives",
+    "states": [
+      "IDLE",
+      "PHOTO"
+    ],
+    "commands": 13,
+    "reports": 22,
+    "host_phases": [
+      "idle",
+      "prepare",
+      "capture"
+    ],
+    "actuator_responses": 288,
+    "outcome": "rejected before enable",
+    "motor_control": "STOP",
+    "synthetic_live_profile_rejected": true,
+    "fixture": "B99-FIO",
+    "empty_pick": true,
+    "empty_drop": false,
+    "motor_enables": 0,
+    "recipe": null
+  },
+  {
+    "test": "synthetic camera images, host serial protocol and simulated drives",
+    "states": [
+      "IDLE",
+      "PHOTO",
+      "CONFIGURE",
+      "EXECUTE",
+      "HOLD"
+    ],
+    "commands": 5035,
+    "reports": 5044,
+    "host_phases": [
+      "idle",
+      "prepare",
+      "capture",
+      "started",
+      "busy",
+      "light",
+      "verify",
+      "supported"
+    ],
+    "actuator_responses": 120846,
+    "outcome": "failed",
+    "motor_control": "STOP",
+    "synthetic_live_profile_rejected": true,
+    "fixture": "B99-FIO",
+    "empty_pick": false,
+    "empty_drop": true,
+    "motor_enables": 6,
+    "recipe": [
+      0,
+      2,
+      -2,
+      12,
+      19,
+      -16,
+      -5,
+      -3,
+      12,
+      4
+    ]
+  }
+]

@@ -229,13 +229,15 @@ def din(q):
         for t in items:
             a,part=t[0],t[2]
             x=X(float(t[5]));l=X(float(t[7])+u)-43
-            color=R if part=='CF'else V if part in ('REF','END')else T if part=='STOP'else G if part=='PLC'else B
+            color=R if part=='CF'else V if part in ('REF','END')else T if part=='STOP'else G if a in ('K8','KX','K4')else T if part=='PLC'else B
             q.rect(x-l/2+.13,y,l-.26,17.,color)
             tag=a.split('.')[-1]if a.startswith('X51')else a
             q.text(x,y+8.35 if l<13. else y+10.1,tag,9.8 if l>13 else 8.0,WT,'Mono','C',l-.5 if l>13 else 15.,rot=90 if l<13 else 0)
         if k=='CR1':
             q.text(43,y+23.4,'X51.01–16 按 3.5 等距，首个中心 U235.15，末个 U287.65。REF1 与 REF2 独立，外侧不接。',10.25,BK)
             items=[r for r in items if not r[0].startswith('X51.')]
+        if k=='CR4':
+            q.text(43,y+23.4,'同形继电器分两种。KY1、KY2 用 2966171 功率触点。K8、KX、K4 用 2966265 镀金信号触点，勿混装。',10.25,BK)
         s='   '.join(r[0]+'  '+fmt(float(r[5]))for r in items)
         q.text(43,y+30.1,s,9.4,T,'Mono',maxw=361)
         q.line(13,y+35.1,407,y+35.1,GR,.21)

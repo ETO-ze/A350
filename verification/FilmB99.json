@@ -1,0 +1,29 @@
+{
+  "frames": 388,
+  "shots": 5,
+  "points_per_axis": [
+    3924,
+    8472,
+    8472,
+    483,
+    8472,
+    3924
+  ],
+  "fps": 25,
+  "model_seconds": 108.96,
+  "file_seconds": 29.68,
+  "max_deg_by_joint": [
+    1.9e-06,
+    3.8e-06,
+    3.8e-06,
+    0.0,
+    3.8e-06,
+    1.9e-06
+  ],
+  "rms_deg": 1.39e-06,
+  "reference": "Saved joint F-curves sampled at B99.csv blend_frame versus cycle.csv linearly interpolated at 10 ms.",
+  "assembly_frames": 354,
+  "all_shots": 8,
+  "first_tick": 2944,
+  "last_tick": 4492
+}

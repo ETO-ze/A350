@@ -16,9 +16,9 @@
 | [真实支承截面](Supports.csv) | 关节原点的弯矩移到支承位置，计算交叉滚子轴承静等效载荷 | 轴承寿命、预紧、轴端允许载荷及底板挠度 |
 | [边界位姿](Edge350.csv) | 在半径 350 mm、工具垂直时求两种腕高下的静力 | 不推断整圆均可工作，也不将边界点计入已扫描循环 |
 
-### 当前载荷
+### 关节筛选与实际载具
 
-T1 假定净载荷 300 g，质心沿托片 X 方向偏置 24 mm。连提手、小件盒和紧固件，合计约 409.33 g。T2 连试片 60 g。另计随臂线束、气路和传感器。电机、快换等外购件的重心和惯量用简化几何近似。装机前按来料称重和重心复算。
+下面的关节筛选工况按 T1 附加 300 g，沿托片 X 方向偏置 24 mm。连提手、小件盒和紧固件合计约 409.33 g。此假设把总重心推到 X = 18.863 mm，超出钩指支承面，**只用来考察关节力矩，禁止作为装载指示**。T2 连试片 60 g。另计随臂线束、气路和传感器。电机、快换等外购件的重心和惯量用简化几何近似。装机前按来料称重和重心复算。
 
 | 轴 | 循环刚体峰值 N·m | 循环均方根 N·m | 参考额定值 ÷ 峰值 ÷ 1.4 | 350 mm、T1 取件高度的静力矩 N·m |
 |---|---:|---:|---:|---:|
@@ -29,6 +29,20 @@ T1 假定净载荷 300 g，质心沿托片 X 方向偏置 24 mm。连提手、�
 
 J4 运动学原点的弯矩峰值为 5.538 N·m，RU42 实际支承中面处为 1.930 N·m。按 [THK 静等效载荷公式](https://www.thk.com/eu/en/products/cross_roller_ring/cross_roller_ring/selection/0002/)，采用各采样时刻的 Fr + 2000 M / dp + 0.44 |Fa|，M 用 N·m，dp 用 mm。RU85、RU42 的计算峰值为 253.2 和 124.5 N。[RU 参数](https://www.thk.com/jp/en/products/cross_roller_ring/cross_roller_ring/ru/ru/) 中的静额定载荷只用于轴承筛选。结构局部刚度、滑块换向冲击和电机允许弯矩须各自确认。
 
+### R1 与板框
+
+| 记录 | 计算范围 |
+|---|---|
+| [R1 关节计算](../mechanical/Grip/Loads/) · [输入与输出功](../mechanical/Grip/Loads/Energy.csv) | 9 种配平与板件配置，4 条轨迹，含两片 0.35 mm 实配片。J2、J3 最大刚体力矩 9.619、6.294 N·m，见该目录的边界和工况说明 |
+| [四边余量](Seat.csv) · [实体交叠对照](SeatBRep.csv) · [边界与拒绝用例](Seat.json) | 三种圆角槽的进出料分别计算。74 次实体求交对照，覆盖四边、角度和实际相交样例。10 个异常输入或越界用例。见[使用方法](../vision/#定位槽四边间隙) |
+| [R1 行程](../mechanical/Grip/Travel.json) · [配合](../mechanical/Grip/Fit.json) | 把两指全程扫过空间合成保守长方体，检查外部实体和 29 路管线。P02、PB3、滑指与夹爪本体另行检查 |
+| [压力中心](../mechanical/Grip/Pressure.csv) · [摘要](../mechanical/Grip/Support.json) | 对 9 种质量分布、4 条含 T1 的轨迹、每种 9 个相对姿态计算四点载荷。三级工装总重约 402.554 g。X、Y 压力中心最大绝对值为 1.219、0.637 mm。未测真实摩擦和接触刚度 |
+| [七种配平工装](../mechanical/Options/Motion.json) · [两种载板](../mechanical/B99/Motion.json) | 分别覆盖 60,584 个控制器状态与 10,897 个名义动画状态。七种工装取共同外包。两种 PCB 取元件包络并集，垫圈按较大的 Ø7 外廓。单件配合另取实际配置 |
+| [板面识别](../mechanical/B99/Vision.json) · [采集边界](SiteImages.json) | 两组带几何和板面外观的渲染图，检查正确板面、空框、其他标签与错误纹理。另检重复输入、错误工位、元数据变化和帧不足 |
+| [虚拟六轴联调](../mechanical/B99/HostLoop.json) | 每板型各一次送达、一次启动前空框和一次送达空框。故障样例应出现 rejected before enable 和 failed。两次启动前拒绝的使能数为 0 |
+
+此前的 462 件装配与原始动画作为换装前对照，肩缘处理以当前单件及 [R1 局部图](../mechanical/Grip/A350-Grip.pdf#page=3) 为准。实际配平、参考样板质量、夹具误差、站点保护以及不同速度下的完整轨迹都需另验。
+
 ### 复算
 
 ~~~sh
@@ -38,6 +52,10 @@ python -m engineering.sweep
 python -m engineering.arm_loom
 python -m engineering.dress_test
 python -m engineering.dynamics
+python -m engineering.balance_load
+python -m engineering.reactions
+python -m engineering.seat_test
+python -m engineering.signal_check
 python -m engineering.vendor_fit /path/to/vendor_step
 ~~~
 

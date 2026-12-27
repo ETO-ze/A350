@@ -231,10 +231,11 @@ DATA="""
 0 0 25 | P11 | P11
 0 0 43 | P12 | P12
 0 0 63 | | P12.0*
-20 0 7 | P13 | P13-1
-20 0 17 | | P13-2
-20 0 27 | | P13-3
-46 -25 -31 | P03 | P03
+0 0 18 | P16 | P16-F1 P16-B1
+0 0 30 | | P16-*.0?
+29 63 9 | P14 | P14-F P14-B
+29 63 23 | P15 | P15-F P15-B
+24 -48 -39 | P03 | P03
 # 双仓底板与隔离柱 | E1 | 1.3 -1.87 -.91
 0 0 0 | E01 | E01
 0 0 -52 | | E01.0[1-4] E01.06 E01.08 E01.09 E01.1[0-3] E01.15
@@ -284,9 +285,14 @@ def add_details(d,F):
     for k,(x,y,*_)in PASS.items():
         a='G-'+('D'if k.startswith('D')else k)
         add(a,'G-'+k,bench/(a+'.step'),offset(x,y,0),'Rubber','台架护套')
-    for j in range(3):
-        add('P13','P13-'+str(j+1),MEC/'Options'/'STEP'/'P13.step',
-            F['loadT1']@offset(59,0,-22+4.15*j),'Nickel','选配试重片')
+    opt=MEC/'Options'/'STEP'
+    for y,tag in [(-23,'F'),(23,'B')]:
+        add('P16','P16-'+tag+'1',opt/'P16.step',F['loadT1']@offset(-24,y,-22),'Nickel','平衡片')
+        for i,x in enumerate((-32,-16),1):
+            d['items'].append(dict(part='SH3-10',id=f'P16-{tag}1.0{i}',
+                T=(F['loadT1']@offset(x,y,-16)).tolist(),frame='0',stage='14'))
+        add('P14','P14-'+tag,opt/'P14.step',F['loadT1']@offset(83,y-50,-22),'Nickel','分级试重条')
+        add('P15','P15-'+tag,opt/'P15.step',F['loadT1']@offset(83,y-50,-14),'Champagne','试重压板')
 def packet():
     d={}
     for k in ['arm','patch']:

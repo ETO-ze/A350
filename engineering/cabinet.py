@@ -379,8 +379,7 @@ def export_stock(panels):
 def tables(panels):
     write('Panel-Holes.csv','板号 序号 安装对象 U_mm V_mm 孔或底孔_mm 牙型',[r for p in panels for r in p.holes])
     write('Panel-Screws.csv','板号 编号 入口 U_mm V_mm 规格 对边_mm 夹持_mm 名义旋入_mm 至背面_mm 状态 装法',[r for p in panels for r in p.screws])
-    write('DIN.csv','器件 导轨 代号 料号 标称用途 中线U_mm 轨中V_mm 宽_mm 预留高_mm 预留深_mm 熔芯候选_A',
-          [[n,r,k,T[k].product,T[k].title,x,v,T[k].w,T[k].h,T[k].n,FUSES.get(n,'')]for n,(r,k,x,v)in DIN.items()])
+    write_din()
     cuts=[]
     for n,(u,w,v,ds)in RAILS.items():
         cuts.append([n,'NS 35/7.5','U',u,v,w-u,' '.join(map(fmt,ds)),'4.5','底面定尺通孔'])

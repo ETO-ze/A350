@@ -1,0 +1,27 @@
+[
+  {
+    "file": "A350-B99.blend",
+    "images": 12,
+    "frames": 440,
+    "objects": 599,
+    "cameras": 8,
+    "component_instances": 510,
+    "max_translation_error_mm": 6.664001972467304e-06,
+    "transforms": 1710,
+    "min_normalized_xy_margin": [
+      0.04133792071487541,
+      0.03574283616701324
+    ]
+  },
+  {
+    "file": "A350-B99-Station.blend",
+    "images": 6,
+    "frames": 2725,
+    "objects": 942,
+    "cameras": 15,
+    "component_instances": 366,
+    "carrier_checkpoints": 77,
+    "transforms": 6066,
+    "max_translation_error_mm": 4.777675712830387e-05
+  }
+]

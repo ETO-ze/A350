@@ -1,0 +1,30 @@
+[
+  {
+    "file": "A350-Balance.blend",
+    "images": 0,
+    "frames": 400,
+    "objects": 53,
+    "cameras": 6,
+    "transforms": 96,
+    "max_translation_error_mm": 5.9604644775390625e-06,
+    "min_normalized_xy_margin": [
+      0.13455537832076847,
+      0.1490012358074283
+    ]
+  },
+  {
+    "file": "A350-R1-Station.blend",
+    "images": 0,
+    "frames": 2725,
+    "objects": 581,
+    "cameras": 13,
+    "transforms": 7888,
+    "max_translation_error_mm": 7.562981636510813e-05,
+    "carrier_checkpoints": 77,
+    "alternatives": [
+      "300 g   /   P14",
+      "Parts   /   P11"
+    ],
+    "instances_per_build": 468
+  }
+]

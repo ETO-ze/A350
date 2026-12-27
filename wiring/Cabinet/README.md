@@ -58,6 +58,20 @@
 - **接续和检修**　[走线长度](Runs.csv)按端口区到槽中心折算，包含外部交接余量。KQ/KOK 每端暂计 250，PROT 650，PD4 触发 760。成品相机线按机侧入口 (390,450,−280)，灯源线按 (250,410,−280) 估算。机柜变化后先量后剪。LACE 是 CR1 下方三个扎带座，BOND 为跨区单点工作参考。端位坐标是布线路径估算点，实际钳口和线槽开槽位置由实物决定。
 - **动力与总线**　双绞对整根领用，C01-A、C02-A 已含盒内段。保留 [CAN 三通和活动线规则](../Cell/)。[线槽占用](Duct-Fill.csv)按每槽全部线号和假定外径估算，上界最忙的 C81 约 27.2%，槽内预留截面未包含额外保护设施。插头、分岔和转角单独核实。[动力压降](BranchPower.csv)按 65 °C、24 mΩ/m 在 20 °C 的单芯电阻、18 AWG 保守计算。最大约 0.391 V，未计端子、熔断座、保护元件和接触器。本值不证明温升、再生或峰值电流合格。
 
+### CR4 五只继电器的分料
+
+导轨图中 PLC 是同一安装外廓。两型模块均宽 6.2 mm，**订货和装配必须分开**。以[逐位料号](DIN.csv)、[领料表](Purchase.csv)和 [CP 11](A350-Cabinet.pdf#page=11) 一起核对。旧表中五只统一用 2966171 的条目已废止。
+
+| 从左至右 | 触点与用途 | 到货检查 |
+|---|---|---|
+| KY1、KY2 | [2966171 功率触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21-2966171)，两座解锁允许 | 核实 V1、KX 直流感性电流、断开延迟与抑制回路 |
+| K8、KX | [2966265 多层镀金信号触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21au-2966265)，K8 常开串 KX 常闭 | 核实工具盘带电时序及最小负载、接通电流，禁止用已带过功率负载的模块 |
+| K4 | 同上 2966265，只切换 [PD4](https://www.ccs-grp.com/products/model/4728) 的 12 V 触发输入 | 在 5–24 V 输入范围内仍须核对实际输入电流及脉冲、抖动和极性。灯具电源独立 |
+
+[静态负载表](Signal.csv) 根据 FIO 的 J3、J4、J5、J7 原始网表与位号核算，每路串联两只 1.5 kΩ、1% 电阻。取 25.2 V，暂忽略 LED 压降，单路上界约 8.485 mA。两只 [D-M9P 的消耗电流](https://www.smcworld.com/assets/manual/en-jp/files/MHx-OMY0015.pdf#page=16) 各计 10 mA。T1 单端反馈加编码估计不超过 36.97 mA。若双编码和开闭两端错误同时成立，模型得到 53.94 mA，超过保留镀金层条件下的 50 mA。该触点的持续和接通浪涌上限均为 50 mA，24 V 下最小切换电流 1 mA，不能直接外推 12 V 时的数据。
+
+软件会拒绝互斥信号同时成立。它不能保护触点，也不能阻止故障电流。需以真实线缆、传感器和触发输入核验最小负载、上电浪涌、过流保护与掉电释放。若未满足，须调整缓冲、限流或选型后重新验证。不要用镀金层损坏后的功率规格给信号触点放行。
+
 ## 气路装配
 
 ![气路和阀组](../../docs/images/CabinetAir.png)
@@ -77,6 +91,7 @@
 python -B -m engineering.cabinet
 python -B -m engineering.cabinet_air
 python -B -m engineering.cabinet_bom
+python -B -m engineering.signal_check
 python -B -m engineering.cabinet_book
 python -B -m engineering.cabinet_mesh
 ```

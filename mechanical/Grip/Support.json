@@ -1,0 +1,84 @@
+{
+  "points_mm": [
+    [
+      -5.4,
+      -4.4
+    ],
+    [
+      -5.4,
+      4.4
+    ],
+    [
+      5.4,
+      -4.4
+    ],
+    [
+      5.4,
+      4.4
+    ]
+  ],
+  "common_flat_edge_margin_mm": 0.41,
+  "tests": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      -0.36,
+      -0.36,
+      -0.4
+    ],
+    [
+      -0.36,
+      -0.36,
+      0.4
+    ],
+    [
+      -0.36,
+      0.36,
+      -0.4
+    ],
+    [
+      -0.36,
+      0.36,
+      0.4
+    ],
+    [
+      0.36,
+      -0.36,
+      -0.4
+    ],
+    [
+      0.36,
+      -0.36,
+      0.4
+    ],
+    [
+      0.36,
+      0.36,
+      -0.4
+    ],
+    [
+      0.36,
+      0.36,
+      0.4
+    ]
+  ],
+  "rows": 36,
+  "held_samples_across_setups_and_offsets": 473688,
+  "max_equilibrium_residual": 1.3322676295501878e-15,
+  "extrema": {
+    "abs_x_mm": 1.2188038,
+    "abs_y_mm": 0.6373165,
+    "fz_max_N": 4.0332017,
+    "fz_min_N": 1.2809058,
+    "shear_normal_max": 0.0241728,
+    "one_hook_min_N": 0.5068779,
+    "one_hook_max_N": 2.2003899,
+    "point_min_N": 0.2270818,
+    "shear_N": 0.0954272,
+    "twist_Nmm": 0.0478314
+  },
+  "note": "Computed witness, not measured friction or pressure. Quasi-static plus rigid inertia. Only held T1 frames, no transfer hit, elastic load sharing, rail error, air loss, emergency braking or time between samples. P11 items at X24 and a 300 g B99 plate at centre are assumed distributions, not guaranteed part masses."
+}

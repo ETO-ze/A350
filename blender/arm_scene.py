@@ -90,7 +90,10 @@ def graphics(sc,d,root,a,items):
         piece('Aruco 4x4   |   '+str(id),b,ink,parent,0)
     for k,(u,v)in d['targets'].items():code(k,u,v,.203,24.,a['0'])
     for k,(u,v,z)in d['witness'].items():code(k,u,v,z+.002,12.,a['0'])
-    code(11,-24.,0.,-21.996,12.,a['loadT1'],True)
+    if 'carrier_tags'in d:
+        for ident,x0 in d['carrier_tags']:
+            code(ident,x0,0.,-7.198,12.,a['loadT1'])
+    else:code(11,-24.,0.,-21.996,12.,a['loadT1'],True)
     code(12,0.,15.,.004,12.,a['loadT2'],True)
     # Contained artwork only. No light or contour changes to the collision geometry.
     text('Bench / A350','A350   /   P1',(292.,-127.,.036),14.,'Silk',ink,a['0'])

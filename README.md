@@ -1,14 +1,26 @@
 # A350 · 桌面六轴视觉分拣工作站
 
-A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片，T2 双吸盘拾取轻薄试片，腕部在两个固定工位自动对接。上位机负责视觉和任务规划，RoboBridge G4 S2 用两条 CAN 总线分别连接底座至肘和前臂至末轴。
+A350 面向桌面电子件分拣。T1 常闭钩指搬运小件盒，也能提起专用托框中的一块 99 mm 方板。T2 双吸盘拾取轻薄试片。机械臂在两个固定工位自动换工具。上位机负责视觉和任务规划，RoboBridge G4 S2 用两条 CAN 总线分别连接底座至肘和前臂至末轴。
 
-**P1 为工程原型。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
+**P1 为工程原型，T1 按 R1 补充图配装。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
 ![A350 全站和相机](docs/images/Station.png)
 
-[含台架和配气的整站 STEP](support/A350-Workcell.step.zip) · [整站 Blender](blender/A350-Workcell.blend) · [桌面版 Blender](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [桌面版装配 STEP](mechanical/A350-Station.step)
+[小件盒版整机 STEP](mechanical/Options/A350-R1-P11.step.zip) · [电路板托框与整机](mechanical/B99/) · [两档装载 Blender](blender/A350-R1-Station.blend) · [含台架和配气的整站 STEP](support/A350-Workcell.step.zip) · [整站 Blender](blender/A350-Workcell.blend) · [桌面版 Blender](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [桌面版装配 STEP](mechanical/A350-Station.step)
 
-双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。两部视频均由模型生成。
+双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。以上视频均由模型生成。早期全站动画保留 462 件安装基准。实际装载方式以 R1 或 B99 配套图为准。
+
+### 先选要搬的工件
+
+| 小件盒与试重条 | S2 与 FIO1 试件 |
+|---|---|
+| ![P11 与 P14](docs/images/BalancePair.png) | ![双载板](docs/images/B99Pair.png) |
+| [P11 小件盒](mechanical/Options/)内腔 21 × 36 × 10.5 mm，左侧配平。独立验证 300 g 时整套换成对称试重条 | [B99 托框](mechanical/B99/)将一块断电样板固定在四角。图中是两种装配，一次运一副 |
+| [钩口与配平图册](mechanical/Grip/A350-Grip.pdf) · [分步装配](blender/A350-Balance.blend) | [加工与装配图册](mechanical/B99/A350-B99.pdf) · [装板及搬运影片](simulation/A350-B99.mp4) · [字幕](simulation/A350-B99.zh.srt) |
+
+第三种工件是 T2 的 64 × 52 mm 密封试片。日常 P11 与 B99 互换 T1 载具和前后两座，T2 不动。两块控制用 PCB 留在控制盒里。试件板单独准备。
+
+### 设计资料
 
 | 入口 | 内容 |
 |---|---|
@@ -16,8 +28,8 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [装配工序与检修](assembly/) · [逐颗紧固件](assembly/arm-tools.csv) | 整站 64 步，控制盒和导轨 9 步。按子装配核对 322 颗螺钉，另查 106 段装入路径 |
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
 | [快换订货与接口确认](mechanical/Purchase-QC11.md) | M01 为含位置反馈的原厂配套件，认可图未到。与分离面关联的零件先核图再投料 |
-| [自制件图册](mechanical/Drawings/A350-Parts.pdf) · [数字图号索引](mechanical/Drawings/) | 106 页 A3，含 98 种零件、523 处独立孔位、77 个断面和 14 份 [1∶1 DXF](mechanical/Profiles/) |
-| [分级试重](mechanical/Options/) · [三级装配 STEP](mechanical/Options/Carrier-300g.step) | 空盒替换为 1 至 3 片可称量试片。净试重目标 100、200、300 g，单列四种配置及对应螺钉 |
+| [自制件图册](mechanical/Drawings/A350-Parts.pdf) · [数字图号索引](mechanical/Drawings/) | 108 页 A3，含 100 种零件、525 处独立孔位、81 个断面和 14 份 [1∶1 DXF](mechanical/Profiles/) |
+| [分级试重](mechanical/Options/) · [三级装配 STEP](mechanical/Options/Carrier-300g.step) | 四档小件盒配平、三档试重。前后各一至三条。三级净试重约 299.842 g，含工装约 402.554 g |
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
@@ -30,7 +42,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
 | [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧、10 个镜头，控制盒和底板另有 230 帧拆盖动画 |
 | [控制固件](firmware/) · [J7 协议](firmware/Protocol.md) · [只读固件](firmware/bin/) | 两路 CAN 六关节、换头反馈和握手流程。可重建。运动版须匹配本机标定与独立保护 |
-| [识别与示教](vision/) · [打印标定板](vision/A350-Targets.pdf) · [CLI](a350/__main__.py) | 12 mm 镜头、10 个 ArUco 标记。记录出料目标，逐次识别来料，送达后复查 |
+| [识别与示教](vision/) · [打印标定板](vision/A350-Targets.pdf) · [CLI](a350/__main__.py) | 12 mm 镜头、P1 或 B99 配置，记录出料目标，逐次识别来料，送达后复查。B99 用双标记和四个板面窗口识别空框 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
 | [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
 | [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |
@@ -54,19 +66,21 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 ### 350 mm 与 300 g 的含义
 
-T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。详细计算见 [边界位姿](verification/Edge350.csv)。
+T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。三级试重件在 350 mm、腕高 304 mm 处的肩轴重力矩估算为 13.31 N·m，乘 1.4 后为 18.63 N·m，已接近 20 N·m 选型参考。详见 [九种装载与 36 组关节计算](mechanical/Grip/Loads/)。
 
 | 夹取托片 | 吸取薄片 |
 |---|---|
 | ![钩指与提手](docs/images/Grip.png) | ![双吸盘](docs/images/Vacuum.png) |
-| 常闭气爪从提手两侧扣入。小件盒和提手随托片共约 109 g | 吸盘中心距 30 mm。试片需同时盖住两只吸盘 |
+| 常闭气爪从两侧托住提手。小件盒配一对平衡片，空总成约 133.51 g | 吸盘中心距 30 mm。试片需同时盖住两只吸盘 |
 
 ### 无硬件试跑
 
-安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
+安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。板框版执行 `python -m a350 demo --fixture B99-S2` 或 `python -m a350 demo --fixture B99-FIO`。量出支点反力后用 [balance 命令](mechanical/Grip/#称量命令) 复核重心。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
 
 | 任务 | 数据 |
 |---|---|
+| [R1 钩指与提手](mechanical/Grip/) | 含偏移、角度和钩指实配误差的 1,728 个局部姿态。另以全开外廓检查 71,481 个整机位置 |
+| [载板识别](mechanical/B99/Vision.json) · [主控联调](mechanical/B99/HostLoop.json) | 两种载板、六个仿真场景。入料空框不使能，出料空框报告送达失败 |
 | [控制器轨迹与线束复核](verification/ProductionPaths.json) | 4 组运行条件，间隔 10 ms，共 60,584 个状态。包含一次带视觉修正的双工具循环 |
 | [主机和六轴联调](verification/HostLoop.json) | 虚拟时间下完成一次双工具作业，含图像识别、串口协议、六轴命令应答与保持后卸力 |
 | [软件故障测试](verification/Controller.json) | 4 轮动作、54 种故障和 6 种拒绝启动场景 |

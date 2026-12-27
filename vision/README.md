@@ -18,6 +18,30 @@ python -m a350 inspect vision/example/Synthetic.json vision/example/Output.png -
 
 `build/replay` 生成取放偏差、关节角、动作段、速度和加速度。轨迹保留开头 0.95 秒的静止曝光示意。实机拍照由状态机独立计时，另有到位等待。空槽时返回 empty，不生成运动。演示标定带有 synthetic 标志，现场执行入口会拒绝。
 
+## 定位槽四边间隙
+
+小件托片在 W11，薄片在 W12，电路板托框在 WB1。即使工件中心和偏角各自落在窗口内，旋转后的角也可能碰到槽壁。举例，W11 在 Y 正向偏 0.714 mm、转 0.78° 时，名义外廓超出 0.188 mm。[CAD 实体对照](../verification/SeatBRep.csv)的交叠约 4.43 mm³。
+
+主机对入料和送达的每张图、汇总中位姿态及计划放置位分别做[平面投影](../a350/seating.py)。工件外圆角半径不小于槽内圆角半径，先把两边长度各减掉两倍外圆角半径，投影内矩形，再加回半径。角度误差区间取投影最大值。余量为零或负时拒绝。命令行会报告 pocket clearance 和方向，成功时见 seat_screen。
+
+| [修正示例](../verification/Seat.csv) | 进料名义最小边距 mm | 出料名义最小边距 mm | 进料加观测预留 mm | 出料加搬运预留 mm |
+|---|---:|---:|---:|---:|
+| W11 | 0.520 | 0.763 | 0.227 | 0.197 |
+| W12 | 0.465 | 0.680 | 0.194 | 0.118 |
+| WB1 | 0.825 | 1.263 | 0.483 | 0.569 |
+
+观测预留取平面每轴 ±0.16 mm、角度 ±0.22°，沿用独立标定检查的数值。放置动作将偏航指令回正，搬运预留取每轴 ±0.36 mm 和 ±0.40°，与钩指配合分析相同。吸取试片暂用同一预留。两组数均为初筛假设，不能保证实际误差小于该值。机加工、标贴、抓取、安装、跟随、机构间隙和滑移需共同实测。主机增加这项检查，固件协议中的可编码范围不变。直接向串口写数据不会自动获得此项检查。
+
+以下命令离线计算三组数据。前两行分别使用进料的名义位姿和带预留的出料位姿。最后一行展示用实测外长宽和圆角替换默认尺寸的格式。实际测量时工件取最大外廓，槽取最小内廓，圆角和中心误差另按不利组合复核。
+
+~~~sh
+python -m a350 seat WB1 --pose 0.080 -0.045 0.715
+python -m a350 seat WB1 --pose -0.237 0.199 0 --error 0.36 0.40
+python -m a350 seat W11 --part 80 60 5 --pocket 82 62 2.5 --pose 0 0.714 0.78
+~~~
+
+最后一行应返回 2。这里的间隙只反映矩形件与圆角槽的水平投影，不能证明槽底贴合、吸盘密封、竖直方向间隙或防坠有效。[边界结果](../verification/Seat.json)还列出整个协议窗口中不满足附加预留的情况。运行 `python -m engineering.seat_test` 可复算。
+
 ## 相机和安装
 
 - 机型选 [Basler acA2440-35uc](https://docs.baslerweb.com/aca2440-35uc)，USB 3.0，3.45 µm 像素，保持默认 2448 × 2048 成像区，禁止软件缩放、裁剪及翻转。相机与灯的 V1、V2 线缆分开固定，灯控见 [配电](../wiring/Station/)。头部运动时不作定位。
@@ -57,6 +81,37 @@ python -m a350 teach build/verified.json build/placed --save build/teach.json
 python -m a350 capture SERIAL build/incoming --frames 5
 python -m a350 replay build/verified.json build/teach.json build/incoming --scale 2 --out build/dry-run
 ~~~
+
+## B99 载板工装
+
+[装板说明](../mechanical/B99/) · [A4 标签](../mechanical/B99/A350-B99-Labels.pdf) · [S2 样图](B99-S2/) · [FIO1 样图](B99-FIO/) · [空框判别代码](../a350/boardcheck.py)
+
+B99 在 T1 的两个座上用 33 和 23 代替 31 和 21，仍在 Z = 12.95 mm。横梁两端各有一个 12 mm 黑框，左码 13 位于 X = −19 mm，右码位于 X = +29 mm。两者相距 48 mm，Y = 0，Z = 32.8 mm。S2 使用 14，FIO1 使用 15。真实板方向按 [装配图第 8 页](../mechanical/B99/A350-B99.pdf#page=8)。其余标记不变。
+
+~~~sh
+python -m a350 demo --fixture B99-S2
+python -m a350 demo --fixture B99-FIO
+python -m a350 inspect vision/B99-S2/Synthetic.json vision/B99-S2/Input.png
+python -m a350 inspect vision/B99-FIO/Synthetic.json vision/B99-FIO/Output.png --after 3
+python -m a350 inspect vision/B99-FIO/Synthetic.json vision/B99-FIO/OpenInput.png
+~~~
+
+前两条分别输出到 build/B99-S2 和 build/B99-FIO。最后一条应返回 2。空框仍然带两个正确的码，单看提手会把空框判作有板。程序在板上表面 Z = 19.6 mm，按相对提手 (±20.5, ±30) 提取四个 35 × 20 mm 区域。每区重采样为 105 × 60，用高通后的归一化相关搜索 ±5 像素。每区有板匹配度至少 0.48，比空框高至少 0.18，纹理标准差至少 4，四区平均匹配度至少 0.62。每帧均须满足。板面遮挡、强反光、换阻焊、换板型、改贴装或换光源时要重新验证。该检查不证明型号、焊接质量或夹紧状态。
+
+现场按上一节拍独立棋盘和空座，然后分四个目录拍 **有板入料、同框拆板后入料、有板出料、同框拆板后出料**。空框参考仍要装回横梁和两枚标签，区别于未放托框的空座。每组至少 3 张，保持同一相机、增益、曝光、ROI。参考不移动到另一工位复用。
+
+~~~powershell
+$views = (Get-ChildItem -Directory -LiteralPath build/checkers).FullName
+python -m a350 calibrate --fixture B99-S2 --checker $views --empty build/empty --pitch 18 --save build/B99/cal.json
+python -m a350 board-reference build/B99/cal.json --pick build/ref-in --empty-pick build/ref-frame-in --drop build/ref-out --empty-drop build/ref-frame-out --save build/B99/ref.json
+python -m a350 holdout build/B99/ref.json build/Holdout.csv --save build/B99/verified.json
+python -m a350 teach build/B99/verified.json build/placed --save build/B99/teach.json
+python -m a350 replay build/B99/verified.json build/B99/teach.json build/incoming --scale 2 --out build/B99/dry-run
+~~~
+
+改用 FIO1 时以 B99-FIO 建立独立配置。更新参考图会清除原验证结果，需重新独立测量和示教。现场配置需保留四个阶段的采集记录。程序根据解码后的灰度像素检查重复使用，即使改名或在无损格式间另存也会拒绝。同一张验收照片可同时给 T1、T2 各一条读数。不同阶段、同一工具重复记录、示教和运行五帧组之间不能复用同一帧。软件只检查完全重复，独立摆放及量值溯源仍须实际执行。
+
+参考 [模拟图像测试](../mechanical/B99/Vision.json)、[独立照片回归](../verification/SiteImages.json) 和 [虚拟相机](../mechanical/B99/CameraEmu.json)。两个 profile 各有 19 组采集记录异常测试，全部基于模拟输入。真实标定用现场照片另建。程序会在访问硬件前拒绝模拟配置。
 
 ## 现场运行入口
 

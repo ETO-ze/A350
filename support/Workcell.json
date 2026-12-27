@@ -1,7 +1,7 @@
 {
   "file": "A350-Workcell.step.zip",
-  "bytes": 6996220,
-  "step_sha256": "c91a7c507e9e49c3da1ffdf2cef7d708342a06d9d8605c1779091ae1616bf2cf",
+  "bytes": 7001086,
+  "step_sha256": "d1bb056485c5e5d72f1fb87663639ee7f7abd61a2ab17211042c7e8568a8284e",
   "solids": 1888,
   "name": "A350-P1-CELL",
   "BB_mm": [
@@ -59,7 +59,7 @@
     }
   },
   "inputs": {
-    "Arm": "f60e04fdf7473bdd76c82ebddcd70db2d4b823c7f5d2947a7ffc09ee308e74c5",
+    "Arm": "411546322297ba3cf3cd9187d54b3fd38ba33dd0f7d07bc8b2c66f8a80e60e37",
     "Dress": "801fa1789498eaa4a78f17bb30c919f2c0e53c806d20ac585c53875b76180707",
     "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
     "DC": "62b2de6ab5f20ce032352e85034c1abde0130a2c6c5bd7a3cd3277d1ac298fd4",

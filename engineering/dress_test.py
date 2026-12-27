@@ -15,8 +15,8 @@ from .export import triangles,writecsv
 
 FIXED={'P0','M1','M2V','M2D','M3','M4','M5','P6','EM','V1','V2','D1','D2','AHLOCK','AHUNLOCK','AH3','AH4','AH5','SL7','SL8','ET','DSC','DSO'}
 MATES={**{'AH'+k:'MC-'+k for k in ['3','4','5','LOCK','UNLOCK']},'ET':'T1-M8-tail','DSC':'T1-C','DSO':'T1-O','D1':'T1-SEN','D2':'T2-SEN','V1':'CAM','V2':'LDR','EM':'M8-cable-main'}
-def geometry():
-    A=build_station()
+def geometry(A=None):
+    if A is None:A=build_station()
     library={}
     parts=defaultdict(list)
     for k,i in A.items.items():

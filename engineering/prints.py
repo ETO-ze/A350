@@ -1,5 +1,5 @@
 """Regenerate the A350 A3 drawing set and the part/hole index.
-Example: python -m engineering.prints A61 P13   (preview to build/)
+Example: python -m engineering.prints A61 P14   (preview to build/)
 """
 import sys,hashlib
 from .paper import *
@@ -111,7 +111,7 @@ def front(s,data):
         s.text(13,y+4.8,n,14,G,'Mono')
         s.text(26,y+4.8,t,11.3,BK,'Bold')
         s.para(26,y+11.5,clean(b),175,10.,5.65,T,end=y+29.5)
-    s.notice(13,245,189,29,'质量和数量','数量为每套样机用量。P13 三片属于选配。W30 是台架接口样板，须另核承载。打印件质量按实体估算，实际取决于工艺。',size=9.7)
+    s.notice(13,245,189,29,'质量和数量','数量为每套样机用量。P14–P16 按配置搭配。W30 是台架接口样板，须另核承载。打印件质量按实体估算，实际取决于工艺。',size=9.7)
     s.band(211,67,196,'首件质量目标','20 °C 复测')
     for i,(key,(t,n)) in enumerate(SPECS.items()):
         y=78.5+17.2*i
@@ -152,8 +152,8 @@ def build(only=()):
         start=last+1
     if not only:
         front(s,items)
-        index(s,ordered[:49],pages,1)
-        index(s,ordered[49:],pages,2)
+        index(s,ordered[:50],pages,1)
+        index(s,ordered[50:],pages,2)
     rows=[]
     for p in ordered:
         a,b=pages[p.code]

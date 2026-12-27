@@ -1,0 +1,34 @@
+{
+  "note": "CAD and planar projection only. The per-axis maxima in the firmware window are evaluated separately. Negative margins require review. No field measurements.",
+  "sample_stations": 12,
+  "host_rejections": {
+    "combined T1": "pocket clearance delivered W11 Y+ -0.481027 mm",
+    "input T1": "pocket clearance input W11 Y+ -0.044206 mm",
+    "combined T2": "pocket clearance delivered W12 Y+ -0.376617 mm",
+    "input T2": "pocket clearance input W12 Y+ -0.021182 mm",
+    "outlying frame": "pocket clearance input W11 Y+ -0.040297 mm",
+    "drop at Y bound": "pocket clearance planned output W11 Y+ -0.003735 mm",
+    "nan": "finite dimensions and pose required",
+    "invalid dimensions": "check radii (part >= pocket), non-negative tolerances and yaw up to 5 degrees",
+    "negative": "check radii (part >= pocket), non-negative tolerances and yaw up to 5 degrees",
+    "angle": "check radii (part >= pocket), non-negative tolerances and yaw up to 5 degrees"
+  },
+  "cad_pairs": 74,
+  "firmware_limits": {
+    "W11": {
+      "worst_nominal_mm": 0.25,
+      "worst_plus_observation_allowance_mm": -0.044206,
+      "drop_plus_carry_allowance_mm": -0.003735
+    },
+    "W12": {
+      "worst_nominal_mm": 0.25,
+      "worst_plus_observation_allowance_mm": -0.021182,
+      "drop_plus_carry_allowance_mm": 0.038104
+    },
+    "WB1": {
+      "worst_nominal_mm": 0.75,
+      "worst_plus_observation_allowance_mm": 0.400288,
+      "drop_plus_carry_allowance_mm": 0.395597
+    }
+  }
+}

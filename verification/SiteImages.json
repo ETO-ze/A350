@@ -1,0 +1,69 @@
+{
+  "scope": "Local simulated metadata and exposure variants of renders. No live admission and no camera or actuator I/O.",
+  "tests": [
+    {
+      "name": "B99-S2",
+      "synthetic_holdout": {
+        "T1_pick": 3,
+        "T2_pick": 3,
+        "T1_drop": 3,
+        "T2_drop": 3
+      },
+      "max_error_mm": 0.022770456507319042,
+      "max_error_deg": 0.02028889757133291,
+      "rejected": {
+        "same_file": "repeat validation frame",
+        "recoded_copy": "duplicate validation pixels for T1",
+        "reference_reused": "holdout image used for setup or board reference",
+        "calibration_reused": "holdout image used for setup or board reference",
+        "changed_camera": "capture metadata",
+        "teach_metadata": "camera settings changed",
+        "teach_reuse": "repeated pixels in teaching",
+        "wrong_station": "check opposite empty pocket T1",
+        "wrong_angle": "T1 holdout outside limits 0.0022102475552625094 mm 0.7024076988362067 deg",
+        "nonfinite": "wrong fixture",
+        "measured_only": "use a measured calibration",
+        "simulated_live": "measured camera, serial and ROI required",
+        "different_cal": "teaching belongs to another calibration",
+        "camera_repeat": "repeated pixels in camera burst",
+        "camera_frozen": "repeated pixels in camera burst",
+        "camera_partial": "incomplete or changed camera burst",
+        "camera_changed": "capture metadata changed",
+        "no_record": "capture records incomplete",
+        "cross_stage": "setup, reference, holdout and teaching frames must differ"
+      }
+    },
+    {
+      "name": "B99-FIO",
+      "synthetic_holdout": {
+        "T1_pick": 3,
+        "T2_pick": 3,
+        "T1_drop": 3,
+        "T2_drop": 3
+      },
+      "max_error_mm": 0.022600880948008502,
+      "max_error_deg": 0.020104682038900368,
+      "rejected": {
+        "same_file": "repeat validation frame",
+        "recoded_copy": "duplicate validation pixels for T1",
+        "reference_reused": "holdout image used for setup or board reference",
+        "calibration_reused": "holdout image used for setup or board reference",
+        "changed_camera": "capture metadata",
+        "teach_metadata": "camera settings changed",
+        "teach_reuse": "repeated pixels in teaching",
+        "wrong_station": "check opposite empty pocket T1",
+        "wrong_angle": "T1 holdout outside limits 0.001795971214715176 mm 0.7016758351225258 deg",
+        "nonfinite": "wrong fixture",
+        "measured_only": "use a measured calibration",
+        "simulated_live": "measured camera, serial and ROI required",
+        "different_cal": "teaching belongs to another calibration",
+        "camera_repeat": "repeated pixels in camera burst",
+        "camera_frozen": "repeated pixels in camera burst",
+        "camera_partial": "incomplete or changed camera burst",
+        "camera_changed": "capture metadata changed",
+        "no_record": "capture records incomplete",
+        "cross_stage": "setup, reference, holdout and teaching frames must differ"
+      }
+    }
+  ]
+}

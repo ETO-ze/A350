@@ -31,9 +31,11 @@ def scene(art,after):
 def scan(art,after):
     obj,names=scene(art,after)
     codes=layout(poses(s.DROP if after else s.PICK),after)
+    return cast(obj,names,codes,after)
+def cast(obj,names,codes,after,eye=(0.,230.,750.)):
     collisions={}
     checks=0
-    eye=np.array([0.,230.,750.])
+    eye=np.asarray(eye)
     for k,xyz in codes:
         center=xyz.mean(axis=0)
         w=np.linalg.norm(xyz[1]-xyz[0])

@@ -10,11 +10,42 @@
 
 [台下控制柜](A350-Cabinet.blend)使用实际机座坐标。切到 CabinetDC 看正面分区，CabinetAir 看阀与真空支路，CabinetPair 看台下空间，CabinetControl 看控制盒和指示窗。两个控制盒沿用开盖动作。[坐标回读](A350-Cabinet-Checks.json)覆盖 279 个柜装对象和 30 段接管与护套线的控制点。单芯进线槽的短线和器件面板细节为安装示意。复建先按[柜装资料](../wiring/Cabinet/)生成 CAD 和 cabinet.json.gz，并准备 patch 数据包，再用 Blender 依次运行 cabinet_scene.py 和 cabinet_check.py。
 
-[前一版整站 A350-Station.blend](A350-Station.blend) 保留早期镜头和料槽。加工和接线以当前 Vision 版本、配套 STEP 及接线图册为准。两版的六轴循环与腕部管线运动相同。
+[前一版整站 A350-Station.blend](A350-Station.blend) 保留早期镜头和料槽。加工以 R1、B99 对应的 STEP 和图册为准，接线按现场或柜装配置选一套。两版的六轴循环与腕部管线运动相同。
 
 [独立双仓控制盒](A350-Control.blend) 与 [接线底板版](A350-Patch.blend) 由 Blender 5.0.1 保存。打开工程直接播放 1–230 帧，可以看罩壳与视窗拆合。板侧元件、线束、端子与紧固件分组保留。两块板的 12 张铜箔、表面与高度贴图由制造数据生成并装入工程，文件不需要开启 Python 自动运行。独立版有 [加载验证](A350-Control-Checks.json)，托盘版也有 [加载验证](A350-Patch-Checks.json)。
 
 场景采用公制，1 Blender 单位对应 100 mm。为保证一致性，机械加工按仓库 STEP、孔表和工艺要求，PCB 使用原生工程和独立 Gerber 文件。Blender 中的元件外观、毛坯圆角、端子结构、护套变形和扎带是示意。镜头只显示一段出箱线尾。端子排视图展示的是控制盒一侧，外侧留给装台后接线。
+
+## R1 与 B99
+
+[小件盒和试重整机](A350-R1-Station.blend)可在右上角 View Layer 下拉列表中选 `300 g   /   P14` 或 `Parts   /   P11`。两层共用六轴、工具、视角与管线，载具互斥。默认只渲染试重层。要输出另一层时，在 View Layer Properties 中仅为目标层打开 Use for Rendering。每层留 468 个装配件，按 77 个关键位置抽查，详见 [7,888 项变换检查](../mechanical/Options/Blender.json)。小件盒实际装载前按 [称重与配平](../mechanical/Grip/) 选片。
+
+[双托片拆装](A350-Balance.blend)为 400 帧。第 1、400 帧合拢，第 200 帧分解。左边为 P11 加一对 P16，右边为 6 条 P14 加两片 P15。分解动作只表示层次与装回顺序，不模拟螺纹。展示用黑台不计入生产 BOM。
+
+[B99 装板](A350-B99.blend)左右各一副，左 S2、右 FIO1。第 220 帧分解，第 440 帧复原。[B99 分拣](A350-B99-Station.blend)为 T1 搬运断电 S2。两个工程已分别打包 12 与 6 张贴图，另见[板件及路径变换回读](../mechanical/B99/Blender.json)。早期 Workcell、Vision、B99 和影片使用提手修边前的外观。肩缘 0.45 mm 局部去角按 [R1 加工补图](../mechanical/Grip/A350-Grip.pdf#page=3) 及当前 STEP 执行。
+
+复建先完成下一节的 arm、console 数据。下面命令在独立后台生成新工程。在副本上执行，避免覆盖自己编辑中的同名文件。
+
+~~~sh
+python -m blender.balance_prepare
+python -m blender.b99_prepare
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/balance_scene.py -- write skip
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/balance_scene.py -- station both write skip
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/balance_check.py
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_scene.py -- write skip
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_scene.py -- station write skip
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_check.py
+~~~
+
+去掉 skip 可输出图册用静帧。把 b99_scene.py 的末尾参数换成 `-- station fio write skip` 可另建 FIO1 整机。要重建识别数据时，在同一目录生成五张名义图和四张参考图，各板型各一组。拍摄模拟器用独立的曝光、灯光与入瞳偏差。
+
+~~~sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_photo.py -- S2
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_photo.py -- S2 ref Input Output OpenInput OpenOutput
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_photo.py -- FIO
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/b99_photo.py -- FIO ref Input Output OpenInput OpenOutput
+python -m engineering.b99_vision
+~~~
 
 ## 重建
 
@@ -41,9 +72,9 @@ blender -b --factory-startup --disable-autoexec blender/A350-Patch.blend --pytho
 
 打开 [A350-Assembly.blend](A350-Assembly.blend)，用顶部场景选择器选 01 至 24。第 1 帧是分解图，第 2 帧是相同视角的合装关系。图号与[装配手册](../assembly/A350-Assembly.pdf)各组标题相同。手册和 [Views.json](../assembly/Views.json) 可以从视图回查实际装配编号。
 
-本工程供查阅，不要沿两帧之间的插值驱动设备。视图中六轴为几何直伸基准。P13 选配试片与日常托片并排摆放，台架板、四个护套和三片 P13 属附加件。每组零件的分解位移不表示插入方向。实装沿 [顺序与装入路径](../assembly/) 操作，柜内线号和腕部活动束另查专用模型。
+本工程供查阅，不要沿两帧之间的插值驱动设备。视图中六轴为几何直伸基准。P14、P15 试重件与日常托片并排摆放。台架板、护套、平衡片与试重件按配置另计。每组零件的分解位移不表示插入方向。实装沿 [顺序与装入路径](../assembly/) 操作，柜内线号和腕部活动束另查专用模型。
 
-[工程读回结果](A350-Assembly-Checks.json)核对了整站 462 个及接线托板 190 个唯一装配实例。算上各图重复出现的基准零件和附加件，两个位置共核对 1,740 次变换。文件无需网络或启用脚本。用下面的命令重建时，先具备前节的 arm、patch 数据、零件 STEP、台下板、护套及试重片。
+[工程读回结果](A350-Assembly-Checks.json)核对了整站 462 个及接线托板 190 个唯一装配实例。算上各图重复出现的基准零件和附加件，两个位置共核对 1,754 次变换。文件无需网络或启用脚本。用下面的命令重建时，先具备前节的 arm、patch 数据、零件 STEP、台下板、护套及试重片。
 
 ~~~sh
 python -m engineering.illustrate

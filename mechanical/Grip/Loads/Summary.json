@@ -1,0 +1,116 @@
+{
+  "scope": "9 R1 loads, 4 paths. Same SI rigid inverse dynamics and reference assumptions as verification/Forces.csv. Includes two 0.35 mm shims. No braking, transfer impacts, pressure loss, friction, rotor inertia, gearbox, finger motion or thermal acceptance. Edge350 is gravity only at (0,350).",
+  "paired_shims_g": 0.481478,
+  "tool_T1_kg": 0.565251,
+  "cases": 36,
+  "axes": {
+    "J1": {
+      "peak_Nm": 0.19679,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "return_arc",
+      "max_cycle_rms_Nm": 0.04326,
+      "rms_case": [
+        "film",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 18.14833,
+      "edge_gravity_Nm": 0.0,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 0.0
+    },
+    "J2": {
+      "peak_Nm": 9.61945,
+      "case": [
+        "film",
+        "300g"
+      ],
+      "stage": "pre_place",
+      "max_cycle_rms_Nm": 7.74259,
+      "rms_case": [
+        "corrected",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 1.48509,
+      "edge_gravity_Nm": 13.31067,
+      "edge_setup": "300g",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 18.63494
+    },
+    "J3": {
+      "peak_Nm": 6.29437,
+      "case": [
+        "film",
+        "300g"
+      ],
+      "stage": "pre_place",
+      "max_cycle_rms_Nm": 4.98858,
+      "rms_case": [
+        "T1",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 1.24828,
+      "edge_gravity_Nm": 6.24683,
+      "edge_setup": "300g",
+      "edge_height_mm": 355.0,
+      "edge_scaled_Nm": 8.74556
+    },
+    "J4": {
+      "peak_Nm": 0.36893,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "inspect",
+      "max_cycle_rms_Nm": 0.16226,
+      "rms_case": [
+        "T1",
+        "P11-empty"
+      ],
+      "reference_over_1_4_peak": 9.68054,
+      "edge_gravity_Nm": 0.08502,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 355.0,
+      "edge_scaled_Nm": 0.11903
+    },
+    "J5": {
+      "peak_Nm": 0.11254,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "park_arc",
+      "max_cycle_rms_Nm": 0.06368,
+      "rms_case": [
+        "film",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 31.73407,
+      "edge_gravity_Nm": 0.0863,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 0.12082
+    },
+    "J6": {
+      "peak_Nm": 0.01638,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "inspect",
+      "max_cycle_rms_Nm": 0.00205,
+      "rms_case": [
+        "film",
+        "P11-empty"
+      ],
+      "reference_over_1_4_peak": 69.76317,
+      "edge_gravity_Nm": 0.0,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 0.0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "Target square and white margin in PARK including union of both component sets; no optics or refraction. ID 14/15 share the same area.",
+  "probes": [
+    {
+      "mode": "before",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        0.0,
+        230.0,
+        750.0
+      ]
+    },
+    {
+      "mode": "before",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        2.0,
+        229.0,
+        750.0
+      ]
+    },
+    {
+      "mode": "after",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        0.0,
+        230.0,
+        750.0
+      ]
+    },
+    {
+      "mode": "after",
+      "casts": 729,
+      "blocked": {},
+      "pupil": [
+        2.0,
+        229.0,
+        750.0
+      ]
+    }
+  ]
+}

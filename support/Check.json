@@ -33,7 +33,7 @@
     "Arm": {
       "input": "mechanical/A350-Station.step",
       "solids": 462,
-      "sha256": "f60e04fdf7473bdd76c82ebddcd70db2d4b823c7f5d2947a7ffc09ee308e74c5"
+      "sha256": "411546322297ba3cf3cd9187d54b3fd38ba33dd0f7d07bc8b2c66f8a80e60e37"
     }
   },
   "bench_omitted": [

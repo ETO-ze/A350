@@ -1,0 +1,115 @@
+{
+  "note": "Both jaws combined, filled box covering the full stroke at each 10 ms pose. Nominal external rigid triangles and circumscribed twelve-sided cable segment bounds. P02, PB3 and MH16 checked separately in Fit.json. No compliance, stopping or intersample motion.",
+  "external_instances_including_alternatives": 997,
+  "half_mm": [
+    21.0,
+    17.86,
+    5.01
+  ],
+  "center_mm": [
+    0.0,
+    250.15,
+    0.0
+  ],
+  "runs": [
+    {
+      "poses": 12186,
+      "rigid_group_checks": 97631,
+      "route_poses": 11641,
+      "min_route_box_gap_mm": 10.234,
+      "path": "DSC",
+      "tick": 8129,
+      "other_hits": [],
+      "program": 1,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "poses": 8698,
+      "rigid_group_checks": 51184,
+      "route_poses": 8197,
+      "min_route_box_gap_mm": 10.234,
+      "path": "DSC",
+      "tick": 0,
+      "other_hits": [],
+      "program": 2,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "poses": 19850,
+      "rigid_group_checks": 143919,
+      "route_poses": 18979,
+      "min_route_box_gap_mm": 10.234,
+      "path": "DSC",
+      "tick": 8129,
+      "other_hits": [],
+      "program": 3,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "poses": 19850,
+      "rigid_group_checks": 143920,
+      "route_poses": 18979,
+      "min_route_box_gap_mm": 10.234,
+      "path": "DSC",
+      "tick": 3674,
+      "other_hits": [],
+      "program": 3,
+      "correction": [
+        80,
+        -45,
+        715,
+        310,
+        390,
+        -288,
+        -237,
+        199,
+        240,
+        320
+      ]
+    },
+    {
+      "poses": 10897,
+      "rigid_group_checks": 73719,
+      "route_poses": 10026,
+      "min_route_box_gap_mm": 10.234,
+      "path": "DSC",
+      "tick": 2435,
+      "other_hits": [],
+      "program": "film",
+      "correction": null
+    }
+  ]
+}

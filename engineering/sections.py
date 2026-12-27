@@ -21,9 +21,9 @@ def plane(p):
         return 0,p.limits[:,0].mean()
     if k=='K21':return 0,p.limits[:,0].mean()
     if k=='A13':return 2,5.
-    if k in ('W11','W12','P11','P13'):return 0,0.
+    if k in ('W11','W12','P11','P14'):return 0,0.
     if k in ('R02','R03'):return 0,10.
-    if k in ('D05','P03','W02','W03','K11','E21','E22','P12','K01','K02'):
+    if k in ('D05','P03','W02','W03','K11','E21','E22','P12','P15','P16','K01','K02'):
         return 2,p.limits[:,2].mean()
     if k in ('T11','T21'):return 1,-10.
     if k in ('E11','E12'):return 0,p.limits[:,0].mean()

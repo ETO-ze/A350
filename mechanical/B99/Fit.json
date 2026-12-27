@@ -1,0 +1,34 @@
+{
+  "S2": {
+    "entities": 842,
+    "bolts": 280,
+    "new_pairs_initial": 426,
+    "new_pairs_carrying": 423
+  },
+  "FIO": {
+    "entities": 620,
+    "bolts": 280,
+    "new_pairs_initial": 204,
+    "new_pairs_carrying": 201
+  },
+  "hook": {
+    "samples": 162,
+    "penetrations": [],
+    "seats": [
+      [
+        "hook-L",
+        0.0,
+        0.0
+      ],
+      [
+        "hook-R",
+        0.0,
+        0.0
+      ]
+    ],
+    "min_open_mm": 1.25,
+    "min_close_mm": 0.65
+  },
+  "added_shapes_only": true,
+  "note": "Each of two poses tests B99 additions against all station bodies. Distances use component envelope solids. Tolerances, leads, deflection and hand access require measurement."
+}

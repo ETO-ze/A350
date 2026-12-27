@@ -9,7 +9,7 @@ import cv2,numpy as np,json,gzip,sys
 from pathlib import Path
 ROOT=spec.ROOT
 OUT=ROOT/'build'/'blender'
-def geometry(which,A):
+def solids(A):
     packet={'parts':{},'items':[]}
     for code,p in A.parts.items():
         a,f=triangles(p.solid,.017,.145)
@@ -21,6 +21,10 @@ def geometry(which,A):
             material=p.material,note=p.note,process=p.method,box=p.data[2].round(4).tolist(),weight_g=round(p.data[3]*1000,3))
     for n,i in A.items.items():
         packet['items'].append({'id':n,'part':i.part.code,'frame':i.group,'T':i.T.round(9).tolist(),'stage':i.stage})
+    return packet
+
+def geometry(which,A):
+    packet=solids(A)
     if which in ('console','patch'):
         packet['boards']={}
         for label in ['S2','FIO']:

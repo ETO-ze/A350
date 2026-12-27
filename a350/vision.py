@@ -4,13 +4,15 @@ Coordinates in mm. Camera extrinsics map station to OpenCV camera space.
 Estimates intersect *different height planes* for each fiducial. A missing
 item code is never by itself evidence that its pocket is empty.
 """
-from dataclasses import dataclass,asdict
+from dataclasses import asdict
+import hashlib
 import json,math
 from pathlib import Path
 import cv2 as cv
 import numpy as np
 from . import spec as s
 from .recipe import Recipe,NAMES
+from .fixtures import STANDARD,fixture
 SIZE=(2448,2048)
 PATTERN=(13,9)
 PITCH=18.
@@ -38,16 +40,59 @@ def gray(im):
     if im.ndim==3:im=cv.cvtColor(im,cv.COLOR_BGR2GRAY)
     if im.ndim!=2:raise ValueError("grayscale or BGR")
     return im
-def detect(im):
-    corners,ids,_=detector().detectMarkers(gray(im))
+def edge_corners(gray_img,corners):
+    """Fit all four edges using local greyscale profiles after decoding.
+
+    ArUco's AprilTag detector puts the first pixel centre at (0.5, 0.5).
+    Use that convention for all the output coordinates. Keep the unrefined
+    code and reject poor edge support, do not infer missing corners/labels.
+    """
+    axis=np.roll(corners,-1,axis=0)-corners
+    length=norm(axis)
+    if min(length)<36.:raise ValueError('tag undersampled')
+    side=axis/length[:,None]
+    normal=np.c_[-side[:,1],side[:,0]]
+    frac=np.linspace(.12,.88,33)
+    dist=np.arange(-4.5,4.51,.5)
+    grid=(corners[:,None,None,:]+axis[:,None,None,:]*frac[None,:,None,None]+
+          normal[:,None,None,:]*dist[None,None,:,None]-.5)
+    if grid.min()<0 or np.min(np.array(gray_img.shape[::-1])-grid)<1:
+        raise ValueError('tag too close to boundary')
+    profiles=cv.remap(gray_img,grid.astype('f').reshape(-1,len(dist),2),None,cv.INTER_LINEAR)
+    profiles=profiles.astype(float).reshape(4,-1,len(dist))
+    contrast=profiles[:,:,:3].mean(axis=2)-profiles[:,:,-3:].mean(axis=2)
+    # Centroid across the falling edge. Lens blur affects both sides.
+    weight=np.maximum(profiles[:,:,2:-3]-profiles[:,:,3:-2],0.)
+    offset=(weight@((dist[2:-3]+dist[3:-2])*.5))/np.maximum(weight.sum(axis=2),1.)
+    keep=(contrast>=25.) & (abs(offset-np.median(offset,1)[:,None])<.52)
+    if min(keep.sum(1))<27:raise ValueError('insufficient straight-edge support')
+    basis=np.column_stack([np.ones_like(frac),frac])
+    M=basis[None]*keep[:,:,None]
+    H=np.swapaxes(M,1,2)
+    ab=np.linalg.solve(H@M,H@offset[:,:,None]).reshape(4,2)
+    begin=corners+normal*ab[:,:1]
+    line=axis+normal*ab[:,1:2]
+    A=np.stack([line,-np.roll(line,1,axis=0)],axis=2)
+    b=np.roll(begin,1,axis=0)-begin
+    updated=begin+line*np.linalg.solve(A,b[:,:,None])[:,0,:]
+    if max(norm(updated-corners))>1.4:raise ValueError('unstable tag edge')
+    return updated
+
+def image_id(im):
+    """Detect reuse of identical pixel data even after copying or lossless recoding."""
+    return hashlib.sha256(np.ascontiguousarray(gray(im))).hexdigest()
+
+def detect(im,layout=STANDARD):
+    img=gray(im)
+    corners,ids,_=detector().detectMarkers(img)
     found={}
     for i,p in zip(() if ids is None else ids.flatten(),corners):
         k=int(i)
-        if k not in s.CODE_IDS:raise ValueError(f"unexpected code {k}")
+        if k not in layout.allowed:raise ValueError(f"unexpected code {k}")
         if k in found:raise ValueError(f"duplicate code {k}")
         q=p[0].astype(float)
         if not cv.isContourConvex(p) or cv.contourArea(p)<900:raise ValueError(f"bad quadrilateral {k}")
-        found[k]=q
+        found[k]=edge_corners(img,q)
     missing=set(s.MARKS)-set(found)
     if missing:raise ValueError(f"missing anchors {sorted(missing)}")
     return found
@@ -57,11 +102,11 @@ def rotate(x):
 def square(xy,z,edge,yaw=0):
     two=np.array([[-1,1],[1,1],[1,-1],[-1,-1]],float)*(edge*.5)
     return np.column_stack((np.array(xy)+two@rotate(yaw).T,[z]*4))
-def code_points(k,part=None):
+def code_points(k,part=None,layout=STANDARD):
     if k in s.MARKS:return square(s.MARKS[k],.2,s.MARK_MM)
-    if k in s.WITNESS:
-        x,y,z=s.WITNESS[k];return square((x,y),z,12)
-    t,edge,dx,dy,z=s.PIECES[k]
+    if k in layout.witness:
+        x,y,z=layout.witness[k];return square((x,y),z,12)
+    t,edge,dx,dy,z=layout.pieces[k]
     if part is None:part=(*s.PICK[t][:2],0.)
     x,y,r=part
     return square(rotate(r)@[dx,dy]+[x,y],z,edge,r)
@@ -88,9 +133,9 @@ def rays(P,z,K,D,r,t):
     v=np.column_stack((pix,np.ones(len(pix))))@A
     if not np.all(v[:,2]<-.85):raise ValueError("non-downward viewing ray")
     return (c+(z-c[2])/v[:,2:]*v)[:,:2]
-def sweep_bounds(K,D,r,t):
-    allp=[code_points(k)for k in s.CODE_IDS]
-    allp.extend([code_points(k,(*s.DROP[u][:2],0))for k,(u,*_)in s.PIECES.items()])
+def sweep_bounds(K,D,r,t,layout=STANDARD):
+    allp=[code_points(k,layout=layout)for k in layout.allowed]
+    allp.extend([code_points(k,(*s.DROP[u][:2],0),layout)for k,(u,*_)in layout.pieces.items()])
     uv=project(np.vstack(allp),K,D,r,t)
     return float(np.min([uv.min(),(np.array(SIZE)-uv).min()]))
 def locate(data,found,*,baseline=False):
@@ -104,7 +149,7 @@ def locate(data,found,*,baseline=False):
     A=cv.Rodrigues(r)[0];cam=-(A.T@t).reshape(3)
     if not(norm(cam[:2]-[0,230])<32 and 686<cam[2]<823 and A[2,2]<-.996):
         raise ValueError("camera pose outside bracket allowance")
-    margin=sweep_bounds(K,D,r,t)
+    margin=sweep_bounds(K,D,r,t,fixture(data))
     if not margin>26:raise ValueError("marker too close to image boundary")
     if not baseline:
         ref=data.get("reference",{})
@@ -120,7 +165,7 @@ def fit(data,frames):
     # Capture with a fixed head, no retuning between calibration and inspection.
     records=[]
     for fr in frames:
-        f=detect(fr)
+        f=detect(fr,fixture(data))
         records.append(locate(data,f,baseline=True)[-1])
     if len(records)<3:raise ValueError("at least three independent anchor images")
     pts=np.array([n["pixels"]for n in records]);mean=pts.mean(axis=0)
@@ -164,27 +209,61 @@ def rigid(q,edge):
     residual=norm(q-square(centre,0.,edge,yaw)[:,:2]).max()
     if not residual<.26:raise ValueError("measured square scale or skew")
     return centre,yaw
-def observe(data,frame):
-    ids=detect(frame)
+def dual_pose(pair,observed,layout):
+    # The 48 mm baseline carries more yaw information than either 12 mm code.
+    # Require both full squares to agree with one rigid transform.
+    pts=np.vstack([observed[k]for k in pair])
+    local=np.vstack([code_points(k,(0,0,0),layout)[:,:2]for k in pair])
+    a=local-local.mean(axis=0);b=pts-pts.mean(axis=0)
+    yaw=math.degrees(math.atan2((a[:,1]*b[:,0]-a[:,0]*b[:,1]).sum(),(a*b).sum()))
+    shift=pts.mean(axis=0)-rotate(yaw)@local.mean(axis=0)
+    residual=norm(pts-(local@rotate(yaw).T+shift)).max()
+    if residual>=.22:raise ValueError("B99 marker separation or alignment")
+    return (*map(float,shift),yaw)
+def observe(data,frame,*,projection=None):
+    layout=fixture(data)
+    ids=detect(frame,layout)
     K,D,r,t,diag=locate(data,ids)
-    poses={};empty=[]
+    if projection is not None:projection.extend((K,D,r,t))
+    poses={};empty=[];double={}
     for k,q in ids.items():
         if k in s.MARKS:continue
-        if k in s.WITNESS:
-            x,y,z=s.WITNESS[k]
+        if k in layout.witness:
+            x,y,z=layout.witness[k]
             centre,yaw=rigid(rays(q,z,K,D,r,t),12.)
             if not(norm(centre-[x,y])<.48 and abs(yaw)<1.6):raise ValueError(f"empty witness {k} out of place")
             empty.append(k)
         else:
-            tool,w,dx,dy,z=s.PIECES[k]
-            centre,yaw=rigid(rays(q,z,K,D,r,t),w)
+            tool,w,dx,dy,z=layout.pieces[k]
+            world=rays(q,z,K,D,r,t)
+            centre,yaw=rigid(world,w)
+            if tool=='T1'and len(layout.pair)==2:
+                double[k]=world
+                continue
             xy=centre-rotate(yaw)@[dx,dy]
             poses[tool]=(*map(float,xy),yaw)
+    if double:
+        if set(double)!=set(layout.pair):raise ValueError("incomplete B99 marker pair")
+        poses['T1']=dual_pose(layout.pair,double,layout)
     return {"ids":sorted(ids),"empty":sorted(empty),"parts":poses,"rms_px":diag["rms_px"],
             "edge_px":diag["edge_px"],"origin_mm":diag["origin_mm"]}
 
 def inspect(data,frames,drops=None,*,after=0):
-    obs=[observe(data,f)for f in frames]
+    layout=fixture(data)
+    obs=[];results=[]
+    for f in frames:
+        params=[];o=observe(data,f,projection=params)
+        if layout!=STANDARD and 'T1'in o['parts']:
+            from .boardcheck import test
+            results.append(test(data,f,o,'drop'if after else'pick',projection=params))
+        obs.append(o)
+    result=_occupancy(layout,obs,drops,after)
+    if results:
+        result['board_check']={'windows_per_frame':4,'frames':len(results),
+            'lowest_match':min(r[0]for v in results for r in v),
+            'least_advantage_over_empty':min(r[2]for v in results for r in v)}
+    return result
+def _occupancy(layout,obs,drops=None,after=0):
     if not obs:raise ValueError("missing frames")
     if any(x["ids"]!=obs[0]["ids"]for x in obs):raise ValueError("inconsistent occupancy")
     empty=set(obs[0]["empty"]);present=set(obs[0]["parts"]);poses={}
@@ -198,12 +277,28 @@ def inspect(data,frames,drops=None,*,after=0):
             poses[k]=tuple(map(float,p))
             if after and not(norm(p[:2]-s.DROP[k][:2])<.72 and abs(p[2])<.8):
                 raise ValueError("delivery out of tolerance "+k)
+            if after and drops is not None and not norm(p[:2]-np.asarray(drops[k])[:2])<.72:
+                raise ValueError("delivery misses taught position "+k)
         should_input=bool(after) or k not in present
         should_output=not after or k not in present
-        if (30+i in empty)!=should_input:raise ValueError("input not positively identified "+k)
-        if (20+i in empty)!=should_output:raise ValueError("output not positively identified "+k)
+        if (layout.inputs[i-1]in empty)!=should_input:raise ValueError("input not positively identified "+k)
+        if (layout.outputs[i-1]in empty)!=should_output:raise ValueError("output not positively identified "+k)
     plan=Recipe.from_poses(poses,drops)if present and not after else None
-    return {"status":"delivered"if after else "ready"if plan else "empty",
+    from .seating import seat,require,OBSERVED,target
+    margins={}
+    for k in sorted(poses):
+        loc=(s.DROP if after else s.PICK)[k]
+        name=seat(layout.name,k)
+        def side(q):
+            u,v,a=map(float,q)
+            return require(name,(u-loc[0],v-loc[1],a),OBSERVED,'delivered' if after else 'input')
+        # Check every exposure and the coordinate-wise median independently.
+        margin=min([side(poses[k]),*[side(o['parts'][k])for o in obs]])
+        margins[k]={'seat':name,'observed_lower_mm':margin}
+        if plan:
+            i=6 if k=='T1'else 8
+            margins[k]['planned_drop_lower_mm']=target(layout.name,k,*plan.values[i:i+2])
+    return {"seat_screen":margins,**({"fixture":layout.name}if layout!=STANDARD else {}),"status":"delivered"if after else "ready"if plan else "empty",
             "recipe":asdict(plan)if plan else None,"parts":poses,"frames":len(obs),
             "ids":obs[0]["ids"],"max_rms_px":max(o["rms_px"]for o in obs),
             "min_edge_px":min(o["edge_px"]for o in obs)}

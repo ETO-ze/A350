@@ -20,6 +20,8 @@ SCHEME={'Ruby':'K12 K14 K16 K18 K19 K21 K24 K26 V08 E11 E12 A11 A21 A31 A41 A52 
  'Marine':'P03 S2-PCB','White':'P02','BlackPCB':'P01','CrimsonBoard':'FIO-PCB'}
 def finish(p):
     code=p.code
+    if code in ('PB1','PB2','PB3','PB4','WB1','PN3'):
+        return {'PB1':'Ruby','PB2':'Champagne','PB3':'PaleGold','PB4':'Flag','WB1':'Tray','PN3':'Ivory'}[code]
     for k,v in SCHEME.items():
         if code in v.split():return k if k!='CrimsonBoard'else 'Crimson'
     if code.startswith(('E3','E4')):return 'Rubber'

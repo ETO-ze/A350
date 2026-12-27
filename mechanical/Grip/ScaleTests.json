@@ -1,0 +1,121 @@
+{
+  "source": "calculated, not scale measurements",
+  "pads": 8,
+  "synthetic": {
+    "P11": 9,
+    "P11-2": 9,
+    "P11-3": 9,
+    "P11-4": 9,
+    "100g": 9,
+    "200g": 9,
+    "300g": 9,
+    "B99-S2": 9,
+    "B99-FIO": 9
+  },
+  "rejections": [
+    [
+      "bad setup",
+      "invalid input",
+      "未登记该装配"
+    ],
+    [
+      "counts",
+      "invalid input",
+      "200g 需要 4 项净重及两对读数"
+    ],
+    [
+      "nonfinite",
+      "invalid input",
+      "只接受有限的克数或毫米值"
+    ],
+    [
+      "unloaded point",
+      "invalid input",
+      "两端须分别承重，检查去皮和接触"
+    ],
+    [
+      "negative item",
+      "invalid input",
+      "质量非负，总重和误差界必须大于零"
+    ],
+    [
+      "zero support error",
+      "invalid input",
+      "质量非负，总重和误差界必须大于零"
+    ],
+    [
+      "uncertainty",
+      "invalid input",
+      "质量非负，总重和误差界必须大于零"
+    ],
+    [
+      "transposed",
+      "invalid input",
+      "总重须包含整副工装及所有紧固件"
+    ],
+    [
+      "wrong blank",
+      "repeat",
+      [
+        "工装实重偏离 CAD 估重超过 5%，复查配置、称量和额外附件"
+      ]
+    ],
+    [
+      "inconsistent pairs",
+      "repeat",
+      [
+        "两次支承和独立总重不相容，检查去皮、台面、量程和读数"
+      ]
+    ],
+    [
+      "individual strip",
+      "repeat",
+      [
+        "第 1 条 P14 含误差超出单条质量窗"
+      ]
+    ],
+    [
+      "no payload",
+      "repeat",
+      [
+        "该配置不可按空件搬运"
+      ]
+    ],
+    [
+      "net over",
+      "repeat",
+      [
+        "净重含误差超过 300 g"
+      ]
+    ],
+    [
+      "gross over",
+      "repeat",
+      [
+        "总重含误差超过原校核质量 409.3 g"
+      ]
+    ],
+    [
+      "empty four pair",
+      "repeat",
+      [
+        "X 重心含误差超过 ±2 mm",
+        "该配置不可按空件搬运"
+      ]
+    ],
+    [
+      "excess X",
+      "repeat",
+      [
+        "X 重心含误差超过 ±2 mm"
+      ]
+    ],
+    [
+      "Y includes tolerance",
+      "repeat",
+      [
+        "Y 重心含误差超过 ±2 mm"
+      ]
+    ]
+  ]
+}

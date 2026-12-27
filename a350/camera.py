@@ -22,7 +22,9 @@ class Camera:
         return dict(model=d.GetModelName(),serial=d.GetSerialNumber(),device=d.GetDeviceClass(),
                     emulated=self.emulated,geometry={key:node(key)for key in (
                     "Width","Height","OffsetX","OffsetY","PixelFormat","ReverseX","ReverseY",
-                    "BinningHorizontal","BinningVertical","DecimationHorizontal","DecimationVertical")})
+                    "BinningHorizontal","BinningVertical","DecimationHorizontal","DecimationVertical")},
+                    exposure={key:node(key)for key in ("ExposureTime","ExposureTimeAbs","ExposureAuto",
+                        "Gain","GainRaw","GainAuto","BlackLevel","BlackLevelRaw","Gamma","GammaEnable")})
     def file(self,filename):
         if not self.emulated:raise RuntimeError("virtual camera only")
         cam=self.device

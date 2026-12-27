@@ -80,7 +80,7 @@ D04-T1 和 D04-T2 采用 [E2B-S08KS02-WP-B1 2M](https://industrial.omron.eu/en/p
 | X41.16 → .17 | PS6A 与 PS6B 的 1、3 触点串联，两个吸盘均有足够负压才返回 IN6 |
 | X41.22–.24 | LS8 棕 1、黑 4、蓝 3。黑线经 B8 分至 IN8 和 K8.A1。K8.A2 回 X41.21 |
 
-K8、KX、K4 选 [PLC-RSC-24DC/21AU 镀金触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21au-2966265)。X41.07 经 K8 常开与 KX 常闭到 BT，分别送给 MT 的 1、3、5。仅在 LS8 到位且 V1 未得电时供电。空锁时即使 LS8 为高也没有工具编码。工具退出前必须测到两路编码均低、锁紧消失、解锁气压与位置均正常。用示波器监测 MT.5 对 MT.8，并对照机械分离和接合瞬间，核实触点切换与余压。KX、K8 均属功能继电器，无法证明没有粘连。
+[CR4 分料与信号触点负载](../Cabinet/#cr4-五只继电器的分料)区分两只功率触点和三只信号触点。K8、KX、K4 选 [PLC-RSC-24DC/21AU 镀金触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21au-2966265)。X41.07 经 K8 常开与 KX 常闭到 BT，分别送给 MT 的 1、3、5。仅在 LS8 到位且 V1 未得电时供电。空锁时即使 LS8 为高也没有工具编码。工具退出前必须测到两路编码均低、锁紧消失、解锁气压与位置均正常。用示波器监测 MT.5 对 MT.8，并对照机械分离和接合瞬间，核实触点切换与余压。KX、K8 均属功能继电器，无法证明没有粘连。
 
 ## 配气
 

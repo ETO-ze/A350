@@ -1,0 +1,169 @@
+{
+  "note": "R1 shoulder finish. Mechanical union of S2 and FIO components. OD 7 conservative washer envelope for PN3. P01 = PB1 frame, P02 = PB3 handle. 10 ms discrete checks, not a continuous bound or a hardware result.",
+  "bodies": 986,
+  "runs": [
+    {
+      "timestep_s": 0.01,
+      "sample_count": 12186,
+      "triangles": 563258,
+      "groups": 35,
+      "narrow_phase": 199005,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "QC-M / T1-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "seat": {
+        "in_or_at_pocket": 10687,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "program": 1,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 8698,
+      "triangles": 563258,
+      "groups": 35,
+      "narrow_phase": 123760,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "seat": {
+        "in_or_at_pocket": 8698,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "program": 2,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 19850,
+      "triangles": 563258,
+      "groups": 35,
+      "narrow_phase": 306853,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T1-QC",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "seat": {
+        "in_or_at_pocket": 18351,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "program": 3,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 19850,
+      "triangles": 563258,
+      "groups": 35,
+      "narrow_phase": 306936,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T1-QC",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "seat": {
+        "in_or_at_pocket": 18351,
+        "min_side_margin_mm": 0.82487,
+        "min_z_mm": 0.0
+      },
+      "program": 3,
+      "correction": [
+        80,
+        -45,
+        715,
+        310,
+        390,
+        -288,
+        -237,
+        199,
+        240,
+        320
+      ]
+    },
+    {
+      "timestep_s": 0.01,
+      "sample_count": 10897,
+      "triangles": 563258,
+      "groups": 35,
+      "narrow_phase": 157920,
+      "accepted_interfaces": [
+        "Nest-T1-1 / P01",
+        "P02 / hook-L",
+        "P02 / hook-R",
+        "P03 / pad-1",
+        "P03 / pad-2",
+        "QC-M / T1-QC",
+        "QC-M / T2-QC"
+      ],
+      "other_contacts": {},
+      "dress": {},
+      "seat": {
+        "in_or_at_pocket": 10147,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "program": "film",
+      "correction": null
+    }
+  ]
+}

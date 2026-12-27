@@ -59,12 +59,13 @@ def crossvec(A):
     return .5*np.column_stack((A[:,2,1]-A[:,1,2],A[:,0,2]-A[:,2,0],A[:,1,0]-A[:,0,1]))
 def norm(X):return np.linalg.norm(X,axis=-1)
 def dot(X,Y):return np.sum(X*Y,axis=-1)
-def dynamics(A,j):
-    bodies=body_data(A)
-    writecsv(OUT/'HarnessMass.csv','frame kg X_mm Y_mm Z_mm allowance'.split(),
+def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None):
+    if bodies is None:bodies=body_data(A)
+    writecsv(output/'HarnessMass.csv','frame kg X_mm Y_mm Z_mm allowance'.split(),
              [[g,m,*p,what]for g,m,p,what in EXTRA])
     N=len(j.frames)
-    fs=np.array([frames(x.q)for x in j.frames])
+    if fs is None:fs=np.array([frames(x.q)for x in j.frames])
+    if len(fs)!=N:raise ValueError('frame count')
     coord={str(i):fs[:,i] for i in range(1,7)}
     act={str(i):np.ones((N,1)) for i in range(1,7)}
     for k in ("T1","T2"):
@@ -77,7 +78,7 @@ def dynamics(A,j):
     pts=[fs[:,i,:3,3]*1e-3 for i in range(1,7)]
     pts.append(pts[5]+axes[5]*s.SEAM*1e-3)
     T=np.zeros((7,N,3));F=np.zeros_like(T);TG=np.zeros_like(T)
-    grav=np.array([0.,0.,9.80665]);energy=np.zeros(N)
+    grav=np.array([0.,0.,9.80665]);energy=np.zeros(N);lift=0.
     for k,(m,c,I) in bodies.items():
         R=coord[k][:,:3,:3];p=coord[k][:,:3,3]*1e-3+R@c
         v=grad(p);acc=grad(v)
@@ -87,6 +88,11 @@ def dynamics(A,j):
         spin=rotate(Ip,alpha)+np.cross(omega,rotate(Ip,omega))
         force=m*(acc+grav)*act[k]
         energy+=(.5*m*dot(v,v)+.5*dot(omega,rotate(Ip,omega)))*act[k][:,0]
+        if work is not None:
+            # A latch event changes the set of coupled bodies. Count only
+            # height changes *within* each contiguous coupled interval.
+            mask=act[k][:,0].astype(bool)
+            lift+=m*grav[2]*np.diff(p[:,2])[mask[:-1]&mask[1:]].sum()
         for b in range(int(k) if k.isdigit() else 7):
             F[b]+=force
             T[b]+=np.cross(p-pts[b],force)+spin*act[k]
@@ -109,7 +115,7 @@ def dynamics(A,j):
           *np.round([max(mom),max(rf),max(af)],5),
           dp or "",c0 or "",round(max(p0),4) if dp else "",
           round(c0/(1.4*max(p0)),4) if dp else "",round(jmax*DT,3),j.frames[jmax].action])
-    writecsv(OUT/"Supports.csv",
+    writecsv(output/"Supports.csv",
        "axis interface offset_along_axis_mm bend_Nm radial_N axial_N dp_mm C0_N P0_peak_N C0_over_scaled_1.4_P0 time_P0_or_M_s event".split(),report)
     data=[];all_tau=[];all_reaction=[]
     for i,(u,origin) in enumerate(zip(axes,pts)):
@@ -125,13 +131,20 @@ def dynamics(A,j):
                 j.frames[t].action])
         if i<6:all_tau.append(tau)
         all_reaction.extend([bend,abs(axial),radial])
-    writecsv(OUT/"Forces.csv",
+    writecsv(output/"Forces.csv",
        "axis module grav_peak_Nm rigid_peak_Nm time_rms_Nm scaled_1.4_Nm ref_Nm ref_over_scaled bend_peak_Nm radial_peak_N axial_peak_N peak_time_s event".split(),data)
-    writecsv(OUT/"Mass.csv","frame kg Cx_mm Cy_mm Cz_mm Ixx_kgm2 Iyy_kgm2 Izz_kgm2".split(),
+    writecsv(output/"Mass.csv","frame kg Cx_mm Cy_mm Cz_mm Ixx_kgm2 Iyy_kgm2 Izz_kgm2".split(),
        [[k,round(m,5),*np.round(c*1000,3),*np.round(I.diagonal(),9)]for k,(m,c,I) in bodies.items()])
     q=np.radians(np.array([f.q for f in j.frames]))
     P=np.array(all_tau).T*grad(q)
-    writecsv(OUT/"CycleLoads.csv",["time_s"]+[f"J{i+1}_Nm"for i in range(6)]+
+    if work is not None:
+        drawn=P.clip(min=0).sum(axis=1);released=-P.clip(max=0).sum(axis=1)
+        plus=np.trapezoid(drawn,dx=DT);minus=np.trapezoid(released,dx=DT)
+        delta_E=lift+energy[-1]-energy[0]
+        work.update(samples=N,kinetic_J=energy.max(),positive_mech_W=drawn.max(),
+            negative_magnitude_W=released.max(),positive_work_J=plus,negative_work_J=minus,
+            delta_mech_J=delta_E,residual_J=plus-minus-delta_E)
+    writecsv(output/"CycleLoads.csv",["time_s"]+[f"J{i+1}_Nm"for i in range(6)]+
         ["QC_bend_Nm","QC_axial_N","QC_radial_N","rigid_kinetic_J","positive_mech_W","negative_mech_W"],
        np.round(np.column_stack((np.arange(N)*DT,*all_tau,*all_reaction[-3:],energy,
            P.clip(min=0).sum(axis=1),-P.clip(max=0).sum(axis=1)))[::10],6))
@@ -140,12 +153,13 @@ def dynamics(A,j):
     print("motion kinetic energy, J",round(max(energy),3))
     return data
 
-def edge_case(A):
+def edge_case(A,*,bodies=None,output=OUT):
+    if bodies is None:bodies=body_data(A)
     data=[]
     for k in ("T1","T2"):
         for h in (s.PICK[k][2]+s.TCP[k],355.):
             q=ik_vertical((0.,350.,h))
-            fs=frames(q);bodies=body_data(A)
+            fs=frames(q)
             pulls=np.zeros(6)
             for g,(m,r,_) in bodies.items():
                 if not g.isdigit() and not g.endswith(k):continue
@@ -156,7 +170,7 @@ def edge_case(A):
                     axis=fs[i][:3,[-1,0,0,1,0,1][i-1]]
                     pulls[i-1]+=np.dot(axis,np.cross(c-fs[i][:3,3]*.001,[0.,0.,9.80665*m]))
             data.append([k,h,*np.round(q,4),*np.round(pulls,5)])
-    writecsv(OUT/"Edge350.csv","tool wrist_Z_mm J1_deg J2_deg J3_deg J4_deg J5_deg J6_deg J1_Nm J2_Nm J3_Nm J4_Nm J5_Nm J6_Nm".split(),data)
+    writecsv(output/"Edge350.csv","tool wrist_Z_mm J1_deg J2_deg J3_deg J4_deg J5_deg J6_deg J1_Nm J2_Nm J3_Nm J4_Nm J5_Nm J6_Nm".split(),data)
     print("350 mm, J2 static",np.array([x[9] for x in data]))
 
 if __name__=="__main__":

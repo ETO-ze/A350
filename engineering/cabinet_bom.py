@@ -9,7 +9,14 @@ def purchases():
     for k,t in T.items():
         refs=[n for n,(_,code,*_)in DIN.items()if code==k]
         assert len(refs)>0
-        add('导轨',t.title,t.product,refs,'仅接口外廓，验收实物再定位')
+        kinds=defaultdict(list)
+        for n in refs:kinds[ordered(n,k)].append(n)
+        for p,ids in kinds.items():
+            text='仅接口外廓，验收实物再定位'
+            if k=='PLC':
+                text=('只接信号。复核低电平负载，持续与浪涌各不超过 50 mA，不混用。'
+                      if set(ids)<=SIGNAL else '用于阀支路，按到货件核直流切断能力，不混用。')
+            add('导轨',p.title,p.product,ids,text)
     for v in sorted(set(FUSES.values())):
         part='KLM-1/2'if v==.5 else 'KLM-'+str(v)
         add('待核','补充保护候选','Eaton Bussmann '+part,
@@ -135,6 +142,7 @@ def terminals():
     # included once. Harness conductors marked C0 are canonical CN entries.
     assert len(read(DEST/'TagData.csv'))==522
 def kit():
+    write_din()
     p=purchases();r=stock();terminals()
     print('purchase lines',len(p),'roll groups',len(r),'verified')
 if __name__=='__main__':kit()
