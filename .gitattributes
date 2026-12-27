@@ -14,6 +14,16 @@ hardware/S2/** -text
 *.stl binary
 *.glb binary
 *.html -diff
+*.eprj3 -text
+*.epcb2 -text -diff
+*.esch2 -text -diff
+*.evar -text
+*.ecfg -text
+*.tsv -text
+*.ipc -text
+*.csv -text
+*.blend binary
+*.dxf -text
 *.py text eol=lf
 *.md text eol=lf
 *.c text eol=lf

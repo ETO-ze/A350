@@ -15,6 +15,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。交叉滚子支承，六个一体式 CAN 关节，气动自动快换 |
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
+| [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
 | [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
 | [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |

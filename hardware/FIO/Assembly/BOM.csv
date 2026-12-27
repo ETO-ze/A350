@@ -1,0 +1,26 @@
+﻿Value,MPN,Manufacturer,LCSC,Footprint,Mount,Designators,Quantity,Description,Budget_CNY,Total_CNY,Source
+PNP,B3B-XH-A(LF)(SN),JST,C144394,J_PNP,THT,J1 J2 J3 J4 J5 J6 J7 J8,8,XH 2.50 mm 3P 立式,1.6,12.8,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+1k5,1206W4F1501T5E,UNI-ROYAL,C26030,R1206,SMT,R1 R2 R6 R7 R11 R12 R16 R17 R21 R22 R26 R27 R31 R32 R36 R37 R48 R49 R54 R55 R60 R61 R66 R67,24,1.50 kΩ 1% 1/4 W,0.06,1.44,https://www.lcsc.com/product-detail/C26030.html
+4k7,0805W8F4701T5E,UNI-ROYAL,C17673,R0805,SMT,R3 R4 R8 R9 R13 R14 R18 R19 R23 R24 R28 R29 R33 R34 R38 R39 R50 R56 R62 R68,20,4.70 kΩ 1% 1/8 W,0.03,0.6,https://www.lcsc.com/product-detail/C17673.html
+4148WS,1N4148WS-7-F,Diodes Inc.,C60580,SOD323,SMT,D1 D2 D3 D4 D5 D6 D7 D8 D17 D18 D19 D20,12,快速反并联二极管，1 K / 2 A,0.18,2.16,https://www.lcsc.com/product-detail/C60580.html
+EL816C,EL816C-F,Everlight,C181881,DIP4_P7.62,THT,U1 U2 U3 U4 U5 U6 U7 U8 U10 U11 U12 U13,12,DIP-4 光耦，1 A / 2 K / 3 E / 4 C,1.2,14.4,https://www.lcsc.com/product-detail/C181881.html
+1k,0805W8F1001T5E,UNI-ROYAL,C17513,R0805,SMT,R5 R10 R15 R20 R25 R30 R35 R40,8,1 kΩ 1% 1/8 W,0.03,0.24,https://www.lcsc.com/product-detail/C17513.html
+Green,KT-0805G,KENTO,C2297,LED0805,SMT,D9 D10 D11 D12 D13 D14 D15 D16 D35,9,绿色，1 A / 2 K,0.12,1.08,https://www.lcsc.com/product-detail/C2297.html
+Serial,B6B-PH-K-S(LF)(SN),JST,C131342,J_Serial,THT,J9,1,PH 2.00 mm 6P 立式,1.8,1.8,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+74HCS165,SN74HCS165DR,Texas Instruments,C2864745,SOIC16_D,SMT,U9,1,SOIC-16 施密特并入串出,5.5,5.5,https://www.ti.com/lit/ds/symlink/sn74hcs165.pdf
+100n,CC0805KRX7R9BB104,YAGEO,C49678,C0805,SMT,C1 C4,2,100 nF 50 V X7R,0.1,0.2,https://www.lcsc.com/product-detail/C49678.html
+4u7,0805B475K160NT,FH,C880382,C0805,SMT,C2,1,4.7 µF 16 V X7R,0.35,0.35,https://www.lcsc.com/product-detail/C880382.html
+100R,0805W8F1000T5E,UNI-ROYAL,C17408,R0805,SMT,R41 R42 R43 R44,4,100 Ω 1% 1/8 W,0.03,0.12,https://www.lcsc.com/product-detail/C17408.html
+10k,0805W8F1002T5E,UNI-ROYAL,C17414,R0805,SMT,R45 R46 R47 R52 R58 R64 R70,7,10 kΩ 1% 1/8 W,0.03,0.21,https://www.lcsc.com/product-detail/C17414.html
+Pilot,B3B-PH-K-S(LF)(SN),JST,C131339,J_Pilot,THT,J10 J11,2,PH 2.00 mm 3P 立式,1.4,2.8,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+6k8,0805W8F6801T5E,UNI-ROYAL,C17772,R0805,SMT,R51 R57 R63 R69,4,6.80 kΩ 1% 1/8 W,0.03,0.12,https://www.lcsc.com/product-detail/C17772.html
+Z10,BZT52C10,High Diode,C571378,SOD123,SMT,D21 D22 D23 D24,4,10 V 栅极钳位，1 K / 2 A,0.2,0.8,https://www.lcsc.com/product-detail/C571378.html
+Q60,FQP30N06L,onsemi,C243087,TO220_GDS,THT,Q1 Q2 Q3 Q4,4,60 V NMOS，1 G / 2 D / 3 S，背板 D,6.5,26.0,https://www.onsemi.com/download/data-sheet/pdf/fqp30n06l-d.pdf
+SS36,SS36(SMA),NH,C7428237,SMA,SMT,D25 D26 D27 D28,4,60 V 续流，1 K / 2 A,0.5,2.0,https://www.lcsc.com/product-detail/C7428237.html
+18k,0805W8F1802T5E,UNI-ROYAL,C17506,R0805,SMT,R53 R59 R65 R71 R72,5,18 kΩ 1% 1/8 W,0.03,0.15,https://www.lcsc.com/product-detail/C17506.html
+Amber,KT-0805Y,KENTO,C2296,LED0805,SMT,D29 D30 D31 D32,4,黄色，1 A / 2 K,0.12,0.48,https://www.lcsc.com/product-detail/C2296.html
+Load,B2B-PH-K-S(LF)(SN),JST,C131337,J_Load,THT,J12 J13 J14 J15,4,PH 2.00 mm 2P 立式,1.2,4.8,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+DC,KF350-3.5-2P,Cixi Kefa Elec,C474892,J_DC,THT,J16,1,3.5 mm 螺钉端子，导线从下边缘进入,1.4,1.4,https://www.lcsc.com/product-detail/C474892.html
+SS56,SS56-SMC,GOODWORK,C2848695,SMC,SMT,D33,1,60 V 电源防反，1 K / 2 A,0.8,0.8,https://www.lcsc.com/product-detail/C2848695.html
+TVS28,SMBJ28A,DOWO,C284012,SMB,SMT,D34,1,28 V 单向 TVS，1 K / 2 A,0.85,0.85,https://www.lcsc.com/product-detail/C284012.html
+47u,EEUFR1H470,Panasonic,,RADIAL63,THT,C3,1,47 µF 50 V Φ6.3 P2.5,3.5,3.5,https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H470

@@ -1,0 +1,72 @@
+{
+  "name": "A350-FIO1",
+  "owner_uuid": "f39216cbee50391c51c89431a1196b00",
+  "creator_uuid": "f39216cbee50391c51c89431a1196b00",
+  "created_at": "2026-12-27 16:28:38",
+  "updated_at": "2026-12-27 16:28:39",
+  "modifier_uuid": "f39216cbee50391c51c89431a1196b00",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "ee4a5d9ff9b801fc": {
+        "uuid": "ee4a5d9ff9b801fc",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "f7d0cd058b17e87d": {
+        "uuid": "f7d0cd058b17e87d",
+        "name": "FieldIO",
+        "board": "ee4a5d9ff9b801fc",
+        "source": "",
+        "version": "1798360118667",
+        "updateTime": 1798360118667
+      }
+    },
+    "sheets": {
+      "4e6823c03883fd42": {
+        "uuid": "4e6823c03883fd42",
+        "title": "Control",
+        "schematic_uuid": "f7d0cd058b17e87d",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798360118667",
+        "updateTime": 1798360118667
+      }
+    },
+    "pcbs": {
+      "ec8003f1c350bd17": {
+        "uuid": "ec8003f1c350bd17",
+        "title": "PCB1",
+        "board": "ee4a5d9ff9b801fc",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798360150400",
+        "updateTime": 1798360150400
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "f39216cbee50391c51c89431a1196b00"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

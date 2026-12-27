@@ -1,5 +1,9 @@
 # A350 电控
 
+## FIO1 现场板
+
+[A350-FIO1](FIO/) 与 S2 并排安装。增加八路 24 V 状态输入和四路低侧负载输出。详见 [四页图纸](FIO/Documents/FieldIO.pdf)、[引脚表](FIO/Documents/Connector-Pinout.csv) 与 [Gerber](FIO/Fabrication/A350-FIO1-Gerber.zip)。两板都是 99 × 99 × 1.6 mm，开孔相同。FIO1 两层，元件在顶面。
+
 ## 控制器 S2
 
 [S2](S2/) 完整保留 [RoboBridge G4 S2](https://github.com/ETO-ze/RoboBridge-G4/tree/1a5470e9bcd1186739f7a87783a68c8c1d6bf64d) 的交付包。板长宽 99 × 99 mm，厚 1.6 mm，六层，双面装件。可独立打开 [嘉立创 EDA 专业版工程](S2/RoboBridge-G4-S2.eprj3)、[贴装坐标](S2/Assembly/Placement.csv)、[Gerber](S2/Fabrication/RoboBridge-G4-S2-Gerber.zip)、[接插件表](S2/Documents/Connector-Pinout.csv)、[安装包络](S2/Mechanical/RBG4-S2-Envelope.step) 和 [逐文件摘要](S2/SHA256SUMS.txt)。有原厂接口和工艺待复核项，详见 [原板说明](S2/README.md)。
