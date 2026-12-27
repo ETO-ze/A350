@@ -1,12 +1,12 @@
 # A350 · 机械制造资料 P1
 
-先打开 [全站 STEP](A350-Station.step)，按原点重合叠入 [机外线束 STEP](../wiring/Cell/A350-Dress.step)。全站共 458 个实体，包含 276 颗有对应接收孔的螺钉。线束文件另有 29 条外廓。两份模型均为 T1 接合、托片离输入支承面 32 mm 的同一姿态。
+先打开 [全站 STEP](A350-Station.step)，按原点重合叠入 [机外线束 STEP](../wiring/Cell/A350-Dress.step)。全站共 462 个实体，包含 276 颗有对应接收孔的螺钉。线束文件另有 29 条外廓。两份模型均为 T1 接合、托片离输入支承面 32 mm 的同一姿态。
 
 [手臂局部](A350-Arm.step) 用于检查本体接口。[T1 夹具](A350-T1.step) 和 [T2 吸具](A350-T2.step) 单独回到腕心坐标系。局部 +Y 沿工具朝工件。图面和数据以 mm 为单位。
 
 | 文件 | 使用方法 |
 |---|---|
-| [STEP](STEP/) · [STL](STL/) | 69 种自制件各一份 STEP。其中 16 种打印件同时有闭合 STL。STL 单位选 mm，自行摆放打印方向 |
+| [STEP](STEP/) · [STL](STL/) | 70 种自制件各一份 STEP。其中 16 种打印件同时有闭合 STL。STL 单位选 mm，自行摆放打印方向 |
 | [Parts.csv](Parts.csv) | 材料、数量、质量和工艺。“随件”表示随外购总成提供，避免重复采购 |
 | [Drilling.csv](Drilling.csv) | 孔入口坐标相对零件 STEP 原点，法向朝孔外，沿相反方向进刀。攻丝孔按末道螺纹，模型仅减去底孔体积。完整轮廓以 STEP 为准 |
 | [Fasteners.csv](Fasteners.csv) | 螺钉头所在件、孔序、接收件、夹持厚度、名义伸入量。底孔深度、可用牙和螺钉最大允许露出量分别校核 |
@@ -40,6 +40,7 @@ T1 用常闭钩指扣住 P02 肩部，底板 P01 提供 16 间距的两排固定
 - [THK RU 系列](https://www.thk.com/jp/en/products/cross_roller_ring/cross_roller_ring/ru/ru/) 的 RU85、RU42 分别用内外节圆 65/105 和 28/57。订购时确认内圈通牙、外圈沉孔的版本以及游隙、润滑、预紧和精度。交叉滚子轴承和电机分别找正，十字滑块需实测换向空程和温升。
 - [ATI QC-11](https://www.ati-ia.com/products/toolchanger/QC.aspx?ID=QC-11) 选 SQ 两路机械位置反馈，搭配 M8-011 模块。接口尺寸、气口、紧固和首件条件详见 [采购单](Purchase-QC11.md)。
 - [SMC MHZ2 目录](https://ca01.smcworld.com/catalog/BEST-5-4-en/pdf/4-p0417-0485-mhz_2_en.pdf) 第 30、38 页给出常闭气爪参数与安装尺寸。单动型的另一口需要呼吸，开口朝向按来料确认。[SMC ZP 目录](https://ca01.smcworld.com/catalog/VacuumPad-en/mpv/VPad-p026-130-ZP_en/data/VPad-p026-130-ZP_en.pdf) 第 8 页给出吸盘螺杆和调高范围。
+- [Basler acA2440-35uc](https://docs.baslerweb.com/aca2440-35uc) 配 [C23-1228-16M 12 mm](https://docs.baslerweb.com/c23-1228-16m)。W11、W12 中央的 W03 贴片供相机确认料槽为空。见 [定位与标贴图样](../vision/A350-Targets.pdf)。
 - [CCS LDR2-120SW2](https://www.ccs-grp.com/products/model/2605) 与 [原厂尺寸图](https://www.ccs-grp.com/ecsuites/media/download/dimension/DM_LDR2_e.pdf) 给出 Ø120 × 31.5、4-M3 深 5、节圆 Ø90。按实际最小通光 Ø56 预留，接专用灯控器。
 
 **首件状态。** 公差、加工毛刺、实际螺钉长度、压接可靠性、支承刚度、断电保持、制动、防护、相机畸变及光照仍需实物确认。尚无带载联动或安全验证结论。

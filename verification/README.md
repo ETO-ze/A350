@@ -46,3 +46,20 @@ python -m engineering.vendor_fit /path/to/vendor_step
 - [BranchPower.csv](BranchPower.csv) 按六条 48 V 动力支路各自的毛坯长度和分配电流估算含来回的电压损失。不含触点和启动电流。
 - [Utilities.json](Utilities.json) 包含再生功率积分、初选耗能阈值和静态放电估算、24 V 线圈负载、气管容积。放电时间不作检修依据。用 `python -m engineering.utilities` 可重算。
 - [接点通断](../wiring/Station/ContactTest.csv) 按理想无源网络对照 34 组期望值，不能替代实物测量。用 `python -m engineering.installation` 可重建。
+
+### 控制与感知
+
+[Controller.json](Controller.json) 是 C 控制核驱动六个虚拟关节的测试，包括从机量程、位置跟随、站点信号、错位、真空、允许条件和失联。主机识别和串口往返见 [HostLoop.json](HostLoop.json)。[Cortex.json](Cortex.json) 基于编译后的镜像，核对软硬件接口调用，时钟由测试夹具模拟。
+
+[Vision.json](Vision.json) 用已知坐标、棋盘格、轻度畸变和灰度噪声检查标定与取放估计。[CameraEmu.json](CameraEmu.json) 检查 pypylon 图像传输。[Sight.json](Sight.json) 从观察位投出 1,296 条名义视线，覆盖图案和实际圆角白边，排除镜头内部。检查不代表标记在真实材料上可读、视野无暗角或实物精度达标。
+
+~~~sh
+python -m firmware.tests.run
+python -m firmware.tests.cortex
+python -m firmware.tests.session
+python -m engineering.targets
+python -m engineering.optical_test
+python -m engineering.pylon_test
+python -m blender.prepare arm
+python -m engineering.sight
+~~~

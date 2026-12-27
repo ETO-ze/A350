@@ -1,0 +1,42 @@
+{
+  "scope": "BaslerCamEmu only",
+  "cases": [
+    {
+      "sample": "Empty",
+      "frames": 3,
+      "pixel_match": true,
+      "result": "empty"
+    },
+    {
+      "sample": "Input",
+      "frames": 3,
+      "pixel_match": true,
+      "result": "ready"
+    },
+    {
+      "sample": "Output",
+      "frames": 3,
+      "pixel_match": true,
+      "result": "delivered"
+    }
+  ],
+  "camera": {
+    "model": "Emulation",
+    "serial": "0815-0000",
+    "device": "BaslerCamEmu",
+    "emulated": true,
+    "geometry": {
+      "Width": 2448,
+      "Height": 2048,
+      "OffsetX": 0,
+      "OffsetY": 0,
+      "PixelFormat": "Mono8",
+      "ReverseX": false,
+      "ReverseY": false,
+      "BinningHorizontal": 1,
+      "BinningVertical": 1,
+      "DecimationHorizontal": null,
+      "DecimationVertical": null
+    }
+  }
+}

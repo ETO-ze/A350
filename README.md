@@ -6,7 +6,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 ![A350 全站和相机](docs/images/Station.png)
 
-[完整 Blender 工作站](blender/A350-Station.blend) · [直接看分拣视频](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
+[完整 Blender 工作站](blender/A350-Station-Vision.blend) · [直接看分拣视频](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [全站装配 STEP](mechanical/A350-Station.step)
 
 双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算，视频为约三倍速的三维演示。
 
@@ -22,6 +22,8 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [现场接线与配气](wiring/Station/) · [26 页装配图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
 | [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧、10 个镜头，控制盒和底板另有 230 帧拆盖动画 |
+| [控制固件](firmware/) · [J7 协议](firmware/Protocol.md) · [只读固件](firmware/bin/) | 两路 CAN 六关节、换头反馈和握手流程。可重建。运动版须匹配本机标定与独立保护 |
+| [识别与示教](vision/) · [打印标定板](vision/A350-Targets.pdf) · [CLI](a350/__main__.py) | 12 mm 镜头、10 个 ArUco 标记。记录出料目标，逐次识别来料，送达后复查 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
 | [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
 | [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |
@@ -41,6 +43,17 @@ T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平�
 |---|---|
 | ![钩指与提手](docs/images/Grip.png) | ![双吸盘](docs/images/Vacuum.png) |
 | 常闭气爪从提手两侧扣入。小件盒和提手随托片共约 109 g | 吸盘中心距 30 mm。试片需同时盖住两只吸盘 |
+
+### 无硬件试跑
+
+安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
+
+| 任务 | 数据 |
+|---|---|
+| [主机和六轴联调](verification/HostLoop.json) | 虚拟时间下完成一次双工具作业，含图像识别、串口协议、六轴命令应答与保持后卸力 |
+| [软件故障测试](verification/Controller.json) | 4 轮动作、54 种故障和 6 种拒绝启动场景 |
+| [固件指令仿真](verification/Cortex.json) | 读取编译后的二进制，检查虚拟寄存器和串口帧。实际时序和板上电平未验证 |
+| [视觉验证](verification/Vision.json) | 18 个合成棋盘视角、19 种拒绝场景。另有 [视线检查](verification/Sight.json) 和 [相机模拟器](verification/CameraEmu.json) |
 
 ### 查看与修改
 

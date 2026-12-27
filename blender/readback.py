@@ -74,6 +74,10 @@ def main():
         d['machined_and_bought']=sum('ref'in o for o in bpy.data.objects)
         d['harnesses']=sum('harness_id'in o for o in bpy.data.objects)
         d['moving_harnesses']=sum('harness_id'in o and o.data.animation_data is not None for o in bpy.data.objects)
+        if p.stem=='A350-Station-Vision':
+            assert d['machined_and_bought']==462
+            d['marker_count']=sum(o.name.startswith('Aruco 4x4')for o in bpy.data.objects)
+            assert d['marker_count']==10,d
         assert d['harnesses']>=28 and d['moving_harnesses']>=6
         d['key_pose_error_BU']=round(worst,8)
         assert worst<1e-4

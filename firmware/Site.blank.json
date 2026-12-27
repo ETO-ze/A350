@@ -1,0 +1,76 @@
+{
+  "unit": "MEASURE FIRST",
+  "scale": 4,
+  "independent_protection_tested": false,
+  "support_at_park_tested": false,
+  "drives_timeout_tested": false,
+  "tool_proof_tested": false,
+  "axes": [
+    {
+      "id": 1,
+      "model": "RS00",
+      "serial": "",
+      "fw": "",
+      "zero_rad": null,
+      "sign": null,
+      "current_limit_A": null,
+      "torque_limit_Nm": null,
+      "range_rad": null
+    },
+    {
+      "id": 2,
+      "model": "RS03",
+      "serial": "",
+      "fw": "",
+      "zero_rad": null,
+      "sign": null,
+      "current_limit_A": null,
+      "torque_limit_Nm": null,
+      "range_rad": null
+    },
+    {
+      "id": 3,
+      "model": "RS06",
+      "serial": "",
+      "fw": "",
+      "zero_rad": null,
+      "sign": null,
+      "current_limit_A": null,
+      "torque_limit_Nm": null,
+      "range_rad": null
+    },
+    {
+      "id": 4,
+      "model": "RS00",
+      "serial": "",
+      "fw": "",
+      "zero_rad": null,
+      "sign": null,
+      "current_limit_A": null,
+      "torque_limit_Nm": null,
+      "range_rad": null
+    },
+    {
+      "id": 5,
+      "model": "RS00",
+      "serial": "",
+      "fw": "",
+      "zero_rad": null,
+      "sign": null,
+      "current_limit_A": null,
+      "torque_limit_Nm": null,
+      "range_rad": null
+    },
+    {
+      "id": 6,
+      "model": "RS05",
+      "serial": "",
+      "fw": "",
+      "zero_rad": null,
+      "sign": null,
+      "current_limit_A": null,
+      "torque_limit_Nm": null,
+      "range_rad": null
+    }
+  ]
+}

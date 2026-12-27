@@ -60,7 +60,11 @@ class Snapshot:
         return F
 
 class Job:
-    def __init__(self,pick=None,drop=None,yaw=None,*,show_wrist=True):
+    def __init__(self,pick=None,drop=None,yaw=None,*,show_wrist=True,tools=("T1","T2"),motion_ticks=None):
+        self.motion_ticks=motion_ticks
+        self.tools=tuple(tools)
+        if self.tools not in (("T1",),("T2",),("T1","T2")):
+            raise ValueError("select T1, T2 or T1 then T2")
         self.pick=dict(s.PICK if pick is None else pick)
         self.drop=dict(s.DROP if drop is None else drop)
         self.angles={"T1":0.,"T2":0.,**(yaw or {})}
@@ -80,7 +84,7 @@ class Job:
         self.dwell("expose",.50,bits=LIGHT)
         self.dwell("locate",.45,bits=0)
         if show_wrist:self.inspect()
-        for k in ("T1","T2"):
+        for k in self.tools:
             self.equip(k);self.pickup(k);self.deliver(k);self.stow(k)
         self.section="返回观察位"
         self.move("park_arc",at_z(s.PARK,EMPTY_SAFE),arc=True)
@@ -148,6 +152,9 @@ class Job:
               math.sqrt(np.linalg.norm(accel,axis=1).max()/400.))
         start=len(self.frames)-1
         ticks=math.ceil(t*1.02/DT)
+        if self.motion_ticks is not None:
+            ticks=self.motion_ticks(len(self.stages),code)
+            if type(ticks) is not int or ticks<1:raise ValueError("motion duration")
         for i in range(1,ticks+1):
             u=smooth(i/ticks)
             self.w=interp(u)
@@ -236,7 +243,7 @@ class Job:
                 raise ValueError("unlock")
             if i.action not in ("inspect",) and abs(i.q[3])>1e-7:raise ValueError("roll")
         last=self.frames[-1]
-        if (last.placed,last.held,last.tool,last.outputs)!=(("T1","T2"),"none","none",0):
+        if (last.placed,last.held,last.tool,last.outputs)!=(self.tools,"none","none",0):
             raise ValueError("unclean cycle")
     def write(self,folder):
         folder.mkdir(exist_ok=True,parents=True)

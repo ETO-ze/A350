@@ -1,0 +1,26 @@
+{
+  "test": "synthetic camera images, host serial protocol and simulated drives",
+  "states": [
+    "IDLE",
+    "PHOTO",
+    "CONFIGURE",
+    "EXECUTE",
+    "HOLD"
+  ],
+  "commands": 5035,
+  "reports": 5044,
+  "host_phases": [
+    "idle",
+    "prepare",
+    "capture",
+    "started",
+    "busy",
+    "light",
+    "verify",
+    "supported"
+  ],
+  "actuator_responses": 120846,
+  "outcome": "delivered",
+  "motor_control": "STOP",
+  "synthetic_live_profile_rejected": true
+}

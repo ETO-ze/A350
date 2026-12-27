@@ -1,0 +1,111 @@
+{
+  "scope": "ARM instruction emulation, mock timing and MMIO",
+  "bench_sha256": "a29694d2baac422958e5ec70c6f412cbaa9a6ecf7a6eaff60d20a5911594cb64",
+  "runs": [
+    {
+      "case": "inputs",
+      "packets": 3,
+      "sensors": 210,
+      "mode": "BENCH",
+      "cause": "OK",
+      "feed_count": 13,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 0,
+      "do_values": [
+        0
+      ],
+      "isr_wrap_and_error": true
+    },
+    {
+      "case": "echo",
+      "packets": 3,
+      "sensors": 255,
+      "mode": "BENCH",
+      "cause": "OK",
+      "feed_count": 13,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 0,
+      "do_values": [
+        0
+      ],
+      "isr_wrap_and_error": true
+    },
+    {
+      "case": "hse",
+      "packets": 3,
+      "sensors": 210,
+      "mode": "TRIPPED",
+      "cause": "CLOCK",
+      "feed_count": 13,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 0,
+      "do_values": [
+        0
+      ],
+      "isr_wrap_and_error": true
+    },
+    {
+      "case": "stop",
+      "packets": 63,
+      "sensors": 1,
+      "mode": "TRIPPED",
+      "cause": "STOP",
+      "feed_count": 253,
+      "frame_tx": [
+        615,
+        615
+      ],
+      "fifo_acked": 1230,
+      "do_values": [
+        0,
+        8
+      ],
+      "isr_wrap_and_error": true
+    },
+    {
+      "case": "unplug",
+      "packets": 66,
+      "sensors": 1,
+      "mode": "TRIPPED",
+      "cause": "LINK",
+      "feed_count": 265,
+      "frame_tx": [
+        657,
+        657
+      ],
+      "fifo_acked": 1314,
+      "do_values": [
+        0,
+        8
+      ],
+      "isr_wrap_and_error": true
+    },
+    {
+      "case": "silent",
+      "packets": 28,
+      "sensors": 1,
+      "mode": "TRIPPED",
+      "cause": "FEEDBACK",
+      "feed_count": 113,
+      "frame_tx": [
+        192,
+        192
+      ],
+      "fifo_acked": 383,
+      "do_values": [
+        0,
+        8
+      ],
+      "isr_wrap_and_error": true
+    }
+  ]
+}

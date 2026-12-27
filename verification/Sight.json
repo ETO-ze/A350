@@ -1,0 +1,15 @@
+{
+  "scope": "sampled rays in PARK to nominal pupil, no refraction",
+  "probes": [
+    {
+      "mode": "before",
+      "casts": 648,
+      "blocked": {}
+    },
+    {
+      "mode": "after",
+      "casts": 648,
+      "blocked": {}
+    }
+  ]
+}

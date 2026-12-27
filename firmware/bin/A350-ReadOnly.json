@@ -1,0 +1,11 @@
+{
+  "model": "STM32G474VET6",
+  "profile": "lab",
+  "recipe_tag": "00000000",
+  "flash_base": "0x08000000",
+  "image_bytes": 12828,
+  "sha256": {
+    "A350-ReadOnly.elf": "25d23457d5fb9fc31e952ce2336048ac0466cde1eb331bb969eace129f781d15",
+    "A350-ReadOnly.bin": "a29694d2baac422958e5ec70c6f412cbaa9a6ecf7a6eaff60d20a5911594cb64"
+  }
+}

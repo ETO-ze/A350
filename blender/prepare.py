@@ -39,6 +39,7 @@ def geometry(which,A):
         j=Job()
         packet['steps']=j.stages
         packet['targets']=spec.MARKS
+        packet['witness']=spec.WITNESS
         packet['dims']=[spec.SHOULDER_Z,spec.ARM,spec.FORE]
         packet['limits']=spec.LIMITS
         packet['animation']=[]
@@ -61,7 +62,7 @@ def geometry(which,A):
             for k,c in routes(j.frames[tick].q,only=active).items():
                 packet['wires'][k]['pt'].append(c.p.round(5).tolist())
         markers=cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
-        packet['markers']={str(i):cv2.aruco.generateImageMarker(markers,i,6).astype(bool).astype(int).tolist()for i in (1,2,3,4,11,12)}
+        packet['markers']={str(i):cv2.aruco.generateImageMarker(markers,i,6).astype(bool).astype(int).tolist()for i in spec.CODE_IDS}
     OUT.mkdir(parents=True,exist_ok=True)
     path=OUT/(which+'.json.gz')
     path.write_bytes(gzip.compress(json.dumps(packet,ensure_ascii=False,separators=(',',':')).encode(),compresslevel=5,mtime=0))

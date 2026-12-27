@@ -1,0 +1,13 @@
+image,tool,station,x_mm,y_mm,yaw_deg
+pick01/frame-00.png,T1,pick,,,
+pick01/frame-00.png,T2,pick,,,
+pick02/frame-00.png,T1,pick,,,
+pick02/frame-00.png,T2,pick,,,
+pick03/frame-00.png,T1,pick,,,
+pick03/frame-00.png,T2,pick,,,
+drop01/frame-00.png,T1,drop,,,
+drop01/frame-00.png,T2,drop,,,
+drop02/frame-00.png,T1,drop,,,
+drop02/frame-00.png,T2,drop,,,
+drop03/frame-00.png,T1,drop,,,
+drop03/frame-00.png,T2,drop,,,

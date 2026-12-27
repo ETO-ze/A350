@@ -1,5 +1,5 @@
 """Render the engineering timeline directly in Blender. All shot coordinates use mm.
-Open A350-Station.blend in background with this file as a command line script.
+Open A350-Station-Vision.blend in background with this file as a command line script.
 Add -- proof for one low-resolution frame at the centre of each shot. Two integers
 after -- instead select a half-open range of output frame indices for distributed jobs.
 """
@@ -47,7 +47,7 @@ def run():
     lo,hi=map(int,args[:2]) if not proof and len(args)>1 else (0,10**6)
     sc=bpy.context.scene
     if sc.frame_end!=2725 or len([o for o in sc.objects if 'harness_id'in o])!=29:
-        raise ValueError('Load A350-Station.blend first')
+        raise ValueError('Load A350-Station-Vision.blend first')
     folder=ROOT/'build'/('motion-preview' if proof else 'motion')
     folder.mkdir(exist_ok=True,parents=True)
     use_device(sc)

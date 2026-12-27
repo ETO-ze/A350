@@ -55,17 +55,23 @@ def plate_station(A):
     # Four 32 mm decals. Black code bounding square is 24 mm.
     label=Part("W02","标定贴片",plate(32,32,.2,1.8),"PETG",WHITE,"切割","哑光，贴合面去油。上表面 Z=0.2")
     for n,(x,y) in s.MARKS.items():A.put(label,0,offset(x,y),f"Mark{n}")
+    empty=Part("W03","空槽标记片",plate(16,16,.2,1.8),"PETG",WHITE,"切割",
+               "16 方形 R1.8。含胶 0.20。贴合后低于槽底 0.05。31 和 32 为进料，21 和 22 为出料")
     for k in ("T1","T2"):
         if k=="T1":w,d,h,rad,pw,pd,top,dx,dy=116,94,16,6,82,62,13,49,37
         else:w,d,h,rad,pw,pd,top,dx,dy=100,84,25,6,66,54,24.4,42,34
         # Cutter radii are smaller than the workpiece corner radii.
         raw=cut(plate(w,d,h,rad),rect(-pw/2,pw/2,-pd/2,pd/2,2.5,top,h+1))
+        assert top==s.FLOOR[k]
+        raw=cut(raw,rect(-8.5,8.5,-8.5,8.5,2.,top-.25,top+.1))
         tray=Part("W1"+k[1],k+" 定位底托",raw,"POM-C",INK,"CNC",
-                  "输入和输出各一件。以料盘底面为基准加工口袋，净规格 "+str(pw)+"×"+str(pd)+f"。支承面高 {top:g}")
+                  "输入和输出各一件。以料盘底面为基准加工口袋，净规格 "+str(pw)+"×"+str(pd)+f"。支承面高 {top:g}。中心另沉 17 方形 R2 深 0.25，供 W03")
         tray.drill(pairs(dx,dy),4.5,cb=8.4,cd=4.5)
         for n,dd in enumerate((s.PICK,s.DROP)):
             x,y,z=dd[k]
             a=A.put(tray,0,offset(x,y),f"Nest-{k}-{n+1}")
+            label_no=(30 if n==0 else 20)+int(k[1])
+            A.put(empty,0,offset(x,y,top-.25),f"Mark{label_no}")
             A.bolts(a,range(4),4,22 if k=="T1" else 30,"W01",limit=16)
     docks(A)
     camera(A)
@@ -145,8 +151,8 @@ def camera(A):
     cam.drill(cam_pattern,tap=3,face="+Y",depth=3)
     A.put(cam,0,offset(*s.CAMERA))
     A.bolts(f,range(4,7),3,8,"CAM",limit=3,note="背面装入，校核螺纹深度")
-    lens=Part("OPT","Basler C23-1628-16M 16 mm",join(cyl(19.4,-40.5,-8),cyl(14.5,-8,0)),
-              "成品",BLACK,"外购","C 口。外廓按锁紧螺钉最大 Ø38.8 预留",.078)
+    lens=Part("OPT","Basler C23-1228-16M 12 mm",cyl(19.6,-39,0),
+              "成品",BLACK,"外购","C 口。外廓含锁紧螺钉按 Ø39.2 × 39 保守预留",.078)
     A.put(lens,0,offset(*s.CAMERA))
     from .optics import add
     add(A,beam,mast)

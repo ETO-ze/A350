@@ -1,0 +1,26 @@
+{
+  "file": "A350-Station-Vision.blend",
+  "objects": 554,
+  "packed_images": 0,
+  "external_dependencies": 0,
+  "frame_range": [
+    1,
+    2725
+  ],
+  "framerate": 25,
+  "embedded_scripts": 0,
+  "cameras": 10,
+  "keyed_actions": 18,
+  "wire_pose_error_BU": 2.7e-07,
+  "machined_and_bought": 462,
+  "harnesses": 29,
+  "moving_harnesses": 6,
+  "marker_count": 10,
+  "key_pose_error_BU": 5.2e-07,
+  "camera_ndc": [
+    -0.60835,
+    -0.94681,
+    0.57949,
+    0.872
+  ]
+}

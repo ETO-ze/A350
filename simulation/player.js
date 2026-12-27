@@ -63,7 +63,7 @@ function labeling(){
  badge(extras,"01    OUT",-214,88,.1,70,14,"#324a60","#ffffff80");
  badge(extras,"02    OUT",214,88,.1,70,14,"#324a60","#ffffff80");
  sprite("T1   夹爪位",[-267,-70,193]);sprite("T2   吸具位",[267,-70,193]);
- sprite("相机    16 mm",[0,230,834]);sprite("托片输出",[-214,145,73]);sprite("试片输出",[214,145,73]);sprite("来料区",[0,266,64]);
+ sprite("相机    12 mm",[0,230,834]);sprite("托片输出",[-214,145,73]);sprite("试片输出",[214,145,73]);sprite("来料区",[0,266,64]);
  // Engraving and the limits of the working area.
  for(let [start,end,r,opacity]of [[-118,118,350,.64],[-114,114,347,.3]]){
   let pts=[];for(let i=start;i<=end;i++)pts.push(V(r*Math.sin(i*rad),r*Math.cos(i*rad),.12));
@@ -107,7 +107,7 @@ function geometry(){
 }
 const looms=[],ring=10,toolsigns=[];
 function cables(){
- for(let [k,id,size,xyz]of [["loadT1",11,18,[-24,0,-21.954]],["loadT2",12,12,[0,15,.046]]]){
+ for(let [k,id,size,xyz]of [["loadT1",11,12,[-24,0,-21.954]],["loadT2",12,12,[0,15,.046]],...Object.entries(data.witness).map(([id,[x,y,z]])=>["0",id,12,[x,y,z+.015]])]){
   let [e,b]=gradient(128,128);b.fillStyle="#ffffff";b.fillRect(0,0,128,128);b.fillStyle="#10161b";
   data.codes[id].forEach((v,i)=>{if(!v)b.fillRect(16+(i%6)*16,16+Math.floor(i/6)*16,16,16)});
   let g=new T.Mesh(new T.PlaneGeometry(size*4/3,size*4/3),new T.MeshBasicMaterial({map:texture(e)}));

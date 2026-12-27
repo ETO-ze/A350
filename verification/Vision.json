@@ -1,0 +1,155 @@
+{
+  "scope": "synthetic planar targets with lens distortion, quantization and noise",
+  "input": {
+    "status": "ready",
+    "recipe": {
+      "index": 3,
+      "values": [
+        165,
+        -108,
+        201,
+        -114,
+        128,
+        -277,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "parts": {
+      "T1": [
+        -55.83517185127716,
+        216.89211408980816,
+        0.20120043038524854
+      ],
+      "T2": [
+        54.886149167018274,
+        239.12847771435403,
+        -0.2771163935928651
+      ]
+    },
+    "frames": 3,
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12,
+      21,
+      22
+    ],
+    "max_rms_px": 0.12780944546403475,
+    "min_edge_px": 30.153460336887065
+  },
+  "delivered": {
+    "status": "delivered",
+    "recipe": null,
+    "parts": {
+      "T1": [
+        -213.99804104855772,
+        154.9932166699275,
+        0.023579753344820643
+      ],
+      "T2": [
+        214.01868159301605,
+        155.0167716187088,
+        -0.06180574136975296
+      ]
+    },
+    "frames": 3,
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12,
+      31,
+      32
+    ],
+    "max_rms_px": 0.12389880313379785,
+    "min_edge_px": 30.143071205956858
+  },
+  "translation_error_mm": [
+    0.004288253509278403,
+    0.021963309122758987
+  ],
+  "yaw_error_deg": [
+    0.019200430385248546,
+    -0.0471163935928651
+  ],
+  "negative_cases": {
+    "hidden_1": "missing anchors [1]",
+    "hidden_2": "missing anchors [2]",
+    "hidden_3": "missing anchors [3]",
+    "hidden_4": "missing anchors [4]",
+    "hidden_11": "input not positively identified T1",
+    "hidden_12": "input not positively identified T2",
+    "hidden_21": "output not positively identified T1",
+    "hidden_22": "output not positively identified T2",
+    "occluded_empty": "input not positively identified T1",
+    "occupied_output": "input not positively identified T1",
+    "not_yet_placed": "delivery out of tolerance T1",
+    "drift": "marker too close to image boundary",
+    "double_code": "duplicate code 11",
+    "spare_tag": "unexpected code 10",
+    "offset": "T1 rotated piece outside pocket allowance",
+    "angle": "T2 rotated piece outside pocket allowance",
+    "unstable": "unstable part pose T1",
+    "interrupted": "inconsistent occupancy",
+    "bad_shape": "use original 2448 x 2048 8-bit frames, fixed ROI"
+  },
+  "checker_fit": {
+    "views": 18,
+    "rms_px": 0.28301105840696617,
+    "relative_focal_error": [
+      0.0007873401579646733,
+      0.0007710807931312623
+    ],
+    "rescan": {
+      "status": "ready",
+      "recipe": {
+        "index": 3,
+        "values": [
+          153,
+          -123,
+          203,
+          -127,
+          109,
+          -278,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": {
+        "T1": [
+          -55.846957616929245,
+          216.87651839453414,
+          0.2026303259287522
+        ],
+        "T2": [
+          54.87288574758376,
+          239.10870755624856,
+          -0.2776712148705312
+        ]
+      },
+      "frames": 3,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12,
+        21,
+        22
+      ],
+      "max_rms_px": 0.12657084560035706,
+      "min_edge_px": 30.198417619567635
+    }
+  }
+}

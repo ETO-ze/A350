@@ -89,7 +89,8 @@ def graphics(sc,d,root,a,items):
                 if not white:b.block('Ink',x+(j-2.5)*pitch,y+(2.5-i)*pitch,z+.008,pitch,pitch,.016)
         piece('Aruco 4x4   |   '+str(id),b,ink,parent,0)
     for k,(u,v)in d['targets'].items():code(k,u,v,.203,24.,a['0'])
-    code(11,-24.,0.,-21.996,18.,a['loadT1'],True)
+    for k,(u,v,z)in d['witness'].items():code(k,u,v,z+.002,12.,a['0'])
+    code(11,-24.,0.,-21.996,12.,a['loadT1'],True)
     code(12,0.,15.,.004,12.,a['loadT2'],True)
     # Contained artwork only. No light or contour changes to the collision geometry.
     text('Bench / A350','A350   /   P1',(292.,-127.,.036),14.,'Silk',ink,a['0'])
@@ -209,7 +210,7 @@ def main():
             g={k:[w['pt'][i][x] for x in (0,len(w['pt'][i])//2,-1)]for k,w in d['wires'].items() if len(w['pt'])>1}
             watch[str(frame(t))]=g
         (OUT/'WireAudit.json').write_text(json.dumps(watch,separators=(',',':'))+'\n',encoding='utf8',newline='\n')
-        write(sc,'A350-Station.blend')
+        write(sc,'A350-Station-Vision.blend')
     for ix,name,tick,aspect in [(0,'Station',3500,1.14),(1,'Cell',8640,1.5),(2,'Pickup',3495,1.11),
             (3,'Arm',3500,.92),(4,'Grip',3410,1.32),(5,'Dock',2076,1.3),(6,'Vacuum',8370,1.35),
             (7,'Dress',3500,1.15),(8,'Vision',0,1.38),(9,'Guide',3500,1.30)]:

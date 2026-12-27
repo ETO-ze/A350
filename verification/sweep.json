@@ -1,7 +1,7 @@
 {
   "timestep_s": 0.01,
   "sample_count": 10897,
-  "triangles": 546414,
+  "triangles": 548418,
   "groups": 35,
   "narrow_phase": 157606,
   "accepted_interfaces": [

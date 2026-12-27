@@ -44,3 +44,11 @@ MARKS = {1:(-130.,140.), 2:(130.,140.), 3:(130.,320.), 4:(-130.,320.)}
 MARK_MM = 24.
 BASE_HOLES = [(x,y) for x in (-74.,74.) for y in (-74.,74.)]
 POSTS = [(x,y) for x in (-52.,52.) for y in (-52.,52.)]
+
+# Ten physical ArUco patterns. Empty-pocket patterns sit 0.05 below the
+# supporting surface. Their presence, not absence of a part code, proves a view.
+FLOOR={"T1":13.,"T2":24.4}
+WITNESS={n+i:(u,v,FLOOR[k]-.05) for n,slots in [(30,PICK),(20,DROP)]
+         for i,(k,(u,v,z)) in enumerate(slots.items(),1)}
+PIECES={11:("T1",12.,-24.,0.,18.),12:("T2",12.,0.,15.,26.)}
+CODE_IDS=tuple(sorted([*MARKS,*WITNESS,*PIECES]))

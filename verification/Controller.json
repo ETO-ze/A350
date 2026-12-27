@@ -1,0 +1,538 @@
+{
+  "scope": "virtual G4 control core and simulated six-motor plant only",
+  "cycles": [
+    {
+      "recipe": 1,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stages": 38,
+      "exchanges": 73830,
+      "ticks": 12350,
+      "end": "HOLD",
+      "outputs_used": 3
+    },
+    {
+      "recipe": 2,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stages": 34,
+      "exchanges": 52806,
+      "ticks": 8846,
+      "end": "HOLD",
+      "outputs_used": 5
+    },
+    {
+      "recipe": 3,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stages": 68,
+      "exchanges": 120534,
+      "ticks": 20134,
+      "end": "HOLD",
+      "outputs_used": 7
+    },
+    {
+      "recipe": 3,
+      "offsets": [
+        80,
+        -45,
+        715,
+        310,
+        390,
+        -288,
+        -237,
+        199,
+        240,
+        320
+      ],
+      "stages": 68,
+      "exchanges": 120534,
+      "ticks": 20134,
+      "end": "HOLD",
+      "outputs_used": 7
+    }
+  ],
+  "kinematics": [
+    {
+      "recipe": 1,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": 6298,
+      "max_abs_deg": 3.07e-05
+    },
+    {
+      "recipe": 2,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": 4532,
+      "max_abs_deg": 3.16e-05
+    },
+    {
+      "recipe": 3,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": 10321,
+      "max_abs_deg": 3.16e-05
+    },
+    {
+      "recipe": 3,
+      "offsets": [
+        102,
+        -235,
+        439,
+        -75,
+        410,
+        -280,
+        119,
+        -50,
+        125,
+        348
+      ],
+      "samples": 10321,
+      "max_abs_deg": 0.0002674
+    }
+  ],
+  "startup_inhibit_cases": 6,
+  "fault_count": 54,
+  "faults": {
+    "IO echo break": {
+      "fault": "FIO",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "DC fault": {
+      "fault": "POWER",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "local stop": {
+      "fault": "STOP",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "pressure switch": {
+      "fault": "AIR",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "outside guard": {
+      "fault": "PERMIT",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "seat 2 cable": {
+      "fault": "STAND",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "empty master has code": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "missing J1": {
+      "fault": "FEEDBACK",
+      "axis": 1,
+      "tick": 110,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "missing J2": {
+      "fault": "FEEDBACK",
+      "axis": 2,
+      "tick": 110,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "missing J3": {
+      "fault": "FEEDBACK",
+      "axis": 3,
+      "tick": 110,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "missing J4": {
+      "fault": "FEEDBACK",
+      "axis": 4,
+      "tick": 110,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "missing J5": {
+      "fault": "FEEDBACK",
+      "axis": 5,
+      "tick": 110,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "missing J6": {
+      "fault": "FEEDBACK",
+      "axis": 6,
+      "tick": 110,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "wrong_bus": {
+      "fault": "CAN",
+      "axis": 0,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "bad_mode": {
+      "fault": "DRIVE",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "hot": {
+      "fault": "HEAT",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "encoder": {
+      "fault": "DRIVE",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "overload": {
+      "fault": "TORQUE",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "speed": {
+      "fault": "RATE",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "position": {
+      "fault": "TRACK",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "fault_frame": {
+      "fault": "DRIVE",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "unasked": {
+      "fault": "REPLY",
+      "axis": 5,
+      "tick": 109,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "mask": {
+      "fault": "RANGE",
+      "axis": 0,
+      "tick": 90,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "unused": {
+      "fault": "RANGE",
+      "axis": 0,
+      "tick": 90,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "corner": {
+      "fault": "RANGE",
+      "axis": 0,
+      "tick": 90,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "signed_min": {
+      "fault": "RANGE",
+      "axis": 0,
+      "tick": 90,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "yaw": {
+      "fault": "RANGE",
+      "axis": 0,
+      "tick": 90,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "drop": {
+      "fault": "RANGE",
+      "axis": 0,
+      "tick": 90,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "watchdog": {
+      "fault": "LINK",
+      "axis": 0,
+      "tick": 128,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "sequence": {
+      "fault": "STALE",
+      "axis": 0,
+      "tick": 108,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "session": {
+      "fault": "STALE",
+      "axis": 0,
+      "tick": 108,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "crc": {
+      "fault": "COMMAND",
+      "axis": 0,
+      "tick": 108,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "explicit_stop": {
+      "fault": "STOP",
+      "axis": 0,
+      "tick": 108,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "start_twice": {
+      "fault": "COMMAND",
+      "axis": 0,
+      "tick": 108,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "duplicate": {
+      "fault": "STALE",
+      "axis": 0,
+      "tick": 108,
+      "previous": "EXECUTE",
+      "stage": 0
+    },
+    "unlock stuck": {
+      "fault": "TIMEOUT",
+      "axis": 0,
+      "tick": 2772,
+      "previous": "EXECUTE",
+      "stage": 3
+    },
+    "missing stand on return": {
+      "fault": "STAND",
+      "axis": 0,
+      "tick": 9206,
+      "previous": "EXECUTE",
+      "stage": 31
+    },
+    "lock air still high": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 816,
+      "previous": "EXECUTE",
+      "stage": 4
+    },
+    "wrong tool": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 3071,
+      "previous": "EXECUTE",
+      "stage": 6
+    },
+    "both tools": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 3071,
+      "previous": "EXECUTE",
+      "stage": 6
+    },
+    "no lock ball": {
+      "fault": "TIMEOUT",
+      "axis": 0,
+      "tick": 1387,
+      "previous": "EXECUTE",
+      "stage": 5
+    },
+    "gripper closed early": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 4980,
+      "previous": "EXECUTE",
+      "stage": 13
+    },
+    "seat stuck": {
+      "fault": "TIMEOUT",
+      "axis": 0,
+      "tick": 3435,
+      "previous": "EXECUTE",
+      "stage": 7
+    },
+    "vacuum too early": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 3230,
+      "previous": "EXECUTE",
+      "stage": 12
+    },
+    "vacuum timeout": {
+      "fault": "TIMEOUT",
+      "axis": 0,
+      "tick": 3818,
+      "previous": "EXECUTE",
+      "stage": 13
+    },
+    "cup leak": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 3706,
+      "previous": "EXECUTE",
+      "stage": 15
+    },
+    "lock lost": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 6836,
+      "previous": "EXECUTE",
+      "stage": 21
+    },
+    "jaw contradiction": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 7174,
+      "previous": "EXECUTE",
+      "stage": 23
+    },
+    "vacuum stuck": {
+      "fault": "TIMEOUT",
+      "axis": 0,
+      "tick": 5832,
+      "previous": "EXECUTE",
+      "stage": 20
+    },
+    "photo expired": {
+      "fault": "CAMERA",
+      "axis": 0,
+      "tick": 2100,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "not in support": {
+      "fault": "POSITION",
+      "axis": 3,
+      "tick": 46,
+      "previous": "PHOTO",
+      "stage": 0
+    },
+    "bad voltage": {
+      "fault": "POWER",
+      "axis": 2,
+      "tick": 93,
+      "previous": "CONFIGURE",
+      "stage": 0
+    },
+    "bad limit": {
+      "fault": "CONFIG",
+      "axis": 2,
+      "tick": 101,
+      "previous": "CONFIGURE",
+      "stage": 0
+    },
+    "nan position": {
+      "fault": "POSITION",
+      "axis": 2,
+      "tick": 92,
+      "previous": "CONFIGURE",
+      "stage": 0
+    }
+  },
+  "serial_recovery_reports": 10
+}

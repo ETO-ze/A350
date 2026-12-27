@@ -47,6 +47,7 @@ def bake():
     mem["pick"]=s.PICK
     mem["drop"]=s.DROP
     mem["marks"]=s.MARKS
+    mem["witness"]=s.WITNESS
     mem["markSize"]=s.MARK_MM
     mem["timing"]=len(j.frames)-1
     mem["samples"]=[]
@@ -61,7 +62,7 @@ def bake():
         mem["trail"].append([*pos[:3].round(2),f.tool])
     import cv2
     d=cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
-    mem["codes"]={k:cv2.aruco.generateImageMarker(d,k,6).astype(bool).astype(int).ravel().tolist() for k in [1,2,3,4,11,12]}
+    mem["codes"]={k:cv2.aruco.generateImageMarker(d,k,6).astype(bool).astype(int).ravel().tolist() for k in s.CODE_IDS}
     data=json.dumps(mem,separators=(",",":"),ensure_ascii=False).encode()
     z=gzip.compress(data,compresslevel=8,mtime=0)
     (WORK/"data.b64").write_text(base64.b64encode(z).decode("ascii"),encoding="ascii")
