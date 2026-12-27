@@ -32,9 +32,9 @@ def fit(A,t):
     return part.data[3]*2000
 def tables(path,name):
     with (path/(name+'.csv')).open(encoding='utf-8-sig')as f:return list(csv.reader(f))
-def main():
+def main(A=None,OUT=OUT):
     OUT.mkdir(parents=True,exist_ok=True)
-    A=build_station()
+    if A is None:A=build_station()
     du=fit(A,.35);B=body_data(A,t1=0.)
     assert .47<du<.49
     variants=list(builds())

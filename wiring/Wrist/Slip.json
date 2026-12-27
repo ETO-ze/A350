@@ -1,0 +1,13 @@
+{
+  "extra_grid_failures": 13,
+  "phase_deg": -45.0,
+  "score": 6.714368,
+  "remarks": "Local parallel offsets, mm relative to centre chord. Jacket mobility, friction, wear, interference between layers, tolerances, loose ends, non-uniform twist or branch freedom not established. Not a cut-length credit.",
+  "observed": [
+    0.0013,
+    4.856,
+    6.5325,
+    6.6636,
+    0.0049
+  ]
+}

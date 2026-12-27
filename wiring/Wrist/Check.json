@@ -1,0 +1,75 @@
+{
+  "prior_solids": 1793,
+  "guides": 74,
+  "leads": 21,
+  "total_solids": 1888,
+  "guide_pairs": 136,
+  "lead_pairs": 288,
+  "tools": 24,
+  "preinstall": 9,
+  "other_access": [],
+  "removal": [
+    [
+      "DC",
+      952,
+      0,
+      -550,
+      0,
+      9,
+      0,
+      4.7,
+      "CP01/CP01",
+      "T01-bolt"
+    ],
+    [
+      "Air",
+      126,
+      -530,
+      0,
+      0,
+      6,
+      0,
+      4.2426,
+      "CP02/CP02",
+      "Flange-Y-LB"
+    ]
+  ],
+  "errors": [],
+  "exact_invocations": 593,
+  "pairs": {
+    "H-driver/DC": 4,
+    "H-driver/H-wire": 101,
+    "H-driver/Tubes": 43,
+    "H-driver/W30": 2,
+    "H-driver/guide": 4,
+    "guides/W30": 36,
+    "guides/guide": 46,
+    "guides/guide-screw": 24,
+    "guides/liner": 10,
+    "guides/top": 20,
+    "leads/H-wire": 159,
+    "leads/SHS": 2,
+    "leads/Tubes": 95,
+    "leads/guide": 8,
+    "leads/guide-screw": 16,
+    "leads/liner": 8,
+    "removal/plate": 15
+  },
+  "p0_diameter_mm": 23.0,
+  "p0_geometric_fill_percent": 50.567,
+  "duct_fill_percent": {
+    "C81": 28.3,
+    "C82": 6.6,
+    "C89": 6.9
+  },
+  "cores": 38,
+  "minimum_additional_mm": 11.23,
+  "points": 8998,
+  "sample_minimum_surface_gap_mm": 0.15,
+  "arc_records": 139,
+  "inputs": {
+    "WireList.csv": "dad28e6c8f287967ad31b19cdf5bd64ac868316ad2e5808a20cd000322dc784c",
+    "Cut.csv": "9e852b28f92bc1759c9dd72481336f52bec028fdebb1ad16e1f0d4b272dce9ba",
+    "Duct-Fill.csv": "9b96a1e79181fcacabff1cc1851fbbfb7120bf50d6667e15d187b24fe8390f47"
+  }
+}

@@ -29,10 +29,10 @@ def bounds(A):
     for y in (-23.,23.):A.put(p,'loadT1',offset(y=y),f'Row-{y:+g}')
     print('Enclosed',len(pts),'instances',flush=True)
     return len(pts)
-def view(parts):
+def view(parts,route_fn=routes):
     F=state();snap=Job().frames[0]
     assert all(np.allclose(F[k],v)for k,v in snap.group_frames().items())
-    dress=routes(snap.q,F)
+    dress=route_fn(snap.q,F)
     report=[]
     for after in (False,True):
         if after:

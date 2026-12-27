@@ -92,7 +92,7 @@ class Lead:
     def row(self):return self.key,self.shape,self.color
 def s_path(p,q,z,mid=None):
     return [p,(*p[:2],z),*([(*mid,z)] if mid else[]),(*q[:2],z),q]
-def extensions():
+def extensions(*,q1=False):
     # Positive Y half of P0, six independent pairs, return towards the centre.
     for i in range(6):
         for j in range(2):
@@ -108,6 +108,13 @@ def extensions():
       ('EM',0.,5.42,5.6,-452,-153,24,0,'1a2431'),
       ('C02-A',3.9,8.35,3.2,-436,-150.25,24,-10,'1e938b'),
       ('SL8',5.2,4.6,3.7,-428,-146,19,-5,'8499a9')]:
+        if q1:
+            from a350.wrist import OD
+            d=OD.get(k,d)
+            u,v,z,dy={
+              'SL7':(-6.38,4.72,-159.25,0.),'C01-A':(-4.38,8.28,z,-7.75),
+              'EM':(0.,5.65,z,0.),'C02-A':(4.38,8.28,z,-11.5),
+              'SL8':(6.38,4.72,z,dy)}[k]
         p=(-510+u,-117-v,-126.);q=(x,-23.,-179.)
         yield Lead(k,k,'P0','C81',d,r,col,s_path(p,q,z,(x,p[1]+dy)))
     for k,X,Y in [('D1',-451,-13),('D2',-405,-12)]:
@@ -120,7 +127,7 @@ def extensions():
 
 def getrows(name):
     with (ROOT/'wiring'/'Cabinet'/(name+'.csv')).open(encoding='utf-8-sig')as f:return list(csv.reader(f))[1:]
-def wire_lengths(traces):
+def wire_lengths(traces,*,arm=None):
     planning={r[0]:r for r in getrows('Cut')}
     ports=PORT.copy()
     for a in traces:
@@ -134,6 +141,7 @@ def wire_lengths(traces):
     for a in traces:
         cut=planning[a.cut]
         up,old,slack,prep=map(float,cut[5:9])
+        up=(arm or {}).get(a.cut,up)
         legs=[]
         for w in getrows('WireList'):
             if w[4]!=a.cut or (a.stop=='C88'and w[0]!=a.key):continue

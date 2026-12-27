@@ -1,0 +1,265 @@
+{
+  "scope": "Q1-B. Changed P4 vs all bodies at 10 ms. Rechecked branch pairs at 100 ms. Rotation of clamp reference normals relative to parallel transport, estimated equal distribution by length. Not an elastic or service limit.",
+  "runs": [
+    {
+      "branch_samples": 1256,
+      "branch_step_mm": 1.0,
+      "branch_time_s": 0.1,
+      "closest_branch": "M5",
+      "closest_tick": 5246,
+      "surface_mm": 7.8981,
+      "angles": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P4-old"
+      ],
+      "R4_mm": 26.26765,
+      "extremes": [
+        [
+          179.979423,
+          180.018259
+        ],
+        [
+          -1.945432,
+          7.894942
+        ],
+        [
+          5.081116,
+          21.920618
+        ],
+        [
+          -128.419628,
+          -123.478091
+        ],
+        [
+          179.95541,
+          179.994249
+        ],
+        [
+          -149.830462,
+          -107.625861
+        ]
+      ],
+      "job": 0,
+      "samples": 12186,
+      "contacts": {},
+      "tag": "47d8b840c456cdd48654bfb3b2944e0b6629aebe6848e609c07ac5a0e2f8b13c",
+      "interval_s": 0.01,
+      "q5": [
+        -104.42422081325569,
+        -61.52096634416061
+      ]
+    },
+    {
+      "branch_samples": 902,
+      "branch_step_mm": 1.0,
+      "branch_time_s": 0.1,
+      "closest_branch": "M5",
+      "closest_tick": 3552,
+      "surface_mm": 7.6655,
+      "angles": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P4-old"
+      ],
+      "R4_mm": 26.2677,
+      "extremes": [
+        [
+          179.979423,
+          179.997695
+        ],
+        [
+          -3.244751,
+          7.894942
+        ],
+        [
+          5.081116,
+          21.057943
+        ],
+        [
+          -128.419628,
+          -123.478091
+        ],
+        [
+          179.95541,
+          179.973685
+        ],
+        [
+          -158.642125,
+          -107.625861
+        ]
+      ],
+      "job": 1,
+      "samples": 8698,
+      "contacts": {},
+      "tag": "47d8b840c456cdd48654bfb3b2944e0b6629aebe6848e609c07ac5a0e2f8b13c",
+      "interval_s": 0.01,
+      "q5": [
+        -104.42422081325569,
+        -52.88329436451474
+      ]
+    },
+    {
+      "branch_samples": 2041,
+      "branch_step_mm": 1.0,
+      "branch_time_s": 0.1,
+      "closest_branch": "M5",
+      "closest_tick": 14704,
+      "surface_mm": 7.6655,
+      "angles": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P4-old"
+      ],
+      "R4_mm": 26.26763,
+      "extremes": [
+        [
+          179.979423,
+          180.018259
+        ],
+        [
+          -3.244751,
+          7.894942
+        ],
+        [
+          5.081116,
+          21.920618
+        ],
+        [
+          -128.419631,
+          -123.478091
+        ],
+        [
+          179.95541,
+          179.994249
+        ],
+        [
+          -158.642125,
+          -107.625861
+        ]
+      ],
+      "job": 2,
+      "samples": 19850,
+      "contacts": {},
+      "tag": "47d8b840c456cdd48654bfb3b2944e0b6629aebe6848e609c07ac5a0e2f8b13c",
+      "interval_s": 0.01,
+      "q5": [
+        -104.42422081325569,
+        -52.88329436451474
+      ]
+    },
+    {
+      "branch_samples": 2041,
+      "branch_step_mm": 1.0,
+      "branch_time_s": 0.1,
+      "closest_branch": "M5",
+      "closest_tick": 14704,
+      "surface_mm": 7.667,
+      "angles": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P4-old"
+      ],
+      "R4_mm": 26.26763,
+      "extremes": [
+        [
+          179.979423,
+          180.018259
+        ],
+        [
+          -3.283306,
+          7.894942
+        ],
+        [
+          5.081116,
+          21.928583
+        ],
+        [
+          -128.419628,
+          -123.478091
+        ],
+        [
+          179.95541,
+          179.994249
+        ],
+        [
+          -158.587258,
+          -107.625861
+        ]
+      ],
+      "job": 3,
+      "samples": 19850,
+      "contacts": {},
+      "tag": "47d8b840c456cdd48654bfb3b2944e0b6629aebe6848e609c07ac5a0e2f8b13c",
+      "interval_s": 0.01,
+      "q5": [
+        -104.42422081325569,
+        -52.93738242649803
+      ]
+    },
+    {
+      "branch_samples": 1156,
+      "branch_step_mm": 1.0,
+      "branch_time_s": 0.1,
+      "closest_branch": "M5",
+      "closest_tick": 8163,
+      "surface_mm": 7.6655,
+      "angles": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P4-old"
+      ],
+      "R4_mm": 26.26763,
+      "extremes": [
+        [
+          179.979423,
+          180.018259
+        ],
+        [
+          -3.244751,
+          7.894942
+        ],
+        [
+          5.081116,
+          39.906971
+        ],
+        [
+          -128.419631,
+          -123.478091
+        ],
+        [
+          179.95541,
+          179.994249
+        ],
+        [
+          -158.642125,
+          -107.625861
+        ]
+      ],
+      "job": 4,
+      "samples": 10897,
+      "contacts": {},
+      "tag": "47d8b840c456cdd48654bfb3b2944e0b6629aebe6848e609c07ac5a0e2f8b13c",
+      "interval_s": 0.01,
+      "q5": [
+        -104.42422081325569,
+        -52.88329436451474
+      ]
+    }
+  ]
+}

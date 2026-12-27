@@ -1,7 +1,7 @@
 """A350 one-shot inspection / teaching / offline replay / serial link."""
 from pathlib import Path
 import argparse,json,sys
-from . import spec
+from . import spec,loom
 from .vision import inspect,read,write
 from .teaching import frames,learn,replay,commissioned,holdout,measured_views
 from .recipe import NAMES
@@ -16,6 +16,7 @@ def parse(argv=None):
     seat_command(commands)
     from .quote import command as quote_command
     quote_command(commands)
+    loom.command(commands)
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
     d.add_argument("--out",type=Path)
     d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
@@ -58,13 +59,22 @@ def demo(out=None,fixture='P1'):
     plan,j=replay(cal,teach,frames([src/"Input.png"]))
     delivered=inspect(cal,frames([src/"Output.png"]),teach["destination"],after=3)
     assert j and plan["status"]=="ready"and delivered["status"]=="delivered"
+    check=loom.check_job(j)
+    if check['rejected']:raise ValueError(('Q1-B',check['first']))
     j.write(out)
-    log={"mode":"synthetic","picked":plan,"delivered":delivered,"trajectory":str(out/"cycle.csv")}
+    log={"dress":check,"mode":"synthetic","picked":plan,"delivered":delivered,"trajectory":str(out/"cycle.csv")}
     write(out/"Report.json",log)
     return log
 def main(argv=None):
     a=parse(argv);k=a.action
     if k=="demo":d=demo(a.out,a.fixture)
+    elif k=='dress':
+        d=loom.screen(loom.load(a.cycle) if a.cycle else [a.pose])
+        if a.save:
+            if a.cycle and a.cycle.resolve()==a.save.resolve():raise ValueError('choose another path for JSON')
+            write(a.save,d)
+        dump(d)
+        return 0 if d['status']=='within_screen' else 2
     elif k=='quote':
         from .quote import run as quote_run
         d=quote_run(a)
@@ -97,7 +107,14 @@ def main(argv=None):
         d=learn(cal,measured_views(cal,a.images))
     elif k=="replay":
         d,j=replay(read(a.cal),read(a.teach),frames(a.images),a.scale)
-        if j:j.write(a.out)
+        if j:
+            d['dress']=loom.check_job(j)
+            if d['dress']['rejected']:
+                d['status']='hold'
+                write(a.out/'Report.json',d)
+                dump(d)
+                return 2
+            j.write(a.out)
         write(a.out/"Report.json",d)
     elif k=="watch":
         from .live import watch

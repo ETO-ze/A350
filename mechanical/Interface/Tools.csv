@@ -1,0 +1,11 @@
+﻿ref,enter,envelope,stage,after_mount
+Q61.01,+Y,D6.5 x 90,before M01,M8M T1-M8
+Q61.02,+Y,D6.5 x 90,before M01,M8M T1-M8
+Q62.01,+X,D6.5 x 90,before tying tubes,clear
+Q62.01,+Z,AF5.5 / W11 x 2.55,before tying tubes,clear
+Q62.02,+X,D6.5 x 90,before tying tubes,clear
+Q62.02,+Z,AF5.5 / W11 x 2.55,before tying tubes,clear
+M01.01,+Y,D5.5 x 70,before master,OEM to confirm
+M01.02,+Y,D5.5 x 70,before master,OEM to confirm
+M01.03,+Y,D5.5 x 70,before master,OEM to confirm
+M01.04,+Y,D5.5 x 70,before master,OEM to confirm

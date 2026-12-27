@@ -7,8 +7,8 @@ from .cabinet_layout import xy
 from .geometry import reduced
 from .projection import read_step
 import ezdxf,gzip,hashlib,sys
-def save(name,headers,rows):
-    writecsv(D/(name+'.csv'),headers.split(),rows)
+def save(name,headers,rows,folder=D):
+    writecsv(folder/(name+'.csv'),headers.split(),rows)
 def stock(p):
     seq=[]
     blocks={r.part.code:r.part for r in p}
@@ -59,7 +59,7 @@ def diagram():
             assert abs(vol-frac*props(bit)[0])<.0001
     save('Taps','孔位 世界X 世界Y 入口Z 进刀 底孔径 有效底孔深 螺纹 名义旋入 底孔最近边距_mm 实测攻深 紧固记录 复核人',dr)
 
-def bodies(rows):
+def bodies(rows,folder=D):
     # Section split at Z -126, looking down. Ring clearance measured before wrapping.
     pts=[]
     for k,r in hoses().items():
@@ -75,9 +75,9 @@ def bodies(rows):
         closest=min((math.hypot(x-a,y-b)-r-s,h)for h,a,b,_,s,_ in pts if h!=k)
         assert abs(z-z0)<1e-6 and closest[0]>=.1 and clearance>.49,(k,closest,clearance)
         out.append([k,n,*np.round([x,y,x-x0,y-y0,2*r,clearance],3),closest[1],round(closest[0],3)])
-    save('P0','线号 组号 X Y 相对X 相对Y OD_mm 至包络_mm 相邻编号 邻距_mm',out)
+    save('P0','线号 组号 X Y 相对X 相对Y OD_mm 至包络_mm 相邻编号 邻距_mm',out,folder)
     return round(sum(r**2 for *_,r,_ in pts)/11.5**2*100.,3)
-def geometry(p,rows,cache):
+def geometry(p,rows,cache,folder=D):
     w=Witness(build())
     for key in UNITS:
         for n,s in readunit(key,cache).items():w.add(n,key,s)
@@ -120,16 +120,16 @@ def geometry(p,rows,cache):
             if w.unit[hit[2]]!='H-wire':w.errors.append(hit)
             more.append([k,14.5,120,hit[2],'先装立柱'])
     assert not w.errors,w.errors[:20]
-    save('Tools','钉位 X Y 验证直径_mm 验证深度_mm 接毕后遮挡 建议',tool)
-    save('OtherAccess','钉位 验证直径_mm 验证深度_mm 附加遮挡 建议',more)
+    save('Tools','钉位 X Y 验证直径_mm 验证深度_mm 接毕后遮挡 建议',tool,folder)
+    save('OtherAccess','钉位 验证直径_mm 验证深度_mm 附加遮挡 建议',more,folder)
     return dict(prior_solids=1793,guides=len(p),leads=len(rows),total_solids=len(w.all),guide_pairs=before,
        lead_pairs=exact,tools=len(tool),preinstall=sum(bool(v[-2])for v in tool),
        other_access=more,removal=motion[:2],errors=w.errors,exact_invocations=sum(w.stats.values()),
        pairs={s+'/'+k:n for (s,k),n in sorted(w.stats.items())})
 
-def documents(p,rows):
+def documents(p,rows,folder=D,*,arm=None,blob_name="transfer"):
     info=[];arcs=[];mesh=[];wire=[]
-    save('Hangers','口号 件号 中心X 中心Y 中心Z 局部X方位角 缆线方位角 中心高',[[k,'H04'if k=='V1'else'H05',round(x,5),round(y,5),z,round(math.degrees(a),6),round(math.degrees(a)+90,6),-98-z]for k,x,y,z,a in spans()])
+    save('Hangers','口号 件号 中心X 中心Y 中心Z 局部X方位角 缆线方位角 中心高',[[k,'H04'if k=='V1'else'H05',round(x,5),round(y,5),z,round(math.degrees(a),6),round(math.degrees(a)+90,6),-98-z]for k,x,y,z,a in spans()],folder)
     actual=[]
     for k,d in (hoses()|cables()).items():
         a=np.column_stack((-310-d.points[:,2],580-d.points[:,0],-150-d.points[:,1]))
@@ -156,15 +156,15 @@ def documents(p,rows):
         tri=idx.ravel()[f]
         tri=tri[(tri[:,0]!=tri[:,1])&(tri[:,1]!=tri[:,2])&(tri[:,0]!=tri[:,2])]
         mesh.append(dict(id=o.name,part=o.part.code,hex=o.part.color,kind=o.kind,v=q.tolist(),f=tri.tolist()))
-    blob=ROOT/'build'/'blender'/'transfer.json.gz'
+    blob=ROOT/'build'/'blender'/(blob_name+'.json.gz')
     blob.parent.mkdir(exist_ok=True,parents=True)
     blob.write_bytes(gzip.compress(json.dumps(dict(guides=mesh,wires=wire),separators=(',',':')).encode(),compresslevel=6,mtime=0))
-    save('Leads','id cut start end X0 Y0 Z0 X1 Y1 Z1 U1 V1 N1 OD_mm R_mm segment_mm near sample_gap_mm',info)
-    save('Paths','id index type X0 Y0 Z0 Xm Ym Zm X1 Y1 Z1',arcs)
-    details,budget=wire_lengths(rows)
+    save('Leads','id cut start end X0 Y0 Z0 X1 Y1 Z1 U1 V1 N1 OD_mm R_mm segment_mm near sample_gap_mm',info,folder)
+    save('Paths','id index type X0 Y0 Z0 Xm Ym Zm X1 Y1 Z1',arcs,folder)
+    details,budget=wire_lengths(rows,arm=arm)
     assert len(details)==len({r[0]for r in details})==38 and all(x[-1]>=10. for x in budget)
-    save('Cores','线号 轨迹 下料号 A端 B端 线槽 机上 穿台 台下 槽内估值 至端合计 原备料 余量',details)
-    save('Reserve','轨迹 下料号 线号数 台上 原柜侧 新柜侧估值 差值 原预留 原备料 余量 预留以外',budget)
+    save('Cores','线号 轨迹 下料号 A端 B端 线槽 机上 穿台 台下 槽内估值 至端合计 原备料 余量',details,folder)
+    save('Reserve','轨迹 下料号 线号数 台上 原柜侧 新柜侧估值 差值 原预留 原备料 余量 预留以外',budget,folder)
     return {'cores':len(details),'minimum_additional_mm':min(r[-1]for r in budget),'points':sum(len(r['v'])for r in wire),
             'sample_minimum_surface_gap_mm':min(r[-1]for r in info),'arc_records':len(arcs)}
 def main():

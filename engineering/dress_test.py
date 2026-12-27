@@ -93,7 +93,10 @@ def crossings(R,F):
         i,j=np.nonzero(cdist(m,l)<size)
         if len(i) and not np.all(splice(a,b,x[-1],y[-1],x[i],y[j])):yield a+' / '+b
 
-def check(stride=60,parts=None,only=None,pad=0.,write=False,job=None):
+def check(stride=60,parts=None,only=None,pad=0.,write=False,job=None,*,route_fn=None,mates=None,branch_stride=10):
+    dispatch=route_fn or routes
+    accepted={**MATES,**(mates or {})}
+    if branch_stride<1:raise ValueError('branch_stride')
     if parts is None:parts=geometry()
     if job is None:job=Job()
     g={k:bvh(v) for k,v in parts.items()}
@@ -105,8 +108,8 @@ def check(stride=60,parts=None,only=None,pad=0.,write=False,job=None):
         snap=job.frames[tick]
         F=snap.group_frames(job.pick,job.drop,job.angles)
         for k,(b,_) in g.items():b.setTransform(fcl.Transform(F[k][:3,:3],F[k][:3,3]))
-        rts=routes(snap.q,F,only=only,n=9)
-        if tick%10==0 or tick==ticks[-1]:
+        rts=dispatch(snap.q,F,only=only,n=9)
+        if tick%branch_stride==0 or tick==ticks[-1]:
             pairs+=1
             for k in crossings(rts,F):
                 bad.setdefault(k,[tick,tick])[1]=tick
@@ -125,7 +128,7 @@ def check(stride=60,parts=None,only=None,pad=0.,write=False,job=None):
                 if count:
                     for contact in result.contacts:
                         name=names[contact.b2]
-                        if name in (MATES.get(id,id),):continue
+                        if name == accepted.get(id,id):continue
                         tag=id+' / '+name
                         if tag not in bad:bad[tag]=[tick,tick]
                         else:bad[tag][1]=tick

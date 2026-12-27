@@ -1,0 +1,101 @@
+{
+  "runs": [
+    {
+      "case": 0,
+      "program": 1,
+      "samples": 12186,
+      "gap_mm": 6.22245,
+      "tick": 3710
+    },
+    {
+      "case": 1,
+      "program": 2,
+      "samples": 8698,
+      "gap_mm": 6.22245,
+      "tick": 1890
+    },
+    {
+      "case": 2,
+      "program": 3,
+      "samples": 19850,
+      "gap_mm": 6.22245,
+      "tick": 3710
+    },
+    {
+      "case": 3,
+      "program": 3,
+      "samples": 19850,
+      "gap_mm": 6.22245,
+      "tick": 3710
+    },
+    {
+      "case": 4,
+      "program": "film",
+      "samples": 10897,
+      "gap_mm": 4.56169,
+      "tick": 415
+    }
+  ],
+  "probe": {
+    "revision": "Q1-B",
+    "samples": 486,
+    "scope": "Cold loop screening at supplied samples only. No collision, motion or safety clearance.",
+    "range_deg": [
+      [
+        -103.0,
+        116.0
+      ],
+      [
+        61.0,
+        88.0
+      ],
+      [
+        -106.0,
+        -53.0
+      ],
+      [
+        -12.0,
+        20.0
+      ],
+      [
+        -106.0,
+        -51.0
+      ],
+      [
+        -116.0,
+        103.0
+      ]
+    ],
+    "outside_by_axis": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P3_checked": 486,
+    "P3_rejects": 14,
+    "P3_chord_only": 1,
+    "P3_limit_margin_mm": -5.43654,
+    "P3_closest_tick": 485,
+    "rejected": 14,
+    "status": "hold",
+    "first": {
+      "tick": 431,
+      "joints_deg": [
+        0.0,
+        70.0,
+        -59.0,
+        20.0,
+        -79.0,
+        0.0
+      ],
+      "reason": "P3 insufficient form range",
+      "axes": [
+        "J3",
+        "J4"
+      ]
+    }
+  }
+}

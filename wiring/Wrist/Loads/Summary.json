@@ -1,0 +1,130 @@
+{
+  "scope": "9 R1 loads, 4 paths. Same SI rigid inverse dynamics and reference assumptions as verification/Forces.csv. Includes two 0.35 mm shims. No braking, transfer impacts, pressure loss, friction, rotor inertia, gearbox, finger motion or thermal acceptance. Edge350 is gravity only at (0,350).",
+  "paired_shims_g": 0.481478,
+  "tool_T1_kg": 0.565251,
+  "cases": 36,
+  "axes": {
+    "J1": {
+      "peak_Nm": 0.19904,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "return_arc",
+      "max_cycle_rms_Nm": 0.04393,
+      "rms_case": [
+        "film",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 17.943,
+      "edge_gravity_Nm": 0.0,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 0.0,
+      "delta_edge_scaled_Nm": 0.0,
+      "delta_peak_Nm": 0.00225
+    },
+    "J2": {
+      "peak_Nm": 9.69982,
+      "case": [
+        "film",
+        "300g"
+      ],
+      "stage": "pre_place",
+      "max_cycle_rms_Nm": 7.85611,
+      "rms_case": [
+        "corrected",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 1.47278,
+      "edge_gravity_Nm": 13.44878,
+      "edge_setup": "300g",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 18.82829,
+      "delta_edge_scaled_Nm": 0.19335,
+      "delta_peak_Nm": 0.08037
+    },
+    "J3": {
+      "peak_Nm": 6.34306,
+      "case": [
+        "film",
+        "300g"
+      ],
+      "stage": "pre_place",
+      "max_cycle_rms_Nm": 5.06931,
+      "rms_case": [
+        "corrected",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 1.2387,
+      "edge_gravity_Nm": 6.3152,
+      "edge_setup": "300g",
+      "edge_height_mm": 355.0,
+      "edge_scaled_Nm": 8.84128,
+      "delta_edge_scaled_Nm": 0.09572,
+      "delta_peak_Nm": 0.04869
+    },
+    "J4": {
+      "peak_Nm": 0.37604,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "inspect",
+      "max_cycle_rms_Nm": 0.17269,
+      "rms_case": [
+        "T1",
+        "P11-empty"
+      ],
+      "reference_over_1_4_peak": 9.49743,
+      "edge_gravity_Nm": 0.0486,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 355.0,
+      "edge_scaled_Nm": 0.06804,
+      "delta_edge_scaled_Nm": -0.05099,
+      "delta_peak_Nm": 0.00711
+    },
+    "J5": {
+      "peak_Nm": 0.15688,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "park_arc",
+      "max_cycle_rms_Nm": 0.09016,
+      "rms_case": [
+        "film",
+        "300g"
+      ],
+      "reference_over_1_4_peak": 22.76563,
+      "edge_gravity_Nm": 0.11034,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 0.15448,
+      "delta_edge_scaled_Nm": 0.03366,
+      "delta_peak_Nm": 0.04434
+    },
+    "J6": {
+      "peak_Nm": 0.03051,
+      "case": [
+        "film",
+        "P11-empty"
+      ],
+      "stage": "inspect",
+      "max_cycle_rms_Nm": 0.00369,
+      "rms_case": [
+        "film",
+        "P11-empty"
+      ],
+      "reference_over_1_4_peak": 37.45694,
+      "edge_gravity_Nm": 0.0,
+      "edge_setup": "P11-empty",
+      "edge_height_mm": 304.0,
+      "edge_scaled_Nm": 0.0,
+      "delta_edge_scaled_Nm": 0.0,
+      "delta_peak_Nm": 0.01413
+    }
+  },
+  "hardware": "Q1-B. A62Q, Q61-63, fasteners and two 10 g inline pairs. Unchanged lumped wire masses. M01 mass and pressure parts still provisional.",
+  "extra_J6_g": 47.241531
+}

@@ -244,7 +244,7 @@ def inventory():
         w,g,c,s,b=sockets.get(n,('空','—','—','—','—'))
         rows.append([n,w,b,c,s,*[fmt(v)for v in p],j,extra])
     return sorted(rows,key=lambda x:(x[8],float(x[5]),x[0]))
-def electrical():
+def electrical(*,jacket=None):
     verify();validate_ends(WIRES)
     lengths,usage=harnesses()
     rows=[];report=[];maxes=defaultdict(dict)
@@ -267,6 +267,7 @@ def electrical():
             lengths[tag]=[n,a,b,1,s,0,round(dist,2),prep,L,'毛坯',op,rem]
             od={'0.34':2.1,'0.5':2.3,'1.0':2.8,'1.5':3.3,'2.5':4.0,'18':2.7}[s.split()[0]]
         rows.append([n,g,a,b,tag,s,L,op,rem])
+        if jacket:od=jacket.get(c,od)
         if dist:
             report.append([n,tag,fmt(dist),op])
             for k in op.split():

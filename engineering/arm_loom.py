@@ -52,10 +52,10 @@ def reversal(c,p,r,n):
     if not pipe.IsDone() or not valid(pipe.Shape()):raise ValueError(c.name)
     return reduced(pipe.Shape())
 
-def reference():
+def reference(route_fn=routes):
     F=carrying();q=ik_vertical(F["6"][:3,3])
     res=[];rows=[];ticks=[]
-    for c in routes(q,F).values():
+    for c in route_fn(q,F).values():
         P=apply(F[c.frame],c.p);r=c.radius
         if c.name in ('P1','P5'):
             sh=reversal(c,P,r,40)

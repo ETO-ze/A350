@@ -1,0 +1,283 @@
+{
+  "samples": 71481,
+  "limits": "Nominal Q1 at side=0 mm, master port 5 offset 10.5 mm. W11 with P11 plus 2 guard rows, WB1 with S2 + FIO envelopes. No sag, tolerance, forces, clamp retention, pneumatic operating states or between-sample proof.",
+  "runs": [
+    {
+      "tag": "d06126be6f8e23edbe3daed6bebb2607d6080fff7dc288630568acac4e74c09e",
+      "program": 1,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": 12186,
+      "step_s": 0.01,
+      "seat": {
+        "in_or_at_pocket": 10687,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "extra": 66,
+      "W11": {
+        "timestep_s": 0.01,
+        "sample_count": 12186,
+        "triangles": 557318,
+        "groups": 35,
+        "narrow_phase": 203515,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "QC-M / T1-QC"
+        ],
+        "other_contacts": {}
+      },
+      "WB1": {
+        "timestep_s": 0.01,
+        "sample_count": 12186,
+        "triangles": 571722,
+        "groups": 35,
+        "narrow_phase": 203376,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "QC-M / T1-QC"
+        ],
+        "other_contacts": {}
+      },
+      "dress": {},
+      "branch_interval_s": 0.1
+    },
+    {
+      "tag": "d06126be6f8e23edbe3daed6bebb2607d6080fff7dc288630568acac4e74c09e",
+      "program": 2,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": 8698,
+      "step_s": 0.01,
+      "seat": {
+        "in_or_at_pocket": 8698,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "extra": 66,
+      "W11": {
+        "timestep_s": 0.01,
+        "sample_count": 8698,
+        "triangles": 557318,
+        "groups": 35,
+        "narrow_phase": 124131,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "WB1": {
+        "timestep_s": 0.01,
+        "sample_count": 8698,
+        "triangles": 571722,
+        "groups": 35,
+        "narrow_phase": 124131,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "dress": {},
+      "branch_interval_s": 0.1
+    },
+    {
+      "tag": "d06126be6f8e23edbe3daed6bebb2607d6080fff7dc288630568acac4e74c09e",
+      "program": 3,
+      "correction": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": 19850,
+      "step_s": 0.01,
+      "seat": {
+        "in_or_at_pocket": 18351,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "extra": 66,
+      "W11": {
+        "timestep_s": 0.01,
+        "sample_count": 19850,
+        "triangles": 557318,
+        "groups": 35,
+        "narrow_phase": 311658,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T1-QC",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "WB1": {
+        "timestep_s": 0.01,
+        "sample_count": 19850,
+        "triangles": 571722,
+        "groups": 35,
+        "narrow_phase": 311519,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T1-QC",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "dress": {},
+      "branch_interval_s": 0.1
+    },
+    {
+      "tag": "d06126be6f8e23edbe3daed6bebb2607d6080fff7dc288630568acac4e74c09e",
+      "program": 3,
+      "correction": [
+        80,
+        -45,
+        715,
+        310,
+        390,
+        -288,
+        -237,
+        199,
+        240,
+        320
+      ],
+      "samples": 19850,
+      "step_s": 0.01,
+      "seat": {
+        "in_or_at_pocket": 18351,
+        "min_side_margin_mm": 0.82487,
+        "min_z_mm": 0.0
+      },
+      "extra": 66,
+      "W11": {
+        "timestep_s": 0.01,
+        "sample_count": 19850,
+        "triangles": 557318,
+        "groups": 35,
+        "narrow_phase": 311772,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T1-QC",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "WB1": {
+        "timestep_s": 0.01,
+        "sample_count": 19850,
+        "triangles": 571722,
+        "groups": 35,
+        "narrow_phase": 311633,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T1-QC",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "dress": {},
+      "branch_interval_s": 0.1
+    },
+    {
+      "tag": "d06126be6f8e23edbe3daed6bebb2607d6080fff7dc288630568acac4e74c09e",
+      "program": "film",
+      "correction": null,
+      "samples": 10897,
+      "step_s": 0.01,
+      "seat": {
+        "in_or_at_pocket": 10147,
+        "min_side_margin_mm": 1.5,
+        "min_z_mm": 0.0
+      },
+      "extra": 66,
+      "W11": {
+        "timestep_s": 0.01,
+        "sample_count": 10897,
+        "triangles": 557318,
+        "groups": 35,
+        "narrow_phase": 160431,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T1-QC",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "WB1": {
+        "timestep_s": 0.01,
+        "sample_count": 10897,
+        "triangles": 571722,
+        "groups": 35,
+        "narrow_phase": 160363,
+        "accepted_interfaces": [
+          "Nest-T1-1 / P01",
+          "P02 / hook-L",
+          "P02 / hook-R",
+          "P03 / pad-1",
+          "P03 / pad-2",
+          "QC-M / T1-QC",
+          "QC-M / T2-QC"
+        ],
+        "other_contacts": {}
+      },
+      "dress": {},
+      "branch_interval_s": 0.1
+    }
+  ]
+}
