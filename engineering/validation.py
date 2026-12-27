@@ -18,7 +18,7 @@ def state(q=None,tool="none",jaw=0.,pickup=None,**kw):
         F["load"+k]=offset(*p)
     return F
 
-def bolt_check(A,F):
+def bolt_check(A,F,allowed_exit=None):
     checks=[]
     for b in A.screws:
         a=A.items[b["id"]]
@@ -33,9 +33,16 @@ def bolt_check(A,F):
             rec.append((np.linalg.norm(delta),k,h.depth))
         if not rec:raise ValueError(("receiver",b["id"],t.name,pop,L[:3,2]))
         err,k,depth=min(rec)
-        if err>.025 or b["engagement"]>depth+.0001:
+        over=(allowed_exit if allowed_exit is not None else getattr(A,'allowed_exit',{})).get(t.name,0.)
+        if over and not t.part.holes[k-1].through:raise ValueError('blind thread cannot project')
+        if err>.025 or b["engagement"]>depth+over+.0001:
             raise ValueError((b["id"],t.name,k,err,depth,b,pop))
-        checks.append({**b,"receiving_hole":k,"axis_delta_mm":round(err,6)})
+        row={**b,"receiving_hole":k,"axis_delta_mm":round(err,6)}
+        if hasattr(A,'allowed_exit'):
+            row["projection_mm"]=round(max(b['engagement']-depth,0.),5)
+            row["engagement"]=min(b['engagement'],depth)
+            row["max_depth"]=min(depth,b["max_depth"]) if b['max_depth'] else depth
+        checks.append(row)
     return checks
 
 def overlap(A,F,min_volume=.001,fixed=True,groups=None,verbose=True):

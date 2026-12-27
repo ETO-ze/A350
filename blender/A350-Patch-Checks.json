@@ -1,0 +1,24 @@
+{
+  "file": "A350-Patch.blend",
+  "objects": 994,
+  "packed_images": 12,
+  "external_dependencies": 0,
+  "frame_range": [
+    1,
+    230
+  ],
+  "framerate": 25,
+  "embedded_scripts": 0,
+  "cameras": 11,
+  "keyed_actions": 9,
+  "components": 510,
+  "structure": 190,
+  "bundles": 23,
+  "field_cores": 44,
+  "camera_ndc": [
+    -0.74937,
+    -0.78463,
+    0.80874,
+    0.70277
+  ]
+}

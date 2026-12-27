@@ -1,0 +1,9 @@
+{
+  "pairs_exact": 454,
+  "appendages": 100,
+  "conflicts": [],
+  "installed_parts": 190,
+  "wire_ends": 44,
+  "terminal_blocks": 44,
+  "note": "Terminal and wire entry locations are service envelopes. Dress to the actual clamp. Nominal paths stop on the console side of the terminals."
+}

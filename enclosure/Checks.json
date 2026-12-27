@@ -1,0 +1,14 @@
+{
+  "self_made": 19,
+  "PCBA_envelopes": 510,
+  "structural_items": 109,
+  "fasteners_checked": 40,
+  "volume_hits_over_0.001_mm3": 0,
+  "excluded": "Component-to-component checks within purchased board envelopes are outside the chassis check.",
+  "mount_plane_z_mm": 14,
+  "ceiling_z_mm": 49,
+  "ceiling_above_max_component_mm": {
+    "S2": 21.9,
+    "FIO": 11.2
+  }
+}

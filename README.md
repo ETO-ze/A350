@@ -16,10 +16,19 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
+| [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
+| [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
+| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 板上元件、线束和接线排分组，230 帧拆盖动画 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
 | [仿真与拆解](simulation/) · [原始轨迹](simulation/data/) | 11 个阶段、73 个动作段。视频、交互页面和轨迹来自同一套关节与零件数据 |
 | [验证记录](verification/) | 关节原厂 STEP 对比、装配体积、逐点碰撞和负荷估算。详列检查的边界 |
 | [最初的概念包](https://github.com/ETO-ze/A350/releases/tag/concept-01) · [五页方案](concept/A350-Design.pdf) | 独立保存原版 30 项资料。概念版的尺寸、预算和轨迹只用于追溯 |
+
+### 控制与接线
+
+![控制盒与端子底板](docs/images/Patch.png)
+
+左侧 S2 保留六层、绿色阻焊和两面装件。右侧 FIO1 为独立的两层现场接口板，接 24 V 阀和传感器。两块板都提供嘉立创 EDA 专业版原始工程。控制盒用两只深红色尼龙上罩，便于分别拆检。端子底板可以单独加工，已接到控制板的一侧可按 [开盖俯视图](docs/images/PatchPlan.png) 逐根核对。
 
 ### 350 mm 与 300 g 的含义
 

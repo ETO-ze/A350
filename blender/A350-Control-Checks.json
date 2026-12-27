@@ -1,0 +1,23 @@
+{
+  "file": "A350-Control.blend",
+  "objects": 770,
+  "packed_images": 12,
+  "external_dependencies": 0,
+  "frame_range": [
+    1,
+    230
+  ],
+  "framerate": 25,
+  "embedded_scripts": 0,
+  "cameras": 7,
+  "keyed_actions": 9,
+  "components": 510,
+  "structure": 109,
+  "bundles": 23,
+  "camera_ndc": [
+    -0.75845,
+    -0.9595,
+    0.79194,
+    0.7667
+  ]
+}
