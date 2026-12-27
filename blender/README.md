@@ -32,3 +32,21 @@ blender -b --factory-startup --disable-autoexec blender/A350-Patch.blend --pytho
 ~~~
 
 构建脚本在后台创建新场景。只打包可在渲染命令尾部加 `-- pack`，草图渲染用 `-- proof`。正式渲染使用 Cycles，检测到兼容显卡时优先启用，保存时恢复 CPU，以便其他机器打开。修改 Gerber 后需先用 `python -m engineering.mask` 更新贴图。色样见 [finish.py](finish.py)。
+
+## 分组装配工程
+
+打开 [A350-Assembly.blend](A350-Assembly.blend)，用顶部场景选择器选 01 至 24。第 1 帧是分解图，第 2 帧是相同视角的合装关系。图号与[装配手册](../assembly/A350-Assembly.pdf)各组标题相同。手册和 [Views.json](../assembly/Views.json) 可以从视图回查实际装配编号。
+
+本工程供查阅，不要沿两帧之间的插值驱动设备。视图中六轴为几何直伸基准。P13 选配试片与日常托片并排摆放，台架板、四个护套和三片 P13 属附加件。每组零件的分解位移不表示插入方向。实装沿 [顺序与装入路径](../assembly/) 操作，柜内线号和腕部活动束另查专用模型。
+
+[工程读回结果](A350-Assembly-Checks.json)核对了整站 462 个及接线托板 190 个唯一装配实例。算上各图重复出现的基准零件和附加件，两个位置共核对 1,740 次变换。文件无需网络或启用脚本。用下面的命令重建时，先具备前节的 arm、patch 数据、零件 STEP、台下板、护套及试重片。
+
+~~~sh
+python -m engineering.illustrate
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/plates.py -- save pack
+blender -b --factory-startup --disable-autoexec blender/A350-Assembly.blend --python-exit-code 1 -P blender/plates_check.py
+blender -b --factory-startup --disable-autoexec blender/A350-Assembly.blend --python-exit-code 1 -P blender/plates.py -- existing
+python -m engineering.buildbook
+~~~
+
+第 2 条命令还生成每组零件的可见区域，用于在工序页标注。第 4 条命令在 existing 后加 proof 可出低采样小图，配合最后一条追加 --proof 在 build/blender 下打样。成品按 2000 × 1600 像素输出，PDF 中引线和表格为矢量。

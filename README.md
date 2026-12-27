@@ -12,6 +12,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 | 入口 | 内容 |
 |---|---|
+| [31 页装配手册](assembly/A350-Assembly.pdf) · [分步 Blender](blender/A350-Assembly.blend) · [实测模板](assembly/Fastener-Record.csv) | 24 组分解图，含工序、图号、批头尺寸与 76 组紧固记录。第 1 页目录可点选 |
 | [装配工序与检修](assembly/) · [逐颗紧固件](assembly/arm-tools.csv) | 整站 64 步，控制盒和导轨 9 步。按子装配核对 322 颗螺钉，另查 106 段装入路径 |
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
 | [快换订货与接口确认](mechanical/Purchase-QC11.md) | M01 为含位置反馈的原厂配套件，认可图未到。与分离面关联的零件先核图再投料 |
@@ -22,7 +23,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
-| [现场接线与配气](wiring/Station/) · [26 页装配图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
+| [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 29 段外部线束、气路和弯曲空间，与全站 STEP 叠放 |
 | [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧、10 个镜头，控制盒和底板另有 230 帧拆盖动画 |
 | [控制固件](firmware/) · [J7 协议](firmware/Protocol.md) · [只读固件](firmware/bin/) | 两路 CAN 六关节、换头反馈和握手流程。可重建。运动版须匹配本机标定与独立保护 |
