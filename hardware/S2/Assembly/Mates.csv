@@ -1,0 +1,11 @@
+﻿连接器,板端型号,线端胶壳建议,端子建议,每套芯数,满配套数,满配端子数,适用范围与核对项,系列资料
+J21 / J22 / J23 / J24 / J25 / J26 / J27 / J28,B3B-PH-K-S(LF)(SN),PHR-3,SPH-002T-P0.5S,3,8,24,低侧输出、光耦、电压和电流各用不同标签；同规格异电气，切勿混插。 PH 2.00 mm。AWG 30–24，绝缘外径 0.9–1.5 mm。,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+J31 / J41 / J51 / J61,B5B-PH-K-S(LF)(SN),PHR-5,SPH-002T-P0.5S,5,4,20,编码器，5 线含 Z。 PH 2.00 mm。AWG 30–24，绝缘外径 0.9–1.5 mm。,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+J33 / J43 / J53 / J63,B4B-PH-K-S(LF)(SN),PHR-4,SPH-002T-P0.5S,4,4,16,共阳控制。每轴 1 脚于线束端分三路；与 TTL 二选一。 PH 2.00 mm。AWG 30–24，绝缘外径 0.9–1.5 mm。,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+J2,BM05B-SRSS-TB(LF)(SN),SHR-05V-S,SSH-003T-P0.2-H,5,1,5,立式 SWD。引脚 1 为 VTref。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J7,BM03B-SRSS-TB(LF)(SN),SHR-03V-S,SSH-003T-P0.2-H,3,1,3,立式调试 UART，交叉 TX/RX。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J8 / J10,BM04B-SRSS-TB(LF)(SN),SHR-04V-S,SSH-003T-P0.2-H,4,2,8,立式 ADC 与 I²C，电源脚序不同。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J9,BM06B-SRSS-TB(LF)(SN),SHR-06V-S,SSH-003T-P0.2-H,6,1,6,立式 SPI。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J11 / J12,SM04B-SRSS-TB(LF)(SN),SHR-04V-S,SSH-003T-P0.2-H,4,2,8,上边侧出 I²C，正面看从右向左数。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J32 / J42 / J52 / J62,SM03B-SRSS-TB(LF)(SN),SHR-03V-S,SSH-003T-P0.2-H,3,4,12,下边侧出限位。中间为地。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J34 / J44 / J54 / J64,SM04B-SRSS-TB(LF)(SN),SHR-04V-S,SSH-003T-P0.2-H,4,4,16,下边侧出 3.3 V TTL，首脚地。 SH 1.00 mm。AWG 32–28，绝缘外径 0.4–0.8 mm。固定脚不接线。,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf

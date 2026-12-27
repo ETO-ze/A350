@@ -1,0 +1,72 @@
+{
+  "name": "RoboBridge-G4-S2",
+  "owner_uuid": "52b8182583d70984b1855da833863a2c",
+  "creator_uuid": "52b8182583d70984b1855da833863a2c",
+  "created_at": "2026-12-26 18:12:13",
+  "updated_at": "2026-12-26 18:12:16",
+  "modifier_uuid": "52b8182583d70984b1855da833863a2c",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "344b81475b2b8d7e": {
+        "uuid": "344b81475b2b8d7e",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "393e2fc2ef46faab": {
+        "uuid": "393e2fc2ef46faab",
+        "name": "RoboBridge",
+        "board": "344b81475b2b8d7e",
+        "source": "",
+        "version": "1798279933809",
+        "updateTime": 1798279933809
+      }
+    },
+    "sheets": {
+      "6ade5a0aa0a954dc": {
+        "uuid": "6ade5a0aa0a954dc",
+        "title": "Control",
+        "schematic_uuid": "393e2fc2ef46faab",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798279933809",
+        "updateTime": 1798279933809
+      }
+    },
+    "pcbs": {
+      "97045300be5b2a01": {
+        "uuid": "97045300be5b2a01",
+        "title": "PCB1",
+        "board": "344b81475b2b8d7e",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798279964737",
+        "updateTime": 1798279964737
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "52b8182583d70984b1855da833863a2c"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

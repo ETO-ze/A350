@@ -1,0 +1,245 @@
+{
+ "previous": {
+  "sha256": "2214d431e4163a9e3741ad34c3c99a868f3eec0383374c8f1a5df2e93d22508d",
+  "total": {
+   "length_mm": 5733.7443,
+   "top_mm": 3339.6177,
+   "bottom_mm": 2325.5848,
+   "L4_mm": 68.5418,
+   "segments": 2388,
+   "bends": 1404,
+   "under_025": 0,
+   "under_050": 142,
+   "vias": 624,
+   "other_bends": 70
+  },
+  "layers": {
+   "1": 1856,
+   "2": 525,
+   "17": 7
+  },
+  "parallel": {
+   "pairs_lt1mm_ge5mm": 96,
+   "non_usb_pairs_lt0_30mm_by_min_run_mm": {
+    "5": 0,
+    "10": 0
+   },
+   "in_group_ge5mm_lt1mm": {
+    "command": {
+     "min_gap_mm": 0.34325,
+     "max_parallel_mm": 10.7339
+    },
+    "feedback": {
+     "min_gap_mm": 0.30497,
+     "max_parallel_mm": 19.6399
+    },
+    "digital": {
+     "min_gap_mm": 0.32,
+     "max_parallel_mm": 16.2422
+    },
+    "usb": {
+     "min_gap_mm": 0.19,
+     "max_parallel_mm": 16.75
+    }
+   }
+  },
+  "parts": 366,
+  "ground_vias": 305,
+  "command": {
+   "length_mm": 388.4925,
+   "top_mm": 203.0815,
+   "bottom_mm": 185.411,
+   "L4_mm": 0,
+   "segments": 143,
+   "bends": 101,
+   "under_025": 0,
+   "under_050": 13,
+   "vias": 20,
+   "other_bends": 2
+  },
+  "feedback": {
+   "length_mm": 762.2963,
+   "top_mm": 170.5231,
+   "bottom_mm": 591.7731,
+   "L4_mm": 0,
+   "segments": 183,
+   "bends": 122,
+   "under_025": 0,
+   "under_050": 7,
+   "vias": 42,
+   "other_bends": 0
+  },
+  "digital": {
+   "length_mm": 302.5743,
+   "top_mm": 40.3855,
+   "bottom_mm": 262.1889,
+   "L4_mm": 0,
+   "segments": 106,
+   "bends": 69,
+   "under_025": 0,
+   "under_050": 9,
+   "vias": 26,
+   "other_bends": 0
+  },
+  "bus": {
+   "length_mm": 93.8276,
+   "top_mm": 93.8276,
+   "bottom_mm": 0,
+   "L4_mm": 0,
+   "segments": 54,
+   "bends": 30,
+   "under_025": 0,
+   "under_050": 9,
+   "vias": 0,
+   "other_bends": 0
+  },
+  "usb": {
+   "length_mm": 76.4481,
+   "top_mm": 76.4481,
+   "bottom_mm": 0,
+   "L4_mm": 0,
+   "segments": 23,
+   "bends": 16,
+   "under_025": 0,
+   "under_050": 6,
+   "vias": 0,
+   "other_bends": 0
+  },
+  "clock": {
+   "length_mm": 14.4841,
+   "top_mm": 14.4841,
+   "bottom_mm": 0,
+   "L4_mm": 0,
+   "segments": 8,
+   "bends": 6,
+   "under_025": 0,
+   "under_050": 1,
+   "vias": 0,
+   "other_bends": 1
+  }
+ },
+ "current": {
+  "sha256": "105f9e8aea6aab96f9011d3188d044f5869bca26ebaa199190412e9e75dfe506",
+  "total": {
+   "length_mm": 5867.9359,
+   "top_mm": 3299.4116,
+   "bottom_mm": 2499.9825,
+   "L4_mm": 68.5418,
+   "segments": 2423,
+   "bends": 1421,
+   "under_025": 0,
+   "under_050": 146,
+   "vias": 623,
+   "other_bends": 63
+  },
+  "layers": {
+   "1": 1793,
+   "2": 623,
+   "17": 7
+  },
+  "parallel": {
+   "pairs_lt1mm_ge5mm": 98,
+   "non_usb_pairs_lt0_30mm_by_min_run_mm": {
+    "5": 0,
+    "10": 0
+   },
+   "in_group_ge5mm_lt1mm": {
+    "command": {
+     "min_gap_mm": 0.34325,
+     "max_parallel_mm": 10.7339
+    },
+    "feedback": {
+     "min_gap_mm": 0.30497,
+     "max_parallel_mm": 19.6399
+    },
+    "digital": {
+     "min_gap_mm": 0.32,
+     "max_parallel_mm": 16.2422
+    },
+    "usb": {
+     "min_gap_mm": 0.19,
+     "max_parallel_mm": 16.75
+    }
+   }
+  },
+  "parts": 366,
+  "ground_vias": 304,
+  "command": {
+   "length_mm": 389.2599,
+   "top_mm": 203.8489,
+   "bottom_mm": 185.411,
+   "L4_mm": 0,
+   "segments": 143,
+   "bends": 101,
+   "under_025": 0,
+   "under_050": 13,
+   "vias": 20,
+   "other_bends": 2
+  },
+  "feedback": {
+   "length_mm": 762.2963,
+   "top_mm": 170.5231,
+   "bottom_mm": 591.7731,
+   "L4_mm": 0,
+   "segments": 183,
+   "bends": 122,
+   "under_025": 0,
+   "under_050": 7,
+   "vias": 42,
+   "other_bends": 0
+  },
+  "digital": {
+   "length_mm": 302.1904,
+   "top_mm": 40.5545,
+   "bottom_mm": 261.6359,
+   "L4_mm": 0,
+   "segments": 106,
+   "bends": 69,
+   "under_025": 0,
+   "under_050": 9,
+   "vias": 26,
+   "other_bends": 0
+  },
+  "bus": {
+   "length_mm": 93.8276,
+   "top_mm": 93.8276,
+   "bottom_mm": 0,
+   "L4_mm": 0,
+   "segments": 54,
+   "bends": 30,
+   "under_025": 0,
+   "under_050": 9,
+   "vias": 0,
+   "other_bends": 0
+  },
+  "usb": {
+   "length_mm": 76.4481,
+   "top_mm": 76.4481,
+   "bottom_mm": 0,
+   "L4_mm": 0,
+   "segments": 23,
+   "bends": 16,
+   "under_025": 0,
+   "under_050": 6,
+   "vias": 0,
+   "other_bends": 0
+  },
+  "clock": {
+   "length_mm": 14.4841,
+   "top_mm": 14.4841,
+   "bottom_mm": 0,
+   "L4_mm": 0,
+   "segments": 8,
+   "bends": 6,
+   "under_025": 0,
+   "under_050": 1,
+   "vias": 0,
+   "other_bends": 1
+  }
+ },
+ "moved_xy": 56,
+ "rotated": 28,
+ "layer_changed": 28,
+ "changed": 56,
+ "connector_changes": []
+}

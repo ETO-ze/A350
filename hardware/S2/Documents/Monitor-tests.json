@@ -1,0 +1,95 @@
+{
+ "scope": "CPU emulation with synthetic peripheral data. No board attached.",
+ "zig": "0.14.1",
+ "gpio_records": 86,
+ "bin": "8ff183c06eaa548161f1e188167fc946ebfba85dda220ea08a2103bf3b004e95",
+ "elf": "4c0684b0d08bbe4926966eef73837efd22b8f175e0985107fda7e02094b640ff",
+ "tests": [
+  "normal ok",
+  "no_frame ok",
+  "can_loss ok",
+  "can_clock ok",
+  "hse_off ok",
+  "rxerr ok",
+  "cal_timeout ok",
+  "adc_off ok",
+  "convert_timeout ok",
+  "nack ok",
+  "adc_busy ok",
+  "scl_stuck ok",
+  "fault held inactive"
+ ],
+ "example": {
+  "schema": "robobridge-s2/monitor-v1",
+  "arm_n": "11",
+  "hse_ready": true,
+  "axes": {
+   "X": {
+    "count": 305419896,
+    "index_pin": 1,
+    "min_closed": true,
+    "max_closed": false
+   },
+   "Y": {
+    "count": 23468,
+    "index_pin": 1,
+    "min_closed": false,
+    "max_closed": true
+   },
+   "Z": {
+    "count": 2989,
+    "index_pin": 0,
+    "min_closed": true,
+    "max_closed": true
+   },
+   "A": {
+    "count": 61737,
+    "index_pin": 1,
+    "min_closed": false,
+    "max_closed": true
+   }
+  },
+  "digital_inputs": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "rail_faults": {
+   "5VS": false,
+   "VEX": false
+  },
+  "key_pressed": false,
+  "vbus_detected": false,
+  "vdda_assumed_v": 3.3,
+  "nominal_analog": {
+   "vin_protected_v": 23.96952,
+   "vs_v": 4.99956,
+   "adc0_v": 2.56264,
+   "adc1_v": 0.49319,
+   "vin0_v": 2.5,
+   "vin1_v": 10.0,
+   "iin0_ma": 4.0,
+   "iin1_ma": 20.0
+  },
+  "imu_id": "6A",
+  "flash_id": "EF4017",
+  "can1": {
+   "listening": true,
+   "count": 1,
+   "last": "S456D",
+   "lost": false
+  },
+  "can2": {
+   "listening": true,
+   "count": 1,
+   "last": "E01123456R",
+   "lost": false
+  },
+  "rs485": {
+   "count": 1,
+   "last": 90,
+   "errors": 0
+  }
+ }
+}

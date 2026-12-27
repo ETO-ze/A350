@@ -1,0 +1,194 @@
+{
+ "description": "Mounting centers and travel toward each connector. Excludes two USB locating holes and four switches.",
+ "unit": "mm",
+ "frame": {
+  "origin": "board-SW-top-view",
+  "view": "top",
+  "x_positive": "right",
+  "y_positive": "up"
+ },
+ "holes": {
+  "MH1": {
+   "center": [
+    3.6,
+    3.6
+   ],
+   "drill": 3.2
+  },
+  "MH2": {
+   "center": [
+    95.4,
+    3.6
+   ],
+   "drill": 3.2
+  },
+  "MH3": {
+   "center": [
+    3.6,
+    95.4
+   ],
+   "drill": 3.2
+  },
+  "MH4": {
+   "center": [
+    95.4,
+    95.4
+   ],
+   "drill": 3.2
+  }
+ },
+ "interfaces": {
+  "J1": {
+   "side": "top",
+   "insertion": "+x"
+  },
+  "J2": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J6": {
+   "side": "top",
+   "insertion": "-y"
+  },
+  "J7": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J8": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J9": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J10": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J11": {
+   "side": "top",
+   "insertion": "-y"
+  },
+  "J12": {
+   "side": "top",
+   "insertion": "-y"
+  },
+  "J14": {
+   "side": "top",
+   "insertion": "-x"
+  },
+  "J16": {
+   "side": "top",
+   "insertion": "-x"
+  },
+  "J18": {
+   "side": "top",
+   "insertion": "-x"
+  },
+  "J20": {
+   "side": "top",
+   "insertion": "+x"
+  },
+  "J21": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J22": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J23": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J24": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J25": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J26": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J27": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J28": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J31": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J32": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J33": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J34": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J41": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J42": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J43": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J44": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J51": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J52": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J53": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J54": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J61": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J62": {
+   "side": "top",
+   "insertion": "+y"
+  },
+  "J63": {
+   "side": "top",
+   "insertion": "into-view"
+  },
+  "J64": {
+   "side": "top",
+   "insertion": "+y"
+  }
+ },
+ "tolerance": {
+  "center": 0.01,
+  "drill": 0.01
+ }
+}

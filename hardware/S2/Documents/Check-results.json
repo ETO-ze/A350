@@ -1,0 +1,261 @@
+{
+ "board": "RoboBridge G4 S2",
+ "tool": "LCEDA Pro 4.1.128",
+ "netlist_sch_equals_pcb": true,
+ "match_bom_codes": 366,
+ "erc": {
+  "gate": true,
+  "details": []
+ },
+ "drc": {
+  "gate": true,
+  "details": []
+ },
+ "rats": {
+  "items": [],
+  "hasMore": false,
+  "total": 0
+ },
+ "synchronization": {
+  "copper_polygons": 5,
+  "geometry_changes": [],
+  "netlist_differences": [],
+  "save_success": true
+ },
+ "copper_layers": [
+  [
+   "Top Solder Mask Layer",
+   0.01
+  ],
+  [
+   "Top Layer",
+   0.035
+  ],
+  [
+   "Dielectric1",
+   0.0994
+  ],
+  [
+   "L2_GND",
+   0.0152
+  ],
+  [
+   "Dielectric2",
+   0.55
+  ],
+  [
+   "L3_3V3",
+   0.0152
+  ],
+  [
+   "Dielectric3",
+   0.1088
+  ],
+  [
+   "L4_5V_5VS_VEX",
+   0.0152
+  ],
+  [
+   "Dielectric4",
+   0.55
+  ],
+  [
+   "L5_GND",
+   0.0152
+  ],
+  [
+   "Dielectric5",
+   0.0994
+  ],
+  [
+   "Bottom Layer",
+   0.035
+  ],
+  [
+   "Bottom Solder Mask Layer",
+   0.01
+  ]
+ ],
+ "primitives": {
+  "components": 366,
+  "pads": 1157,
+  "lines": 2423,
+  "vias": 623,
+  "poly": 196,
+  "pours": 5,
+  "strings": 294
+ },
+ "track_min_mm": 0.16,
+ "track_max_mm": 1.36,
+ "ipc": {
+  "component_pads": 1144,
+  "vias": 623,
+  "others": 13,
+  "records": 1780,
+  "max_axis_or_hole_delta_mm": 0.00126,
+  "access": {
+   "A01_top": 1009,
+   "A06_bottom": 56,
+   "A00_component_through": 79
+  },
+  "access_note": "Component pins only. See Checks/verify.py for the IPC cross-check against placements and paste."
+ },
+ "placement": {
+  "source_count": 366,
+  "smt": 343,
+  "top_smt": 315,
+  "bottom_smt": 28,
+  "hybrid": 1,
+  "cpl": 344,
+  "tht": 22,
+  "max_axis_delta_mm": 0.0005
+ },
+ "cam": {
+  "outline_mm": [
+   99,
+   99
+  ],
+  "plated_slot_lengths": {
+   "1.7": 2,
+   "1.4": 2
+  },
+  "plated_diameters": {
+   "0.3": 592,
+   "0.75": 60,
+   "0.36": 31,
+   "0.6": 4,
+   "1.05": 13,
+   "0.9": 2
+  },
+  "npth": 6,
+  "vias_duplicate_subset": 623,
+  "paste_and_mask": {
+   "GBP": {
+    "count": 56,
+    "min_gap_mm": 0.5
+   },
+   "GTP": {
+    "count": 1009,
+    "min_gap_mm": 0.19092
+   },
+   "GTS": {
+    "count": 1101,
+    "min_gap_mm": 0.11134,
+    "silk_clearance_mm": 0.1719
+   },
+   "GBS": {
+    "count": 141,
+    "min_gap_mm": 0.4961,
+    "silk_clearance_mm": 0.64774
+   }
+  },
+  "layers": {
+   "GTL": {
+    "connected_regions": 790,
+    "nominal_annular_min_mm": 0.16,
+    "min_unlike_net_mm": 0.18,
+    "edge_mm": 0.375,
+    "coverage_pct": 20.7,
+    "largest_net": "5V",
+    "largest_net_pct": 0.47,
+    "untied_islands": 0
+   },
+   "G1": {
+    "connected_regions": 383,
+    "nominal_annular_min_mm": 0.16,
+    "min_unlike_net_mm": 0.18257,
+    "edge_mm": 0.5,
+    "coverage_pct": 91.81,
+    "largest_net": "GND",
+    "largest_net_pct": 90.23,
+    "untied_islands": 0
+   },
+   "G2": {
+    "connected_regions": 642,
+    "nominal_annular_min_mm": 0.16,
+    "min_unlike_net_mm": 0.18257,
+    "edge_mm": 0.5,
+    "coverage_pct": 90.03,
+    "largest_net": "3V3",
+    "largest_net_pct": 87.61,
+    "untied_islands": 0
+   },
+   "G3": {
+    "connected_regions": 676,
+    "nominal_annular_min_mm": 0.16,
+    "min_unlike_net_mm": 0.18257,
+    "edge_mm": 0.5,
+    "coverage_pct": 88.73,
+    "largest_net": "5V",
+    "largest_net_pct": 56.2,
+    "untied_islands": 0
+   },
+   "G4": {
+    "connected_regions": 383,
+    "nominal_annular_min_mm": 0.16,
+    "min_unlike_net_mm": 0.18257,
+    "edge_mm": 0.5,
+    "coverage_pct": 91.81,
+    "largest_net": "GND",
+    "largest_net_pct": 90.23,
+    "untied_islands": 0
+   },
+   "GBL": {
+    "connected_regions": 571,
+    "nominal_annular_min_mm": 0.16,
+    "min_unlike_net_mm": 0.1819,
+    "edge_mm": 0.6,
+    "coverage_pct": 8.28,
+    "largest_net": "VLOAD",
+    "largest_net_pct": 0.37,
+    "untied_islands": 0
+   }
+  },
+  "exposed": {
+   "GTL": {
+    "mask_area": 1582.546,
+    "before_drill": 1400.658,
+    "copper_mm2": 1325.511
+   },
+   "GBL": {
+    "mask_area": 278.998,
+    "before_drill": 252.646,
+    "copper_mm2": 177.499
+   }
+  },
+  "region_fill_pct": {
+   "5V": 89.33,
+   "5VS": 91.34
+  },
+  "protected_5V_coverage_pct": 29.75,
+  "connected_component_pins": 1135,
+  "nc": 9,
+  "active_nets": 261,
+  "isolated_fiducials": 3,
+  "testpoints": 4,
+  "via_count": 623,
+  "shorts": 0,
+  "opens": 0,
+  "projected_exposure_pct": 15.335,
+  "enig_estimate": {
+   "face_area_mm2": 9801,
+   "exposed_outer_mm2": 1503.01,
+   "plated_open_bores": 79,
+   "oblong_included": 4,
+   "wall_length_mm": 205.049,
+   "wall_area_mm2": 328.079,
+   "thickness_mm": 1.6,
+   "nominal_pct": 18.683,
+   "nominal_total_mm2": 1831.089,
+   "open_bore_cross_section_mm2": 42.447,
+   "no_subtraction_pct": 19.549,
+   "pct_at_1_76mm": 19.017,
+   "remaining_mm2": 129.111
+  }
+ },
+ "gerber": {
+  "cam_count": 15,
+  "archive": "RoboBridge-G4-S2-Gerber.zip",
+  "sha256": "d6ec79ddf93a2bf920d6d48356bd62e87a2420a214234e38e734d5c6272a0332"
+ }
+}

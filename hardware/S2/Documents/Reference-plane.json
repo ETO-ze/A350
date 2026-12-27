@@ -1,0 +1,75 @@
+{
+ "method": "See Layout.md. CAD line center vs adjacent Gerber GND region, excluding the same net through pads plus a 0.30 mm margin. Dimensions in mm. Geometry only, not SI.",
+ "S2": {
+  "ground": {
+   "signal_vias": 228,
+   "nearest_ground_max_mm": 3.7123,
+   "nearest_ground_mean_mm": 1.5666,
+   "over_3mm": 4
+  },
+  "projection": {
+   "L1": {
+    "max_segment_intersection_mm": 0,
+    "sum_over_other_void_mm": 0,
+    "families": {
+     "usb": {
+      "length_mm": 76.4481,
+      "over_other_void_mm": 0
+     },
+     "clock": {
+      "length_mm": 14.4841,
+      "over_other_void_mm": 0
+     },
+     "bus": {
+      "length_mm": 93.8276,
+      "over_other_void_mm": 0
+     },
+     "command": {
+      "length_mm": 203.8489,
+      "over_other_void_mm": 0
+     },
+     "feedback": {
+      "length_mm": 170.5231,
+      "over_other_void_mm": 0
+     },
+     "digital": {
+      "length_mm": 40.5545,
+      "over_other_void_mm": 0
+     }
+    },
+    "segments": []
+   },
+   "L6": {
+    "max_segment_intersection_mm": 0,
+    "sum_over_other_void_mm": 0,
+    "families": {
+     "usb": {
+      "length_mm": 0.0,
+      "over_other_void_mm": 0
+     },
+     "clock": {
+      "length_mm": 0.0,
+      "over_other_void_mm": 0
+     },
+     "bus": {
+      "length_mm": 0.0,
+      "over_other_void_mm": 0
+     },
+     "command": {
+      "length_mm": 185.411,
+      "over_other_void_mm": 0
+     },
+     "feedback": {
+      "length_mm": 591.7731,
+      "over_other_void_mm": 0
+     },
+     "digital": {
+      "length_mm": 261.6359,
+      "over_other_void_mm": 0
+     }
+    },
+    "segments": []
+   }
+  }
+ }
+}

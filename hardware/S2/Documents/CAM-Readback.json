@@ -1,0 +1,231 @@
+{
+ "reader": "Gerbonara",
+ "unit": "mm",
+ "scope": "15 files in the final Gerber ZIP. Counts and extents only. See Check-results.json for nominal electrical geometry.",
+ "files": {
+  "Drill_NPTH_Through.DRL": {
+   "count": 6,
+   "bounds": [
+    [
+     2.0,
+     2.0
+    ],
+    [
+     97.0,
+     97.0
+    ]
+   ],
+   "warnings": 1,
+   "diameters": {
+    "0.6": 2,
+    "3.2": 4
+   },
+   "warning_example": "G90 header statement found after end of header"
+  },
+  "Drill_PTH_Through.DRL": {
+   "count": 702,
+   "bounds": [
+    [
+     0.76,
+     1.155
+    ],
+    [
+     97.99,
+     97.875
+    ]
+   ],
+   "warnings": 1,
+   "diameters": {
+    "0.3": 592,
+    "0.36": 31,
+    "0.6": 4,
+    "0.75": 60,
+    "0.9": 2,
+    "1.05": 13
+   },
+   "warning_example": "G90 header statement found after end of header"
+  },
+  "Gerber_BoardOutlineLayer.GKO": {
+   "count": 4,
+   "bounds": [
+    [
+     -0.0508,
+     -0.0508
+    ],
+    [
+     99.0508,
+     99.0508
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_BottomLayer.GBL": {
+   "count": 1387,
+   "bounds": [
+    [
+     0.6,
+     0.995
+    ],
+    [
+     98.15,
+     98.035
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_BottomPasteMaskLayer.GBP": {
+   "count": 56,
+   "bounds": [
+    [
+     1.0,
+     15.98
+    ],
+    [
+     84.6,
+     57.46
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_BottomSilkscreenLayer.GBO": {
+   "count": 8102,
+   "bounds": [
+    [
+     0.34,
+     0.34
+    ],
+    [
+     98.66,
+     98.66
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_BottomSolderMaskLayer.GBS": {
+   "count": 141,
+   "bounds": [
+    [
+     0.9619,
+     1.9492
+    ],
+    [
+     97.0508,
+     97.8781
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_InnerLayer1.G1": {
+   "count": 1748,
+   "bounds": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     98.5,
+     98.5
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_InnerLayer2.G2": {
+   "count": 2210,
+   "bounds": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     98.5,
+     98.5
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_InnerLayer3.G3": {
+   "count": 2393,
+   "bounds": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     98.5,
+     98.5
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_InnerLayer4.G4": {
+   "count": 1748,
+   "bounds": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     98.5,
+     98.5
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_TopLayer.GTL": {
+   "count": 3517,
+   "bounds": [
+    [
+     0.6,
+     0.405
+    ],
+    [
+     98.49,
+     98.625
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_TopPasteMaskLayer.GTP": {
+   "count": 1009,
+   "bounds": [
+    [
+     1.35,
+     0.405
+    ],
+    [
+     98.49,
+     98.625
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_TopSilkscreenLayer.GTO": {
+   "count": 3314,
+   "bounds": [
+    [
+     0.38,
+     0.68232
+    ],
+    [
+     98.67,
+     98.34854
+    ]
+   ],
+   "warnings": 0
+  },
+  "Gerber_TopSolderMaskLayer.GTS": {
+   "count": 1101,
+   "bounds": [
+    [
+     0.62,
+     0.3669
+    ],
+    [
+     98.5281,
+     98.6631
+    ]
+   ],
+   "warnings": 0
+  }
+ }
+}
