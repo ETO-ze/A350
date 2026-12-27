@@ -59,7 +59,7 @@ def crossvec(A):
     return .5*np.column_stack((A[:,2,1]-A[:,1,2],A[:,0,2]-A[:,2,0],A[:,1,0]-A[:,0,1]))
 def norm(X):return np.linalg.norm(X,axis=-1)
 def dot(X,Y):return np.sum(X*Y,axis=-1)
-def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None):
+def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None,stride=10):
     if bodies is None:bodies=body_data(A)
     writecsv(output/'HarnessMass.csv','frame kg X_mm Y_mm Z_mm allowance'.split(),
              [[g,m,*p,what]for g,m,p,what in EXTRA])
@@ -147,7 +147,7 @@ def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None):
     writecsv(output/"CycleLoads.csv",["time_s"]+[f"J{i+1}_Nm"for i in range(6)]+
         ["QC_bend_Nm","QC_axial_N","QC_radial_N","rigid_kinetic_J","positive_mech_W","negative_mech_W"],
        np.round(np.column_stack((np.arange(N)*DT,*all_tau,*all_reaction[-3:],energy,
-           P.clip(min=0).sum(axis=1),-P.clip(max=0).sum(axis=1)))[::10],6))
+           P.clip(min=0).sum(axis=1),-P.clip(max=0).sum(axis=1)))[::stride],6))
     print("J | gravity | rigid peak | RMS | scaled | ref | margin | bend | radial | axial")
     for row in data:print(row[0],*np.round(row[2:11],3))
     print("motion kinetic energy, J",round(max(energy),3))

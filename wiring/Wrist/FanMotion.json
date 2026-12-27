@@ -1,0 +1,90 @@
+{
+  "scope": "Nominal Q1-C. P6 conductors vs non-G6 solids at 10 ms, earlier leads at 100 ms plus endpoints (0.65 mm centre samples). Includes R350. Same-frame mating and individual gaps separately. No elasticity, tolerance, sag, connector play or continuity between samples.",
+  "samples": 78702,
+  "runs": [
+    {
+      "signature": "796b68edccaecfe2cc57b76aa7e2332399a4eba6ba7b13cf3fd1e2d6ae5ea92f",
+      "case": 0,
+      "ticks": 12186,
+      "narrow": 28874,
+      "scans": 1256,
+      "comparisons": 14968,
+      "sample_gap_mm": 3.1361,
+      "nearest": [
+        "AHUNLOCK",
+        "P5",
+        11820
+      ]
+    },
+    {
+      "signature": "796b68edccaecfe2cc57b76aa7e2332399a4eba6ba7b13cf3fd1e2d6ae5ea92f",
+      "case": 1,
+      "ticks": 8698,
+      "narrow": 18788,
+      "scans": 902,
+      "comparisons": 9206,
+      "sample_gap_mm": 3.1362,
+      "nearest": [
+        "AHUNLOCK",
+        "P5",
+        280
+      ]
+    },
+    {
+      "signature": "796b68edccaecfe2cc57b76aa7e2332399a4eba6ba7b13cf3fd1e2d6ae5ea92f",
+      "case": 2,
+      "ticks": 19850,
+      "narrow": 45713,
+      "scans": 2041,
+      "comparisons": 23326,
+      "sample_gap_mm": 3.1361,
+      "nearest": [
+        "AHUNLOCK",
+        "P5",
+        370
+      ]
+    },
+    {
+      "signature": "796b68edccaecfe2cc57b76aa7e2332399a4eba6ba7b13cf3fd1e2d6ae5ea92f",
+      "case": 3,
+      "ticks": 19850,
+      "narrow": 45710,
+      "scans": 2041,
+      "comparisons": 23286,
+      "sample_gap_mm": 3.1361,
+      "nearest": [
+        "AHUNLOCK",
+        "P5",
+        370
+      ]
+    },
+    {
+      "signature": "796b68edccaecfe2cc57b76aa7e2332399a4eba6ba7b13cf3fd1e2d6ae5ea92f",
+      "case": 4,
+      "ticks": 10897,
+      "narrow": 23622,
+      "scans": 1156,
+      "comparisons": 12979,
+      "sample_gap_mm": 3.1361,
+      "nearest": [
+        "AHUNLOCK",
+        "P5",
+        710
+      ]
+    },
+    {
+      "signature": "796b68edccaecfe2cc57b76aa7e2332399a4eba6ba7b13cf3fd1e2d6ae5ea92f",
+      "case": 5,
+      "ticks": 7221,
+      "narrow": 16317,
+      "scans": 755,
+      "comparisons": 8385,
+      "sample_gap_mm": 3.1361,
+      "nearest": [
+        "AHUNLOCK",
+        "P5",
+        230
+      ]
+    }
+  ]
+}

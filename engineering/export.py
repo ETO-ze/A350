@@ -23,7 +23,16 @@ def silent():
     msg=Message.DefaultMessenger_s()
     for p in msg.Printers():p.SetTraceLevel(Message_Gravity.Message_Alarm)
 
-def export_step(items,filename,recheck=True):
+def adaptive_volume(shape):
+    # Long curved pipe surfaces need adaptive quadrature. Keep the same
+    # round-trip tolerance as for the analytic solids.
+    from OCP.GProp import GProp_GProps
+    from OCP.BRepGProp import BRepGProp
+    a=GProp_GProps()
+    BRepGProp.VolumeProperties_s(shape,a,1.e-9)
+    return float(a.Mass())
+
+def export_step(items,filename,recheck=True,*,adaptive=False):
     silent()
     path=Path(filename);path.parent.mkdir(exist_ok=True,parents=True)
     doc=TDocStd_Document(TCollection_ExtendedString("MDTV-XCAF"))
@@ -33,7 +42,7 @@ def export_step(items,filename,recheck=True):
     N=0;v=0.;count=0
     for n,ref,col in items:
         N+=len(list(sub(ref)))
-        v+=props(ref)[0]
+        v+=adaptive_volume(ref) if adaptive else props(ref)[0]
         label=shapes.AddShape(ref,False)
         TDataStd_Name.Set_s(label,TCollection_ExtendedString(n))
         colors.SetColor(label,Quantity_Color(*(int(col[j:j+2],16)/255 for j in [0,2,4]),
@@ -46,7 +55,7 @@ def export_step(items,filename,recheck=True):
     r=STEPControl_Reader()
     if r.ReadFile(str(path))!=IFSelect_RetDone:raise IOError(path)
     r.TransferRoots();shape=r.OneShape()
-    count2=len(list(sub(shape))); v2=props(shape)[0]
+    count2=len(list(sub(shape))); v2=sum(adaptive_volume(i)for i in sub(shape)) if adaptive else props(shape)[0]
     ok=(N==count2 and abs(v-v2)<max(v*1e-6,.0001) and valid(shape,False))
     if not ok:raise ValueError((str(filename),N,count2,v,v2))
     return [path.name,count,N,round(v,3),round(v2,3),"PASS"]

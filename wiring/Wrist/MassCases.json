@@ -1,0 +1,13 @@
+{
+  "scope": "R350, 300g test mass. Three alternative rigid attachments at peak-load pose. Free mass restricted to frame boxes. Does not bound real wire forces, impact, actuator tolerance, friction, rotor inertia, vibration, hose tension, local part strength or thermal ratings.",
+  "rows": 24,
+  "frames": 7221,
+  "snapshot_s": 32.96,
+  "basis": "分半",
+  "axis": "J2",
+  "kg_unallocated": 0.08473541,
+  "scaled": 18.81872,
+  "reference": 20.0,
+  "spare_Nm": 1.18128,
+  "ratio": 1.06277
+}

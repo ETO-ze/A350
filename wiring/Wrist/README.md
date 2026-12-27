@@ -1,14 +1,45 @@
-# Q1-B　从台下端子到快换盘
+# Q1-C　从台下端子到快换盘
+
+**柜装按这一版备料。** [136 行整站裁线](Cut.csv)覆盖 H、CP 和机上三段，逐行取「Q1C每根备料」。[25 项变化](Compare.csv)中 22 项改长，三根 5 m 成品保留整长。不要叠加 Cell、Transfer、Cabinet 或 Q1-B 的旧长度。线号、端子和控制逻辑沿用 CP 柜装版。
 
 适用 [Q1 腕部](../../mechanical/Interface/)。继承 [柜侧接线](../Cabinet/) 的端子、联锁和线号。这里的绝对机台坐标与 W01 一致。所有长度单位 mm。冷态布置是假设的可实现形状，使用前必须据实测外径、可用空间、滑移、弯曲要求和拉力调整。
 
 ## 配线
 
-- [A350-Q1-Transfer.step](A350-Q1-Transfer.step) 对应台下 74 个导向件和 21 条接续线，[A350-Q1-Dress.step](A350-Q1-Dress.step) 对应机上 29 条路线。替换旧 Transfer 和 Dress，严禁重复叠加。电气模型按护套或等效包络，气管按外形。
+- [A350-Q1-Transfer.step](A350-Q1-Transfer.step) 对应台下 74 个导向件和 21 条接续线，[A350-Q1C-Dress.step](A350-Q1C-Dress.step) 对应机上 30 条路线。[末段局部](A350-P6.step) 与机上线束的十条末段相同，只用于单独查看。替换旧 Transfer 和 Dress，严禁重复叠加。电气模型按护套或等效包络，气管按外形。
 - [Termination.csv](Termination.csv) 是 EM 与两条 SQ 延长线的 14 芯逐针表。芯色为延长段约定，原端标另列。断电验针，先查针号与端子，再填实际芯色、通断和相邻绝缘。SL7 是解锁确认，SL8 是锁合确认。LS7、LS8 的 PNP 线分别用 1、3、4 针。主盘端和工具端的插头性别相反。
-- [Plugs.csv](Plugs.csv) 定义两只 Ø12 × 48 的对接包络。原线从出线根至近端约 76.78，预成形后核对下行直段能否贴合支架。禁止现场截短原装开关线或把未认可的接头夹成过盈。
+- 两只对接包络为 Ø12 × 48。原线从出线根至近端的自由长各约 78.10，转弯 R17，入插头直段 6。延长线自远端起量，插头本体 48 不算线长。先预成形核对实际直段能否贴合。禁止现场截短原装开关线或把未认可的接头夹成过盈。
 - [P0 截面](P0.csv) 台下保留 2.65 和 3.20 的通道。活动段按动力单芯外径不超过 2.30、CAN 对不超过 2.60，M2D 对不超过 2.10。按全长最严约束选线。[分段排布](Sections.csv) 和 [截面余量](Envelope.csv) 采用同一横截面坐标。P0–P6 是位置分段，段界不剪线。
-- [臂上分支](Breakouts.csv) · [主线与支路](Route.csv) · [节点](Centreline.csv) · [柜侧路径](Paths.csv) · [线槽估算](Duct-Fill.csv) · [端子侧长度](Cores.csv)。Reserve、Delta 两张表只比较中心线和旧预留，不含弯内外差。工艺余量不可塞回随动段。
+- [柜侧路径](Paths.csv) · [线槽估算](Duct-Fill.csv) · [端子侧长度](Cores.csv)。[早期 29 路](Route.csv)仅沿用 P0–P5、支路 M1–M6、D1/D2、V1/V2 和工具端三路。Centreline、Breakouts、Plugs、Reserve、Delta、A350-Q1-Dress 供 Q1-B 复算，P6 和各尾线按本版分线。修配余量不得塞回随动段。
+
+## 腕部八路散开
+
+以 K26 合孔中心 (u, d, v) = (0, 97, −89) 为基准，沿 +u 出口先走直线 10。成束方向见 [截面](Sections.csv) 的 P6 八行和 [标线](Reclock.csv) 末行。A62Q、K26 的合孔 Ø19.8，设计束径 Ø16.8，先实配衬材。P6 行中的中线 R 只保留为历史基准。出夹后八条曲线各自独立。另一端两根短线 QSL7、QSL8 随快换组件交付。
+
+| 实际动作 | 对照表 |
+|---|---|
+| 从夹口往各接口做冷态样件，每 10 mm 对标 | [三维坐标](FanJig.csv) · [自由长和弯曲半径下界](FanShape.csv)。SQ 原线从开关量到插头，延长段从 K26 量到插头。气接头插入量另从修配预留中实量 |
+| 检查夹口、护套、偏心和椭圆度 | [十条线两两检查](FanGap.csv) 共 45 对。最小净距计算下界仅 **0.080 mm**，发生在 SL8 与 AHLOCK。不开口强压、不把理论间隙当作量产余量，不在合束截面加标签 |
+| 空载支撑腕部检查滚弯 | [P5 扫过区](Ring.csv)覆盖末轴 −116° 至 +103°，扣除共同过渡区后，AHUNLOCK 与回转端最近下界 2.9628 mm。计入数值离散扣减，未计装配偏差、下垂、磨损和接头松动 |
+| 核对厂商出图 | [支路几何试算](FanProbe.csv) · [双侧偏移和退离](../../mechanical/Interface/Offsets.csv)。横移 ±10 以及 5 号口两种轴向位置是试算点，均不作为公差。实际位置一变要重做整条校核 |
+| 复查作业路径 | [六条路径](FanMotion.json) 合计 78,702 个时刻，末段与异架刚体按 10 ms，其他支路按 100 ms 并补各动作终点。不是连续碰撞证明 |
+
+[FanControl.csv](FanControl.csv) 是三次 Hermite 曲线节点，程序按首尾切向求斜率。[三份 STEP 回读](FanStep.csv)和 [RFQ 分线索引](FanIndex.csv) 用共同名称对照。STEP 文件置于同一参考姿态。RFQ 另用 A61 端面坐标。
+
+## 下料与材料
+
+[Trim.csv](Trim.csv) 展开 31 个物理分项，红黑成对时按较长值备两根。全长按上下两段中心线、穿台差、弯外增量、原预留和另留修形求和，不扣内弯省线量。柜内按最长芯备料，气管按接头实测插入深度打标再切。T1 上 ET 备 195，保留分接余量。用 [Stock.csv](Stock.csv) 合并散料，含 10% 损耗并朝上取至半米。相对于基准表，24 AWG CAN 120 Ω 对从 7.5 增至 8 m。关节红黑线各 18 m，4 mm 气管 26 m，成品另列。
+
+- EM 候选 CF98.PLUS.01.08，8 × 0.14 mm²，Ø6.5，45 g/m。SL7 和 SL8 候选 CF98.PLUS.01.03，3 × 0.14 mm²，Ø4.5，20 g/m。按 [igus 规格表](https://www.igus.de/flexible-leitungen/news/cf98-plus-cf99-plus) 的 3 倍外径做几何筛查。表中只列电缆，5 m 密封插头线需定制。要求厂商确认压接、温度、复合扭弯和寿命。
+- [PT 1,5/S 3208100](https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-15s-3208100?type=pdf#page=2) 与 [PTFIX 3273014](https://www.phoenixcontact.com/en-gb/products/distributor-terminal-block-ptfix-6x25-ns35-bk-3273014) 分开确认。0.14 mm² 细软芯按 8–10 mm 剥线范围试样，用操作按钮开簧并做拉力试验。不默认允许装管形端头直接推入。
+- [Festo 197383](https://www.festo.com/lv/en/a/download-document/datasheet/197383) 按外径 4、资料列内径 2.6、通流弯曲半径 16 和 8.5 g/m 估算。[气管容积](AirVolume.csv) 未加阀腔与接头，不能推导实际到位时间。
+- 18 AWG 动力线按 ≤14 g/m，24/26 AWG 对线按 ≤12/8 g/m 建模。这些是选型条件，均待供应商确认。核对动态线径、弯曲、成束温升、绝缘和特性阻抗。[压降估算](BranchPower.csv) 用整根备料长度，不含接头。
+
+## 质量分配
+
+[随动材料](Moving.csv)合计约 605.26 g，含三处 CAN 分岔、两根短尾线和 35 g/m 的活动护套。插头对另在刚体模型计入。T1/T2 的局部线管沿用工具侧预算。原模型给关节架 1–6 的总量为 690 g，差值 84.74 g 属于缺件、护套和估计误差的预留，不能折算为载荷。
+
+[分线重量](Share.csv)按外圈试提峰值时刻 32.96 s 的路径离散为间距不超过 3 mm 的点，再分别按近端、分段、远端刚性支承。见 [各架重心](MassFrames.csv)。将剩余质量任意分配在 [各架局部盒内](MassBoxes.csv)，用二次 Bernstein 控制值估计单位质量最不利扭矩。对 7,221 个采样时刻，三种模型中最紧张的是 J2，按 1.4 倍计 18.819 N·m。继续采用 [原分配较高值](../../mechanical/Reach/Loads/Limits.json) 18.864 N·m。详见 [24 行试算](MassSensitivity.csv)。柔性回弹、软管拖拽、摩擦和制动冲击另测。
 
 ## 标线与活动量
 
@@ -44,3 +75,17 @@ python -m engineering.flex_test
 [外圈试验](../../mechanical/Reach/) 仅增加 T1 独立路径。按 [Range](Range.csv)、[分段量](Allowance.csv) 和 [全长最坏累加](Travel.csv) 更新两套工装的退让试装值。SL8 单段差约 6.66，各段差相加 17.41。试装给 25 可退让行程，检查端部是否仍然无拉力。累计行程、线长偏置与修配余量分开核对。
 
 复算命令为 `python -m engineering.comb`、`python -m engineering.comb_step` 和 `python -m engineering.flex_allowance`。
+
+### 末段与下料复算
+
+在上述 Q1-B、外圈和穿台数据之后执行。fan_motion 可按 0–5 逐件计算并用 join 合并，默认全部执行。部分检查需要 Open CASCADE 和 FCL。
+
+```powershell
+python -m engineering.fan_geometry
+python -m engineering.fan_ring
+python -m engineering.fan_step
+python -m engineering.fan_fit
+python -m engineering.fan_motion
+python -m engineering.flex_stock
+python -m engineering.fan_load
+```
