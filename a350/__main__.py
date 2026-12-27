@@ -14,6 +14,8 @@ def parse(argv=None):
     command(commands)
     from .seating import command as seat_command
     seat_command(commands)
+    from .quote import command as quote_command
+    quote_command(commands)
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
     d.add_argument("--out",type=Path)
     d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
@@ -63,6 +65,9 @@ def demo(out=None,fixture='P1'):
 def main(argv=None):
     a=parse(argv);k=a.action
     if k=="demo":d=demo(a.out,a.fixture)
+    elif k=='quote':
+        from .quote import run as quote_run
+        d=quote_run(a)
     elif k=='seat':
         from .seating import screen
         d=screen(a.name,a.pose,a.error,part=a.part,pocket=a.pocket)

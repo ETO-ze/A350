@@ -1,0 +1,51 @@
+{
+  "station_reference": 462,
+  "station_per_configuration": {
+    "P11": 468,
+    "P11-2": 470,
+    "P11-3": 472,
+    "P11-4": 474,
+    "100g": 464,
+    "200g": 466,
+    "300g": 468,
+    "B99-S2": 842,
+    "B99-FIO": 620
+  },
+  "CP_screws": 109,
+  "rail_left_mm": 263,
+  "support": 173,
+  "transfer": 74,
+  "frame_stock_mm": 18600,
+  "frame_net_mm": 18019,
+  "installed_PCB_components": 510,
+  "distinct_board_MPN": 89,
+  "shared_board_SKUs": 13,
+  "reference_PCB_CNY": {
+    "S2": "351.165",
+    "FIO": "84.6"
+  },
+  "local_conductors": 65,
+  "local_cut": 59,
+  "can_in_cabinet": 6,
+  "CP_cut_ids": 136,
+  "CP_bulk_ids": 125,
+  "CP_tail_ids": 11,
+  "CP_tag_pairs": 261,
+  "scope": "One F+H+CP workcell. Commissioning scopes included as lump sum lines. No sales offer, order or physical validation.",
+  "lines_by_setup": {
+    "P11": 422,
+    "P11-2": 422,
+    "P11-3": 422,
+    "P11-4": 423,
+    "100g": 421,
+    "200g": 421,
+    "300g": 421,
+    "B99-S2": 424,
+    "B99-FIO": 424,
+    "KIT": 436
+  },
+  "listed_items_only": {
+    "USD": "920",
+    "EUR": "1198"
+  }
+}
