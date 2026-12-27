@@ -1,0 +1,184 @@
+[
+  {
+    "timestep_s": 0.01,
+    "sample_count": 12186,
+    "triangles": 548418,
+    "groups": 35,
+    "narrow_phase": 198459,
+    "accepted_interfaces": [
+      "Nest-T1-1 / P01",
+      "P02 / hook-L",
+      "P02 / hook-R",
+      "QC-M / T1-QC"
+    ],
+    "other_contacts": {},
+    "recipe": 1,
+    "corrections": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_rate_deg_s": [
+      19.593,
+      5.2538,
+      17.1312,
+      0.0,
+      17.9478,
+      19.593
+    ],
+    "max_accel_deg_s2": [
+      12.9157,
+      6.5147,
+      19.173,
+      0.0,
+      23.1437,
+      12.9157
+    ],
+    "dress": {}
+  },
+  {
+    "timestep_s": 0.01,
+    "sample_count": 8698,
+    "triangles": 548418,
+    "groups": 35,
+    "narrow_phase": 123760,
+    "accepted_interfaces": [
+      "Nest-T1-1 / P01",
+      "P03 / pad-1",
+      "P03 / pad-2",
+      "QC-M / T2-QC"
+    ],
+    "other_contacts": {},
+    "recipe": 2,
+    "corrections": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_rate_deg_s": [
+      19.6034,
+      12.4367,
+      17.1312,
+      0.0,
+      18.463,
+      19.6034
+    ],
+    "max_accel_deg_s2": [
+      12.9157,
+      14.4465,
+      19.1363,
+      0.0,
+      23.1437,
+      12.9157
+    ],
+    "dress": {}
+  },
+  {
+    "timestep_s": 0.01,
+    "sample_count": 19850,
+    "triangles": 548418,
+    "groups": 35,
+    "narrow_phase": 306307,
+    "accepted_interfaces": [
+      "Nest-T1-1 / P01",
+      "P02 / hook-L",
+      "P02 / hook-R",
+      "P03 / pad-1",
+      "P03 / pad-2",
+      "QC-M / T1-QC",
+      "QC-M / T2-QC"
+    ],
+    "other_contacts": {},
+    "recipe": 3,
+    "corrections": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_rate_deg_s": [
+      19.6034,
+      12.4367,
+      17.1312,
+      0.0,
+      18.463,
+      19.6034
+    ],
+    "max_accel_deg_s2": [
+      12.9157,
+      14.4465,
+      19.173,
+      0.0,
+      23.1437,
+      12.9157
+    ],
+    "dress": {}
+  },
+  {
+    "timestep_s": 0.01,
+    "sample_count": 19850,
+    "triangles": 548418,
+    "groups": 35,
+    "narrow_phase": 306390,
+    "accepted_interfaces": [
+      "Nest-T1-1 / P01",
+      "P02 / hook-L",
+      "P02 / hook-R",
+      "P03 / pad-1",
+      "P03 / pad-2",
+      "QC-M / T1-QC",
+      "QC-M / T2-QC"
+    ],
+    "other_contacts": {},
+    "recipe": 3,
+    "corrections": [
+      80,
+      -45,
+      715,
+      310,
+      390,
+      -288,
+      -237,
+      199,
+      240,
+      320
+    ],
+    "max_rate_deg_s": [
+      19.6025,
+      12.4367,
+      17.1312,
+      0.0,
+      18.4572,
+      19.6025
+    ],
+    "max_accel_deg_s2": [
+      12.9225,
+      14.4465,
+      19.1954,
+      0.0,
+      23.1437,
+      12.9225
+    ],
+    "dress": {}
+  }
+]

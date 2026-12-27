@@ -12,6 +12,7 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 
 | 入口 | 内容 |
 |---|---|
+| [装配工序与检修](assembly/) · [逐颗紧固件](assembly/arm-tools.csv) | 整站 64 步，控制盒和导轨 9 步。按子装配核对 322 颗螺钉，另查 106 段装入路径 |
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
 | [快换订货与接口确认](mechanical/Purchase-QC11.md) | M01 为含位置反馈的原厂配套件，认可图未到。与分离面关联的零件先核图再投料 |
 | [自制件图册](mechanical/Drawings/A350-Parts.pdf) · [数字图号索引](mechanical/Drawings/) | 106 页 A3，含 98 种零件、523 处独立孔位、77 个断面和 14 份 [1∶1 DXF](mechanical/Profiles/) |
@@ -52,6 +53,7 @@ T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平�
 
 | 任务 | 数据 |
 |---|---|
+| [控制器轨迹与线束复核](verification/ProductionPaths.json) | 4 组运行条件，间隔 10 ms，共 60,584 个状态。包含一次带视觉修正的双工具循环 |
 | [主机和六轴联调](verification/HostLoop.json) | 虚拟时间下完成一次双工具作业，含图像识别、串口协议、六轴命令应答与保持后卸力 |
 | [软件故障测试](verification/Controller.json) | 4 轮动作、54 种故障和 6 种拒绝启动场景 |
 | [固件指令仿真](verification/Cortex.json) | 读取编译后的二进制，检查虚拟寄存器和串口帧。实际时序和板上电平未验证 |
