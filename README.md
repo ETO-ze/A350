@@ -14,6 +14,8 @@ A350 面向桌面电子件分拣。T1 常闭指钩搬运带标准提手的托片
 |---|---|
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
 | [快换订货与接口确认](mechanical/Purchase-QC11.md) | M01 为含位置反馈的原厂配套件，认可图未到。与分离面关联的零件先核图再投料 |
+| [自制件图册](mechanical/Drawings/A350-Parts.pdf) · [数字图号索引](mechanical/Drawings/) | 106 页 A3，含 98 种零件、523 处独立孔位、77 个断面和 14 份 [1∶1 DXF](mechanical/Profiles/) |
+| [分级试重](mechanical/Options/) · [三级装配 STEP](mechanical/Options/Carrier-300g.step) | 空盒替换为 1 至 3 片可称量试片。净试重目标 100、200、300 g，单列四种配置及对应螺钉 |
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |

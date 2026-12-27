@@ -7,7 +7,7 @@ from a350.spec import ROOT
 from a350.kinematics import offset,rx
 from .geometry import Part,cut,box,rect,cyl,tube,join,valid,bbox,props,socket,move,sub,op
 from OCP.BRepAlgoAPI import BRepAlgoAPI_Common
-from .export import export_step,writecsv
+from .export import export_step,writecsv,export_stl
 from .loom_cad import bend_solid
 from .field import D,source
 from pathlib import Path
@@ -22,6 +22,16 @@ def collar(k):
     # Split along +Y after printing or moulding, before passing the factory cables.
     z=join(tube(l/2,d/2,-86,-84),tube((D-.35)/2,d/2,-99,-86))
     return cut(z,box(-.3,.3,0,l,-102,-81))
+def prints():
+    rows=[]
+    for slot,label,qty in [('P0','G-P0',1),('D1','G-D',2),('V','G-V',1)]:
+        a=collar(slot)
+        # Print the wide lip on the bed. Assembly datum is retained only in STEP.
+        f=Part(label,'台面护套',move(a,offset(z=-84)@rx(180)),'TPU','242829','FDM')
+        assert abs(bbox(f.solid)[0,2])<1.e-5
+        faces,v=export_stl(f,DEST/'STL'/(label+'.stl'))
+        rows.append([label,qty,round(props(a)[0],3),round(float(v),3),faces,'PASS'])
+    writecsv(DEST/'STL/Readback.csv','code qty CAD_mm3 STL_mm3 triangles closed'.split(),rows)
 def drill(b):
     import ezdxf
     doc=ezdxf.new('R2013',units=ezdxf.units.MM);m=doc.modelspace()
@@ -49,7 +59,7 @@ def check(v):
     print('Bench solid checks',n)
 def main():
     DEST.mkdir(parents=True,exist_ok=True)
-    b=board();drill(b)
+    b=board();drill(b);prints()
     with (ROOT/'mechanical'/'Transforms.csv').open(encoding='utf-8-sig') as f:
         w=[(float(r[7]),float(r[11]),float(r[15]))for r in list(csv.reader(f))[1:]if r[1]=='W21']
     assert w==[(*p,-86.)for p in BOLT]
