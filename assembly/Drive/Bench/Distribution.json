@@ -1,0 +1,10 @@
+{
+  "name": "A350-C6-Bench.zip",
+  "sha256": "1d3badb76c9acb7b05ae2dcd361db7d9ac8cbd65bd00b46e3ccbe006592be39c",
+  "bytes": 144693948,
+  "entries": 274,
+  "original_files": 272,
+  "pdf_count": 17,
+  "ecad_projects": 3,
+  "tests": "SHA256 and CRC for all payloads. Reopen extracted packet with standard library only. Reject invalid labels and damaged files."
+}

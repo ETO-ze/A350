@@ -1,0 +1,63 @@
+A350    /    C6 装配、接线与加工    /    Drive 01
+==========================================================
+
+先在本地解压。打开根目录的 A350-C6-Bench.pdf，横向 A3 共 580 页。
+B 是整册页码，页眉中间保留分册编号。蓝色按钮可在工序和索引间来回跳转。
+首页是总目录。第 2 页按装配工序查，第 3 页按袋签查，第 4 页查线。
+浏览器如不支持分册内跳转，可在 PDF 阅读器中使用书签或输入 B 后面的整册页码。
+
+01    手上已有一袋螺钉
+例如 S110。第 3 页点该袋查逐孔图，点 O27 查先装哪一块柜板。
+螺钉记录在 assembly/Drive/Screws/Record.csv，工序记录在 assembly/Drive/Stages/Record.csv。
+有「待」字的袋签涉及快换认可图。全机共 27 袋、100 个位置。
+先核供方文件、实物净深、穿出量和装配方法。每种连接的锁固和扭矩均须另外确定。
+
+02    手上有一根线
+先查 assembly/Drive/Lines.csv 中的线号和两端。再用下料号查 assembly/Drive/Cut.csv。
+P19–33 给连接，P34–40 给毛坯或成品长度。59 条盒内短线另领。
+相同下料号的多个线芯不重复领用。需要修改长度时按首件实测重算。
+P0 的五根气管不在台下剪断。临时留直段 130 和 80 都不加到下料长度。
+
+03    需要常用打印件
+assembly/Drive/Stages/A350-Stage-Scale.pdf    A4 穿线方向，两轴 50 mm 参照
+assembly/Drive/Pins/A350-Tray.pdf            A4 两板对照
+assembly/Drive/Screws/A350-Drive-Bags.pdf    紧固件袋贴
+wiring/Cabinet/A350-Cabinet-Tags.pdf         两端线标
+mechanical/Beam/                            装料与称量图卡
+vision/A350-Targets.pdf                     视觉靶标
+打印前核纸张大小，按原寸打印并实测校验线。打印页不代替加工图。
+
+04    需要看结构或板图
+assembly/Drive/A350-Drive.step.zip           整站装配
+assembly/Drive/Stages/                      三个试摆模型，绿色检查体不可下料
+enclosure/                                  控制盒、开盖与盒内线束
+hardware/S2/                                主控板，99 × 99 × 1.6 mm，六层
+hardware/FIO/                               现场接口板
+hardware/MT4/                               离机隔离散线检测板
+打开嘉立创 EDA 工程时，将各自 .eprj3 与对应 pcb 和 sch 保持在同级目录。
+Fabrication 内为各自的 Gerber 和网表。合订册 DM 章含机械图。
+五个按工艺提取的加工包另在仓库 drive-make-01 发行页。整机 CAD、固件和测试以对应仓库版本为准。
+
+05    不联网查资料
+仅需 Python 3.10 或更新版本，在解压目录执行。
+python bench.py --verify
+python bench.py X41.01
+python bench.py S086
+python bench.py H-D1-2
+python bench.py K26.02
+python bench.py P03 --kind part
+python bench.py 07/HA-V3 --json
+python bench.py B580
+
+查询按完整号匹配。同一编号出现在多个分册时分开列出。可加 --kind 限定查找类别。
+位置字段给出整册中的 B 页码。脚本只读本地文件，不启动设备。
+第一次使用前核 SHA256SUMS.txt。需要记数时另存副本，保留原始包以便复核。
+索引指向原版图面，现场改线或改版后须重新编制。采购工作簿以 C6 列为本机用量，KIT 为多种演示合套。
+无报价为未询价，不能当作零成本。实际可采购性、锁止、载荷、保护条件和低速温升未确认。
+
+工程只做过数字装配与离线测试。操作前由现场人员确认隔离能源、卸压、重力支承和可靠防掉落。
+不要据动画或图示让设备运动。当前文件不能证明整机已通过载荷、安全或精度验收。
+
+https://github.com/ETO-ze/A350
+https://github.com/ETO-ze/A350/releases/tag/drive-assembly-01
+https://github.com/ETO-ze/A350/releases/tag/drive-make-01

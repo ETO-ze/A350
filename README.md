@@ -8,12 +8,15 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 [整站分拣与自动换工具 · 109 秒](simulation/A350-Drive.mp4)　[六槽盒装料与四向称量 · 34 秒](simulation/A350-Beam.mp4)　[字幕、时间点与动画源文件](simulation/)
 
+**装配台直接下载**　[离线包，含三套嘉立创工程、整站 STEP、标签和查询工具](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-C6-Bench.zip) · [580 页合订册](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-C6-Bench.pdf) · [按线号和工序查图](assembly/Drive/Bench/) · [47 场景 Blender 分解图](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-Stages.blend) · [六段带章节和中文字幕的影片](https://github.com/ETO-ze/A350/releases/tag/drive-assembly-01)
+
 **新制从这里开始**　[按配置下载五个加工包](https://github.com/ETO-ze/A350/releases/tag/drive-make-01) · [16 页六轴工位册](assembly/Drive/A350-Drive.pdf) · [44 页分步装配图](assembly/Drive/Stages/A350-Drive-Stages.pdf) · [按工序领料](assembly/Drive/Stages/) · [197 页加工册](fabrication/Drive/A350-Drive-Make.pdf) · [分工艺提取](fabrication/Drive/) · [全程 Blender](blender/A350-Drive.blend) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
 
 **本次整合**　Drive 在原 Q1-C 上加入四处分接与六轴外部引线，把柜端、台架和机械臂放在同一个 2,054 实体的装配中。先查[五个修订线长](assembly/Drive/Change.csv)和[夹座替换](assembly/Drive/Extras.csv)。M01 快换体仍以轴线定位，T13 两侧各 0.35 mm 为样例。带盖六槽盒 C6 装六条 P14 试重件，合盖前须清点、称量和核对重心。
 
 | 沿线查看 | 资料 |
 |---|---|
+| 离线查号 | `python -m a350 bench X41.01` 查接线 · `python -m a350 bench P03 --kind part` 查加工图 · `python -m a350 bench ISO-SH3-10 --kind sku` 查单台总用量 |
 | 断能装配 | [工位和分解图](assembly/Drive/Stages/) · [腕端与穿台](assembly/Drive/Stages/A350-Drive-Feed.pdf) · [原寸对照](assembly/Drive/Stages/A350-Stage-Scale.pdf) · [工序记录](assembly/Drive/Stages/Record.csv) · `python -m a350 stage H-D1-2` |
 | 单台加工 | [170 个图号](fabrication/Drive/Parts.csv) · [868 处孔位](fabrication/Drive/Holes.csv) · [型材锯切](fabrication/Drive/Cut.csv) · `python -m a350 make C6 --lot SLS --group Trial --out build/Nylon.zip` |
 | 开盖与逐芯接线 | [41 页接线卡和备料](assembly/Drive/Pins/A350-Drive-Pins.pdf) · [A4 原寸两板图](assembly/Drive/Pins/A350-Tray.pdf) · [端子与线标互查](assembly/Drive/Pins/) · `python -m a350 pin X41.01` |

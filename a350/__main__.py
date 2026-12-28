@@ -42,6 +42,8 @@ def parse(argv=None):
     screw.command(commands)
     from . import stages
     stages.command(commands)
+    from . import handbook as bench
+    bench.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -110,6 +112,10 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='bench':
+        from . import handbook as bench
+        d=bench.run(a)
+        if not a.json:print(bench.summary(d));return 0
     elif k=='stage':
         from . import stages
         d=stages.run(a)

@@ -1,0 +1,581 @@
+﻿整册页,分册,原页,标题,路径,链接数
+1,B,1,工位总目录,,27
+2,B,2,按工序找图,,48
+3,B,3,按袋号找孔,,226
+4,B,4,从线号到下料,,38
+5,O,1,01 / 钢架与下台面,assembly/Drive/Stages/A350-Drive-Stages.pdf,13
+6,O,2,02 / 支柱与上台面,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+7,O,3,03 / 两座定位与离机备线,assembly/Drive/Stages/A350-Drive-Stages.pdf,21
+8,O,4,04 / 基座独立装配,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+9,O,5,05 / 分体罩与肩座,assembly/Drive/Stages/A350-Drive-Stages.pdf,20
+10,O,6,06 / 肩部和肘部,assembly/Drive/Stages/A350-Drive-Stages.pdf,17
+11,O,7,07 / 第四轴滚转传动,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+12,O,8,08 / 前臂与腕背梁,assembly/Drive/Stages/A350-Drive-Stages.pdf,17
+13,O,9,09 / 腕侧板和末轴,assembly/Drive/Stages/A350-Drive-Stages.pdf,17
+14,O,10,10 / 法兰和量板,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+15,O,11,11 / 快换接口和双尾线座,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+16,O,12,12 / 回转导槽与穿台备线,assembly/Drive/Stages/A350-Drive-Stages.pdf,17
+17,O,13,13 / 底座与肩的分线,assembly/Drive/Stages/A350-Drive-Stages.pdf,20
+18,O,14,14 / 肘后与前臂分线,assembly/Drive/Stages/A350-Drive-Stages.pdf,19
+19,O,15,15 / 腕部回环与双尾线,assembly/Drive/Stages/A350-Drive-Stages.pdf,18
+20,O,16,16 / 台面双工位,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+21,O,17,17 / E 版立柱与悬梁,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+22,O,18,18 / 相机、镜头与环光,assembly/Drive/Stages/A350-Drive-Stages.pdf,19
+23,O,19,19 / 穿台导向与吊夹,assembly/Drive/Stages/A350-Drive-Stages.pdf,20
+24,O,20,20 / 双仓底板和端子托盘,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+25,O,21,21 / 两块控制板,assembly/Drive/Stages/A350-Drive-Stages.pdf,14
+26,O,22,22 / 双罩窗口离机预装,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+27,O,23,23 / 配电板与线槽,assembly/Drive/Stages/A350-Drive-Stages.pdf,21
+28,O,24,24 / 配电板与控制盒合并,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+29,O,25,25 / 配气板背面与歧管,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+30,O,26,26 / 真空支路与三通,assembly/Drive/Stages/A350-Drive-Stages.pdf,19
+31,O,27,27 / 两板依次挂装,assembly/Drive/Stages/A350-Drive-Stages.pdf,20
+32,O,28,28 / 管线接入与冷态核对,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+33,O,29,29 / 盖罩与交接,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+34,O,30,30 / T1 常闭气爪,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+35,O,31,31 / T2 双吸盘,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+36,O,32,32 / 两吸盘配平与识别,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+37,O,33,33 / 六槽盒离机装料,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+38,O,34,34 / 整站交接,assembly/Drive/Stages/A350-Drive-Stages.pdf,15
+39,O,35,35 / 右工具座与检测柱,assembly/Drive/Stages/A350-Drive-Stages.pdf,12
+40,O,36,36 / 基座两片罩与四角固定,assembly/Drive/Stages/A350-Drive-Stages.pdf,13
+41,O,37,37 / P0 入口与两只线夹,assembly/Drive/Stages/A350-Drive-Stages.pdf,14
+42,O,38,38 / 上臂两侧护甲与线夹,assembly/Drive/Stages/A350-Drive-Stages.pdf,12
+43,O,39,39 / 主盘电缆与两根短尾线,assembly/Drive/Stages/A350-Drive-Stages.pdf,12
+44,O,40,40 / 相机口与环光口的吊夹,assembly/Drive/Stages/A350-Drive-Stages.pdf,12
+45,O,41,41 / 配气板的八个电缆座,assembly/Drive/Stages/A350-Drive-Stages.pdf,13
+46,O,42,42 / 两板之间的八根线,assembly/Drive/Stages/A350-Drive-Stages.pdf,13
+47,O,43,43 / 双吸盘与平整试片,assembly/Drive/Stages/A350-Drive-Stages.pdf,12
+48,O,44,44 / 两路 CAN 与六个关节端,assembly/Drive/Stages/A350-Drive-Stages.pdf,16
+49,H,1,穿台和腕端 / 先留出工具位置,assembly/Drive/Stages/A350-Drive-Feed.pdf,16
+50,H,2,W30-F / 20 个反面螺孔,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+51,H,3,H01–03 导向块与 H11–13 半衬,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+52,H,4,V1 与 V2 / 视觉线中段吊夹,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+53,H,5,主束 P0 / 出口截面与分线,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+54,H,6,21 段走线 / 从 Z = −126 至槽口或现场,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+55,H,7,C81 与 C88 / 进槽落点,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+56,H,8,穿台先留直段 / 柜板还未挂上,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+57,H,9,手腕先沿夹口直出 / 再分成八路,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+58,H,10,装入顺序和工具空间,assembly/Drive/Stages/A350-Drive-Feed.pdf,8
+59,D,1,六轴接线与整站试装,assembly/Drive/A350-Drive.pdf,24
+60,D,2,先确定干线，再找支线,assembly/Drive/A350-Drive.pdf,10
+61,D,3,六轴动力与两条 CAN 逐芯接线表,assembly/Drive/A350-Drive.pdf,10
+62,D,4,按备料键核长，先试一套,assembly/Drive/A350-Drive.pdf,10
+63,D,5,七种打印件和分接附件,assembly/Drive/A350-Drive.pdf,10
+64,D,6,Y11 / 固定下座和第一处分接,assembly/Drive/A350-Drive.pdf,11
+65,D,7,Y12 / 第二轴电源与通信分开,assembly/Drive/A350-Drive.pdf,10
+66,D,8,M3 / 肘部收尾，第一条 CAN 在此终止,assembly/Drive/A350-Drive.pdf,10
+67,D,9,Y21 / 第四轴分线夹随主束移动,assembly/Drive/A350-Drive.pdf,11
+68,D,10,Y21 / M4 活动尾线五姿态放样,assembly/Drive/A350-Drive.pdf,10
+69,D,11,Y22 / 固定端到 M5，活动端到 M6,assembly/Drive/A350-Drive.pdf,10
+70,D,12,Y22 / M6 活动尾线五姿态放样,assembly/Drive/A350-Drive.pdf,10
+71,D,13,活动线如何退让,assembly/Drive/A350-Drive.pdf,10
+72,D,14,台下、穿台和工具端对接,assembly/Drive/A350-Drive.pdf,10
+73,D,15,试制记录 / 三通、线材与毛坯,assembly/Drive/A350-Drive.pdf,10
+74,D,16,试装交接 / 留项与返工,assembly/Drive/A350-Drive.pdf,10
+75,CS,1,紧固件分袋与孔位,assembly/Drive/Screws/A350-Drive-Screws.pdf,23
+76,CS,2,读图、分袋与试装记录,assembly/Drive/Screws/A350-Drive-Screws.pdf,22
+77,CS,3,按料号配袋 / 1,assembly/Drive/Screws/A350-Drive-Screws.pdf,93
+78,CS,4,按料号配袋 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,65
+79,CS,5,S001 至 S028 / 按工位找图,assembly/Drive/Screws/A350-Drive-Screws.pdf,43
+80,CS,6,S029 至 S056 / 按工位找图,assembly/Drive/Screws/A350-Drive-Screws.pdf,43
+81,CS,7,S057 至 S084 / 按工位找图,assembly/Drive/Screws/A350-Drive-Screws.pdf,43
+82,CS,8,S085 至 S111 / 按工位找图,assembly/Drive/Screws/A350-Drive-Screws.pdf,42
+83,CS,9,S001 承台穿栓与套管 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+84,CS,10,S002 承台穿栓与套管 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+85,CS,11,S003 工作面背部支柱,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+86,CS,12,S004 上层台面与十二根支柱,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+87,CS,13,S005 下层台面与十二根支柱,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+88,CS,14,S006 固定四角立柱,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+89,CS,15,S007 基座电机,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+90,CS,16,S008 回转输入连接,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+91,CS,17,S009 回转支承,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+92,CS,18,S010 基座合装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+93,CS,19,S011 分体底罩,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+94,CS,20,S012 基座上台,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+95,CS,21,S013 肩座预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+96,CS,22,S014 合入旋转台,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+97,CS,23,S015 随动线座,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+98,CS,24,S016 肩关节 J2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+99,CS,25,S017 肘关节预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+100,CS,26,S018 上臂接肩,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+101,CS,27,S019 肘接前臂,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+102,CS,28,S020 滚转电机 J4,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+103,CS,29,S021 滚转输入连接盘,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+104,CS,30,S022 安装 RU42,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+105,CS,31,S023 内圈输出,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+106,CS,32,S024 前臂接滚转座,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+107,CS,33,S025 腕背梁,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+108,CS,34,S026 腕俯仰 J5,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+109,CS,35,S027 末轴 J6 预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+110,CS,36,S028 末轴定侧支架,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+111,CS,37,S029 尾座接腕侧板,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+112,CS,38,S030 腕部合装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+113,CS,39,S031 末轴支架 A62Q,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+114,CS,40,S032 安装末轴法兰,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+115,CS,41,S033 双尾线座,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+116,CS,42,S034 快换主盘安装接口,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+117,CS,43,S035 双尾线盖板,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+118,CS,44,S036 腕端线夹 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+119,CS,45,S037 腕端线夹 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+120,CS,46,S038 前臂固定,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+121,CS,47,S039 上臂压板与线夹 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+122,CS,48,S040 上臂压板与线夹 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+123,CS,49,S041 回转导槽,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+124,CS,50,S042 台面与肩部线夹 1 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+125,CS,51,S043 台面与肩部线夹 2 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+126,CS,52,S044 台面与肩部线夹 3 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+127,CS,53,S045 Y11 分接上盖,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+128,CS,54,S046 Y12 分接上盖,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+129,CS,55,S047 Y22 分接上盖,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+130,CS,56,S048 左工具座预装 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+131,CS,57,S049 左工具座预装 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+132,CS,58,S050 右工具座预装 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+133,CS,59,S051 右工具座预装 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+134,CS,60,S052 停放座上台 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+135,CS,61,S053 停放座上台 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+136,CS,62,S054 气爪工具盘,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+137,CS,63,S055 常闭气爪,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+138,CS,64,S056 T1 左右钩指 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+139,CS,65,S057 T1 左右钩指 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+140,CS,66,S058 连接 T1 两个子装配,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+141,CS,67,S059 吸具工具盘,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+142,CS,68,S060 吸具双立柱,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+143,CS,69,S061 合并 T2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+144,CS,70,S062 固定定位桥,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+145,CS,71,S063 双工位定位座 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+146,CS,72,S064 双工位定位座 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+147,CS,73,S065 六槽盒提手 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+148,CS,74,S066 六槽盒提手 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+149,CS,75,S067 六槽盒压盖,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+150,CS,76,S068 相机立柱预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+151,CS,77,S069 立柱上台,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+152,CS,78,S070 悬梁,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+153,CS,79,S071 相机预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+154,CS,80,S072 光源预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+155,CS,81,S073 相机与镜头,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+156,CS,82,S074 环光支架,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+157,CS,83,S075 相机架线夹 1 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+158,CS,84,S076 相机架线夹 2 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+159,CS,85,S077 相机架线夹 3 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+160,CS,86,S078 底板和短隔柱,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+161,CS,87,S079 并行预装双导轨,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+162,CS,88,S080 端子托盘和四角加高座,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+163,CS,89,S081 S2 与 FIO1 板上固定,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+164,CS,90,S082 S2 窗口预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+165,CS,91,S083 FIO 窗口预装,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+166,CS,92,S084 双罩合盖,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+167,CS,93,S085 穿台导向半块 1 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+168,CS,94,S086 穿台导向半块 2 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+169,CS,95,S087 穿台导向半块 3 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+170,CS,96,S088 相机吊夹座,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+171,CS,97,S089 相机吊夹下盖,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+172,CS,98,S090 配电板导轨 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+173,CS,99,S091 配电板导轨 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+174,CS,100,S092 配电板线槽底板 1 / 4,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+175,CS,101,S093 配电板线槽底板 2 / 4,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+176,CS,102,S094 配电板线槽底板 3 / 4,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+177,CS,103,S095 配电板线槽底板 4 / 4,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+178,CS,104,S096 配电板器件 1 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+179,CS,105,S097 配电板器件 2 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+180,CS,106,S098 配电板器件 3 / 3,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+181,CS,107,S099 控制器托盘,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+182,CS,108,S100 挂装配电板,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+183,CS,109,S101 气路板反面预装 1 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+184,CS,110,S102 气路板反面预装 2 / 2,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+185,CS,111,S103 气路板正面器件 1 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+186,CS,112,S104 气路板正面器件 2 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+187,CS,113,S105 气路板正面器件 3 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+188,CS,114,S106 气路板正面器件 4 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+189,CS,115,S107 气路板正面器件 5 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+190,CS,116,S108 气路板正面器件 6 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+191,CS,117,S109 气路板正面器件 7 / 7,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+192,CS,118,S110 挂装配气板,assembly/Drive/Screws/A350-Drive-Screws.pdf,12
+193,CS,119,S111 末端挡座 TE,assembly/Drive/Screws/A350-Drive-Screws.pdf,11
+194,P,1,开盖查线 / 从板脚到柜端,assembly/Drive/Pins/A350-Drive-Pins.pdf,29
+195,P,2,S2 / 主控板 · 逆时针转 90°,assembly/Drive/Pins/A350-Drive-Pins.pdf,40
+196,P,3,FIO / 现场接口板 · 保持原方向,assembly/Drive/Pins/A350-Drive-Pins.pdf,58
+197,P,4,H01 / 六芯板间通信,assembly/Drive/Pins/A350-Drive-Pins.pdf,14
+198,P,5,H02 / H03 · 板间先导,assembly/Drive/Pins/A350-Drive-Pins.pdf,20
+199,P,6,P01 / P02 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,20
+200,P,7,P03 / P04 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,19
+201,P,8,C01 / C02 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,18
+202,P,9,S01 / S02 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,24
+203,P,10,I01 / I02 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,24
+204,P,11,I03 / I04 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,24
+205,P,12,I05 / I06 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,24
+206,P,13,I07 / I08 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,24
+207,P,14,Y01 / Y02 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,20
+208,P,15,Y03 / Y04 · 板端接线卡,assembly/Drive/Pins/A350-Drive-Pins.pdf,20
+209,P,16,X11 至 X31 / 供电与开关端子排,assembly/Drive/Pins/A350-Drive-Pins.pdf,92
+210,P,17,X41 / 传感端子排,assembly/Drive/Pins/A350-Drive-Pins.pdf,104
+211,P,18,X51 / 柜内 I 端与气动 F 端,assembly/Drive/Pins/A350-Drive-Pins.pdf,77
+212,P,19,桥线与板间通信 / 15 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,40
+213,P,20,板端供电与开关 / 20 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+214,P,21,板端传感输入 / 24 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,58
+215,P,22,关节独立供回线 / 12 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,46
+216,P,23,两条 CAN / 22 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,76
+217,P,24,电机侧直流 / 15 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,55
+218,P,25,入座与控制电源 / 22 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,76
+219,P,26,光源、相机与工具侧 / 19 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,67
+220,P,27,气动侧电缆 / 16 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,58
+221,P,28,柜侧输出与输入 / 18 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,64
+222,P,29,柜侧传感与腕部 / 18 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,64
+223,P,30,阀、许可与工具信号 / 20 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,70
+224,P,31,保护联结接口 / 15 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,34
+225,P,32,气源、阀后与反馈 / 21 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,61
+226,P,33,腕部、工具和排气口 / 16 条连接,assembly/Drive/Pins/A350-Drive-Pins.pdf,34
+227,P,34,按号领料 / 48-1 至 SL7,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+228,P,35,按号领料 / SL8 至 TX-03,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+229,P,36,按号领料 / TX-04 至 TX-25,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+230,P,37,按号领料 / TX-30 至 VL-02,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+231,P,38,按号领料 / VL-03 至 LT-07,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+232,P,39,按号领料 / DC-01 至 AP1A,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+233,P,40,按号领料 / AP1B 至 AT4,assembly/Drive/Pins/A350-Drive-Pins.pdf,50
+234,P,41,备料汇总 / 线材、管路和端子,assembly/Drive/Pins/A350-Drive-Pins.pdf,35
+235,CP,1,机座下方的控制与配气,assembly/Drive/Panel/A350-Drive-Panel.pdf,9
+236,CP,2,拿到这套资料后先看这里,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+237,CP,3,CP01 / 直流安装板孔位,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+238,CP,4,CP01 / 孔表与螺钉方向,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+239,CP,5,CP02 / 配气侧板孔位,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+240,CP,6,CP02 / 孔表与螺钉方向,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+241,CP,7,接线板、隔套与气路垫块,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+242,CP,8,导轨和线槽的定尺开料,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+243,CP,9,CP01 / 正面配电,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+244,CP,10,CP02 / 侧面配气,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+245,CP,11,六根导轨的排位,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+246,CP,12,CP02 / 供气与双作用锁盘,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+247,CP,13,CP02 / 真空发生与双路检测,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+248,CP,14,CP02 / 经 P0 到腕部,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+249,CP,15,CP02 / 八条气动电缆,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+250,CP,16,CP01 / 线槽分配与电源支路,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+251,CP,17,X51 / 配气板的插接边界,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+252,CP,18,TX / 双盒引出 1 / 2,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+253,CP,19,TX / 双盒引出 2 / 2,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+254,CP,20,LV DI / 24 V 配电与入座,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+255,CP,21,VL LT / 阀、工具许可与灯控,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+256,CP,22,DC AX / 48 V 关节支路,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+257,CP,23,CN / 双路 CAN,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+258,CP,24,SA TC / 配气电缆与工具尾线,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+259,CP,25,EQ / 保护端交接,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+260,CP,26,下料与实长 / 1 / 6,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+261,CP,27,下料与实长 / 2 / 6,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+262,CP,28,下料与实长 / 3 / 6,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+263,CP,29,下料与实长 / 4 / 6,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+264,CP,30,下料与实长 / 5 / 6,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+265,CP,31,下料与实长 / 6 / 6,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+266,CP,32,装配与交接 / 空白见证页,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+267,CP,33,CR4 / 工具电源与灯控触发分别并联负载,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+268,CP,34,CR4 / 料号、负载与断电见证,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+269,CP,35,CR4 / 26 处入槽样线与走向,assembly/Drive/Panel/A350-Drive-Panel.pdf,10
+270,F,1,整站、支架和装配入口,support/A350-Support.pdf,7
+271,F,2,领料与版本核对,support/A350-Support.pdf,8
+272,F,3,上框、下框与基准高度,support/A350-Support.pdf,8
+273,F,4,地脚板和预留孔位,support/A350-Support.pdf,8
+274,F,5,方管配料与锯切顺序,support/A350-Support.pdf,8
+275,F,6,方管孔图与翻面,support/A350-Support.pdf,8
+276,F,7,定位表 / 22 根方管,support/A350-Support.pdf,8
+277,F,8,切割件 / 各 1∶2,support/A350-Support.pdf,8
+278,F,9,钢件装焊位置 / 22 片,support/A350-Support.pdf,8
+279,F,10,F15 / 面板螺纹座,support/A350-Support.pdf,8
+280,F,11,W30-F / 1200 × 960 × 12 铝台面,support/A350-Support.pdf,8
+281,F,12,F16 / 穿管压套和台面紧固,support/A350-Support.pdf,8
+282,F,13,总装次序 / 从钢架到肩部,support/A350-Support.pdf,8
+283,F,14,检修空间 / 十一处前置操作,support/A350-Support.pdf,8
+284,F,15,首件配作记录 / F + CP,support/A350-Support.pdf,8
+285,QW,2,先试合支架，再安排快换盘,assembly/Q1C/A350-Q1C.pdf,8
+286,QW,3,A62Q / 两个新增通螺纹和三组紧固面,assembly/Q1C/A350-Q1C.pdf,9
+287,QW,4,Q61 支座、Q62 压盖与 Q63 软衬,assembly/Q1C/A350-Q1C.pdf,9
+288,QW,5,离机试装 / 从 A61 到两枚压盖螺钉,assembly/Q1C/A350-Q1C.pdf,9
+289,QW,6,P0 穿台 / 先排 22 路，再从左侧转向基座,assembly/Q1C/A350-Q1C.pdf,9
+290,QW,9,从 K26 向外 / 先定八路相位，再放开分线,assembly/Q1C/A350-Q1C.pdf,10
+291,QW,10,分线段 / 从哪一点量到哪一点,assembly/Q1C/A350-Q1C.pdf,9
+292,QW,11,锁合与解锁气管 / 1∶1 投影,assembly/Q1C/A350-Q1C.pdf,9
+293,QW,12,两路负压管 / 1∶1 投影,assembly/Q1C/A350-Q1C.pdf,9
+294,QW,13,开爪气管与主电缆 / 1∶1 投影,assembly/Q1C/A350-Q1C.pdf,9
+295,QW,14,延长线与 SQ 原线 / 1∶1 投影,assembly/Q1C/A350-Q1C.pdf,9
+296,QW,16,腕端三条成品线 / 对照针号验 14 芯,assembly/Q1C/A350-Q1C.pdf,9
+297,QW,17,工具侧编码与五条工作管 / 防止同名误接,assembly/Q1C/A350-Q1C.pdf,9
+298,QW,33,K26 夹口前 205 / 沿各线从夹口回量,assembly/Q1C/A350-Q1C.pdf,11
+299,QW,34,L26 / 夹口防磨衬，选做冷态样件,assembly/Q1C/A350-Q1C.pdf,10
+300,YT,2,K17Y 支座与 K17Z 压盖,wiring/Taps/Y11/A350-Y11.pdf,9
+301,YT,4,先做两只三线压接样件,wiring/Taps/Y11/A350-Y11.pdf,10
+302,YT,6,从压盖到主束，按顺序装入,wiring/Taps/Y11/A350-Y11.pdf,10
+303,YT,7,首件记录 / 一套一张,wiring/Taps/Y11/A350-Y11.pdf,10
+304,D61,1,用四个孔心复核六轴方向和零位,mechanical/Datum/A350-D61.pdf,15
+305,D61,2,D61 · 正面朝向测头,mechanical/Datum/A350-D61.pdf,8
+306,D61,3,A–A · 整体凸销朝法兰,mechanical/Datum/A350-D61.pdf,8
+307,D61,4,先认 A61 背面的两个 M3，再对齐三角,mechanical/Datum/A350-D61.pdf,8
+308,D61,5,每个孔取 22 点，用轴线穿过端面的位置作孔心,mechanical/Datum/A350-D61.pdf,8
+309,D61,6,四组建立，两组独立对照，最后回到 A,mechanical/Datum/A350-D61.pdf,8
+310,D61,7,REF · A · B · C / 孔轴与端面的交点,mechanical/Datum/A350-D61.pdf,8
+311,D61,8,D · E · F · R / 孔轴与端面的交点,mechanical/Datum/A350-D61.pdf,8
+312,D61,9,六轴读数 / 每次静态姿态用一张,mechanical/Datum/A350-D61.pdf,8
+313,DQ,1,把量板装在已经就位的 A61 上,mechanical/Datum/Wrist/F6-D61.pdf,11
+314,DQ,2,从离机预装到测量位置,mechanical/Datum/Wrist/F6-D61.pdf,10
+315,DQ,3,支架朝 D2，D4 的测量台最高,mechanical/Datum/Wrist/F6-D61.pdf,10
+316,QC11,1,快换接口 · 一主两从，两个工位,mechanical/Interface/RFQ/A350-QC11.pdf,7
+317,QC11,2,安装孔位 · 同向看两个安装面,mechanical/Interface/RFQ/A350-QC11.pdf,8
+318,QC11,3,主盘气口 · 逐路确认通道及防串气,mechanical/Interface/RFQ/A350-QC11.pdf,8
+319,QC11,4,两路 SQ 与八针模块 · 共四种接口位置,mechanical/Interface/RFQ/A350-QC11.pdf,8
+320,QC11,5,客户侧交付 · 只检一套已入座工具,mechanical/Interface/RFQ/A350-QC11.pdf,8
+321,QC11,6,供方回件 · 保持原点，不附带客户几何,mechanical/Interface/RFQ/A350-QC11.pdf,8
+322,DCK,1,两套工具共用一套量具,mechanical/Interface/Dock/A350-Dock.pdf,16
+323,DCK,2,测量桥 · 从工作面 A 读取孔号,mechanical/Interface/Dock/A350-Dock.pdf,8
+324,DCK,3,测量桥 · 先逐孔标定，再计算伸出量,mechanical/Interface/Dock/A350-Dock.pdf,8
+325,DCK,4,手提片 · 两个螺钉同时带起一个定位套,mechanical/Interface/Dock/A350-Dock.pdf,8
+326,DCK,5,敞口托座与平端顶杆,mechanical/Interface/Dock/A350-Dock.pdf,8
+327,DCK,6,螺钉伸出量 · 先托头，再从上方读端面,mechanical/Interface/Dock/A350-Dock.pdf,8
+328,DCK,7,定位套 · 分开记录后端贴平和向前窜动,mechanical/Interface/Dock/A350-Dock.pdf,8
+329,DCK,8,换刀座 · 把预接合和闭合尺寸分开,mechanical/Interface/Dock/A350-Dock.pdf,8
+330,DCK,9,两副散件读数 · 先记原值，再统一计算,mechanical/Interface/Dock/A350-Dock.pdf,8
+331,DCK,10,装配包络 · 写保证边界，保留来源,mechanical/Interface/Dock/A350-Dock.pdf,9
+332,R1,2,钩指和提手的公共截面,mechanical/Grip/A350-Grip.pdf,7
+333,R1,3,P02 与 PB3 / 肩缘只在窗口中段去角,mechanical/Grip/A350-Grip.pdf,8
+334,R1,4,T13 / 实测后配磨或切割,mechanical/Grip/A350-Grip.pdf,8
+335,R1,5,按滑指实测值配片，再复核实际指位,mechanical/Grip/A350-Grip.pdf,8
+336,R1,11,首件记录 / 一种配置一张,mechanical/Grip/A350-Grip.pdf,8
+337,C6,1,C6 / 六槽承料盒与全视野相机支架,mechanical/C6/A350-C6.pdf,22
+338,C6,2,领料 / 每台一副载具，两只宽座,mechanical/C6/A350-C6.pdf,8
+339,C6,3,C61M / 从留量毛坯做到四耳同时落座,mechanical/C6/A350-C6.pdf,8
+340,C6,4,C61 / 六槽承料盒,mechanical/C6/A350-C6.pdf,8
+341,C6,5,C62 + C63 / 透明限位盖与四块识别片,mechanical/C6/A350-C6.pdf,8
+342,C6,6,PB2L / 双腔提手横梁,mechanical/C6/A350-C6.pdf,8
+343,C6,7,总成 / 以 W01 上面为零位的高度链,mechanical/C6/A350-C6.pdf,8
+344,C6,8,V02E / 相机立柱,mechanical/C6/A350-C6.pdf,8
+345,C6,9,V03E / 左偏 22.5 悬梁,mechanical/C6/A350-C6.pdf,8
+346,C6,10,相机架 / 偏置、线夹与重新标定,mechanical/C6/A350-C6.pdf,8
+347,C6,11,装配 / 按工作台顺序安装，反向拆开,mechanical/C6/A350-C6.pdf,8
+348,C6,12,视觉 / 两端分别采样，盖板和螺钉分开检查,mechanical/C6/A350-C6.pdf,8
+349,C6,13,有限元 / 等效 3 倍重力，四个独立工况,mechanical/C6/A350-C6.pdf,8
+350,C6,15,首件记录 / 尺寸和装配,mechanical/C6/A350-C6.pdf,8
+351,C6,16,称量与配平 / 六槽逐项记录,mechanical/C6/A350-C6.pdf,8
+352,V,1,相机与灯 / 两条固定尾线从哪里走,wiring/Light/A350-Light.pdf,12
+353,V,2,V02D / E 与 V03D / E / 夹线安装孔,wiring/Light/A350-Light.pdf,8
+354,V,3,V09 / V10 / 开口承线座,wiring/Light/A350-Light.pdf,8
+355,V,4,装配余量 / 插头独立核对,wiring/Light/A350-Light.pdf,8
+356,V,5,端到端 / 固定线、支承与路径表,wiring/Light/A350-Light.pdf,8
+357,V,6,装配核对 / 每套一页,wiring/Light/A350-Light.pdf,8
+358,GB,1,上料、合盖和四向称量,mechanical/Beam/A350-Beam.pdf,7
+359,GB,2,三点称量桥板,mechanical/Beam/A350-Beam.pdf,8
+360,GB,3,宽托框量座 / C6 和 B99,mechanical/Beam/A350-Beam.pdf,8
+361,GB,4,小托片量座 / P1 系列,mechanical/Beam/A350-Beam.pdf,8
+362,GB,5,球面支脚与承片,mechanical/Beam/A350-Beam.pdf,8
+363,GB,6,左侧定高座 / 高度随秤配作,mechanical/Beam/A350-Beam.pdf,8
+364,GB,7,临时导柱与独立装料底托,mechanical/Beam/A350-Beam.pdf,8
+365,GB,8,先托住 PB1，再放 C61 与试重条,mechanical/Beam/A350-Beam.pdf,8
+366,GB,9,先装两颗正式螺钉，再逐一换掉导柱,mechanical/Beam/A350-Beam.pdf,8
+367,GB,10,裸桥先测四点，再带座翻向,mechanical/Beam/A350-Beam.pdf,8
+368,GB,11,从照片核对装料和翻向,mechanical/Beam/A350-Beam.pdf,8
+369,GB,12,把右秤的前后差值换成重心区间,mechanical/Beam/A350-Beam.pdf,8
+370,GB,13,支点反力、桥板变形和装配间隙,mechanical/Beam/A350-Beam.pdf,8
+371,GB,14,复印本页 / 单台单批原始记录,mechanical/Beam/A350-Beam.pdf,8
+372,MT4,1,把电机线束拿到工作台上核对,hardware/MT4/A350-MT4.pdf,7
+373,MT4,2,插座与线端对看，左右互换,hardware/MT4/A350-MT4.pdf,8
+374,MT4,3,双面铜线与探针孔,hardware/MT4/A350-MT4.pdf,8
+375,MT4,4,非导电托座与装配高度,hardware/MT4/A350-MT4.pdf,8
+376,MT4,5,装板、验卡与表笔自检,hardware/MT4/A350-MT4.pdf,8
+377,MT4,6,一线两签，先识别再压合,hardware/MT4/A350-MT4.pdf,8
+378,MT4,7,从松开的柜端测到每个线端,hardware/MT4/A350-MT4.pdf,8
+379,MT4,8,柜端交叉检查与终端记录,hardware/MT4/A350-MT4.pdf,8
+380,LD,1,350 mm 处，肩轴承受的力矩最大,assembly/Drive/Loads/A350-Drive-Loads.pdf,7
+381,LD,2,从接住工件到放回，肩轴和肘轴怎样受力,assembly/Drive/Loads/A350-Drive-Loads.pdf,8
+382,LD,3,整站循环先看肘轴，外圈试提前看肩轴,assembly/Drive/Loads/A350-Drive-Loads.pdf,12
+383,LD,4,随动质量记录单,assembly/Drive/Loads/A350-Drive-Loads.pdf,8
+384,DM,1,Drive · 六轴工位自制件与型材,fabrication/Drive/A350-Drive-Make.pdf,21
+385,DM,2,装夹基准、孔位与表面处理,fabrication/Drive/A350-Drive-Make.pdf,8
+386,DM,3,一台工位，按一列配料,fabrication/Drive/A350-Drive-Make.pdf,8
+387,DM,4,按图号领图 · A11 – K26,fabrication/Drive/A350-Drive-Make.pdf,52
+388,DM,5,按图号领图 · Q61 – W12,fabrication/Drive/A350-Drive-Make.pdf,52
+389,DM,6,按图号领图 · W21 – H12,fabrication/Drive/A350-Drive-Make.pdf,52
+390,DM,7,按图号领图 · H13 – C90,fabrication/Drive/A350-Drive-Make.pdf,46
+391,DM,8,四根母料分成 22 段 · SHS 40×40×3,fabrication/Drive/A350-Drive-Make.pdf,30
+392,DM,9,四根母料分成 18 段 · 轨和槽分别截取,fabrication/Drive/A350-Drive-Make.pdf,26
+393,DM,10,两面合图 · W01E,fabrication/Drive/A350-Drive-Make.pdf,9
+394,DM,11,两面合图 · W30-F,fabrication/Drive/A350-Drive-Make.pdf,9
+395,DM,12,A11 肩部立座,fabrication/Drive/A350-Drive-Make.pdf,8
+396,DM,13,A12 肩输出隔套,fabrication/Drive/A350-Drive-Make.pdf,8
+397,DM,14,A13 回转线束随动支座,fabrication/Drive/A350-Drive-Make.pdf,8
+398,DM,15,A21 上臂双窗梁,fabrication/Drive/A350-Drive-Make.pdf,8
+399,DM,16,A21 上臂双窗梁,fabrication/Drive/A350-Drive-Make.pdf,8
+400,DM,17,A22 肘输出隔套,fabrication/Drive/A350-Drive-Make.pdf,8
+401,DM,18,A31 前臂承力侧板,fabrication/Drive/A350-Drive-Make.pdf,8
+402,DM,19,A32 滚转电机前座,fabrication/Drive/A350-Drive-Make.pdf,8
+403,DM,20,A33 滚转外圈配磨隔片,fabrication/Drive/A350-Drive-Make.pdf,8
+404,DM,21,A34 滚转输入键盘,fabrication/Drive/A350-Drive-Make.pdf,8
+405,DM,22,A35 滚转十字浮动滑块,fabrication/Drive/A350-Drive-Make.pdf,8
+406,DM,23,A41 滚转内圈输出座,fabrication/Drive/A350-Drive-Make.pdf,8
+407,DM,24,A42 腕俯仰背梁,fabrication/Drive/A350-Drive-Make.pdf,8
+408,DM,25,A51 腕输出避让环,fabrication/Drive/A350-Drive-Make.pdf,8
+409,DM,26,A52 腕俯仰输出侧板,fabrication/Drive/A350-Drive-Make.pdf,8
+410,DM,27,A53 末轴尾座,fabrication/Drive/A350-Drive-Make.pdf,8
+411,DM,28,A54 末轴定侧引线座,fabrication/Drive/A350-Drive-Make.pdf,8
+412,DM,29,A61 末轴定位法兰,fabrication/Drive/A350-Drive-Make.pdf,8
+413,DM,30,A62Q 末轴动侧引线座 Q1,fabrication/Drive/A350-Drive-Make.pdf,8
+414,DM,31,B01 基座底板,fabrication/Drive/A350-Drive-Make.pdf,8
+415,DM,32,B02 基座支柱,fabrication/Drive/A350-Drive-Make.pdf,8
+416,DM,33,B03 回转支承座,fabrication/Drive/A350-Drive-Make.pdf,8
+417,DM,34,B03 回转支承座,fabrication/Drive/A350-Drive-Make.pdf,8
+418,DM,35,B04 下联轴凸榫,fabrication/Drive/A350-Drive-Make.pdf,8
+419,DM,36,B05 十字浮动滑盘,fabrication/Drive/A350-Drive-Make.pdf,8
+420,DM,37,B06 上回转盘与上榫,fabrication/Drive/A350-Drive-Make.pdf,8
+421,DM,38,K01 底座出线半罩,fabrication/Drive/A350-Drive-Make.pdf,8
+422,DM,39,K02 底座后半罩,fabrication/Drive/A350-Drive-Make.pdf,8
+423,DM,40,K03 第一轴软线口,fabrication/Drive/A350-Drive-Make.pdf,8
+424,DM,41,K11 上臂护甲金边,fabrication/Drive/A350-Drive-Make.pdf,8
+425,DM,42,K12 上臂导风护甲,fabrication/Drive/A350-Drive-Make.pdf,8
+426,DM,43,K13 上臂分体线夹内半,fabrication/Drive/A350-Drive-Make.pdf,8
+427,DM,44,K14 上臂分体线夹外半,fabrication/Drive/A350-Drive-Make.pdf,8
+428,DM,45,K15 前臂分体线夹内半,fabrication/Drive/A350-Drive-Make.pdf,8
+429,DM,46,K16Y 前臂外半夹,fabrication/Drive/A350-Drive-Make.pdf,8
+430,DM,47,K17 底座入线架下座,fabrication/Drive/A350-Drive-Make.pdf,8
+431,DM,48,K17Y 底座下座,fabrication/Drive/A350-Drive-Make.pdf,8
+432,DM,49,K17Z 防反上盖,fabrication/Drive/A350-Drive-Make.pdf,8
+433,DM,50,K18 底座入线架上盖,fabrication/Drive/A350-Drive-Make.pdf,8
+434,DM,51,K19Y 肩部线夹外盖,fabrication/Drive/A350-Drive-Make.pdf,8
+435,DM,52,K21 回转线束四分之一导槽,fabrication/Drive/A350-Drive-Make.pdf,8
+436,DM,53,K23A 双槽座,fabrication/Drive/A350-Drive-Make.pdf,8
+437,DM,54,K23B 上盖,fabrication/Drive/A350-Drive-Make.pdf,8
+438,DM,55,K23C 护瓦,fabrication/Drive/A350-Drive-Make.pdf,8
+439,DM,56,K24 末端线束半夹盖,fabrication/Drive/A350-Drive-Make.pdf,8
+440,DM,57,K26 末端线束半夹盖,fabrication/Drive/A350-Drive-Make.pdf,8
+441,DM,58,Q61 双尾线随动座,fabrication/Drive/A350-Drive-Make.pdf,8
+442,DM,59,Q62 双尾线压盖,fabrication/Drive/A350-Drive-Make.pdf,8
+443,DM,60,Q63 M8 对接软衬半环,fabrication/Drive/A350-Drive-Make.pdf,8
+444,DM,61,D01 工具座底板,fabrication/Drive/A350-Drive-Make.pdf,8
+445,DM,62,D02 带导入销的支承柱,fabrication/Drive/A350-Drive-Make.pdf,8
+446,DM,63,D03 接近开关支架,fabrication/Drive/A350-Drive-Make.pdf,8
+447,DM,64,D05 厚 0.6 钢靶贴,fabrication/Drive/A350-Drive-Make.pdf,8
+448,DM,65,M02 工具盘安装环,fabrication/Drive/A350-Drive-Make.pdf,8
+449,DM,66,M03 可抽定位套,fabrication/Drive/A350-Drive-Make.pdf,8
+450,DM,67,T11 工具托板 T1,fabrication/Drive/A350-Drive-Make.pdf,8
+451,DM,68,T12 托片捕获指,fabrication/Drive/A350-Drive-Make.pdf,8
+452,DM,69,T13 薄垫片,fabrication/Drive/A350-Drive-Make.pdf,8
+453,DM,70,T21 工具托板 T2,fabrication/Drive/A350-Drive-Make.pdf,8
+454,DM,71,T22 吸具立柱,fabrication/Drive/A350-Drive-Make.pdf,8
+455,DM,72,T23 双吸盘定位桥,fabrication/Drive/A350-Drive-Make.pdf,8
+456,DM,73,C61 六槽承料盒,fabrication/Drive/A350-Drive-Make.pdf,8
+457,DM,74,C62 透明限位盖,fabrication/Drive/A350-Drive-Make.pdf,8
+458,DM,75,C63 盖板识别片,fabrication/Drive/A350-Drive-Make.pdf,8
+459,DM,76,P01 小件标准托片,fabrication/Drive/A350-Drive-Make.pdf,8
+460,DM,77,P02 防滑脱托片提手,fabrication/Drive/A350-Drive-Make.pdf,8
+461,DM,78,P03 吸取试片 64×52,fabrication/Drive/A350-Drive-Make.pdf,8
+462,DM,79,P11 右侧小件盒,fabrication/Drive/A350-Drive-Make.pdf,8
+463,DM,80,P12 小件盒盖,fabrication/Drive/A350-Drive-Make.pdf,8
+464,DM,81,P14 对称试重条,fabrication/Drive/A350-Drive-Make.pdf,8
+465,DM,82,P15 试重压板,fabrication/Drive/A350-Drive-Make.pdf,8
+466,DM,83,P16 小件盒平衡片,fabrication/Drive/A350-Drive-Make.pdf,8
+467,DM,84,PB1 电路板托框,fabrication/Drive/A350-Drive-Make.pdf,8
+468,DM,85,PB2 提手横梁,fabrication/Drive/A350-Drive-Make.pdf,8
+469,DM,86,PB2L 减重提手横梁,fabrication/Drive/A350-Drive-Make.pdf,8
+470,DM,87,PB3 低脚提手,fabrication/Drive/A350-Drive-Make.pdf,8
+471,DM,88,V01 视觉立柱底座,fabrication/Drive/A350-Drive-Make.pdf,8
+472,DM,89,V02E 加高立柱,fabrication/Drive/A350-Drive-Make.pdf,8
+473,DM,90,V03E 左偏 22.5 相机悬梁,fabrication/Drive/A350-Drive-Make.pdf,8
+474,DM,91,V04 相机安装板,fabrication/Drive/A350-Drive-Make.pdf,8
+475,DM,92,V05 环形光源支架,fabrication/Drive/A350-Drive-Make.pdf,8
+476,DM,93,V06 照明隔柱,fabrication/Drive/A350-Drive-Make.pdf,8
+477,DM,94,V07 立柱双线夹内座,fabrication/Drive/A350-Drive-Make.pdf,8
+478,DM,95,V08 立柱双线夹压盖,fabrication/Drive/A350-Drive-Make.pdf,8
+479,DM,96,V09 相机线拱顶承座,fabrication/Drive/A350-Drive-Make.pdf,8
+480,DM,97,V10 灯尾承座,fabrication/Drive/A350-Drive-Make.pdf,8
+481,DM,98,W01E 带外圈试位的基准台面,fabrication/Drive/A350-Drive-Make.pdf,8
+482,DM,99,W01E 带外圈试位的基准台面,fabrication/Drive/A350-Drive-Make.pdf,8
+483,DM,100,W01E 带外圈试位的基准台面,fabrication/Drive/A350-Drive-Make.pdf,8
+484,DM,101,W01E 带外圈试位的基准台面,fabrication/Drive/A350-Drive-Make.pdf,8
+485,DM,102,W01E 带外圈试位的基准台面,fabrication/Drive/A350-Drive-Make.pdf,8
+486,DM,103,W02 标定贴片,fabrication/Drive/A350-Drive-Make.pdf,8
+487,DM,104,W11 T1 定位底托,fabrication/Drive/A350-Drive-Make.pdf,8
+488,DM,105,W12 T2 定位底托,fabrication/Drive/A350-Drive-Make.pdf,8
+489,DM,106,W21 台下等高支柱,fabrication/Drive/A350-Drive-Make.pdf,8
+490,DM,107,W22 回转槽支柱,fabrication/Drive/A350-Drive-Make.pdf,8
+491,DM,108,WB1 宽口 T1 定位座,fabrication/Drive/A350-Drive-Make.pdf,8
+492,DM,109,E01 双仓仪表底板,fabrication/Drive/A350-Drive-Make.pdf,8
+493,DM,110,E11 S2 侧可拆上罩,fabrication/Drive/A350-Drive-Make.pdf,8
+494,DM,111,E12 FIO 侧可拆上罩,fabrication/Drive/A350-Drive-Make.pdf,8
+495,DM,112,E21 透明观察片,fabrication/Drive/A350-Drive-Make.pdf,8
+496,DM,113,E22 香槟金观察窗框,fabrication/Drive/A350-Drive-Make.pdf,8
+497,DM,114,E31 开口护线套 14 / Ø6.8,fabrication/Drive/A350-Drive-Make.pdf,8
+498,DM,115,E32 开口护线套 21 / Ø10.0,fabrication/Drive/A350-Drive-Make.pdf,8
+499,DM,116,E33 开口护线套 20 / Ø10.0,fabrication/Drive/A350-Drive-Make.pdf,8
+500,DM,117,E34 开口护线套 22.5 / Ø9.0,fabrication/Drive/A350-Drive-Make.pdf,8
+501,DM,118,E35 开口护线套 22 / Ø10.0,fabrication/Drive/A350-Drive-Make.pdf,8
+502,DM,119,E36 开口护线套 33 / Ø11.5,fabrication/Drive/A350-Drive-Make.pdf,8
+503,DM,120,E37 开口护线套 32 / Ø11.5,fabrication/Drive/A350-Drive-Make.pdf,8
+504,DM,121,E38 开口护线套 15 / Ø7.0,fabrication/Drive/A350-Drive-Make.pdf,8
+505,DM,122,E39 开口护线套 28 / Ø13.5,fabrication/Drive/A350-Drive-Make.pdf,8
+506,DM,123,E41 直流束线鞍座,fabrication/Drive/A350-Drive-Make.pdf,8
+507,DM,124,E42 总线束线鞍座,fabrication/Drive/A350-Drive-Make.pdf,8
+508,DM,125,E43 离散束线鞍座,fabrication/Drive/A350-Drive-Make.pdf,8
+509,DM,126,E44 阀组束线鞍座,fabrication/Drive/A350-Drive-Make.pdf,8
+510,DM,127,E45 传感束线鞍座,fabrication/Drive/A350-Drive-Make.pdf,8
+511,DM,128,R01-V 柜装接线板,fabrication/Drive/A350-Drive-Make.pdf,8
+512,DM,129,R04 隔套 Ø7/3.4 × 8,fabrication/Drive/A350-Drive-Make.pdf,8
+513,DM,130,CA1 安装垫板,fabrication/Drive/A350-Drive-Make.pdf,8
+514,DM,131,CA2 安装垫板,fabrication/Drive/A350-Drive-Make.pdf,8
+515,DM,132,CA4 压力开关正面压条,fabrication/Drive/A350-Drive-Make.pdf,8
+516,DM,133,CA5 三通支座,fabrication/Drive/A350-Drive-Make.pdf,8
+517,DM,134,CA6 三通支座,fabrication/Drive/A350-Drive-Make.pdf,8
+518,DM,135,CA7 三通支座,fabrication/Drive/A350-Drive-Make.pdf,8
+519,DM,136,CP01 直流安装板,fabrication/Drive/A350-Drive-Make.pdf,8
+520,DM,137,CP01 直流安装板,fabrication/Drive/A350-Drive-Make.pdf,8
+521,DM,138,CP01 直流安装板,fabrication/Drive/A350-Drive-Make.pdf,8
+522,DM,139,CP01 直流安装板,fabrication/Drive/A350-Drive-Make.pdf,8
+523,DM,140,CP01 直流安装板,fabrication/Drive/A350-Drive-Make.pdf,8
+524,DM,141,CP02 配气侧板,fabrication/Drive/A350-Drive-Make.pdf,8
+525,DM,142,CP02 配气侧板,fabrication/Drive/A350-Drive-Make.pdf,8
+526,DM,143,CP02 配气侧板,fabrication/Drive/A350-Drive-Make.pdf,8
+527,DM,144,CP02 配气侧板,fabrication/Drive/A350-Drive-Make.pdf,8
+528,DM,145,CR7 隔套 10 / 4.5 × 11,fabrication/Drive/A350-Drive-Make.pdf,8
+529,DM,146,G-D 开口桌面护套 D,fabrication/Drive/A350-Drive-Make.pdf,8
+530,DM,147,G-P0 开口桌面护套 P0,fabrication/Drive/A350-Drive-Make.pdf,8
+531,DM,148,G-V 开口桌面护套 V,fabrication/Drive/A350-Drive-Make.pdf,8
+532,DM,149,H01 对合导向块 P0,fabrication/Drive/A350-Drive-Make.pdf,8
+533,DM,150,H02 对合导向块 D,fabrication/Drive/A350-Drive-Make.pdf,8
+534,DM,151,H03 对合导向块 V,fabrication/Drive/A350-Drive-Make.pdf,8
+535,DM,152,H04 视觉线吊夹 128,fabrication/Drive/A350-Drive-Make.pdf,8
+536,DM,153,H05 视觉线吊夹 76,fabrication/Drive/A350-Drive-Make.pdf,8
+537,DM,154,H06 吊夹下盖,fabrication/Drive/A350-Drive-Make.pdf,8
+538,DM,155,H11 开口内衬 P0,fabrication/Drive/A350-Drive-Make.pdf,8
+539,DM,156,H12 开口内衬 D,fabrication/Drive/A350-Drive-Make.pdf,8
+540,DM,157,H13 开口内衬 V,fabrication/Drive/A350-Drive-Make.pdf,8
+541,DM,158,F10 地脚板,fabrication/Drive/A350-Drive-Make.pdf,8
+542,DM,159,F11 角撑,fabrication/Drive/A350-Drive-Make.pdf,8
+543,DM,160,F12 横梁端接板,fabrication/Drive/A350-Drive-Make.pdf,8
+544,DM,161,F13 端封板,fabrication/Drive/A350-Drive-Make.pdf,8
+545,DM,162,F14 侧向连接板,fabrication/Drive/A350-Drive-Make.pdf,8
+546,DM,163,F15 安装板螺纹座,fabrication/Drive/A350-Drive-Make.pdf,8
+547,DM,164,F16 台面压套,fabrication/Drive/A350-Drive-Make.pdf,8
+548,DM,165,F17 下框连接端板,fabrication/Drive/A350-Drive-Make.pdf,8
+549,DM,166,F18 入口补强板,fabrication/Drive/A350-Drive-Make.pdf,8
+550,DM,167,W30-F 机架版工装台面,fabrication/Drive/A350-Drive-Make.pdf,8
+551,DM,168,W30-F 机架版工装台面,fabrication/Drive/A350-Drive-Make.pdf,8
+552,DM,169,W30-F 机架版工装台面,fabrication/Drive/A350-Drive-Make.pdf,8
+553,DM,170,W30-F 机架版工装台面,fabrication/Drive/A350-Drive-Make.pdf,8
+554,DM,171,F01 方管 941,fabrication/Drive/A350-Drive-Make.pdf,8
+555,DM,172,F02 方管 1100,fabrication/Drive/A350-Drive-Make.pdf,8
+556,DM,173,F03 方管 861,fabrication/Drive/A350-Drive-Make.pdf,8
+557,DM,174,F04 方管 750,fabrication/Drive/A350-Drive-Make.pdf,8
+558,DM,175,F05 方管 528,fabrication/Drive/A350-Drive-Make.pdf,8
+559,DM,176,F06 方管 1100,fabrication/Drive/A350-Drive-Make.pdf,8
+560,DM,177,F07 方管 1090,fabrication/Drive/A350-Drive-Make.pdf,8
+561,DM,178,F08 方管 503,fabrication/Drive/A350-Drive-Make.pdf,8
+562,DM,179,F09 方管 498,fabrication/Drive/A350-Drive-Make.pdf,8
+563,DM,180,R02 NS 35 导轨 270,fabrication/Drive/A350-Drive-Make.pdf,8
+564,DM,181,R03 NS 35 导轨 202,fabrication/Drive/A350-Drive-Make.pdf,8
+565,DM,182,CR1 NS 35 导轨 242,fabrication/Drive/A350-Drive-Make.pdf,8
+566,DM,183,CR2 NS 35 导轨 242,fabrication/Drive/A350-Drive-Make.pdf,8
+567,DM,184,CR3 NS 35 导轨 96,fabrication/Drive/A350-Drive-Make.pdf,8
+568,DM,185,CR4 NS 35 导轨 272,fabrication/Drive/A350-Drive-Make.pdf,8
+569,DM,186,CR5 NS 35 导轨 272,fabrication/Drive/A350-Drive-Make.pdf,8
+570,DM,187,CR6 NS 35 导轨 107,fabrication/Drive/A350-Drive-Make.pdf,8
+571,DM,188,C81 CD 40 线槽 650,fabrication/Drive/A350-Drive-Make.pdf,8
+572,DM,189,C82 CD 40 线槽 250,fabrication/Drive/A350-Drive-Make.pdf,8
+573,DM,190,C83 CD 25 线槽 225,fabrication/Drive/A350-Drive-Make.pdf,8
+574,DM,191,C84 CD 25 线槽 250,fabrication/Drive/A350-Drive-Make.pdf,8
+575,DM,192,C85 CD 25 线槽 225,fabrication/Drive/A350-Drive-Make.pdf,8
+576,DM,193,C86 CD 25 线槽 250,fabrication/Drive/A350-Drive-Make.pdf,8
+577,DM,194,C87 CD 40 线槽 350,fabrication/Drive/A350-Drive-Make.pdf,8
+578,DM,195,C88 CD 40 线槽 325,fabrication/Drive/A350-Drive-Make.pdf,8
+579,DM,196,C89 CD 40 线槽 450,fabrication/Drive/A350-Drive-Make.pdf,8
+580,DM,197,C90 CD 40 线槽 450,fabrication/Drive/A350-Drive-Make.pdf,8

@@ -1,0 +1,19 @@
+{
+  "manual_sha256": "93a84992e665bf9d5b486b75373a58bf955c88477d7af6afe4d73face7a02b4d",
+  "records_sha256": "5da2abfe9297ba23fef21164a94754b416136e383086dd4b74af6d638093d0e4",
+  "keys": 5792,
+  "objects": 5298,
+  "by_category": {
+    "page": 580,
+    "op": 114,
+    "bag": 111,
+    "bolt": 519,
+    "step": 2054,
+    "part": 170,
+    "sku": 465,
+    "pin": 1285
+  },
+  "labels": 111,
+  "purchasing_checks": 5115,
+  "multiple_results": 228
+}
