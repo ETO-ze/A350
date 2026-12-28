@@ -1,0 +1,95 @@
+{
+  "scope": "Drawing only. Assumes in-range on-state voltage, no broken lead and working shunts. Values are steady bounds and allocations, not a safety rating, surge or short-circuit protection.",
+  "contact": "Phoenix Contact 2966171",
+  "minimum_reference": "10 mA at 12 V, verify switching at actual load",
+  "rails_clearance_mm": [
+    5.2,
+    6.2,
+    4.9
+  ],
+  "RW8": {
+    "nominal_ohms": 1500,
+    "voltage_range_V": [
+      20.4,
+      25.2
+    ],
+    "resistance_range_ohms": [
+      1350.0,
+      1650
+    ],
+    "min_mA": 12.363636,
+    "max_mA": 18.666667,
+    "max_W": 0.4704,
+    "over_10_mA": 2.363636
+  },
+  "RW4": {
+    "nominal_ohms": 1000,
+    "voltage_range_V": [
+      12.0,
+      13.0
+    ],
+    "resistance_range_ohms": [
+      900.0,
+      1100
+    ],
+    "min_mA": 10.909091,
+    "max_mA": 14.444444,
+    "max_W": 0.187778,
+    "over_10_mA": 0.909091
+  },
+  "PD4_input_mA": null,
+  "inputs_max_mA": 67.878788,
+  "assumed_mA": {
+    "K8_coil": 15,
+    "LS7_supply": 20,
+    "LS8_supply": 20,
+    "D_M9P_pair": 20
+  },
+  "LS8_output_budget_mA": 23.484848,
+  "sensor_budget_mA": 161.545455,
+  "sensor_margin_mA": 78.454545,
+  "conditional_on_supplier_and_measurement": true,
+  "states": 8,
+  "faults_rejected": 39,
+  "synthetic_only": [
+    "open VL-19",
+    "open VL-20",
+    "open LT-02",
+    "open LT-03",
+    "open LT-06",
+    "open LT-07",
+    "open TX-25",
+    "open VL-12",
+    "open VL-13",
+    "open LT-01",
+    "short RW8",
+    "split RW8.P",
+    "split RW8.M",
+    "short RW4",
+    "split RW4.P",
+    "split RW4.M",
+    "shared return",
+    "cross feed",
+    "bypass K8",
+    "bypass KX",
+    "bypass K4",
+    "RW8 empty",
+    "RW8 swapped",
+    "RW8 short",
+    "RW8 ambiguous",
+    "RW8 drift high",
+    "RW8 drift low",
+    "RW8 missing error",
+    "RW8 open",
+    "RW8 nan",
+    "RW4 empty",
+    "RW4 swapped",
+    "RW4 short",
+    "RW4 ambiguous",
+    "RW4 drift high",
+    "RW4 drift low",
+    "RW4 missing error",
+    "RW4 open",
+    "RW4 nan"
+  ]
+}

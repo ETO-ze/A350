@@ -17,9 +17,9 @@ C=D.parent/'Cabinet'
 
 def issue():
     nominal=read(C/'Cut.csv')[1:]
-    assert len(nominal)==136
+    assert len(nominal)==140
     base={k[0]:k for k in nominal}
-    assert len(base)==136
+    assert len(base)==140
     dist={r[0]:float(r[4])for r in read(D/'Route.csv')[1:]}
     reserve={r[0]:r for r in read(D/'Reserve.csv')[1:]}
     slip={k:(float(v),float(u),int(need))for k,_,v,u,need in read(D/'Travel.csv')[1:]}
@@ -120,7 +120,7 @@ def issue():
         mm=sum(int(cuts[k][8])for k in keys.split())
         use=max(float(bought),math.ceil(2*mm*.0011)/2)
         stock.append([f'LINE-{i:02d}',desc,n,mm,use,bought,round(use-float(bought),3),keys,note])
-    assert len(stock)==25 and sum(t for t in allocated.values())==131
+    assert len(stock)==25 and sum(t for t in allocated.values())==135
     assert all(allocated[k]==(2 if k.startswith('48-')else 1)for k in ids if k not in ('SL7','SL8','EM','ET'))
     save('Stock','采购行 规格 根或段数 毛坯共_mm 含损耗备料_m 原采购_m 增购_m 下料号 说明',stock)
     gas=[]

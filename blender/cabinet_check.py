@@ -4,6 +4,26 @@ import sys
 sys.path.insert(0,str(Path(__file__).parent))
 from core import *
 import numpy as np
+def verify_entries(sc,d):
+    found=[ob for ob in sc.objects if ob.get('type')=='CR4 nominal entry']
+    assert len(found)==len(d['cr4'])==26
+    assert {ob['terminal'] for ob in found}==set(d['cr4'])
+    T=np.array(d['poses']['CP01'])
+    count=0;worst=0.
+    for ob in found:
+        path=d['cr4'][ob['terminal']]
+        assert ob['wire']==path['wire'] and abs(ob.data.bevel_depth*2/K-path['OD'])<.0001
+        expected=np.array(path['points'])
+        points=ob.data.splines[0].points
+        assert len(points)==len(expected)
+        p=np.empty(len(points)*4,np.float32)
+        points.foreach_get('co',p)
+        M=np.array(ob.matrix_world)
+        actual=(p.reshape(-1,4)[:,:3]@M[:3,:3].T+M[:3,3])/K
+        worst=max(worst,float(np.abs(actual-expected@T[:3,:3].T-T[:3,3]).max()))
+        count+=len(points)
+    assert worst<.0002
+    return dict(nominal_CR4_entries=len(found),CR4_points=count,entry_error_mm=round(worst,8))
 def check():
     path=OUT/'A350-Cabinet.blend'
     bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False,use_scripts=False)
@@ -38,18 +58,19 @@ def check():
         actual=compare(obj0,T,pts.reshape(-1,4)[:,:3])
         errors.append(float(np.abs(actual-raw@T[:3,:3].T-T[:3,3]).max()))
         count+=len(raw)
-    assert n==len(objs)==279 and max(errors)<.0002
+    assert n==len(objs)==287 and max(errors)<.0002
     bom=[o for o in sc.objects if o.get('Designator')]
     assert len(bom)==510,len(bom)
     assert not any(o.get('part')=='R01'for o in sc.objects)
     assert len(curves)==30
     files=sum(1 for im in bpy.data.images if im.packed_file)
     cams=len([a for a in sc.objects if a.type=='CAMERA'])
-    assert files>=4 and cams==5
+    assert files>=4 and cams==6
     sc.frame_set(115);sc.frame_set(1)
     data=dict(file=path.name,pcb_placements=len(bom),panel_parts=n,paths=len(curves),points=count,
         max_basis_error_mm=round(max(errors),8),packed_images=files,cameras=cams,
         scope='nominal coordinates include supplier envelopes, no claim on symbolic terminals or extra visible fan-outs')
+    data.update(verify_entries(sc,d))
     (OUT/'A350-Cabinet-Checks.json').write_text(json.dumps(data,indent=2)+'\n',encoding='utf8',newline='\n')
     print(data)
 if __name__=='__main__':check()

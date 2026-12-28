@@ -54,13 +54,13 @@ def start(q):
         (10,'十条曲线长度、弯曲和三维端点'),(11,'11 至 14 页，按原比例核对投影与深度'),
         (15,'备动力线与 CAN 线，识别分支和终端'),(16,'腕端三束 14 芯、接头与柜端'),
         (17,'工具内接线、无源编码与五条气管'),(18,'冷态检查记录、资料与未决事项'),
-        (19,'逐点表，盒内、柜装、保护、气路')]
+        (19,'逐点表，盒内、柜装、保护、气路'),(35,'CR4 两组负载、触点回路和 26 处进线')]
     for i,(p,t)in enumerate(entries):
-        y=50+i*11.55
-        if i%2==0:q.rect(x,y,w,11.55,LG)
+        y=50+i*10.85
+        if i%2==0:q.rect(x,y,w,10.85,LG)
         chip(q,x+2,y+2.3,tick(p),B if i>=9 else R,14)
         q.text(x+20,y+7.15,t,10.5,BK,'Cn',maxw=w-25)
-        link(q,x,y,x+w,y+11.55,p)
+        link(q,x,y,x+w,y+10.85,p)
     q.notice(x,230,w,41,'新版图纸如何配套','柜内仍用 CP 电路、线标与管口，光学支承看 Light。裁料只按 Wrist/Cut.csv。同一备料键在逐点表出现多次时不能重复领料。先量实物与核批次，再做批量件。',size=10.3)
 def parts(q):
     begin(q,'先试合支架，再安排快换盘','图示为独立样件。A61 作本次基准。移除电机、承压件、工具和软线，用两个 Ø12 × 48 假插头、一根 Ø16.8 × 38 直量棒试排。')
@@ -539,10 +539,10 @@ def record(q):
         '点表端点、双端标识、X51、端子夹持及槽盖复装',
         '独立保护联结、接地和现场补充项的设计与检验',
         '触点负载、浪涌、断能支承与独立防护试验计划'],1)],12.,10.15,em=(0,))
-    q.notice(x,240,w,31,'另存现场记录，勿直接覆盖设计底稿','加工前复制 CutRecord.csv，逐条填实际规格、根数和余量。逐点检查用 PointCheck.csv 的 269 行，气路密封、保护联结及绝缘试验填写独立报告号。任何缺项或不一致均应保留记录，停止相关步骤。')
+    q.notice(x,240,w,31,'另存现场记录，勿直接覆盖设计底稿','加工前复制 CutRecord.csv，逐条填实际规格、根数和余量。逐点检查用 PointCheck.csv 的 273 行，气路密封、保护联结及绝缘试验填写独立报告号。任何缺项或不一致均应保留记录，停止相关步骤。')
     x=278;w=129
     q.band(x,38,w,'从第 19 页查线','点击页码')
-    for j,(code,a,b,name,n)in enumerate([('IN',19,21,'控制盒内部',59),('CP',22,29,'柜装电气',158),('PE',30,30,'保护联结',15),('AIR',31,32,'气管和排气',37)]):
+    for j,(code,a,b,name,n)in enumerate([('IN',19,21,'控制盒内部',59),('CP',22,29,'柜装电气',162),('PE',30,30,'保护联结',15),('AIR',31,32,'气管和排气',37)]):
         y=50+13*j
         q.rect(x,y,w,12,LG);chip(q,x+2,y+2.55,code,B if j<2 else R,20)
         q.text(x+26,y+7.45,name,10.8,BK,'Bold')
@@ -568,9 +568,12 @@ def lists(q):
         (30,30,'PE','保护联结','表中含 8 根电缆内的保护芯。端点、截面、长度和表面处理由现场保护设计确定，另做独立检验，不得用来代替回流芯。'),
         (31,32,'AIR','气路和排气','OD 是管外径。排气 EX1 至 EX8 单列，严禁封堵。气源入口四段按现场组件配作，与同名电气端分开查。')]:
         part=[r for r in data if r[1]==fam]
-        assert (len(part)+19)//20==hi-lo+1 and q.num==lo-1
-        for i in range(0,len(part),20):
-            subset=part[i:i+20]
+        per_sheet=21 if fam=='CP' else 20
+        assert (len(part)+per_sheet-1)//per_sheet==hi-lo+1 and q.num==lo-1
+        counts=[len(part)//(hi-lo+1)+int(j<len(part)%(hi-lo+1))for j in range(hi-lo+1)]
+        for j,size in enumerate(counts):
+            i=sum(counts[:j])
+            subset=part[i:i+size]
             begin(q,name+'逐点表    /    '+subset[0][0]+'  至  '+subset[-1][0],note,'逐点表    '+fam)
             q.text(13,40,f'第 {i+1} 至 {i+len(subset)} 条，共 {len(part)} 条     /     核对端点、线标、位置和记录号',10.3,T,'Bold')
             q.text(407,40,'检查人                                         日期                                      工位                          ',10.3,BK,'Cn','R')
@@ -579,7 +582,7 @@ def lists(q):
                 last='  ·  '.join(r for r in (note1,unused)if r)
                 table.append([k,a,b,tag,z,form,c,orig or alias,duct,last,''])
             y=q.tbl(13,45,[26,29,33,26,18,23,33,24,44,127,11],['编号','A 端','B 端','备料键','mm','形式','规格 / 芯色','原端 / 别名','参考路径','功能、空位处理及注意事项','检'],table,
-                9.6,9.96,em=(0,),box=True,align=(4,))
+                9.18 if size==21 else 9.6,9.96,em=(0,),box=True,align=(4,))
             if fam=='PE':
                 add=[r[1]for r in rows('Bonding',CP)if r[0]=='现场补充']
                 assert len(add)==7
@@ -672,7 +675,9 @@ def liner(q):
 def main():
     q=Sheet(BOOK,'A350   /   腕部装配与整站线表','QW')
     for fn in (start,parts,root_part,support,fit,base,path,slides,end,fan_size,plots,stock,terminal,tool,record,lists,inner,liner):fn(q)
-    assert q.num==34
+    from .contact_book import append
+    append(q)
+    assert q.num==37
     q.save()
     import fitz
     # JPEG for the three photographic cover views only. The dimensions,
@@ -685,23 +690,24 @@ def main():
     if buf:BOOK.write_bytes(buf)
     audit(BOOK)
     with fitz.open(BOOK)as doc:
-        assert len(doc.get_toc())==len(doc)==34
+        assert len(doc.get_toc())==len(doc)==37
         for j,p in enumerate(doc):
             links={int(x['page'])-1 if isinstance(x['page'],str) else x['page'] for x in p.get_links()}
             assert 0 in links and min(links)>=0 and max(links)<len(doc)
-            if j==0:assert {1,2,3,4,5,6,7,8,9,10,14,15,16,17,18}<=links
+            if j==0:assert {1,2,3,4,5,6,7,8,9,10,14,15,16,17,18,34}<=links
             if j==17:assert {18,21,29,30}<=links
             if 18<=j<32:assert 17 in links
             if j==8:assert 32 in links
             if j==32:assert 33 in links
+            if 34<=j<=36:assert (j+1 if j<36 else 34) in links
         for p in doc[10:14]:
             lines=[(a[1],a[2]) for d in p.get_drawings()for a in d['items']if a[0]=='l'and abs(a[1].x/U-286.)<.01 and abs(a[1].y/U-267.)<.01]
             for x,y in ((100,0),(0,-50)):
                 assert any(max(abs((b.x-a.x)/U-x),abs((b.y-a.y)/U-y))<.001 for a,b in lines)
         # Independent IDs at the left edge of the list pages, in order.
         obs=[word[4] for p in list(doc)[18:32]for word in p.get_text('words')
-            if abs(word[0]/U-15.4)<.12 and 54.6<word[1]/U<246.]
+            if abs(word[0]/U-15.4)<.12 and 53.5<word[1]/U<246.]
         expected=[r[0]for r in rows('Lines',D)]
         assert expected==obs,(len(obs),set(expected)-set(obs),set(obs)-set(expected))
-        print('QW checked 34 page targets, 8 scale bars and',len(obs),'identifiers')
+        print('QW checked 37 page targets, 8 scale bars and',len(obs),'identifiers')
 if __name__=='__main__':main()

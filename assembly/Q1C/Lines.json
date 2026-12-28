@@ -1,14 +1,14 @@
 {
-  "scope": "Desk check only. Air, PE and electrical endpoints remain distinct. Through-links only, no continuity inferred across fuses, relays or a tool. Seven additional site bonding topics not physical line IDs.",
-  "records": 269,
+  "scope": "Desk check only. Air, PE and electrical endpoints remain distinct. Through-links only, no continuity inferred across fuses, shunts, relays or a tool. Seven additional site bonding topics not physical line IDs.",
+  "records": 273,
   "kinds": {
     "IN": 59,
-    "CP": 158,
+    "CP": 162,
     "PE": 15,
     "AIR": 37
   },
-  "stock_count": 136,
-  "two_ended_labels": 261,
+  "stock_count": 140,
+  "two_ended_labels": 265,
   "exhaust": 8,
   "local_aliases": 6,
   "terms": 44,
@@ -76,6 +76,21 @@
       "TX-23",
       "SA12",
       "I02-2"
+    ],
+    "RW8.P1": [
+      "VL-13",
+      "VL-14",
+      "VL-15",
+      "VL-16",
+      "VL-19"
+    ],
+    "RW4.P2": [
+      "LT-02",
+      "LT-06"
+    ],
+    "RW4.M2": [
+      "LT-03",
+      "LT-07"
     ],
     "V2.PE": [
       "EQ-09"

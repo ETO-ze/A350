@@ -22,6 +22,6 @@ H 连接 [F 版机架](../../support/)、[穿台口](../Cell/Bench/)和[双柜�
 ## 数据边界
 
 - [Paths](Paths.csv) 的 139 段直线与三点弧构成 21 条台下中心线。STEP 为圆截面扫掠。柜内走向按各线槽中心及端口折算，不描述每根芯线转弯。整站内主束穿板段仍用 Ø23 总包络。将 22 个截面放在出口的几何面积占比 46.028%，不代表可按该比例随意加线。最小邻距 0.15，至包络最小 0.5。实物须用实测尺寸校核，不能压管、扭线或解开双绞凑空间。
-- [几何检查](Check.json)在原有 1793 个实体上加入 74 件配件、21 条轨迹。对新增导向件及管线分别检查 136 与 288 对候选实体，含贴合面。抽板和工具检测另计。[OtherAccess](OtherAccess.csv) 记录 H 对支柱与面板工具的新增遮挡，零条时只留表头。抽板检查已移开待拆管线，不能带线抽出。[STEP 读回](StepReadback.csv)比对体积与数量，[STL 读回](PrintReadback.csv)检查闭合性。模型没有反映公差、接头过孔轨迹、弹性、线束扭转、负载、磨损、夹持力和带压状态。
+- [几何检查](Check.json)在原有 1801 个实体上加入 74 件配件、21 条轨迹。对新增导向件及管线分别检查 136 与 288 对候选实体，含贴合面。抽板和工具检测另计。[OtherAccess](OtherAccess.csv) 记录 H 对支柱与面板工具的新增遮挡，零条时只留表头。抽板检查已移开待拆管线，不能带线抽出。[STEP 读回](StepReadback.csv)比对体积与数量，[STL 读回](PrintReadback.csv)检查闭合性。模型没有反映公差、接头过孔轨迹、弹性、线束扭转、负载、磨损、夹持力和带压状态。
 - H 的参数在 [transfer_spec.py](../../a350/transfer_spec.py)。先有完整 F 和 CP 零部件，再按 [F 复建说明](../../support/#规格与复建)依次执行。工作台、导向件或走线修改后重建整站包和两本安装图。
 - 槽与垫片外形参考 [Phoenix Contact 3240310](https://www.phoenixcontact.com/en-us/products/wiring-duct-cd-40x60-bu-3240310?type=pdf) 与 [Würth ISO 7089 M4](https://eshop.wuerth.de/Flat-washer-without-chamfer-ISO-7089-steel-300-HV-zinc-plated-blue-passivated-A2K-WSH-ISO7089-300HV-A2K-4/5149984.sku/en/US/EUR/)。相近型号替换前核对槽深、槽盖与壁厚，外径 9、厚 0.8 的垫片不能随意改成加大垫片。

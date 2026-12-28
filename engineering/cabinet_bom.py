@@ -9,14 +9,13 @@ def purchases():
     for k,t in T.items():
         refs=[n for n,(_,code,*_)in DIN.items()if code==k]
         assert len(refs)>0
-        kinds=defaultdict(list)
-        for n in refs:kinds[ordered(n,k)].append(n)
-        for p,ids in kinds.items():
-            text='仅接口外廓，验收实物再定位'
-            if k=='PLC':
-                text=('只接信号。复核低电平负载，持续与浪涌各不超过 50 mA，不混用。'
-                      if set(ids)<=SIGNAL else '用于阀支路，按到货件核直流切断能力，不混用。')
-            add('导轨',p.title,p.product,ids,text)
+        text={'PLC':'KY1、KY2 切阀支路。K8、KX 需 RW8，K4 需 RW4。核直流开断与最小负载。',
+              'TG':'RW8 上侧 24 V 许可后，RW4 上侧独立触发。只用配阻的 P-CO，禁短接。',
+              'TGE':'断开端子开口侧各装一片，核实 84 mm 型。'}.get(k,'仅接口外廓，验收实物再定位')
+        add('导轨',t.title,t.product,refs,text)
+    add('导轨','元件插头','Phoenix Contact P-CO 3036796',['RP8','RP4'],'两组独立装。只插入各自匹配的电阻，严禁接通片。')
+    add('导轨','工具并载 1.50 kΩ 1% 1 W','Vishay PR01000101501FA100',['RR8'],'轴向 0.58 引线，装 RP8 至 RW8。核实单只散热。')
+    add('导轨','触发并载 1.00 kΩ 1% 1 W','Vishay PR01000101001FA100',['RR4'],'轴向 0.58 引线，装 RP4 至 RW4。与工具回路隔开。')
     for v in sorted(set(FUSES.values())):
         part='KLM-1/2'if v==.5 else 'KLM-'+str(v)
         add('待核','补充保护候选','Eaton Bussmann '+part,
@@ -97,7 +96,7 @@ def terminals():
         if w=='空'and k not in passive:ends.append([k,'分线块备用孔，可能有电，同块同电位，封护'])
     for k in ['REF1','REF2']:ends.append([k+' / OUT','柜侧参考测试点，外侧封护，禁止跨接或供电'])
     write('Unused.csv','端点 处理',ends)
-    continuity=read(ST/'Links.csv')+[[e+'I',e+'F']for e in PIN51.values()]
+    continuity=read(ST/'Links.csv')+LOAD_LINKS+[[e+'I',e+'F']for e in PIN51.values()]
     write('Links.csv','网络端1 网络端2',continuity)
     from .installation import Net,verify as check_panels
     net=Net()
@@ -119,7 +118,7 @@ def terminals():
         pairs+=1
     summary=dict(old_links=len(old.rows),links=len(main),ports=len(ports),
                  static_pairs=pairs,topology_changes=0,contact_cases=n,added_X51_poles=16,
-                 loads_disconnected=True,note='Net and contact model only. Physical checks remain open.')
+                 loads_disconnected=True,load_stations=['RW8','RW4'],added_conductors=4,note='Net and contact model only. Physical checks remain open.')
     print(summary)
     (DEST/'NetTest.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8',newline='\n')
     live=Counter(e for r in main for e in r[2:4])
@@ -140,7 +139,7 @@ def terminals():
         for p in ['CP01','CP02','CR1–CR6','PS24','PS48','灯控及主机','金属门、围护、线槽支架及其他外露金属件']])
     # All wire ends, including the 8 valve/switch protective cores, are
     # included once. Harness conductors marked C0 are canonical CN entries.
-    assert len(read(DEST/'TagData.csv'))==522
+    assert len(read(DEST/'TagData.csv'))==530
 def kit():
     write_din()
     p=purchases();r=stock();terminals()

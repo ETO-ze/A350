@@ -9,7 +9,7 @@ from a350.bench import tails
 
 UNITS={
  'W30':('wiring/Cell/Bench/A350-Bench.step',22),
- 'DC':('wiring/Cabinet/A350-DC.step',952),
+ 'DC':('wiring/Cabinet/A350-DC.step',960),
  'Air':('wiring/Cabinet/A350-Air.step',126),
  'Tubes':('wiring/Cabinet/A350-Tubing.step',22),
  'Field':('wiring/Cabinet/A350-Field.step',8),
@@ -45,7 +45,7 @@ def readunit(key,cache=False):
             c=np.array([xyz(panel,u,v,n),xyz(panel,U,V,N)])
             assert np.allclose(np.sort(c,axis=0),bbox(shape),atol=.0001),(row,bbox(shape))
             names.append(panel+'/'+row[1])
-        assert len(rows)==(153 if key=='DC'else 126)
+        assert len(rows)==(161 if key=='DC'else 126)
         return {(names[i]if i<len(names)else f'Patch/{i+1-len(names)}'):s for i,s in enumerate(shapes)}
     return {f'{key}-{i+1}':s for i,s in enumerate(shapes)}
 def nearest_distance(a,b):

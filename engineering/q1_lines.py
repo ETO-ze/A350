@@ -29,7 +29,8 @@ def test():
         ('LS7.4','VL-17 SA11'),('LS8.4','VL-10 VL-11 TX-35 I08-2'),
         ('X41.08','TX-26 I03-2'),('MT.7','TX-32 I07-2'),('MT1.1','TC-01'),
         ('MT2.3','TC-02'),('X31.03','S02-3'),('PS2.3','TX-23 SA12 I02-2'),
-        ('V2.PE','EQ-09'),('AHLOCK','AHLOCK'),('T2-3','AT3')]:
+        ('RW8.P1','VL-13 VL-14 VL-15 VL-16 VL-19'),('RW4.P2','LT-02 LT-06'),
+        ('RW4.M2','LT-03 LT-07'),('V2.PE','EQ-09'),('AHLOCK','AHLOCK'),('T2-3','AT3')]:
         ids=[d['id']for d in w.trace(first)['routes']]
         assert set(ids)==set(expected.split()),(first,ids)
         result[first]=ids
@@ -103,9 +104,9 @@ def main():
         pick.append([k,r[8],r[9],' '.join(m),len(m),'','','','',''])
     save(D/'CutRecord.csv',['Wrist_Cut键','Q1C每根备料_mm','形式','使用该料的线号或管号','引用行数非数量',
               '实物料号','实际下料规格和根数','实测路径_mm','端部余量','签收日期'],pick)
-    data=dict(scope='Desk check only. Air, PE and electrical endpoints remain distinct. Through-links only, no continuity inferred across fuses, relays or a tool. Seven additional site bonding topics not physical line IDs.',
+    data=dict(scope='Desk check only. Air, PE and electrical endpoints remain distinct. Through-links only, no continuity inferred across fuses, shunts, relays or a tool. Seven additional site bonding topics not physical line IDs.',
         records=len(rows),kinds=dict(Counter(r[1]for r in rows)),stock_count=len(pick),
-        two_ended_labels=261,exhaust=8,local_aliases=6,terms=44,through=36,parked=8,
+        two_ended_labels=265,exhaust=8,local_aliases=6,terms=44,through=36,parked=8,
         X51=16,additional_bonds=7,paths=res,synthetic_changes_rejected=tests)
     write(D/'Lines.json',data)
     print('Q1-C',len(rows),data['kinds'],len(pick),'cuts',len(tests),'rejections')

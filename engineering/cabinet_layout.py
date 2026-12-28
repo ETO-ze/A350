@@ -4,7 +4,7 @@ U right, V down, N outward, all in mm from the upper-left exposed face.
 N is positive towards the installer. Local STEP X=U, Y=-V, Z=N.
 """
 from pathlib import Path
-from dataclasses import dataclass,replace
+from dataclasses import dataclass
 import math,csv
 import numpy as np
 from a350.spec import ROOT
@@ -72,7 +72,10 @@ T={
  'REF':Item('Phoenix Contact PT 1,5/S 3208100','直通端子',3.5,45.,32.,'ref','A6B0B5'),
  'END':Item('Phoenix Contact D-PT 1,5/S 3208142','端盖',2.2,45.,32.,'end','758388'),
  'STOP':Item('Phoenix Contact CLIPFIX 35-5 3022276','端挡',5.2,48.6,37.1,'stop','393D40'),
- 'PLC':Item('Phoenix Contact PLC-RSC-24DC/21 2966171','24 V 中间继电器',6.2,80.,104.,'relay','738088'),
+ 'PLC':Item('Phoenix Contact PLC-RSC-24DC/21 2966171','24 V 功率触点',6.2,80.,104.,'relay','738088'),
+ # Maximum reserved depth includes the P-CO. Two separately stopped blocks.
+ 'TG':Item('Phoenix Contact PT 2,5-QUATTRO-TG 3210208','四位断开端子',5.2,84.,71.,'terminal','576976'),
+ 'TGE':Item('Phoenix Contact D-ST 2,5-QUATTRO-MT 3038590','断开端子端盖',2.2,84.,36.6,'end','758388'),
  'PS48':Item('PULS CP20.481','关节供电 48 V',48.,124.,134.5,'power','95ADBC'),
  'PS24':Item('PULS CP5.241','控制供电 24 V',32.,124.,109.5,'power','95ADBC'),
  'DC12':Item('Mean Well DDR-15G-12','触发用 12 V',17.5,90.,66.,'power','697C88'),
@@ -87,7 +90,9 @@ BANKS=[
  ('CR4',977.,[(n,'PLC')for n in ['KY1','KY2','K8','KX','K4']]),
  ('CR5',837.,[('BP','PT13+')]+[('FU'+str(i),'CF')for i in range(1,6)]),
  ('CR5',976.,[('DC12','DC12')]),
- ('CR6',821.5,[('PS24','PS24')])]
+ ('CR6',821.5,[('PS24','PS24')]),
+ ('CR4',918.5,[('RW8','TG'),('RE8','TGE')]),
+ ('CR4',942.5,[('RW4','TG'),('RE4','TGE')])]
 FUSES={'FM0':12,'FM1':3,'FM2':5,'FM3':5,'FM4':3,'FM5':3,'FM6':2,'FU1':1,'FU2':.5,'FU3':1,'FU4':.5,'FU5':.5}
 def din():
     out={}
@@ -104,19 +109,10 @@ def din():
             x+=w
     return out
 DIN=din()
-# 'PLC' is the common mechanical envelope (6.2 x 80, plus DIN and clearance).
-# Order the two different contact types by circuit, not by the STEP envelope.
-SIGNAL={'K8','KX','K4'}
-def ordered(n,k):
-    if k!='PLC':return T[k]
-    if n in SIGNAL:
-        return replace(T[k],product='Phoenix Contact PLC-RSC-24DC/21AU 2966265',title='24 V 镀金信号触点')
-    assert n in ('KY1','KY2')
-    return replace(T[k],title='24 V 功率触点')
 def write_din():
     data=[]
     for n,(r,k,x,v)in DIN.items():
-        p=ordered(n,k)
+        p=T[k]
         data.append([n,r,k,p.product,p.title,x,v,p.w,p.h,p.n,FUSES.get(n,'')])
     write('DIN.csv','器件 导轨 代号 料号 标称用途 中线U_mm 轨中V_mm 宽_mm 预留高_mm 预留深_mm 熔芯候选_A',data)
 # DSR coordinates refer to its envelope center. Slot layout is asymmetric.

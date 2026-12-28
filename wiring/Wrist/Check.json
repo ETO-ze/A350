@@ -1,8 +1,8 @@
 {
-  "prior_solids": 1793,
+  "prior_solids": 1801,
   "guides": 74,
   "leads": 21,
-  "total_solids": 1888,
+  "total_solids": 1896,
   "guide_pairs": 136,
   "lead_pairs": 288,
   "tools": 24,
@@ -11,7 +11,7 @@
   "removal": [
     [
       "DC",
-      952,
+      960,
       0,
       -550,
       0,
@@ -58,9 +58,9 @@
   "p0_diameter_mm": 23.0,
   "p0_geometric_fill_percent": 50.567,
   "duct_fill_percent": {
-    "C81": 28.3,
-    "C82": 6.6,
-    "C89": 6.9
+    "C81": 28.5,
+    "C82": 7.0,
+    "C89": 7.1
   },
   "cores": 38,
   "minimum_additional_mm": 11.23,
@@ -68,8 +68,8 @@
   "sample_minimum_surface_gap_mm": 0.15,
   "arc_records": 139,
   "inputs": {
-    "WireList.csv": "dad28e6c8f287967ad31b19cdf5bd64ac868316ad2e5808a20cd000322dc784c",
-    "Cut.csv": "29f7b7b4bc264f93d44b03f578364134ed90721833c35dfda2a75d24b61682ce",
-    "Duct-Fill.csv": "9b96a1e79181fcacabff1cc1851fbbfb7120bf50d6667e15d187b24fe8390f47"
+    "WireList.csv": "585aa9f17b775f76860649b1c2ac644f44cb5c5e925d5f8bbd75f6d18601f544",
+    "Cut.csv": "3f202ba36dc25f366bfca0a92d9ec57dc1ccf3001f63e9003e44b53c2c1fcb2e",
+    "Duct-Fill.csv": "2e24b4b8817f8cdc9a4ff7370d33be9dd3605ea02c75abca2e40d4a7b89829fd"
   }
 }

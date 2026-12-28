@@ -49,7 +49,7 @@ def complete():
     sc.name='A350   /   Q1-C   /   C6'
     sc['revision']='W01E • V02E + V03E • Q1-C • F + H + CP • C6 • 2 x 0.35 mm T13 example'
     sc['reference']='M01 axial marker and three camera port volumes for reference only. No OEM release. No guards or live control.'
-    sc['routes']='22 individual P0, 29 upper service paths incl. 10 at the wrist. 4 fixed drops, 21 H, 30 cabinet services. Tap and plug internals omitted.'
+    sc['routes']='22 individual P0, 29 upper service paths incl. 10 at the wrist. 4 fixed drops, 21 H, 30 cabinet services and 26 nominal CR4 entries. Tap and plug internals omitted.'
     sc.render.filepath='//renders/Q1C-'
     sc.render.resolution_x=1920;sc.render.resolution_y=2000
     sc.camera=shots['Q1Cell'][0];sc.frame_set(1017)

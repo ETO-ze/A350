@@ -24,7 +24,7 @@ def check(q1=False):
         cabinet={o['cabinet']+'/'+o['ref']:o for o in sc.objects if 'cabinet'in o}
         runs={o['id']:o for o in sc.objects if o.get('role')=='field_curve'}
         counts=[len(stand),len(cabinet),len(runs)]
-        assert counts==[189,279,30]
+        assert counts==[189,287,30]
         assert len([o for o in sc.objects if o.get('Designator')])==510
         assert len([o for o in sc.objects if o.get('harness_id')])==29
         assert len([o for o in sc.objects if o.name.startswith('Fixed extension')])==(4 if q1 else 5)
@@ -81,6 +81,8 @@ def check(q1=False):
             pcb_components=510,under_table_guides=len(clips),under_table_wires=len(tails),external_libraries=0,cameras=cams,frames=sc.frame_end,reference_ticks=len(track),
             max_joint_delta_deg=[round(k,8)for k in angular],
             note='Stand, panels, underside cables, guides and cabinet ropes compared to mesh inputs. Joint F-curves compared to cycle.csv. No load or physical test.')
+        from cabinet_check import verify_entries
+        result.update(verify_entries(sc,c))
         result.update(extra)
         (OUT/(path.stem+'-Checks.json')).write_text(json.dumps(result,indent=2)+'\n',encoding='utf8',newline='\n')
         print(result)

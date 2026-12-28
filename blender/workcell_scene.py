@@ -104,7 +104,7 @@ def assemble(sc=None):
     cams={name:(camera('Cell   /   '+name,pt,ctr,art,f,w),ratio)for name,pt,ctr,f,w,ratio in views}
     sc.name='A350    /    Integrated cell'
     sc['scope']='Arm and utilities on the F frame. Nominal mechanical assembly only. No guarding, site services or floor anchors.'
-    sc['routes']='21 under-table electrical runs, 30 terminal services, 5 feedthroughs. The short CP01 leads inside the duct boundary are illustrative.'
+    sc['routes']='21 under-table electrical runs, 30 terminal services, 5 feedthroughs. 26 CR4 entries use nominal arcs at the channel wall. In-duct wiring is not modeled.'
     sc.camera=cams['Workcell'][0];sc.render.resolution_x=1920;sc.render.resolution_y=2000
     sc.render.filepath='//renders/Workcell-'
     sc.frame_set(876)

@@ -12,7 +12,7 @@
 
 [保存后重新打开的检查](A350-Station-Vision-Checks.json) 核对外部依赖、关键帧变换和线端位置。改动装配或插头位置须同步重新生成机械与线束数据。拆开的控制盒、接线托盘在各自独立文件里。
 
-[台下控制柜](A350-Cabinet.blend)使用实际机座坐标。切到 CabinetDC 看正面分区，CabinetAir 看阀与真空支路，CabinetPair 看台下空间，CabinetControl 看控制盒和指示窗。两个控制盒沿用开盖动作。[坐标回读](A350-Cabinet-Checks.json)覆盖 279 个柜装对象和 30 段接管与护套线的控制点。单芯进线槽的短线和器件面板细节为安装示意。复建先按[柜装资料](../wiring/Cabinet/)生成 CAD 和 cabinet.json.gz，并准备 patch 数据包，再用 Blender 依次运行 cabinet_scene.py 和 cabinet_check.py。
+[台下控制柜](A350-Cabinet.blend)使用实际机座坐标。切到 CabinetDC 看正面分区，CabinetAir 看阀与真空支路，CabinetPair 看台下空间，CabinetControl 看控制盒和指示窗，CabinetRelay 看 CR4 的插头与 26 处线端。两个控制盒沿用开盖动作。[坐标回读](A350-Cabinet-Checks.json)覆盖 287 个柜装对象、30 段接管与护套线和 26 段 CR4 样线的控制点。单芯进线槽的短线和器件面板细节为安装示意。复建先按[柜装资料](../wiring/Cabinet/)生成 CAD 和 cabinet.json.gz，并准备 patch 数据包，再用 Blender 依次运行 cabinet_scene.py 和 cabinet_check.py。
 
 [前一版整站 A350-Station.blend](A350-Station.blend) 保留早期镜头和料槽。加工以 R1、B99 对应的 STEP 和图册为准，接线按现场或柜装配置选一套。两版的六轴循环与腕部管线运动相同。
 

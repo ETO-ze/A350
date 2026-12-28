@@ -7,13 +7,13 @@
     },
     "DC": {
       "input": "wiring/Cabinet/A350-DC.step",
-      "solids": 952,
-      "sha256": "62b2de6ab5f20ce032352e85034c1abde0130a2c6c5bd7a3cd3277d1ac298fd4"
+      "solids": 960,
+      "sha256": "b9ac989ab339544e006f43bf520dd2b49ca0da55ed18e53377b0dfc775ea06a2"
     },
     "Air": {
       "input": "wiring/Cabinet/A350-Air.step",
       "solids": 126,
-      "sha256": "5436411c921e65f0b601008c6a80687baeec769ef0beec35624d6f850d1ffc33"
+      "sha256": "0a8afac62fab3b0db222406f4e662ac5da369b92976a895f80d2ab1c74b8001e"
     },
     "Tubes": {
       "input": "wiring/Cabinet/A350-Tubing.step",
@@ -40,7 +40,7 @@
     "W30"
   ],
   "stand_solids": 173,
-  "federated_solids": 1793,
+  "federated_solids": 1801,
   "tools": 84,
   "needs_prior_removal": 11,
   "vents": 44,

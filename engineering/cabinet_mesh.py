@@ -23,7 +23,9 @@ def main():
     OUT.mkdir(exist_ok=True,parents=True)
     cells={p.k:[pack(a)for a in p.contents.values()]for p in (front(),air_panel())}
     paths=[sample(k,d)for k,d in (hoses()|cables()).items()]
-    packet=dict(cells=cells,pipes=paths,patch=pt(*PATCH).tolist(),poses={k:f.tolist()for k,f in TRANS.items()},
+    from .relay_leads import paths as entries
+    cr4={k:dict(wire=v['wire'],OD=2.1,points=(v['p']*[1,-1,1]).round(6).tolist())for k,v in entries().items()}
+    packet=dict(cells=cells,cr4=cr4,pipes=paths,patch=pt(*PATCH).tolist(),poses={k:f.tolist()for k,f in TRANS.items()},
                 ducts=DUCTS,rail=DIN,terminal=inventory(),fuses=FUSES,ports={k:p[0]for k,p in PORT.items()})
     target=OUT/'cabinet.json.gz'
     target.write_bytes(gzip.compress(json.dumps(packet,separators=(',',':'),ensure_ascii=False).encode('utf8'),compresslevel=6,mtime=0))

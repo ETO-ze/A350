@@ -294,15 +294,15 @@
 07 其余物料和工序,MARK-W03B,W03 · 宽口座标记 33、23 各一,件,2,按图询价,mechanical/STEP/W03.step
 07 其余物料和工序,MARK-W03T1,W03 · T1 标记 31、21 各一,件,2,按图询价,mechanical/STEP/W03.step
 07 其余物料和工序,MARK-W03T2,W03 · T2 标记 32、22 各一,件,2,按图询价,mechanical/STEP/W03.step
-07 其余物料和工序,TAG-E,电线双端标记,张,464,按图询价,wiring/Cabinet/TagData.csv
+07 其余物料和工序,TAG-E,电线双端标记,张,472,按图询价,wiring/Cabinet/TagData.csv
 07 其余物料和工序,TAG-P,气管双端标记,张,58,按图询价,wiring/Cabinet/TagData.csv
 07 其余物料和工序,LINE-22,PUN-H-4×0.75,m,26,含余量,wiring/Wrist/Stock.csv
 07 其余物料和工序,LINE-23,PUN-H-6×1,m,3,含余量,wiring/Wrist/Stock.csv
-07 其余物料和工序,LINE-01,0.34 mm² 棕,m,6.5,含余量,wiring/Wrist/Stock.csv
-07 其余物料和工序,LINE-02,0.34 mm² 橙,m,2.5,含余量,wiring/Wrist/Stock.csv
+07 其余物料和工序,LINE-01,0.34 mm² 棕,m,7,含余量,wiring/Wrist/Stock.csv
+07 其余物料和工序,LINE-02,0.34 mm² 橙,m,3,含余量,wiring/Wrist/Stock.csv
 07 其余物料和工序,LINE-03,0.34 mm² 白,m,2.5,含余量,wiring/Wrist/Stock.csv
 07 其余物料和工序,LINE-04,0.34 mm² 红,m,16,含余量,wiring/Wrist/Stock.csv
-07 其余物料和工序,LINE-05,0.34 mm² 蓝,m,4,含余量,wiring/Wrist/Stock.csv
+07 其余物料和工序,LINE-05,0.34 mm² 蓝,m,5.5,含余量,wiring/Wrist/Stock.csv
 07 其余物料和工序,LINE-06,0.34 mm² 黄,m,3.5,含余量,wiring/Wrist/Stock.csv
 07 其余物料和工序,LINE-07,0.34 mm² 黑,m,13,含余量,wiring/Wrist/Stock.csv
 07 其余物料和工序,LINE-08,0.5 mm² 红,m,0.5,含余量,wiring/Wrist/Stock.csv
@@ -440,11 +440,15 @@
 07 其余物料和工序,CP-PS24,PULS CP5.241,件,1,核版,wiring/Cabinet/Purchase.csv
 07 其余物料和工序,CP-PS48,PULS CP20.481,件,1,核版,wiring/Cabinet/Purchase.csv
 07 其余物料和工序,CP-RD,Vishay Dale RH005 2K2 1% 5 W,件,1,核版,wiring/Cabinet/Purchase.csv
-07 其余物料和工序,PHX-2966171,Phoenix Contact PLC-RSC-24DC/21 2966171,件,2,核版,wiring/Cabinet/Purchase.csv
-07 其余物料和工序,PHX-2966265,Phoenix Contact PLC-RSC-24DC/21AU 2966265,件,3,核版,wiring/Cabinet/Purchase.csv
-07 其余物料和工序,PHX-3022276,Phoenix Contact CLIPFIX 35-5 3022276,件,24,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,CP-RR4,Vishay PR01000101001FA100,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-RR8,Vishay PR01000101501FA100,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-2966171,Phoenix Contact PLC-RSC-24DC/21 2966171,件,5,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3022276,Phoenix Contact CLIPFIX 35-5 3022276,件,28,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,PHX-3036796,Phoenix Contact P-CO 3036796,件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3038590,"Phoenix Contact D-ST 2,5-QUATTRO-MT 3038590",件,2,核版,wiring/Cabinet/Purchase.csv
 07 其余物料和工序,PHX-3208100,"Phoenix Contact PT 1,5/S 3208100",件,62,核版,wiring/Rack/Parts.csv
 07 其余物料和工序,PHX-3208142,"Phoenix Contact D-PT 1,5/S 3208142",件,7,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,PHX-3210208,"Phoenix Contact PT 2,5-QUATTRO-TG 3210208",件,2,核版,wiring/Cabinet/Purchase.csv
 07 其余物料和工序,PHX-3273014,"Phoenix Contact PTFIX 6X2,5-NS35 BK 3273014",件,6,核版,wiring/Cabinet/Purchase.csv
 07 其余物料和工序,PHX-3273092,"Phoenix Contact PTFIX 6/12X2,5-NS35 RD 3273092",件,3,核版,wiring/Cabinet/Purchase.csv
 07 其余物料和工序,PHX-3273102,"Phoenix Contact PTFIX 6/12X2,5-NS35 BK 3273102",件,2,核版,wiring/Cabinet/Purchase.csv

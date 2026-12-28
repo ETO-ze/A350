@@ -302,11 +302,11 @@ class Buy:
                 self.add(sku,grp,kind,spec,unit,q,src,ref,title+'。'+note,where=g)
         assert set(cut)==set(dims) and len(cut)==len(dims)==18
         assert check==Counter(r['规格']for r in rows(CP+'Panel-Screws.csv'))and sum(check.values())==109
-        assert [self.count['PHX-'+code]['KIT']for code in ('3208100','3208142','3022276')]==[62,7,24]
+        assert [self.count['PHX-'+code]['KIT']for code in ('3208100','3208142','3022276')]==[62,7,28]
         self.audit['CP_screws']=sum(check.values());self.audit['rail_left_mm']=next(r[-2]for r in rods if r[2]=='R03')
         assert self.audit['rail_left_mm']==263
         contact={a['器件']:a['料号'].split()[-1]for a in rows(CP+'DIN.csv')if a['代号']=='PLC'}
-        assert contact=={'KY1':'2966171','KY2':'2966171','K8':'2966265','KX':'2966265','K4':'2966265'}
+        assert contact=={'KY1':'2966171','KY2':'2966171','K8':'2966171','KX':'2966171','K4':'2966171'}
         assert all(self.count['PHX-'+code]['KIT']==n for code,n in Counter(contact.values()).items())
         self.work=rods
     def frame(self):
@@ -413,7 +413,7 @@ class Buy:
             self.add(sku,group,'含余量',title,unit,D(spare),COST,code,'按线束表的含备件数备料。',net=D(n))
         assert not by_type
         cuts={x['下料号']:x for x in rows(QW+'Cut.csv')}
-        assert len(cuts)==136
+        assert len(cuts)==140
         allocated=Counter()
         for j,(sku,name,count,mm,m,old,inc,refs,note) in enumerate(rows(QW+'Stock.csv',True),1):
             assert sku==f'LINE-{j:02d}' and D(m)-D(old)==D(inc)
@@ -455,20 +455,20 @@ class Buy:
                  '预算上限两只。若对应关节内置，勿重复并联。',net=0)
         tags=rows(CP+'TagData.csv')
         pairs=Counter((a['介质'],a['线号'])for a in tags)
-        assert len(pairs)==261 and set(pairs.values())=={2}
+        assert len(pairs)==265 and set(pairs.values())=={2}
         assert {r['机内别名']for r in tags if r['机内别名']}==handled
         assert {k for media,k in pairs if media=='E'}>=set(routes)-handled
         assert all((s,b,a)in {(r['线号'],r['本端'],r['去向'])for r in tags}
                    for s,a,b in [(r['线号'],r['本端'],r['去向'])for r in tags])
-        for key,label,qty in [('E','电线双端标记',464),('P','气管双端标记',58)]:
+        for key,label,qty in [('E','电线双端标记',472),('P','气管双端标记',58)]:
             assert sum(a['介质']==key for a in tags)==qty
             self.add('TAG-'+key,'标识','按图询价',label,'张',qty,CP+'TagData.csv',key,
-                '柜装版共 261 对。按线径选旗签或热缩形式。',doc=CP+'A350-Cabinet-Tags.pdf')
-        self.audit.update(local_conductors=65,local_cut=59,can_in_cabinet=6,CP_cut_ids=136,CP_bulk_ids=len(allocated),
+                '柜装版共 265 对。按线径选旗签或热缩形式。',doc=CP+'A350-Cabinet-Tags.pdf')
+        self.audit.update(local_conductors=65,local_cut=59,can_in_cabinet=6,CP_cut_ids=140,CP_bulk_ids=len(allocated),
                           CP_tail_ids=len(completed),CP_tag_pairs=len(pairs),cut_file=QW+'Cut.csv',mast='V02E + V03E')
     def packages(self):
         self.add('OPT-PD4','视觉','核版','CCS PD4-6024-2-E 独立控制器','套',1,
-               'wiring/Station/README.md','PD4','含配对触发插座，核对电源线和量测 12 V 触发。灯具与延长线单独领。')
+               'wiring/Station/README.md','PD4','含配对触发插座，核对电源线并按 RW4 图量测触发。灯具与延长线单独领。')
         self.add('TIE-CA3','装配辅料','含余量','CA3 扎带，按实际线束与支座相配','根',15,CP+'Purchase.csv','CA3','每处一根，另备四根。固定护套，禁止压扁气管。',net=11)
         self.add('LABEL-CAL','标识','按图询价','镜头标定棋盘及尺寸复核','套',1,'vision/A350-Targets.pdf','checker',
                  '另含平整基板。按打印标尺复核，软件用实际节距。工位标贴按各件含印刷计算。')

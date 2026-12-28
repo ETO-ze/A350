@@ -35,7 +35,7 @@ def records(src=W):
     earth=index([r for r in bond if r[0]!='现场补充'])
     require(len(bond)-len(earth)==7,'site bonding tasks')
     members=defaultdict(set)
-    require([len(d) for d in (cut,cpwire,local,ports,air,continuity,earth)]==[136,173,65,44,37,158,15],'counts')
+    require([len(d) for d in (cut,cpwire,local,ports,air,continuity,earth)]==[140,177,65,44,37,162,15],'counts')
     require(not (earth.keys()&continuity.keys()) and cpwire.keys()==earth.keys()|continuity.keys(),'bonding')
     term={r[3]:r for r in read(q/'Termination.csv')}
     require(len(term)==14,'wrist')
@@ -102,14 +102,14 @@ def records(src=W):
         if k.startswith('EX')and g=='AIR':continue
         for start,end in [(a,b),(b,a)]:expected['P'if g=='AIR'else'E',k,alias,start,end]+=1
     require(expected==Counter(map(tuple,read(cp/'TagData.csv'))),'pair of end labels')
-    require(sum(expected.values())==522,'label total')
+    require(sum(expected.values())==530,'label total')
     for r in read(q/'Trim.csv'):
         require(cut[r[1]][8]==r[13] and float(r[11])<=float(r[13]),r[0]+' trim')
     for r in read(q/'Stock.csv'):
         group=r[7].split()
         require(len(group)==int(r[2]) and sum(float(cut[k][8])for k in group)==float(r[3]),r[0]+' stock')
     counts=Counter(r[1]for r in lines)
-    require(counts==dict(IN=59,CP=158,PE=15,AIR=37),'paths')
+    require(counts==dict(IN=59,CP=162,PE=15,AIR=37),'paths')
     return lines,cut,members
 
 def net(lines,links,hits):

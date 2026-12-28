@@ -4,13 +4,17 @@
 导轨,回线分配,"Phoenix Contact PTFIX 6/12X2,5-NS35 BK 3273102",2,件,B0 VM0,仅接口外廓，验收实物再定位
 导轨,直通端子,"Phoenix Contact PT 1,5/S 3208100",18,件,X51.01 X51.02 X51.03 X51.04 X51.05 X51.06 X51.07 X51.08 X51.09 X51.10 X51.11 X51.12 X51.13 X51.14 X51.15 X51.16 REF1 REF2,仅接口外廓，验收实物再定位
 导轨,端盖,"Phoenix Contact D-PT 1,5/S 3208142",1,件,RF-E,仅接口外廓，验收实物再定位
-导轨,端挡,Phoenix Contact CLIPFIX 35-5 3022276,12,件,CS1L CS1R CS2L CS2R CS3L CS3R CS5L CS5R CS6L CS6R CS7L CS7R,仅接口外廓，验收实物再定位
-导轨,24 V 功率触点,Phoenix Contact PLC-RSC-24DC/21 2966171,2,件,KY1 KY2,用于阀支路，按到货件核直流切断能力，不混用。
-导轨,24 V 镀金信号触点,Phoenix Contact PLC-RSC-24DC/21AU 2966265,3,件,K8 KX K4,只接信号。复核低电平负载，持续与浪涌各不超过 50 mA，不混用。
+导轨,端挡,Phoenix Contact CLIPFIX 35-5 3022276,16,件,CS1L CS1R CS2L CS2R CS3L CS3R CS5L CS5R CS6L CS6R CS7L CS7R CS10L CS10R CS11L CS11R,仅接口外廓，验收实物再定位
+导轨,24 V 功率触点,Phoenix Contact PLC-RSC-24DC/21 2966171,5,件,KY1 KY2 K8 KX K4,KY1、KY2 切阀支路。K8、KX 需 RW8，K4 需 RW4。核直流开断与最小负载。
+导轨,四位断开端子,"Phoenix Contact PT 2,5-QUATTRO-TG 3210208",2,件,RW8 RW4,RW8 上侧 24 V 许可后，RW4 上侧独立触发。只用配阻的 P-CO，禁短接。
+导轨,断开端子端盖,"Phoenix Contact D-ST 2,5-QUATTRO-MT 3038590",2,件,RE8 RE4,断开端子开口侧各装一片，核实 84 mm 型。
 导轨,关节供电 48 V,PULS CP20.481,1,件,PS48,仅接口外廓，验收实物再定位
 导轨,控制供电 24 V,PULS CP5.241,1,件,PS24,仅接口外廓，验收实物再定位
 导轨,触发用 12 V,Mean Well DDR-15G-12,1,件,DC12,仅接口外廓，验收实物再定位
 导轨,10×38 直流熔断座,Eaton Bussmann CHM1DCU,12,件,FM0 FM1 FM2 FM3 FM4 FM5 FM6 FU1 FU2 FU3 FU4 FU5,仅接口外廓，验收实物再定位
+导轨,元件插头,Phoenix Contact P-CO 3036796,2,件,RP8 RP4,两组独立装。只插入各自匹配的电阻，严禁接通片。
+导轨,工具并载 1.50 kΩ 1% 1 W,Vishay PR01000101501FA100,1,件,RR8,轴向 0.58 引线，装 RP8 至 RW8。核实单只散热。
+导轨,触发并载 1.00 kΩ 1% 1 W,Vishay PR01000101001FA100,1,件,RR4,轴向 0.58 引线，装 RP4 至 RW4。与工具回路隔开。
 待核,补充保护候选,Eaton Bussmann KLM-1/2,3,件,FU2 FU4 FU5,10×38，依据实测故障电流、熔断曲线与配合复选
 待核,补充保护候选,Eaton Bussmann KLM-1,2,件,FU1 FU3,10×38，依据实测故障电流、熔断曲线与配合复选
 待核,补充保护候选,Eaton Bussmann KLM-2,1,件,FM6,10×38，依据实测故障电流、熔断曲线与配合复选

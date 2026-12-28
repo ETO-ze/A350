@@ -17,7 +17,7 @@ def cell(q,x,y,w,i,title,s,h=37.,size=10.4):
     q.text(x+18,y+8,title,12.5,BK,'Bold',maxw=w-20)
     q.para(x+18,y+15,s,w-19,size,5.8,T,end=y+h-1)
 def title(q):
-    begin(q,'01   /   柜装方案','机座下方的控制与配气','接线盒、直流分配、气路与台面共用一套装配坐标。已装 CP 时，全机取用本册的下料号与线标。')
+    begin(q,'01   /   柜装方案','机座下方的控制与配气','接线盒、直流分配、气路与台面共用一套装配坐标。Q1-C 取本册线号、Wrist/Cut.csv 线长。')
     q.img('CabinetPair.png',13,36,256,178)
     x=277.;w=130.
     q.band(x,38,w,'工作范围','CP01  +  CP02')
@@ -229,7 +229,7 @@ def din(q):
         for t in items:
             a,part=t[0],t[2]
             x=X(float(t[5]));l=X(float(t[7])+u)-43
-            color=R if part=='CF'else V if part in ('REF','END')else T if part=='STOP'else G if a in ('K8','KX','K4')else T if part=='PLC'else B
+            color=R if part=='CF'else V if part in ('REF','END','TGE')else T if part=='STOP'else G if part=='TG'else T if part=='PLC'else B
             q.rect(x-l/2+.13,y,l-.26,17.,color)
             tag=a.split('.')[-1]if a.startswith('X51')else a
             q.text(x,y+8.35 if l<13. else y+10.1,tag,9.8 if l>13 else 8.0,WT,'Mono','C',l-.5 if l>13 else 15.,rot=90 if l<13 else 0)
@@ -237,7 +237,7 @@ def din(q):
             q.text(43,y+23.4,'X51.01–16 按 3.5 等距，首个中心 U235.15，末个 U287.65。REF1 与 REF2 独立，外侧不接。',10.25,BK)
             items=[r for r in items if not r[0].startswith('X51.')]
         if k=='CR4':
-            q.text(43,y+23.4,'同形继电器分两种。KY1、KY2 用 2966171 功率触点。K8、KX、K4 用 2966265 镀金信号触点，勿混装。',10.25,BK)
+            q.text(43,y+23.4,'五只继电器同用 2966171。RW8 靠 BT，装 1.50 kΩ。RW4 靠 KY1，装 1.00 kΩ。两块不可短接，详见 CP 33。',10.25,BK)
         s='   '.join(r[0]+'  '+fmt(float(r[5]))for r in items)
         q.text(43,y+30.1,s,9.4,T,'Mono',maxw=361)
         q.line(13,y+35.1,407,y+35.1,GR,.21)
@@ -335,8 +335,8 @@ def wirepages(q):
     data=rows('WireList')
     layout=[
        ('TX','双盒引出','X11、X12、X21、X22、X31、X41 一端一线。端子内侧依控制盒表，外侧按本页。'),
-       ('LV DI LT','24 V 配电、入座与灯控','12 V 只接灯控触发。PD4.T1+、T1− 为功能名，实物针号由相应控制器手册确定。'),
-       ('VL','阀和工具许可','普通触点只用于功能联锁。KQ 与 KOK 为独立保护系统提供的接口，不可用短接代替。'),
+       ('LV DI','24 V 配电与入座','DC12 输入由 FU5 支路提供，输出只接独立灯控触发回路。'),
+       ('VL LT','阀、工具许可与灯控','RW8 和 RW4 的并载见 CP 33。PD4.T1+、T1− 为功能名，核实针号。普通触点只作功能联锁。'),
        ('DC AX','48 V 关节支路','FM0 经保护与预充后分至六轴。每根正线和相应回线同长同路，禁止借用 PE。'),
        ('CN','双路 CAN','网内 H 与 L 按对绞合。两路各自末端匹配，REF1 和 REF2 的空侧不得接成动力回线。'),
        ('SA TC','配气电缆与工具尾线','同一 HA 的 SA01–16 是独立芯号。ET、ET2 只在工具 M8 尾套内部接续。'),
@@ -361,7 +361,7 @@ def wirepages(q):
             if groups=='EQ':
                 q.para(13,y+10,'上表沿用原 15 个保护接口。新增 CP01、CP02、导轨、箱门、两只电源和控制器等按 Bonding.csv 另行确认。不能只靠装配螺钉或带涂层的接触面。',394,11.0)
             q.notice(13,253,394,21,'填写方法',
-             '同一下料号只领一次。毛坯栏为整根长度或单根同长线，按 Cut 表确认数量。核对两端、导通、相邻隔离和夹持后打勾。记录另见 Continuity.csv。',co=B,bg=PB,size=9.75)
+             '新制 Q1-C 的长度改用 Wrist/Cut.csv。本页长度仅旧腕 P1 用。核对两端、导通、相邻隔离和夹持后打勾。记录见 Continuity.csv。',co=B,bg=PB,size=9.75)
     assert len(seen)==len(data)
 def channels(q):
     begin(q,'06   /   逐芯接线','CP01   /   线槽分配与电源支路','N 为离板深度，线路从正面进槽。机箱侧到达点与附加余量可在 Terminals.csv 查询。线槽内按线号查 Runs.csv。')
@@ -392,23 +392,23 @@ def edition(q):
     info=[
         ('保留原装配','按 AS 册装手臂和控制盒。柜装时把 R01 替换成 R01-V，沿用其余接线板零件。DC 模型包含整套控制盒与接线板，禁止叠加旧 Patch。'),
         ('保留盒内接线','S2 与 FIO1 的 59 个独立内部回路沿用 Conductors.csv。CAN 还有 6 个同线别名，已并入本册 CN，不再按盒内表单独下料。'),
-        ('改用柜装下料','以 Cabinet/Cut.csv 替代 Cell/Cut.csv。按整束号领料，不要照 WireList 的每个芯号多领。配套 Station 图册用作功能回路参考。'),
+        ('改用柜装下料','新制 Q1-C 用 Wrist/Cut.csv。仅旧腕 P1 用本册备料值。按整束号领料，勿按 WireList 芯号重复。'),
         ('改用柜装线标','只印 A350-Cabinet-Tags.pdf。上排为本端，下排为对端。每对左右各一张。必须对上柜内端 I 与气动端 F。'),
         ('备齐外部交接','确认台面承载、柜体、散热、地线、上游防护、锁定隔离与整机失能策略。工具托座、手动干预位置和清场空间都由实体确认。'),
         ('准备记录','带上面板孔表、Panel-Screws、Cut、Continuity、Unused、Bonding 及 1:1 线标。模型检查值不得填入实测栏。')]
     for j,(s,t)in enumerate(info):cell(q,213,38+j*39.6,194,'%02d'%(j+1),s,t,39.6,10.12)
 def cuts(q):
     data=rows('Cut')
-    assert len(data)==136
+    assert len(data)==140
     for i in range(6):
-        block=data[i*23:(i+1)*23]
-        begin(q,'07   /   备料','裁线与裁管记录    '+str(i+1)+' / 6','备料长度已含余量，数值不用再加。实长指完成插入、压接与修整后的单根长度。成品线按整条领用。')
+        block=data[i*23+min(i,2):(i+1)*23+min(i+1,2)]
+        begin(q,'07   /   备料','裁线与裁管记录    '+str(i+1)+' / 6','长度仅供旧腕 P1。新制 Q1-C 改用 Wrist/Cut.csv。实长指完成插入、压接与修整后的单根长度。')
         body=[]
         for k,a,b,n,s,d,e,f,g,t,desc,note in block:
             unit='×2'if k.startswith('48-')else'1 束'if n!='1'else'1 根'
             body.append([k,a,b,unit,s,fmt(float(d),1),fmt(float(e),1),f,g,t,'',''])
         q.tbl(13,37,[30,41,41,22,66,26,34,23,28,23,40,20],
-            ['编号','端点 A','端点 B','领用','规格','上部','柜侧','余量','备料','类型','实长','验'],body,8.74,10.,em=(0,8),box=True,pad=1.94)
+            ['编号','端点 A','端点 B','领用','规格','上部','柜侧','余量','备料','类型','实长','验'],body,8.42,10.,em=(0,8),box=True,pad=1.94)
         tip=['48 线对按红黑各一根。CAN 按双绞对。EM、SL7 和 SL8 扎在腕部中性层，预制端不得扭转或硬折。',
              'D1、D2 使用入座开关自带线。ET 与 DSC、DSO 在工具内接续。HA 每根三芯，含一根保护芯。',
              'TX 仅对应接线板外侧，芯线不从控制板直接跨越端子排。B0、VM0、屏蔽、PE 按不同功能处理。',
@@ -424,7 +424,7 @@ def signoff(q):
         ('03','背面紧固','五只压力开关与大三通支承共 12 颗后钉，压条不干涉'),
         ('04','正面紧固','头部压边、实际夹持、有效牙深、紧固要求和复检标识'),
         ('05','分线','套管、插头朝向、线槽弯曲、带盖净空、压接与轻拉'),
-        ('06','柜内接线','无源且已隔离，逐芯按 Continuity 记录，核相邻线不误连'),
+        ('06','柜内接线','无源且已隔离，按 Continuity 逐芯核对，完成 CP 33–35 的负载检查'),
         ('07','端子与插针','两面 X51、接线板 44 位、空置端、工具 ID 和极性'),
         ('08','总线','CAN1、CAN2 独立检查端接、支线、线序和参考点'),
         ('09','气路','逐口查铸号、密封、插深与气流方向，检查排气区域净空'),
@@ -442,6 +442,10 @@ def main():
     title(q);edition(q);drilling(q,'CP01');hole_table(q,'CP01');air_drilling(q);hole_table(q,'CP02')
     details(q);linear(q);operations(q,'CP01');operations(q,'CP02');din(q)
     fluid(q);channels(q);x51(q);wirepages(q);cuts(q);signoff(q)
+    from .contact_book import append
+    assert q.num==32
+    append(q)
+    assert q.num==35
     q.save()
     import fitz
     tmp=ROOT/'build'/'cabinet-drawings.pdf';tmp.parent.mkdir(exist_ok=True,parents=True)

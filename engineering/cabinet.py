@@ -113,7 +113,12 @@ def front():
         f.bolt('CA3L',x,y,3,8,4.,'信号段扎线座，按实际底厚与孔型复测',True)
     for n,(r,code,u,v)in DIN.items():
         s=T[code]
-        f.put(n,code,box(-s.w/2,s.w/2,-s.h/2,s.h/2,7.5,s.n),s.color,pt(u,v))
+        if code=='TG':
+            # Base plus a projection for the removable component carrier.
+            # Keep full DIN dimensions reserved, including the extraction side.
+            body=join(box(-2.6,2.6,-42,42,7.5,36.5),box(-2.55,2.55,-12.1,12.1,36.,s.n))
+        else:body=box(-s.w/2,s.w/2,-s.h/2,s.h/2,7.5,s.n)
+        f.put(n,code,body,s.color,pt(u,v))
     f.put('DSR','DSR',receive(),'477985',pt(*DSR))
     for u,v in dsrx():f.bolt('DSR',u,v,4,10,4.,'以实物卡槽厚度、开度和头部压边为准',True)
     f.put('RD','RH005',resistor(),GOLD,pt(*RD))

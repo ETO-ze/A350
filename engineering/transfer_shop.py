@@ -81,7 +81,7 @@ def geometry(p,rows,cache,folder=D):
     w=Witness(build())
     for key in UNITS:
         for n,s in readunit(key,cache).items():w.add(n,key,s)
-    assert len(w.all)==1793
+    assert len(w.all)==1801
     for r in p:
         w.errors+=w.inspect(r.name,r.shape,w.all,'guides')
         w.add(r.name,r.kind,r.shape)
@@ -94,7 +94,7 @@ def geometry(p,rows,cache,folder=D):
         w.errors+=w.inspect(a.key,a.shape,w.all,'leads')
         w.add(a.key,'H-wire',a.shape)
     exact=sum(w.stats.values())-trial
-    assert len(w.all)==1888
+    assert len(w.all)==1896
     # Check both the driver and the fastener itself when lifted up from below.
     tool=[]
     remove={'DC','Air','Field','Tubes','H-wire'}
@@ -122,7 +122,7 @@ def geometry(p,rows,cache,folder=D):
     assert not w.errors,w.errors[:20]
     save('Tools','钉位 X Y 验证直径_mm 验证深度_mm 接毕后遮挡 建议',tool,folder)
     save('OtherAccess','钉位 验证直径_mm 验证深度_mm 附加遮挡 建议',more,folder)
-    return dict(prior_solids=1793,guides=len(p),leads=len(rows),total_solids=len(w.all),guide_pairs=before,
+    return dict(prior_solids=1801,guides=len(p),leads=len(rows),total_solids=len(w.all),guide_pairs=before,
        lead_pairs=exact,tools=len(tool),preinstall=sum(bool(v[-2])for v in tool),
        other_access=more,removal=motion[:2],errors=w.errors,exact_invocations=sum(w.stats.values()),
        pairs={s+'/'+k:n for (s,k),n in sorted(w.stats.items())})

@@ -8,7 +8,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 **新制从这里开始**　[装配次序](assembly/Q1C/) · [腕部试装与逐点接线册](assembly/Q1C/A350-Q1C.pdf) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
 
-[整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,959 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
+[整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,967 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
 
 <details>
 <summary>早期场景、离线观看和通用动作影片</summary>
@@ -19,7 +19,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 </details>
 
-在[工位册](assembly/Q1C/#工位上怎样查图)可查 269 条连接。要追线，可以在仓库根运行 `python -m a350 wire LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire V1.1 --family AIR`。量好来料后用[样线尺寸命令](wiring/Wrist/#样线尺寸检查)复核前臂和夹口余量。
+在[工位册](assembly/Q1C/#工位上怎样查图)可查 273 条连接。要追线，可以在仓库根运行 `python -m a350 wire LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire V1.1 --family AIR`。查灯光触发可用 `python -m a350 wire RW4.P2`，从 K4.14 沿 LT-02、LT-06 找到 PD4.T1+，再对照 [CR4 负载与进线](wiring/Cabinet/#cr4-五只继电器的分料)。量好来料后用[样线尺寸命令](wiring/Wrist/#样线尺寸检查)复核前臂和夹口余量。
 
 ### 先选要搬的工件
 
@@ -40,7 +40,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 快换主盘的原厂接口是首件依赖。先看 [六页快换图](mechanical/Interface/RFQ/A350-QC11.pdf) 与 [厂家交流包](mechanical/Interface/A350-Q1C-RFQ.zip)。其中只含本机配套的客户侧几何和空白表。收到订单版安装图后，按 [回件说明](mechanical/Interface/) 核对相关孔位和接头，避免提前加工相连的零件。
 
-[分批试制](procurement/)把控制板、气爪和钩指、三类 T1 工装分开。先验证接口和配合，再做受快换尺寸影响的金属件。完整落地站的[报价工作簿](procurement/A350-Procurement.xlsx)可按台数、配置、样板、库存和包装计算。命令行可直接运行 `python -m a350.quote B99-S2 --samples S2`。当前共 448 个采购项。默认 KIT 的 434 项暂估 8.82 万至 24.64 万元，另 14 项现场保护、安装和试验需独立报价。这是工业外购件配首件外协的估算，详见[分项与计价口径](procurement/)。
+[分批试制](procurement/)把控制板、气爪和钩指、三类 T1 工装分开。先验证接口和配合，再做受快换尺寸影响的金属件。完整落地站的[报价工作簿](procurement/A350-Procurement.xlsx)可按台数、配置、样板、库存和包装计算。命令行可直接运行 `python -m a350.quote B99-S2 --samples S2`。当前共 452 个采购项。默认 KIT 的 438 项暂估 8.82 万至 24.64 万元，另 14 项现场保护、安装和试验需独立报价。这是工业外购件配首件外协的估算，详见[分项与计价口径](procurement/)。
 
 ### 设计资料
 
@@ -60,7 +60,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
 | [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。原版八组，现版九组 |
 | [穿台与台下走线](wiring/Transfer/) · [10 页安装图](wiring/Transfer/A350-Transfer.pdf) · [反面孔位](wiring/Transfer/Taps.csv) | 20 个反面螺孔，分体导向和相机吊夹。21 段线束走到柜槽或机侧预留点。38 个线号逐芯核长。先装理线件再挂柜板 |
-| [柜装版](wiring/Cabinet/) · [32 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、173 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 Q1-C |
+| [柜装版](wiring/Cabinet/) · [35 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、177 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 Q1-C |
 | [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 早期 29 段管线供对照。现版已合入整站，无需叠加 |
 | [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 现版整站 2,725 帧、31 个机位，控制盒和底板另有 230 帧拆盖动画 |

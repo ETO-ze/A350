@@ -258,7 +258,7 @@ def cabinet_tags():
     endpoints=[(r[0],r[2],r[8],'E','')for r in conductors if r[2]not in can]
     endpoints.extend((n,a,b,'E',can.get(a,''))for n,g,a,b,c,*_ in WIRES)
     endpoints.extend((k,a,b,'P','')for k,(a,b,_,_)in HOSE.items()if not k.startswith('EX'))
-    assert len(endpoints)==len(set(r[0]for r in endpoints))==261
+    assert len(endpoints)==len(set(r[0]for r in endpoints))==265
     assert Counter(i[4]for i in endpoints if i[4])==Counter(can.values())
     print_tags(DEST,'A350-Cabinet-Tags.pdf',endpoints,'CP','柜装版线标')
 def make():

@@ -80,7 +80,7 @@ D04-T1 和 D04-T2 采用 [E2B-S08KS02-WP-B1 2M](https://industrial.omron.eu/en/p
 | X41.16 → .17 | PS6A 与 PS6B 的 1、3 触点串联，两个吸盘均有足够负压才返回 IN6 |
 | X41.22–.24 | LS8 棕 1、黑 4、蓝 3。黑线经 B8 分至 IN8 和 K8.A1。K8.A2 回 X41.21 |
 
-[CR4 分料与信号触点负载](../Cabinet/#cr4-五只继电器的分料)区分两只功率触点和三只信号触点。K8、KX、K4 选 [PLC-RSC-24DC/21AU 镀金触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21au-2966265)。X41.07 经 K8 常开与 KX 常闭到 BT，分别送给 MT 的 1、3、5。仅在 LS8 到位且 V1 未得电时供电。空锁时即使 LS8 为高也没有工具编码。工具退出前必须测到两路编码均低、锁紧消失、解锁气压与位置均正常。用示波器监测 MT.5 对 MT.8，并对照机械分离和接合瞬间，核实触点切换与余压。KX、K8 均属功能继电器，无法证明没有粘连。
+本页保留早期配线供核对。新制以 [CR4 分料与负载](../Cabinet/#cr4-五只继电器的分料)为准。KY1、KY2、K8、KX、K4 均用 2966171。工具侧在 K8、KX 下游加 RW8 并联电阻，独立灯控在 K4 下游加 RW4 并联电阻。X41.07 经 K8 常开与 KX 常闭到 BT，分别送给 MT 的 1、3、5。仅在 LS8 到位且 V1 未得电时供电。空锁时即使 LS8 为高也没有工具编码。工具退出前必须测到两路编码均低、锁紧消失、解锁气压与位置均正常。用示波器监测 MT.5 对 MT.8，并对照机械分离和接合瞬间，核实触点切换与余压。KX、K8 均属功能继电器，无法证明没有粘连。
 
 ## 配气
 
@@ -96,7 +96,7 @@ FIO 的三只阀在 25.2 V 合计估算约 341 mA，再为 K4、KX 共留 30 mA�
 
 ## 照明与识别
 
-选择 [PD4-6024-2-E](https://www.ccs-grp.com/products/model/4728) 独立控制器，第一通道接 [FCB-2](https://www.ccs-grp.com/products/model/1023) 和 [LDR2-120SW2](https://www.ccs-grp.com/products/model/2605)。控制器内设置通道 1 为外部触发，高电平发光，先离线验证。K4 干接点切换单独 [DDR-15G-12](https://www.meanwell.com/Upload/PDF/DDR-15/DDR-15-spec.pdf) 的 12 V。端子表 PD4.T1+ 和 T1− 是触发输入与公共端的功能名，实际端子序按到货版本手册标识确认，不能猜脚号。触发线保持短、双绞，光源线与 USB 3 分槽，控制器使用当地合规的供电组件。
+选择 [PD4-6024-2-E](https://www.ccs-grp.com/products/model/4728) 独立控制器，第一通道接 [FCB-2](https://www.ccs-grp.com/products/model/1023) 和 [LDR2-120SW2](https://www.ccs-grp.com/products/model/2605)。控制器内设置通道 1 为外部触发，高电平发光，先离线验证。K4 干接点切换单独 [DDR-15G-12](https://www.meanwell.com/Upload/PDF/DDR-15/DDR-15-spec.pdf) 的独立输出，接通带载时 RW4 两端目标 12.5 V，允许 12.0–13.0 V。正端经 RW4.P1、P2，回线经 RW4.M2、M1 回 DC12.OUT−，不得接 B0。端子表 PD4.T1+ 和 T1− 是触发输入与公共端的功能名，实际端子序按到货版本手册标识确认，不能猜脚号。触发正负线在 C82 会合后成对双绞，保持短直，光源线与 USB 3 分槽，控制器使用当地合规的供电组件。
 
 ## 先做静态检查
 

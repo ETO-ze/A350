@@ -1,8 +1,8 @@
 {
-  "prior_solids": 1793,
+  "prior_solids": 1801,
   "guides": 74,
   "leads": 21,
-  "total_solids": 1888,
+  "total_solids": 1896,
   "guide_pairs": 136,
   "lead_pairs": 288,
   "tools": 24,
@@ -11,7 +11,7 @@
   "removal": [
     [
       "DC",
-      952,
+      960,
       0,
       -550,
       0,
@@ -64,8 +64,8 @@
   "arc_records": 139,
   "files": {
     "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
-    "Transfer": "b22545c5b2531c453c7dcb6daf57e68bf4259a31d12a937eda350a63406b89c3",
-    "Cut": "29f7b7b4bc264f93d44b03f578364134ed90721833c35dfda2a75d24b61682ce",
-    "Wiring": "dad28e6c8f287967ad31b19cdf5bd64ac868316ad2e5808a20cd000322dc784c"
+    "Transfer": "03b809a53de5229fbae14d0dcdb95fa6ce8b2316612668623b585fccbbdee18f",
+    "Cut": "3f202ba36dc25f366bfca0a92d9ec57dc1ccf3001f63e9003e44b53c2c1fcb2e",
+    "Wiring": "585aa9f17b775f76860649b1c2ac644f44cb5c5e925d5f8bbd75f6d18601f544"
   }
 }

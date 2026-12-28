@@ -25,6 +25,8 @@ CP-FM0,导轨,wiring/Cabinet/Purchase.csv,FM0 FM1 FM2 FM3 FM4 FM5 FM6 FU1 FU2 FU
 CP-PS24,导轨,wiring/Cabinet/Purchase.csv,PS24,控制供电 24 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
 CP-PS48,导轨,wiring/Cabinet/Purchase.csv,PS48,关节供电 48 V。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
 CP-RD,直流,wiring/Cabinet/Purchase.csv,RD,残压泄放。按底板散热降额，核绝缘和引线防护,,1,1,1,1,1,1,1,1,1,1,1,1
+CP-RR4,导轨,wiring/Cabinet/Purchase.csv,RR4,触发并载 1.00 kΩ 1% 1 W。轴向 0.58 引线，装 RP4 至 RW4。与工具回路隔开。,,1,1,1,1,1,1,1,1,1,1,1,1
+CP-RR8,导轨,wiring/Cabinet/Purchase.csv,RR8,工具并载 1.50 kΩ 1% 1 W。轴向 0.58 引线，装 RP8 至 RW8。核实单只散热。,,1,1,1,1,1,1,1,1,1,1,1,1
 FES-10773,配气,wiring/Cabinet/Purchase.csv,PS0 PS1 PS2,正压检测。含原厂 A 型 3+PE 插座，核线封和备用气口,,3,3,3,3,3,3,3,3,3,3,3,3
 FES-150261,配气,wiring/Cabinet/Purchase.csv,PS6A PS6B,真空检测。含原厂插座，接底口，核备用气口,,2,2,2,2,2,2,2,2,2,2,2,2
 FES-153128,气接,wiring/Cabinet/Purchase.csv,TL TU TV3 TV4,三通。核密封和厂家扭矩，禁堵排气口,,4,4,4,4,4,4,4,4,4,4,4,4
@@ -250,11 +252,11 @@ LEAD-28-21,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,
 LEAD-28-22,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.145,1,1,1,1,1,1,1,1,1,1,1
 LEAD-28-23,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1,1
 LEAD-28-24,,wiring/Harness-BOM.csv,28 AWG,按线束表的含备件数备料。,,0.38,1,1,1,1,1,1,1,1,1,1,1
-LINE-01,,wiring/Wrist/Stock.csv,TX-20 TX-25 TX-30 DI-07 DI-11 VL-12 VL-13,一端实量后再修整,wiring/Wrist/Cut.csv,5.845,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5,6.5
-LINE-02,,wiring/Wrist/Stock.csv,LT-01 LT-02,一端实量后再修整,wiring/Wrist/Cut.csv,1.915,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
+LINE-01,,wiring/Wrist/Stock.csv,TX-20 TX-25 TX-30 DI-07 DI-11 VL-12 VL-13 VL-19,一端实量后再修整,wiring/Wrist/Cut.csv,6.075,7,7,7,7,7,7,7,7,7,7,7
+LINE-02,,wiring/Wrist/Stock.csv,LT-01 LT-02 LT-06,一端实量后再修整,wiring/Wrist/Cut.csv,2.305,3,3,3,3,3,3,3,3,3,3,3
 LINE-03,,wiring/Wrist/Stock.csv,TX-05 TX-18,一端实量后再修整,wiring/Wrist/Cut.csv,1.89,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5
 LINE-04,,wiring/Wrist/Stock.csv,TX-08 TX-10 TX-12 TX-14 DI-01 DI-02 VL-01 VL-02 VL-03 VL-04 VL-05 VL-06 VL-07,一端实量后再修整,wiring/Wrist/Cut.csv,14.525,16,16,16,16,16,16,16,16,16,16,16
-LINE-05,,wiring/Wrist/Stock.csv,TX-07 TX-33 LT-03,一端实量后再修整,wiring/Wrist/Cut.csv,3.465,4,4,4,4,4,4,4,4,4,4,4
+LINE-05,,wiring/Wrist/Stock.csv,TX-07 TX-33 VL-20 LT-03 LT-07,一端实量后再修整,wiring/Wrist/Cut.csv,4.885,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5
 LINE-06,,wiring/Wrist/Stock.csv,TX-06 TX-19,一端实量后再修整,wiring/Wrist/Cut.csv,2.73,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5,3.5
 LINE-07,,wiring/Wrist/Stock.csv,TX-09 TX-11 TX-13 TX-15 TX-21 TX-23 TX-31 TX-35 DI-08 DI-12 VL-08 VL-09 VL-11 VL-18,一端实量后再修整,wiring/Wrist/Cut.csv,11.395,13,13,13,13,13,13,13,13,13,13,13
 LINE-08,,wiring/Wrist/Stock.csv,DC-08,一端实量后再修整,wiring/Wrist/Cut.csv,0.42,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
@@ -437,7 +439,7 @@ OEM-N55,T2-3 ; T2-4,mechanical/Parts.csv,N55,Festo，Ø4。外形按总高包络
 OEM-OPT,OPT,mechanical/Parts.csv,OPT,C 口。外廓含锁紧螺钉按 Ø39.2 × 39 保守预留,,1,1,1,1,1,1,1,1,1,1,1,1
 OEM-QDP,T1-D ; T2-D,mechanical/Parts.csv,QDP,固定端 m6，配合端磨至 g6。装配端单边导入 0.3,,2,2,2,2,2,2,2,2,2,2,2,2
 OEM-ZP16,pad-1 ; pad-2,mechanical/Parts.csv,ZP16,A5 调节螺纹 M5，供气内孔 M3。两只从同一基准调高。包络含吸盘,,2,2,2,2,2,2,2,2,2,2,2,2
-OPT-PD4,,wiring/Station/README.md,PD4,含配对触发插座，核对电源线和量测 12 V 触发。灯具与延长线单独领。,,1,1,1,1,1,1,1,1,1,1,1,1
+OPT-PD4,,wiring/Station/README.md,PD4,含配对触发插座，核对电源线并按 RW4 图量测触发。灯具与延长线单独领。,,1,1,1,1,1,1,1,1,1,1,1,1
 PAD-25,,wiring/Harness-BOM.csv,PA66,按线束表的含备件数备料。,,12,18,18,18,18,18,18,18,18,18,18,18
 PAD-26,,wiring/Harness-BOM.csv,承托衬,按线束表的含备件数备料。,,12,16,16,16,16,16,16,16,16,16,16,16
 PB4-13,,mechanical/B99/Parts.csv,PB4,左右各一。换板识别号随板种更换，重复装卸另备。,mechanical/B99/A350-B99-Labels.pdf,1,0,0,0,0,0,0,0,1,1,0,1
@@ -448,14 +450,16 @@ PB4-16,,mechanical/C6/Parts.csv,PB4,C6 只配 13 和 16。四片盖签另列 C63
 PCB-FIO,,hardware/FIO/Fabrication/A350-FIO1-Gerber.zip,PCB-FIO,计净用量。各工艺最小投板数、工程费和券按订单确认。,,1,1,1,1,1,1,1,1,1,1,1,1
 PCB-S2,,hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip,PCB-S2,计净用量。各工艺最小投板数、工程费和券按订单确认。,,1,1,1,1,1,1,1,1,1,1,1,1
 PHX-0801681,,wiring/Cabinet/Purchase.csv,CR4 CR5 CR1 CR2 CR6 CR3,同一批排料见 Rails.csv，集成双盒后的 NS35 余量 263 mm。,,1,1,1,1,1,1,1,1,1,1,1,1
-PHX-2966171,导轨,wiring/Cabinet/Purchase.csv,KY1 KY2,24 V 功率触点。用于阀支路，按到货件核直流切断能力，不混用。,,2,2,2,2,2,2,2,2,2,2,2,2
-PHX-2966265,导轨,wiring/Cabinet/Purchase.csv,K8 KX K4,24 V 镀金信号触点。只接信号。复核低电平负载，持续与浪涌各不超过 50 mA，不混用。,,3,3,3,3,3,3,3,3,3,3,3,3
+PHX-2966171,导轨,wiring/Cabinet/Purchase.csv,KY1 KY2 K8 KX K4,24 V 功率触点。KY1、KY2 切阀支路。K8、KX 需 RW8，K4 需 RW4。核直流开断与最小负载。,,5,5,5,5,5,5,5,5,5,5,5,5
 PHX-3022276,双盒,wiring/Rack/Parts.csv,PTC,型材以上占位。尾钩在 35 mm 导轨上卡合。,,12,12,12,12,12,12,12,12,12,12,12,12
-PHX-3022276,导轨,wiring/Cabinet/Purchase.csv,CS1L CS1R CS2L CS2R CS3L CS3R CS5L CS5R CS6L CS6R CS7L CS7R,端挡。仅接口外廓，验收实物再定位,,12,12,12,12,12,12,12,12,12,12,12,12
+PHX-3022276,导轨,wiring/Cabinet/Purchase.csv,CS1L CS1R CS2L CS2R CS3L CS3R CS5L CS5R CS6L CS6R CS7L CS7R CS10L CS10R CS11L CS11R,端挡。仅接口外廓，验收实物再定位,,16,16,16,16,16,16,16,16,16,16,16,16
+PHX-3036796,导轨,wiring/Cabinet/Purchase.csv,RP8 RP4,元件插头。两组独立装。只插入各自匹配的电阻，严禁接通片。,,2,2,2,2,2,2,2,2,2,2,2,2
+PHX-3038590,导轨,wiring/Cabinet/Purchase.csv,RE8 RE4,断开端子端盖。断开端子开口侧各装一片，核实 84 mm 型。,,2,2,2,2,2,2,2,2,2,2,2,2
 PHX-3208100,双盒,wiring/Rack/Parts.csv,PT15,型材以上占位。尾钩在 35 mm 导轨上卡合。,,44,44,44,44,44,44,44,44,44,44,44,44
 PHX-3208100,导轨,wiring/Cabinet/Purchase.csv,X51.01 X51.02 X51.03 X51.04 X51.05 X51.06 X51.07 X51.08 X51.09 X51.10 X51.11 X51.12 X51.13 X51.14 X51.15 X51.16 REF1 REF2,直通端子。仅接口外廓，验收实物再定位,,18,18,18,18,18,18,18,18,18,18,18,18
 PHX-3208142,双盒,wiring/Rack/Parts.csv,PTE,型材以上占位。尾钩在 35 mm 导轨上卡合。,,6,6,6,6,6,6,6,6,6,6,6,6
 PHX-3208142,导轨,wiring/Cabinet/Purchase.csv,RF-E,端盖。仅接口外廓，验收实物再定位,,1,1,1,1,1,1,1,1,1,1,1,1
+PHX-3210208,导轨,wiring/Cabinet/Purchase.csv,RW8 RW4,四位断开端子。RW8 上侧 24 V 许可后，RW4 上侧独立触发。只用配阻的 P-CO，禁短接。,,2,2,2,2,2,2,2,2,2,2,2,2
 PHX-3240303,,wiring/Cabinet/Purchase.csv,C84 C86 C83 C85,已计端损 10 和每锯 3，余 1028 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1,1
 PHX-3240310,,wiring/Cabinet/Purchase.csv,C81 C89 C90 C87,已计端损 10 和每锯 3，余 78 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1,1
 PHX-3240310,,wiring/Cabinet/Purchase.csv,C88 C82,已计端损 10 和每锯 3，余 1409 mm。线槽含盖,,1,1,1,1,1,1,1,1,1,1,1,1
@@ -485,8 +489,8 @@ SITE-TEST,,verification/README.md,测量与验证,实物验收需另立记录，
 SITE-WIRE,,wiring/Cell/README.md,配线辅材,扣除单列领料。按认可电缆外径配齐。核每段允许弯曲和拖动寿命。,,1,1,1,1,1,1,1,1,1,1,1,1
 SPLICE-T1,,wiring/Cabinet/WireList.csv,YT+ YT- YTC YTO,按实际线径与间距错开，核手指行程和应力释放。,,4,4,4,4,4,4,4,4,4,4,4,4
 SPLICE-Y,,wiring/Cell/README.md,Y11 Y12 Y21 Y22,含 24 / 26 AWG 混接，按截面及受力核实压接工法。,,8,8,8,8,8,8,8,8,8,8,8,8
-TAG-E,,wiring/Cabinet/TagData.csv,E,柜装版共 261 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,464,464,464,464,464,464,464,464,464,464,464,464
-TAG-P,,wiring/Cabinet/TagData.csv,P,柜装版共 261 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,58,58,58,58,58,58,58,58,58,58,58,58
+TAG-E,,wiring/Cabinet/TagData.csv,E,柜装版共 265 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,472,472,472,472,472,472,472,472,472,472,472,472
+TAG-P,,wiring/Cabinet/TagData.csv,P,柜装版共 265 对。按线径选旗签或热缩形式。,wiring/Cabinet/A350-Cabinet-Tags.pdf,58,58,58,58,58,58,58,58,58,58,58,58
 TAIL-CAM-USB,,wiring/Wrist/Cut.csv,CAM-USB,V02E V1 穿台 → 机侧预留点。路径名 V1，勿与电磁阀 V1 混接。接口和最小弯曲半径依成品核对,wiring/Light/A350-Light.pdf,1,1,1,1,1,1,1,1,1,1,1,1
 TAIL-EM,,wiring/Wrist/Cut.csv,EM,量至活动线末端出胶处，计柜内最长芯。5 m 为插头护套以外的线长。按针号通断，不靠颜色猜。,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1
 TAIL-ET,,wiring/Wrist/Cut.csv,ET,T1 工具侧，加 10 mm 修形。最终按实配出线位置复切。线端留给分接与绝缘。夹具上禁止盘余线,wiring/Wrist/README.md,1,1,1,1,1,1,1,1,1,1,1,1

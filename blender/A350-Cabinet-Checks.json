@@ -1,11 +1,14 @@
 {
   "file": "A350-Cabinet.blend",
   "pcb_placements": 510,
-  "panel_parts": 279,
+  "panel_parts": 287,
   "paths": 30,
   "points": 10841,
   "max_basis_error_mm": 7.402e-05,
   "packed_images": 12,
-  "cameras": 5,
-  "scope": "nominal coordinates include supplier envelopes, no claim on symbolic terminals or extra visible fan-outs"
+  "cameras": 6,
+  "scope": "nominal coordinates include supplier envelopes, no claim on symbolic terminals or extra visible fan-outs",
+  "nominal_CR4_entries": 26,
+  "CR4_points": 2334,
+  "entry_error_mm": 6.28e-05
 }

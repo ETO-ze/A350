@@ -125,7 +125,7 @@ def pack():
        'Support':('support/A350-Support.step',194),**{k:UNITS[k]for k in ('DC','Air','Tubes','Field')},
        'Transfer':('wiring/Wrist/A350-Q1-Transfer.step',95),'P0':('wiring/Wrist/A350-P0.step',22)}
     expected=sum(n for _,n in units.values())-1
-    assert expected==1959,expected
+    assert expected==1967,expected
     return join(units,'A350-Q1C','A350-Q1C-C6','Q1C',D,'Assembly.json',expected,
            skip={'Support':['Through-P0']},note=' 509 top instances plus three connector volumes. M01 axial marker only. C6 dressed at a 32 mm lift. P0 split into 22 paths. Terminal and inlet volumes are for layout. No Y splice internals.')
 if __name__=='__main__':

@@ -64,6 +64,13 @@ def ports():
                 if k=='VM0' and j<=6:layer='C85'
                 if k=='B0' and j in (5,6):layer='C81'
                 link(k+'.'+str(j),u+delta,v+(-10 if top else 10),32.4,layer)
+        elif t=='TG':
+            # Project terminal numbering, viewed from the front. A and B sides
+            # each have two internally common springs. No cross-jumper.
+            for top in (True,False):
+                for j,dy in [(1,36.),(2,25.)]:
+                    link(k+('.P' if top else '.M')+str(j),u,v+(-dy if top else dy),
+                         36.5,'C82' if top else 'C84')
         elif t=='PLC':
             for j in ['A1','A2','11','12','14']:
                 trigger=j.startswith('A')
@@ -128,9 +135,31 @@ def extension(key):
     x,y,z,u=TAIL[base]
     target=PORT[key][0]
     return u+rectlen(xyz('CP01',*target),(x,y,z))
+# Resistors are loads, never zero-ohm links. Black-box comparisons use the
+# original device ports with both component carriers unplugged.
+LOAD_LINKS=[['BT.1','BT.5'],['B0.1','B0.11'],['RW4.P1','RW4.P2'],
+            ['RW4.M1','RW4.M2'],['RW8.P1','RW8.P2'],['RW8.M1','RW8.M2']]
+def load_wires():
+    out=[]
+    for n,g,a,b,c,s,r in ELECTRIC:
+        if n=='LT-02':
+            assert (a,b)==('K4.14','PD4.T1+')
+            b='RW4.P1';r='K4 常开下游。上侧两孔同电位'
+        if n=='LT-03':
+            assert (a,b)==('DC12.OUT-','PD4.T1-')
+            b='RW4.M1';r='触发负端。下侧两孔同电位，勿接 B0'
+        out.append([n,g,a,b,c,s,r])
+        if n=='VL-18':
+            out.extend([['VL-19','VL','BT.5','RW8.P1','工具并载','0.34 mm² 棕','工具电源分支，位于两个许可触点之后'],
+                        ['VL-20','VL','RW8.M1','B0.11','工具并载','0.34 mm² 蓝','回 24 V 控制负端，勿接 RW4']])
+        if n=='LT-05':
+            out.extend([['LT-06','LT','RW4.P2','PD4.T1+','触发并载','0.34 mm² 橙','触发正端，按实物端子核对'],
+                        ['LT-07','LT','RW4.M2','PD4.T1-','触发并载','0.34 mm² 蓝','独立触发回线，按实物端子核对']])
+    assert len(out)==161
+    return out
 def physical():
     rows=[]
-    for n,g,a,b,c,s,r in ELECTRIC:
+    for n,g,a,b,c,s,r in load_wires():
         if g=='EQ':
             rows.append([n,g,a,b,c,s,r]);continue
         ends=[PIN51[e]+'I'if e in PIN51 else e for e in [a,b]]
@@ -142,15 +171,15 @@ def physical():
     for j,(a,x)in enumerate(PIN51.items(),1):
         k=pin(a);core='1'if a.endswith('.1')else'2'
         rows.append([f'SA{j:02d}','SA',x+'F',a,'HA-'+k,'芯 '+core+' / '+('0.5'if k in VALVES else'0.75')+' mm²','黄绿芯另见 EQ'])
-    assert len(rows)==173
+    assert len(rows)==177
     return rows
 WIRES=physical()
 def verify():
     # Collapse every continuation and the 16 feed-throughs. Exactly match
-    # the original 157 point-to-point links including direction.
+    # 161 directed links after adding the two shunts.
     a={k[2][:-1]+'I':k[3] for k in WIRES if k[1]=='SA'}
     assert len(a)==len(PIN51)==16
-    assert [[n,a.get(x,x),a.get(y,y)]for n,g,x,y,*_ in WIRES if g!='SA']==[[n,x,y]for n,g,x,y,*_ in ELECTRIC]
+    assert [[n,a.get(x,x),a.get(y,y)]for n,g,x,y,*_ in WIRES if g!='SA']==[[n,x,y]for n,g,x,y,*_ in load_wires()]
     count=Counter(s for r in WIRES for s in r[2:4]if s.startswith('X51.'))
     assert len(count)==32 and set(count.values())=={1}
     assert len(set(r[0]for r in WIRES))==len(WIRES)

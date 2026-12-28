@@ -42,7 +42,7 @@ def detail(a,c,root,d):
         if vertical:block('Ivory',0,-off,12,24)
         else:block('Ivory',off,0,24,12)
         mark(k,0 if vertical else off,-off if vertical else 0,7.,'Ink',90 if vertical else 0)
-        sub={'C81':'FIELD   •   DATA','C82':'24 V   /   CONTROL','C83':'48 V   /   AXES','C84':'12 V   /   LIGHT',
+        sub={'C81':'FIELD   •   DATA','C82':'24 V   /   CONTROL','C83':'48 V   /   AXES','C84':'24 + 12 V   /   CTRL',
             'C85':'48 V   /   BUS','C86':'24 V   /   BUS','C87':'A350    /    PATCH','C88':'48 V   /   DC','C89':'I/O   LEFT','C90':'I/O   RIGHT'}
         mark(sub[k],0,0,6.6,'Ivory',90 if vertical else 0)
     elif k in d['rail']:
@@ -74,6 +74,15 @@ def detail(a,c,root,d):
             block('Amber',0,-21,w-.8,3,.58)
             mark(k,0,17,3.7,'Ink',90)
             for t in [-1,1]:disc('Ink',0,33*t,1.82,.34);disc('Tin',0,33*t,1.37,.41)
+        elif code=='TG':
+            # P-CO sits above the two internally common pairs.
+            block('Navy' if k=='RW4'else 'Ruby',0,0,4.73,23.5,.42)
+            mark('RW4  1K0'if k=='RW4'else'RW8  1K5',0,0,2.72,'White',90)
+            for sign in (-1,1):
+                for yy in (36.,25.):
+                    disc('Ink',0,sign*yy,1.41,.32,-34.5)
+                    block('Amber',0,sign*(yy-4.),2.35,3.6,.34,-34.5)
+                block('Navy' if sign<0 else 'Ruby',0,sign*40.,3.8,1.7,.31,-34.5)
         elif code=='REF':
             for sg in [-1,1]:
                 disc('Ink',0,15.2*sg,1.3);block('Amber',0,10.5*sg,1.85,4.55)
@@ -83,9 +92,14 @@ def detail(a,c,root,d):
             block('Ivory',0,0,w-5,9)
             mark(k,0,0,5.,'Ink')
             for i in range(6):
-                for sg in (1,-1):
-                    disc('Ink',4.2*(i-2.5),sg*16,1.53)
-                    block('Amber',4.2*(i-2.5),sg*10,2.9,4.2)
+                for sg in ((1,) if code=='PT6' else (1,-1)):
+                    disc('Ink',4.*(i-2.5),sg*10,1.57)
+                    block('Amber',4.*(i-2.5),sg*16,2.9,4.2)
+            if code!='PT6':
+                disc('Ink',0,-20,2.12)
+                block('Amber',0,-25,4.,3.)
+            else:
+                for i in range(6):mark(str(i+1),4.*(i-2.5),-9,2.67,'Ivory')
             if code!='PT6':disc('Ink',0,-23,2.66)
     elif k in ['DSR','RD']:
         if k=='DSR':
@@ -155,6 +169,12 @@ def fanout(d,c,root):
         if way=='U':q=(min(a+L/2-5,max(a-L/2+5,u)),-b,34)
         else:q=(a,-min(b+L/2-4,max(b-L/2+4,v)),30)
         p=Vector([u,-v,n]);dest=Vector(q)
+        if tag in d['cr4']:
+            guide=d['cr4'][tag]
+            assert guide['wire']==wire
+            obj=rope('Entry   /   '+wire+'  '+tag,guide['points'],guide['OD']/2,ink[style[-1]],c,root,3)
+            obj['type']='CR4 nominal entry';obj['wire']=wire;obj['terminal']=tag;obj['other']=peer
+            continue
         if bank in ('DSR','RD'):z0=Vector([u-5,-v,n+3])
         elif bank.startswith(('FM','FU','DC12','PS24','PS48','K')):
             diff=14 if -v<q[1] else -14
@@ -220,6 +240,7 @@ def shoot(sc,owners,tops):
       ('CabinetAir',(-1645.,138.,-280.),(-357.,257.,-410.),65.,831.,1.08),
       ('CabinetPair',(-2060.,-1445.,312.),(-20.,172.,-450.),72.,1515.,1.44),
       ('CabinetDC',(0.,-1760.,-450.),(0.,0.,-450.),61.,1160.,1.72),
+      ('CabinetRelay',(307.,-805.,-200.),(398.,-33.,-277.),65.,234.,1.39),
       ('CabinetControl',(-304.,-634.,-173.),(-3.,25.,-442.),55.,None,1.38)]
     cams={name:(camera('Camera   |   '+name,pt,ctr,art,f,w),ratio)for name,pt,ctr,f,w,ratio in views}
     return cams

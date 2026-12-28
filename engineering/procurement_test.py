@@ -48,8 +48,9 @@ class Procurement(unittest.TestCase):
                             need+=chips[k,label]+int(k in ('LAB-'+label,'PCB-'+label))
                     self.assertEqual(actual.get(k,0),3*need,(plan,sample,k))
                 self.assertEqual(actual['ISO-SH3-8'],3*(56 if plan=='KIT'else 52))
-                for k,n in {'ISO-SH4-22':8,'ISO-SH5-16':12,'ATI-M5-16':8,'LINE-01':6.5,
-                            'PHX-2966171':2,'PHX-2966265':3,'ATI-CLOSURE':12,'ACT-RS00':3}.items():
+                for k,n in {'ISO-SH4-22':8,'ISO-SH5-16':12,'ATI-M5-16':8,'LINE-01':7,'LINE-02':3,'LINE-05':5.5,
+                            'PHX-2966171':5,'PHX-3210208':2,'PHX-3038590':2,'PHX-3036796':2,
+                            'CP-RR4':1,'CP-RR8':1,'ATI-CLOSURE':12,'ACT-RS00':3}.items():
                     self.assertEqual(actual[k],3*n)
     def test_fixture_sharing(self):
         for plan in q.VARIANTS:
@@ -102,22 +103,22 @@ class Procurement(unittest.TestCase):
         self.assertIsNone(t['total_CNY'])
         d=self.by['LINE-01']
         d.update(处理='报价',人民币单价='3.01',报价或库存凭据='test')
-        self.assertEqual(q.calculate(prices=self.output())['subtotal_CNY'],'31.57')
+        self.assertEqual(q.calculate(prices=self.output())['subtotal_CNY'],'33.07')
         d.update(包装倍数='2.25')
-        self.assertEqual(q.calculate(prices=self.output())['subtotal_CNY'],'32.32')
+        self.assertEqual(q.calculate(prices=self.output())['subtotal_CNY'],'39.09')
         for x in self.records:
             if x['处理']:continue
             x.update(处理='随附',报价或库存凭据='test')
         self.by['SITE-PC'].update(处理='自备',可用库存='1')
         t=q.calculate(prices=self.output())
         self.assertEqual(t['status'],'priced_only')
-        self.assertEqual(t['total_CNY'],'32.32')
+        self.assertEqual(t['total_CNY'],'39.09')
         self.assertEqual(t['on_hand'],1)
         self.assertRaises(ValueError,q.calculate,cells=2,prices=self.output())
         self.assertRaises(FileExistsError,protect,self.output())
         self.by['SITE-PC'].update(可用库存='2')
         # 13 m -> 6 x 2.25 m. Motor minimum and one-off applied once per pooled SKU.
-        self.assertEqual(q.calculate(cells=2,prices=self.output())['total_CNY'],'52.64')
+        self.assertEqual(q.calculate(cells=2,prices=self.output())['total_CNY'],'59.41')
     def test_invalid_input(self):
         p=self.by['ACT-RS00']
         initial=p.copy()

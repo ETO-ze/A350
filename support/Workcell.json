@@ -1,8 +1,8 @@
 {
   "file": "A350-Workcell.step.zip",
-  "bytes": 7001162,
-  "step_sha256": "608abd010ebefb910877c6f645f01ba0d6c68f3c0da09023cdd1ea2dcc45d652",
-  "solids": 1888,
+  "bytes": 7030905,
+  "step_sha256": "066cfb37f960479482049920074ca00323f697dfa10446b0e983deaf772e28b2",
+  "solids": 1896,
   "name": "A350-P1-CELL",
   "BB_mm": [
     [
@@ -33,7 +33,7 @@
       "max_abs_volume_delta_mm3": 0.0
     },
     "P1-04-DC": {
-      "count": 952,
+      "count": 960,
       "max_BB_delta_mm": 1e-07,
       "max_abs_volume_delta_mm3": 0.0
     },
@@ -62,11 +62,11 @@
     "Arm": "411546322297ba3cf3cd9187d54b3fd38ba33dd0f7d07bc8b2c66f8a80e60e37",
     "Dress": "896ad3aa3f2dd1e13d0ab927a1439c59d5968535f64429e9d6c5236b6280ceec",
     "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
-    "DC": "62b2de6ab5f20ce032352e85034c1abde0130a2c6c5bd7a3cd3277d1ac298fd4",
-    "Air": "5436411c921e65f0b601008c6a80687baeec769ef0beec35624d6f850d1ffc33",
+    "DC": "b9ac989ab339544e006f43bf520dd2b49ca0da55ed18e53377b0dfc775ea06a2",
+    "Air": "0a8afac62fab3b0db222406f4e662ac5da369b92976a895f80d2ab1c74b8001e",
     "Tubes": "dabfe8122614ded980161f5c825e8a35e578333fbaeeb73ed1ded9bf03596710",
     "Field": "69bf60e964c1eb4702fcbf4720385ff64e118052b2a24710784099bf08baf077",
-    "Transfer": "b22545c5b2531c453c7dcb6daf57e68bf4259a31d12a937eda350a63406b89c3"
+    "Transfer": "03b809a53de5229fbae14d0dcdb95fa6ce8b2316612668623b585fccbbdee18f"
   },
   "note": "Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests."
 }

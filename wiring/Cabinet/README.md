@@ -1,6 +1,6 @@
 # A350 P1 · 柜装版
 
-采用 **Q1-C 双尾线腕部** 时，改用 [全站 136 行裁线](../Wrist/Cut.csv)、[散料](../Wrist/Stock.csv)和 [14 芯末端定义](../Wrist/Termination.csv)。本目录保留系统电路、柜端位号和接线号。下文表长及 PDF 中的裁切数值仅供旧 P1 复算。
+采用 **Q1-C 双尾线腕部** 时，改用 [全站 140 行裁线](../Wrist/Cut.csv)、[散料](../Wrist/Stock.csv)和 [14 芯末端定义](../Wrist/Termination.csv)。本目录保留系统电路、柜端位号和接线号。下文表长及 PDF 中的裁切数值仅供旧 P1 复算。
 
 [H 穿台接线册](../Transfer/A350-Transfer.pdf)给出从台面下方到 C81 和 C88 的路径、吊夹、逐芯复算与装入次序。先装 24 颗理线件螺钉再挂柜板。[出口核长](../Transfer/Reserve.csv)与这里的下料长度属于同一批线。
 
@@ -16,11 +16,11 @@
 
 | 用途 | 文件 | 看哪里 |
 |---|---|---|
-| 下料和装配 | [32 页 A3 手册](A350-Cabinet.pdf) · [页码表](CabinetPages.csv) | 03–08 查孔位、螺钉、垫块和开料，09–11 查安装次序，12–15 查气路和护套，16–25 查接线，26–31 勾选下料，32 签收 |
+| 下料和装配 | [35 页 A3 手册](A350-Cabinet.pdf) · [页码表](CabinetPages.csv) | 03–08 查孔位、螺钉、垫块和开料，09–11 查安装次序，12–15 查气路和护套，16–25 查接线，26–31 勾选下料，32 签收，33–35 查 CR4 负载及进线 |
 | 领料 | [采购件](Purchase.csv) · [线材与软管](Stock.csv) · [机加工件](Fabricate.csv) | 每根型材已分组。导轨 2 m 一根，25 宽线槽一根，40 宽两根。定尺件只采购一次。线材已另加 10% 损耗并向上取半米 |
-| 开线 | [Cut.csv](Cut.csv) · [管路](TubeList.csv) | 按 136 个下料号备料，成品线不剪断。EX1–8 是排气要求。AA01–04 现场量长 |
-| 接线 | [173 条接线](WireList.csv) · [X51 对照](X51.csv) · [端位](Terminals.csv) · [未用端](Unused.csv) | 先查线号，再按下料号找整束线长。所有主电气设备断开后，按端点逐一复核 |
-| 贴签和验收 | [4 页 A4 线标](A350-Cabinet-Tags.pdf) · [打印数据](TagData.csv) · [逐芯记录](Continuity.csv) · [保护联结](Bonding.csv) | 100% 原寸，先量 50 mm 标尺。261 对、522 张。小管、极短跳线和密封尾套使用对应的旗签或托盘位标，不能遮住端口和插深标记 |
+| 开线 | [Cut.csv](Cut.csv) · [管路](TubeList.csv) | 按 140 个下料号备料，成品线不剪断。EX1–8 是排气要求。AA01–04 现场量长 |
+| 接线 | [177 条接线](WireList.csv) · [X51 对照](X51.csv) · [端位](Terminals.csv) · [未用端](Unused.csv) | 先查线号，再按下料号找整束线长。所有主电气设备断开后，按端点逐一复核 |
+| 贴签和验收 | [4 页 A4 线标](A350-Cabinet-Tags.pdf) · [打印数据](TagData.csv) · [逐芯记录](Continuity.csv) · [保护联结](Bonding.csv) | 100% 原寸，先量 50 mm 标尺。265 对、530 张。小管、极短跳线和密封尾套使用对应的旗签或托盘位标，不能遮住端口和插深标记 |
 
 [控制盒内接线](../Conductors.csv)中 59 条机内接线不变，6 条 CAN 引出线在柜装表使用 CN 正式编号。旧 [Station 回路图](../Station/A350-Wiring.pdf)适合查功能，涉及 X51、熔断座端接、真空过滤器和线长时，以柜装表为准。两种版本的线标不能混用。
 
@@ -30,13 +30,13 @@
 
 | 放入工作台坐标系的文件 | 实体数 | 内容 |
 |---|---:|---|
-| [A350-DC.step](A350-DC.step) | 952 | CP01、导轨、端子、标称安装外廓、双控制盒与接线底板，已含 R01-V。不要再叠加 A350-Patch |
+| [A350-DC.step](A350-DC.step) | 960 | CP01、导轨、端子、标称安装外廓、双控制盒与接线底板，已含 R01-V。不要再叠加 A350-Patch |
 | [A350-Air.step](A350-Air.step) | 126 | CP02、歧管、阀、开关、真空发生器、滤芯、支架、接头和螺钉 |
 | [A350-Tubing.step](A350-Tubing.step) | 22 | 17 条柜侧连接管和 5 条穿台接续管，止于快插口面及 P0 束的穿台出口 |
 | [A350-Field.step](A350-Field.step) | 8 | 三阀和五开关，从线封面到 C81 上侧槽口，槽内分芯另查表 |
 | [穿台段](../Cell/Bench/A350-Bench.step) · [随臂线束](../Cell/A350-Dress.step) | 分文件 | 五根长管在 P0 束内连续通过，模型分段处没有接头 |
 
-[可编辑 Blender](../../blender/A350-Cabinet.blend)保留 5 个机位和控制盒开盖时间轴。设备正面、端子上方短线和颜色用于说明安装关系。单芯线进槽与钳口位置按到货件核实。不得用外购包络加工阀、电源或插座。灰色 SITE 块表示给外部低压许可端预留的空间，不能当成已完成的保护设备。
+[可编辑 Blender](../../blender/A350-Cabinet.blend)保留 6 个机位和控制盒开盖时间轴，CabinetRelay 看 CR4。设备正面、端子上方短线和颜色用于说明安装关系。单芯线进槽与钳口位置按到货件核实。不得用外购包络加工阀、电源或插座。灰色 SITE 块表示给外部低压许可端预留的空间，不能当成已完成的保护设备。
 
 | 板 | 板宽 × 高 × 厚 | 面向板的左上前角 XYZ | U 向右 | V 向下 | N 朝操作者 |
 |---|---|---|---|---|---|
@@ -58,21 +58,36 @@
 - **保护与参考**　PE 单独交接。VM0.8 与 B0.10 只在 DC-07 有一处工作参考连接。REF1、REF2 的空侧分别封护。外设、主机和仪器接入可能引入新的地通路，实机核查。B0、BD、BP、VM 等同块孔位内部相通。PTFIX 的 IN 是大线口，普通孔的编号是装配索引。空孔也可能有电。
 - **直流支路**　48 V 由 FM0 到 PROT，独立预充和受监控切断放在分配之前。DSR、RD 在驱动端。各电机成对独立往返，不串接回线。24 V 的 FU1–5 依次供 S2 逻辑、先导、FIO1、传感和 DDR-15G-12。12 V 供 K4 触发 PD4，灯具另有控制器。候选熔芯尚未做故障电流、直流开断、选择性、导体热耐受和负载浪涌验算。电源限流时熔丝可能不动作。未核前不能装上当作已实现的保护。
 - **接续和检修**　[走线长度](Runs.csv)按端口区到槽中心折算，包含外部交接余量。KQ/KOK 每端暂计 250，PROT 650，PD4 触发 760。成品相机线按机侧入口 (390,450,−280)，灯源线按 (250,410,−280) 估算。机柜变化后先量后剪。LACE 是 CR1 下方三个扎带座，BOND 为跨区单点工作参考。端位坐标是布线路径估算点，实际钳口和线槽开槽位置由实物决定。
-- **动力与总线**　双绞对整根领用，C01-A、C02-A 已含盒内段。保留 [CAN 三通和活动线规则](../Cell/)。[线槽占用](Duct-Fill.csv)按每槽全部线号和假定外径估算，上界最忙的 C81 约 27.2%，槽内预留截面未包含额外保护设施。插头、分岔和转角单独核实。[动力压降](BranchPower.csv)按 65 °C、24 mΩ/m 在 20 °C 的单芯电阻、18 AWG 保守计算。最大约 0.391 V，未计端子、熔断座、保护元件和接触器。本值不证明温升、再生或峰值电流合格。
+- **动力与总线**　双绞对整根领用，C01-A、C02-A 已含盒内段。保留 [CAN 三通和活动线规则](../Cell/)。[线槽占用](Duct-Fill.csv)按每槽全部线号和假定外径估算，上界最忙的 C81 约 27.4%。换成 [Q1-C 护套](../Wrist/Duct-Fill.csv)后为 28.5%。槽内预留截面未包含额外保护设施。插头、分岔和转角单独核实。[动力压降](BranchPower.csv)按 65 °C、24 mΩ/m 在 20 °C 的单芯电阻、18 AWG 保守计算。最大约 0.391 V，未计端子、熔断座、保护元件和接触器。本值不证明温升、再生或峰值电流合格。
 
 ### CR4 五只继电器的分料
 
-导轨图中 PLC 是同一安装外廓。两型模块均宽 6.2 mm，**订货和装配必须分开**。以[逐位料号](DIN.csv)、[领料表](Purchase.csv)和 [CP 11](A350-Cabinet.pdf#page=11) 一起核对。旧表中五只统一用 2966171 的条目已废止。
+**本版统一使用五只 [PLC-RSC-24DC/21，2966171](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21-2966171)。** 在 K8、KX 的下游并接 RW8，在 K4 下游并接 RW4。两处电阻给闭合触点提供最小负载。它们不具备限流、短路保护或隔离功能。柜内备料以 [DIN 位号](DIN.csv)、[领料表](Purchase.csv)及 [CP 33–35](A350-Cabinet.pdf#page=33) 为准。
 
-| 从左至右 | 触点与用途 | 到货检查 |
+| 功能 | 工作时的路径 | 新增或改线 |
 |---|---|---|
-| KY1、KY2 | [2966171 功率触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21-2966171)，两座解锁允许 | 核实 V1、KX 直流感性电流、断开延迟与抑制回路 |
-| K8、KX | [2966265 多层镀金信号触点](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21au-2966265)，K8 常开串 KX 常闭 | 核实工具盘带电时序及最小负载、接通电流，禁止用已带过功率负载的模块 |
-| K4 | 同上 2966265，只切换 [PD4](https://www.ccs-grp.com/products/model/4728) 的 12 V 触发输入 | 在 5–24 V 输入范围内仍须核对实际输入电流及脉冲、抖动和极性。灯具电源独立 |
+| KY1、KY2 解锁许可 | KQ 常开 → KY1 常开 → KY2 常开 → BU+ | 原线号保留。须实测 V1 和 KX 的直流感性开断、抑制与释放延迟 |
+| K8、KX 工具供电 | FIO.J3.1 → X41.07 → K8 的 11–14 → KX 的 11–12 → BT.1，BT 分给 MT.1、3、5 | VL-19 从 BT.5 到 RW8.P1，VL-20 从 RW8.M1 回 B0.11。RW8.P2、M2 留空防护 |
+| K4 灯光触发 | LT-01 从 DC12.OUT+ 到 K4.11，闭合后从 K4.14 到 RW4.P1，从 RW4.P2 到 PD4.T1+ | LT-02、LT-06 走正侧。LT-03 从 DC12.OUT− 到 RW4.M1，LT-07 从 RW4.M2 到 PD4.T1−。独立回线严禁接 B0 |
 
-[静态负载表](Signal.csv) 根据 FIO 的 J3、J4、J5、J7 原始网表与位号核算，每路串联两只 1.5 kΩ、1% 电阻。取 25.2 V，暂忽略 LED 压降，单路上界约 8.485 mA。两只 [D-M9P 的消耗电流](https://www.smcworld.com/assets/manual/en-jp/files/MHx-OMY0015.pdf#page=16) 各计 10 mA。T1 单端反馈加编码估计不超过 36.97 mA。若双编码和开闭两端错误同时成立，模型得到 53.94 mA，超过保留镀金层条件下的 50 mA。该触点的持续和接通浪涌上限均为 50 mA，24 V 下最小切换电流 1 mA，不能直接外推 12 V 时的数据。
+正视 CP01，CR4 中心 V 为 127 mm。RW8 和 RW4 中心 U 分别为 917.4 和 941.4 mm。每组独立安装 [3210208 四位端子](https://www.phoenixcontact.com/en-us/products/disconnect-terminal-block-pt-25-quattro-tg-3210208) 和 [3038590 端盖](https://www.phoenixcontact.com/en-us/products/end-cover-d-st-25-quattro-mt-3038590)，按[原厂配套表](https://assets.phoenixcontact.com/file/84cd399d-8abb-4d45-bf2e-bb330ac3dc65/media/original?1505431_Tanshidai.pdf#page=27)核 84 mm 规格。两组分别用 CS10、CS11 的左右止挡夹持。连同邻排，三个名义空隙依次为 5.2、6.2、4.9 mm。
 
-软件会拒绝互斥信号同时成立。它不能保护触点，也不能阻止故障电流。需以真实线缆、传感器和触发输入核验最小负载、上电浪涌、过流保护与掉电释放。若未满足，须调整缓冲、限流或选型后重新验证。不要用镀金层损坏后的功率规格给信号触点放行。
+P1、P2 是上侧同电位双孔，M1、M2 是下侧同电位双孔。各侧均从靠线槽的外孔 1 数向内孔 2。中槽仅插带对应电阻的 [P-CO 3036796](https://www.phoenixcontact.com/en-us/products/component-plug-terminal-block-p-co-3036796)。**严禁插入短接片。拔出电阻后，工具和触发支路仍可带电。** 来料先核内连方向、开口侧和插头卡持。插头适配 Ø0.5–0.8 mm 引脚和最大 Ø4.5 mm 本体，按[单只安装额定值](https://assets.phoenixcontact.com/file/efca5f44-62b1-40f4-8837-0e20e29395e9/media/original#page=25)与柜内实测温度降额。[Vishay PR01](https://www.vishay.com/docs/28729/pr010203.pdf#page=16) 为 1 W 轴向件，铜引脚 Ø0.58 ±0.05 mm，本体最大 Ø2.5 × 6.5 mm，两端包封长按 8 mm 核对。常温来料区间含表计不确定度。
+
+| 位置 | 元件与常温来料 | 带载端电压 | 电阻支路估算电流 | 估算最大功耗 |
+|---|---|---|---|---|
+| RW8 → RP8 → RR8 | PR01000101501FA100，1485–1515 Ω | 20.4–25.2 V | 12.364–18.667 mA | 0.4704 W |
+| RW4 → RP4 → RR4 | PR01000101001FA100，990–1010 Ω | 12.0–13.0 V | 10.909–14.444 mA | 0.1878 W |
+
+[计算](CR4.json)给工作电阻留 ±10% 的假设变化范围。原厂列出最小切换电流 10 mA（12 V），须验证实际工作点。继电器 6 A 持续额定值不能用作板卡、导线或支路额定值。FIO1 输入仍须满足 24 V ±5%，20.4 V 仅为 RW8 带载端的设计下界。[DDR-15G-12](https://www.meanwell.com/Upload/PDF/DDR-15/DDR-15-spec.pdf#page=2) 可调 9–13.2 V，设计目标为 K4 接通时 RW4 两端 12.5 V。[PD4](https://www.ccs-grp.com/products/model/4728) 触发电压范围为 5–24 V，实际输入电流另加，须按实物确认公共端、极性、脉宽与抖动。
+
+[静态负载表](Signal.csv)按 FIO 每路两只 1.5 kΩ、1% 串联、25.2 V 且忽略 LED 压降计算，单路最多 8.485 mA。两只 [D-M9P](https://www.smcworld.com/assets/manual/en-jp/files/MHx-OMY0015.pdf#page=16) 各留 10 mA。原双编码与开闭双反馈异常组合已达 53.939 mA，超出[原 2966265 镀金层](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-24dc21au-2966265)的 50 mA 条件。改版计入 RR8 后，T1 编码加单端反馈上界约 55.636 mA，异常组合约 72.606 mA。即使空锁无工具，RR8 也可能有电流，不可据此判断有工具。
+
+传感器支路按八路输入 67.879 mA、两只 D-M9P 合计 20 mA、RR8 最多 18.667 mA、K8 线圈暂留 15 mA、LS7 和 LS8 各暂留 20 mA，合计约 161.545 mA。对照 240 mA 设计分配还剩约 78.455 mA。LS8 输出还须能承担线圈与输入合计约 23.485 mA。按到货版本另核启动峰值、开断、保护配合和温升。稳态估算不覆盖浪涌、粘连或短路。
+
+[进槽样线 STEP](A350-CR4-Leads.step) 保留 [23 根线的 26 个端段](CR4-Entry.csv)，与 [CR4 近景](../../docs/images/CabinetRelay.png) 对照。端段按 Ø2.1 mm、最小中线半径 9.6 mm 布置。[325 对](CR4-Gaps.csv)最小名义表面距 3.3 mm，52 个端点匹配指定面，按新增绕行长度扣除后[剩余备长](CR4-Entry.json)最少 61.32 mm。上下槽分别有 13 处入口。[三维弧段](CR4-Arc.csv)供试弯，端子和槽口按来料复核。线长已计入整根毛坯，不再领料。
+
+复制 [24 项试验记录](CR4-Witness.csv)到本机工单，填写机号、仪表、波形或照片编号。离机先查压接、绝缘和两路插头。触点、断能、气压和工具释放由专业人员按独立保护及试验方案验证。[8 组触点组合](CR4-States.csv)和 39 项拒绝试验只验证模型，不能作为上电许可。
 
 ## 气路装配
 
@@ -94,8 +109,10 @@ python -B -m engineering.cabinet
 python -B -m engineering.cabinet_air
 python -B -m engineering.cabinet_bom
 python -B -m engineering.signal_check
-python -B -m engineering.cabinet_book
+python -B -m engineering.relay_leads
 python -B -m engineering.cabinet_mesh
+# 按 blender 目录说明运行 cabinet_scene.py 和 cabinet_check.py，生成 CabinetRelay.png
+python -B -m engineering.cabinet_book
 ```
 
 以下均为模型验算。实测栏保留空白。
@@ -103,9 +120,9 @@ python -B -m engineering.cabinet_mesh
 | 记录 | 结果与边界 |
 |---|---|
 | [安装板](Geometry.json) · [STEP 回读](StepReadback.csv) · [DXF 回读](Profiles.csv) | 对新增件和原接线板做 270 次候选实体求交，未见相交体积。校核 109 处螺钉拔出和扳手通道。原接线板内部沿用 AS 册验证 |
-| [管线检查](TubeCheck.json) · [管线 STEP 回读](TubeReadback.csv) | 22 段气管与 8 根护套线对 1100 个固定实体及彼此做包围盒筛选，764 次实体求交未见相交。包含管线间 144 次。未模拟自重、压力、插入深度与长期疲劳 |
-| [网络检查](NetTest.json) · [内部连接](Links.csv) · [触点状态](ContactTest.csv) | 比对原 314 个端点的 49,141 对电气关系，插入 X51 前后无差异。34 种状态逻辑相符。不能代替真机触点、故障响应或安全功能试验 |
-| [Blender 回读](../../blender/A350-Cabinet-Checks.json) | 279 个新增柜装对象、510 个板上位号、30 条路径 10841 个采样点与源数据对照。端子面和单芯进槽短线仅示意 |
+| [管线检查](TubeCheck.json) · [管线 STEP 回读](TubeReadback.csv) | 22 段气管与 8 根护套线对 1108 个固定实体及彼此做包围盒筛选，764 次实体求交未见相交。包含管线间 144 次。未模拟自重、压力、插入深度与长期疲劳 |
+| [网络检查](NetTest.json) · [内部连接](Links.csv) · [触点状态](ContactTest.csv) | 比对原 314 个端点的 49,141 对电气关系，插入 X51 前后无差异。34 种状态逻辑相符。CR4 单独核对 8 种状态，拒绝 39 组模拟异常。不能代替真机触点、故障响应或安全功能试验 |
+| [Blender 回读](../../blender/A350-Cabinet-Checks.json) | 287 个柜装对象、510 个板上位号、30 条路径 10841 个采样点及 26 处进槽 2334 个采样点与源数据对照。端子面和单芯进槽短线仅示意 |
 
 ## 选型资料
 

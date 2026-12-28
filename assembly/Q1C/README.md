@@ -19,14 +19,14 @@
 | 01 Arm | 512 | 509 个台上实例，另有相机 USB、I/O 和灯尾插头 3 个占位。含架 E、工具、C6 和两只 WB1 |
 | 02 Dress | 29 | P1–P5、各分支、E 光学线和 K26 后十条独立末段。P0 在第 09 组 |
 | 03 Support | 193 | F 架、穿台支承等，已排除早期的 Through-P0 整束 |
-| 04 DC | 952 | 电气背板、控制盒、板上元件、端子和槽体 |
+| 04 DC | 960 | 电气背板、控制盒、板上元件、端子和槽体 |
 | 05 Air | 126 | 气路背板、执行和感测部件 |
 | 06 Tubes | 22 | 柜内管路和转接 |
 | 07 Field | 8 | 柜上现场线 |
 | 08 Transfer | 95 | 74 个穿台导向件与 21 条接续线 |
 | 09 P0 | 22 | 分开的动力芯、信号对和气管过台路径 |
 
-合计 1,959 个实体。实体包括接插件包络、简化部件和管线路径，采购数量以[物料表](../../procurement/)为准。仅加载这一份整站 STEP，避免重叠导入同原点的单元模型。[台上位置表](Placement.csv)的 T00 到 T23 是局部到世界的 3 × 4 变换，末列为平移。frame 只标识联动组，不要再乘一遍[姿态矩阵](Datum.json)。[逐颗紧固件](Fasteners.csv)列出台上 290 条轴线、夹厚、旋入量和接收件。这里的尺寸是名义值。防松方式、牙深、扭矩、有效预紧与复检按实物材料和供应商要求确定。
+合计 1,967 个实体。实体包括接插件包络、简化部件和管线路径，采购数量以[物料表](../../procurement/)为准。仅加载这一份整站 STEP，避免重叠导入同原点的单元模型。[台上位置表](Placement.csv)的 T00 到 T23 是局部到世界的 3 × 4 变换，末列为平移。frame 只标识联动组，不要再乘一遍[姿态矩阵](Datum.json)。[逐颗紧固件](Fasteners.csv)列出台上 290 条轴线、夹厚、旋入量和接收件。这里的尺寸是名义值。防松方式、牙深、扭矩、有效预紧与复检按实物材料和供应商要求确定。
 
 ## 首件装配次序
 
@@ -37,7 +37,7 @@
 | 3 | 组钢架和两层台面 | [F 工艺册](../../support/A350-Support.pdf)的 W30-F 厚 12，外加 [H 反面 20 孔](../../wiring/Transfer/Taps.csv)。上层 [W01E](../../mechanical/Reach/W01E.step)厚 16，共 70 个特征。67–70 是试验位，正常取放无需迁座 |
 | 4 | 台下先装导向件，再挂两块背板 | [H 安装图](../../wiring/Transfer/A350-Transfer.pdf)和 [CP 册](../../wiring/Cabinet/A350-Cabinet.pdf)给出工具、接线与管口。H 旧导向和柜内线号可查，移动束及长度以 [Q1-C](../../wiring/Wrist/)为准 |
 | 5 | 从基座逐节试合至 J6，分段固定与检查 | [基础 31 页](../A350-Assembly.pdf)只沿用共同工序。末端按 [A62Q 与 Q61–63](../../mechanical/Interface/)，M01 未确认前停在端面，禁止改制承压件 |
-| 6 | 配管、压线、验针 | 全站只取 [136 行 Cut](../../wiring/Wrist/Cut.csv) 一次，按列 Q1C每根备料_mm。参照 [14 芯](../../wiring/Wrist/Termination.csv)、[柜端](../../wiring/Cabinet/WireList.csv)和[管号](../../wiring/Cabinet/TubeList.csv)，实际压接前逐一对照 |
+| 6 | 配管、压线、验针 | 全站只取 [140 行 Cut](../../wiring/Wrist/Cut.csv) 一次，按列 Q1C每根备料_mm。参照 [14 芯](../../wiring/Wrist/Termination.csv)、[柜端](../../wiring/Cabinet/WireList.csv)和[管号](../../wiring/Cabinet/TubeList.csv)，实际压接前逐一对照 |
 | 7 | 固定光学和工装 | [V02E、V03E、三组夹线与两只线托](../../wiring/Light/)。装好检验插头和线身余量。每次改变相机、灯、工装、标签或载板后重做[标定和独立检查](../../vision/) |
 | 8 | 检查后移交 | [逐点记录](../../wiring/Cabinet/Continuity.csv)之外另查快换保持、供气、泄漏、独立防护和实际运动余量。现场调试须使用本机标定、限速和外部承托。仓库固件默认只读 |
 
@@ -49,20 +49,23 @@
 
 ## 工位上怎样查图
 
-[34 页 A3 工位图册](A350-Q1C.pdf)沿用基础装配册的工序号。点击页首 A350 返回目录，第 18 页按接线类别跳转。第 11 到 14 页的横、纵标尺应分别是 100、50 mm。按实际大小打印，勿选适合纸张。图上两幅投影都以 v 为横轴，分别量 u、d。投影长度不能直接拿来裁线。
+[37 页 A3 工位图册](A350-Q1C.pdf)沿用基础装配册的工序号。点击页首 A350 返回目录，第 18 页按接线类别跳转。第 11 到 14 页的横、纵标尺应分别是 100、50 mm。按实际大小打印，勿选适合纸张。图上两幅投影都以 v 为横轴，分别量 u、d。投影长度不能直接拿来裁线。
 
 | 要做的事 | 页码 | 原始文件 |
 |---|---|---|
 | 腕端离机试合 | 02–05 | [合装](Bench/Q1-Fit.step) · [分解](Bench/Q1-Exploded.step) · [装入方向](Bench/Approach.csv) · [工具](Bench/Access.csv) |
 | 台下穿线、分支与成形 | 06–08 | [穿台](../../wiring/Wrist/P0.csv) · [截面](../../wiring/Wrist/Sections.csv) · [退让](../../wiring/Wrist/Travel.csv) |
 | K26 夹口分线 | 09–14 | [209 处三维标位](../../wiring/Wrist/FanJig.csv) · [曲率与长度](../../wiring/Wrist/FanShape.csv) · [两两净距](../../wiring/Wrist/FanGap.csv) |
-| 六关节、腕端 14 芯和两种工具 | 15–18 | [唯一领料表](../../wiring/Wrist/Cut.csv) · [136 行领料记录](CutRecord.csv) · [针号和芯色](../../wiring/Wrist/Termination.csv) |
-| 按编号追线 | 19–32 | [269 行逐点表](Lines.csv) · [留底表](PointCheck.csv) · [柜装双端标](../../wiring/Cabinet/A350-Cabinet-Tags.pdf) · [数据检查](Lines.json) |
+| 六关节、腕端 14 芯和两种工具 | 15–18 | [唯一领料表](../../wiring/Wrist/Cut.csv) · [140 行领料记录](CutRecord.csv) · [针号和芯色](../../wiring/Wrist/Termination.csv) |
+| 按编号追线 | 19–32 | [273 行逐点表](Lines.csv) · [留底表](PointCheck.csv) · [柜装双端标](../../wiring/Cabinet/A350-Cabinet-Tags.pdf) · [数据检查](Lines.json) |
 | 八路弯入和离机试衬 | 33–34 | [弯形试合模型](Bench/K26-Curved.step) · [试衬半件](Bench/L26-Trial.step) · [56 处标位](../../wiring/Wrist/K26Marks.csv) · [样线检查](../../wiring/Wrist/#样线尺寸检查) |
+| CR4 触点与接线 | 35–37 | [工具与灯控回路](../../wiring/Cabinet/#cr4-五只继电器的分料) · [23 根线的 26 个入口](../../wiring/Cabinet/CR4-Entry.json) · [空白试验表](../../wiring/Cabinet/CR4-Witness.csv) |
 
 **离机件和装机件分开。** [试合包](Bench/)把 A61 固定，带两根 Ø12 × 48 的假插头和 Ø16.8 × 38 的直量棒。13 道操作检查了 532 个采样位置，740 对实体按交叠体积 0.001 mm³ 筛查，另查 10 个工具位置。未检出超限交叠。[检查条件](Bench/Bench.json)只含 22 个简化刚体，不含原厂主盘、J6 本体、真实线缆、公差、预紧和人手。试合后取出三件量样。上机时先完成 F5、F6，在 F7 前固定 Q61。原厂接口未经确认时停在端面。K26 要先穿线再合盖，之后才接 M8。
 
-**按下料键核根数。** 柜装的 [261 对线标](../../wiring/Cabinet/TagData.csv)对应盒内 59 条、柜装电气 158 条、保护联结 15 条和管路 29 条。另有 8 个排气口。六个 CAN 盒内旧号是同线别名。表中一束多芯线会在每个针位重复显示总长。严禁累加长列、按引用数领料或叠加旧版下料。备料前复制空白记录到工单目录。保护芯与 [7 项补充联结](../../wiring/Cabinet/Bonding.csv)另由现场确定。开关反馈、断能、插拔防护及触点电流按 [CP 版](../../wiring/Cabinet/)复核。
+在仓库根运行 `python -m a350 wire RW4.P2`，可从 LT-06 追到同侧 LT-02。用 `python -m a350 wire RW4.M2` 查独立回线。中间插头只接电阻，禁止短接。另附的 [26 个进槽样线实体](../../wiring/Cabinet/A350-CR4-Leads.step)用于核对元件外表面到槽口的走向，未作为新零件计入整站 STEP。
+
+**按下料键核根数。** 柜装的 [265 对线标](../../wiring/Cabinet/TagData.csv)对应盒内 59 条、柜装电气 162 条、保护联结 15 条和管路 29 条。另有 8 个排气口。六个 CAN 盒内旧号是同线别名。表中一束多芯线会在每个针位重复显示总长。严禁累加长列、按引用数领料或叠加旧版下料。备料前复制空白记录到工单目录。保护芯与 [7 项补充联结](../../wiring/Cabinet/Bonding.csv)另由现场确定。开关反馈、断能、插拔防护及触点电流按 [CP 版](../../wiring/Cabinet/)复核。
 
 ### 离线查线
 

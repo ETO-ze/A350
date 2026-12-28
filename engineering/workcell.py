@@ -101,5 +101,5 @@ def make():
     units={key:('support/A350-Support.step',194) if key=='Support'else
            ('wiring/Transfer/A350-Transfer.step',95)if key=='Transfer'else UNITS[key]
            for key in ['Arm','Dress','Support','DC','Air','Tubes','Field','Transfer']}
-    join(units,'A350-Workcell','A350-P1-CELL','P1',DEST,'Workcell.json',1888)
+    join(units,'A350-Workcell','A350-P1-CELL','P1',DEST,'Workcell.json',1896)
 if __name__=='__main__':make()
