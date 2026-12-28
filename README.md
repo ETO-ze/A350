@@ -78,7 +78,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
 | [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。早期分八组，Q1-C 分九组，Drive 分十七组 |
 | [穿台与台下走线](wiring/Transfer/) · [10 页安装图](wiring/Transfer/A350-Transfer.pdf) · [反面孔位](wiring/Transfer/Taps.csv) | 20 个反面螺孔，分体导向和相机吊夹。21 段线束走到柜槽或机侧预留点。38 个线号逐芯核长。先装理线件再挂柜板 |
-| [柜装版](wiring/Cabinet/) · [35 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、177 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 [Drive](assembly/Drive/Cut.csv) |
+| [柜装版](assembly/Drive/Panel/) · [35 页配电与接管册](assembly/Drive/Panel/A350-Drive-Panel.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、177 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 [Drive](assembly/Drive/Cut.csv) |
 | [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 早期 29 段管线供对照。现版已合入整站，无需叠加 |
 | [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧，26 个镜头，85 段引线随姿态变形，控制盒和底板另有 230 帧拆盖动画 |
@@ -97,7 +97,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 ![机座下的配电与气路](docs/images/CabinetPair.png)
 
-按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。按 [Drive 裁线表](assembly/Drive/Cut.csv)的「每根或每对毛坯_mm」列领料，已计入柜内、穿台、随臂和两路固定光学线。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。F 版台面加工另读 [H 02 的反面盲孔](wiring/Transfer/A350-Transfer.pdf#page=2)。线管先按实际护套和接头试走，核长再裁。
+按本仓库的工作台位置装机时，采用 [CP01 与 CP02](assembly/Drive/Panel/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。按 [Drive 裁线表](assembly/Drive/Cut.csv)的「每根或每对毛坯_mm」列领料，已计入柜内、穿台、随臂和两路固定光学线。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。F 版台面加工另读 [H 02 的反面盲孔](wiring/Transfer/A350-Transfer.pdf#page=2)。线管先按实际护套和接头试走，核长再裁。
 
 ### 桌面和落地两种安装
 

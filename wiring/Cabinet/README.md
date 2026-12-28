@@ -1,5 +1,7 @@
 # A350 P1 · 柜装版
 
+**新制请打开 [Drive 柜装册](../../assembly/Drive/Panel/A350-Drive-Panel.pdf) 和 [随册线表](../../assembly/Drive/Panel/)。** 本目录初代 CP 方案有 22 个下料号的长度与 Drive 不同，保留给旧机查阅。两版共用端子号、双端线标及安装板。
+
 新制工位用 [Drive 下料](../../assembly/Drive/Cut.csv)及 [34 条电机接线](../../assembly/Drive/A350-Drive.pdf#page=3)。仅复现原 **Q1-C 双尾线腕部** 时，改用 [全站 140 行裁线](../Wrist/Cut.csv)、[散料](../Wrist/Stock.csv)和 [14 芯末端定义](../Wrist/Termination.csv)。本目录保留系统电路、柜端位号和接线号。下文表长及 PDF 中的裁切数值仅供旧 P1 复算。
 
 [按端标找图页](../../assembly/Drive/Pins/) · [柜端 I 与 F 两侧](../../assembly/Drive/Pins/A350-Drive-Pins.pdf#page=18) · [盒内线记录](../../assembly/Drive/Pins/Bench.csv)。第 19 至 33 页逐行标出本柜版线标的页、行、列，新的长度取第 34 至 40 页。
@@ -14,7 +16,7 @@
 
 采用[落地式 F 台架](../../support/)时，按 [F 10 与 F 13–14](../../support/A350-Support.pdf) 装挂背板。CP01-7 避让 C88，配小外径垫圈 FW6N。CP02-5 的面板螺钉先于 TE 三通装入，背面的 CA7 仍先安装。W21 底钉先于两块背板装入。
 
-## 现场先拿这五份
+## 复现初代柜装时拿这五份
 
 | 用途 | 文件 | 看哪里 |
 |---|---|---|

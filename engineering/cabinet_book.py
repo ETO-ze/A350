@@ -16,8 +16,9 @@ def cell(q,x,y,w,i,title,s,h=37.,size=10.4):
     q.text(x+1,y+8,i,14,R,'Mono')
     q.text(x+18,y+8,title,12.5,BK,'Bold',maxw=w-20)
     q.para(x+18,y+15,s,w-19,size,5.8,T,end=y+h-1)
-def title(q):
-    begin(q,'01   /   柜装方案','机座下方的控制与配气','接线盒、直流分配、气路与台面共用一套装配坐标。Q1-C 取本册线号、Wrist/Cut.csv 线长。')
+def title(q,drive=False):
+    begin(q,'01   /   柜装方案','机座下方的控制与配气','Drive 六轴整站。逐芯与下料采用同一套 Drive 数据。长度已计入每个下料号，配合 P 册核对板座和标签。' if drive else
+          '接线盒、直流分配、气路与台面共用一套装配坐标。Q1-C 取本册线号、Wrist/Cut.csv 线长。')
     q.img('CabinetPair.png',13,36,256,178)
     x=277.;w=130.
     q.band(x,38,w,'工作范围','CP01  +  CP02')
@@ -213,7 +214,7 @@ def operations(q,p):
       ('挂板前复核','复核所有背钉、排气、备用气口和压条。保留拆卸背板的通道，记录各管端颜色和实长。')]
     x=24+left
     for i,(a,b)in enumerate(acts,1):cell(q,x,38+39.5*(i-1),407-x,('D'if dc else'A')+str(i),a,b,39.,10.22)
-def din(q):
+def din(q,drive=False):
     begin(q,'04   /   总装','六根导轨的排位','正面观察，U 从左到右。排位数值为器件外廓中心，不可按数值在壳体上开孔。CS 是端挡，RF-E 是端盖。')
     data=rows('DIN');n=0
     for i in range(6):
@@ -238,8 +239,11 @@ def din(q):
             items=[r for r in items if not r[0].startswith('X51.')]
         if k=='CR4':
             q.text(43,y+23.4,'五只继电器同用 2966171。RW8 靠 BT，装 1.50 kΩ。RW4 靠 KY1，装 1.00 kΩ。两块不可短接，详见 CP 33。',10.25,BK)
-        s='   '.join(r[0]+'  '+fmt(float(r[5]))for r in items)
-        q.text(43,y+30.1,s,9.4,T,'Mono',maxw=361)
+        if drive:items=sorted(items,key=lambda r:float(r[5]))
+        groups=[items[:10],items[10:]]if drive and k=='CR4'else[items]
+        for j,group in enumerate(groups):
+            s='   '.join(r[0]+'  '+fmt(float(r[5]))for r in group)
+            q.text(43,y+(28.4+4.77*j if len(groups)>1 else 30.1),s,9.4,T,'Mono',maxw=361)
         q.line(13,y+35.1,407,y+35.1,GR,.21)
     assert n==len(data)
 def panel_map(q,h,keys):
@@ -276,7 +280,7 @@ def panel_map(q,h,keys):
         q.text(xx+1.18 if rot else xx,yy if rot else yy+.98,label,8.05,BK,'Mono','C',12.,rot=rot)
     q.text(13,268,'按正面投影    /    圆点为连接端，交叠处不接通    /    离板高度 N 见 TubePath.csv',8.8,T)
     return palette
-def fluid(q):
+def fluid(q,blanks=None):
     h=hoses()|cables()
     parts=[
       ('供气与双作用锁盘','AA05 AA06 AA07 AA08 AP1A AP1B AP2A AP2B',
@@ -292,6 +296,8 @@ def fluid(q):
        ['C81 上边出线至各插头，图在 U506 截断。压力开关用随件 A 型 3+PE 插座并核实编号，1 公共、3 常开、2 空置。电磁阀用 C 型插座。两种插头均要复核密封、插针与压线范围。',
         '线缆实配插头外径与静态弯曲半径。柜端分芯，标 SA01–16 后接入 X51。黄绿芯直达保护端。检修环留在固定区，线夹夹护套，不能把电缆重量挂在插头上。'])]
     cut={r[0]:r for r in rows('Cut')}
+    if blanks is not None:
+        for k in h:cut[k][8]=blanks[k][6]
     cases={r[0]:r for r in rows('TubeGeometry')}
     assert len({k for _,s,_ in parts for k in s.split()})==len(h)==30
     for j,(head,items,notes)in enumerate(parts):
@@ -321,7 +327,8 @@ def fluid(q):
         desc=[
           'AA01–04 四段气源管按保护组件与现场布置另量。AA05 只承担压力检测。不可把压力检测管当作总进气管。',
           '三通 TE 支座高 85。两只滤芯轴线离板 20。CA2 厚 13，喷射器口 2 对准滤器 OUT，滤器两侧不得承受侧向拉力。',
-          '最长 AH5 的柜装版毛坯为 4370。五根长管轴线段各约 20–22 mL，需复测末端阀响应、压降和真空建立时间。',
+          ('AH5 整根取 '+cut['AH5'][8]+'。五根管连续穿台，须另测接头插深、动态余量、末端阀响应、压降和真空建立时间。' if blanks is not None else
+           '最长 AH5 的柜装版毛坯为 4370。五根长管轴线段各约 20–22 mL，需复测末端阀响应、压降和真空建立时间。'),
           'V1–3 按外径 5.1，R25。压力开关按外径 7，R33。检查线槽开口净宽。更换供货规格时重新核对夹紧和路径。'][j]
         q.notice(x,231,w,40,'实装提醒',desc,co=B,bg=PB,size=10.3)
 def x51(q):
@@ -331,8 +338,8 @@ def x51(q):
         '从 BU+.2 走 VL-06 到 X51.01I。X51.01F 经 SA01 到 V1.1。回线由 V1.2 经 SA02、X51.02、VL-08 回 BU−.2。\n同一根 HA-V1 内另有黄绿芯 EQ-08。表内两行引用同一保护芯，不要另裁第二根。')
     q.notice(211,210,196,59,'例二   /   负压确认串联',
         'X41.16 经 TX-30 到 X51.13I。PS6A 的返回端在 X51.14I，经 VL-18 接到 X51.15I。PS6B 的返回端是 X51.16I，经 TX-31 回 X41.17。\n只有两路触点都闭合才有确认信号，无法单独判断哪侧失压。',co=V,bg=PB)
-def wirepages(q):
-    data=rows('WireList')
+def wirepages(q,drive_rows=None):
+    data=rows('WireList')if drive_rows is None else drive_rows
     layout=[
        ('TX','双盒引出','X11、X12、X21、X22、X31、X41 一端一线。端子内侧依控制盒表，外侧按本页。'),
        ('LV DI','24 V 配电与入座','DC12 输入由 FU5 支路提供，输出只接独立灯控触发回路。'),
@@ -361,12 +368,13 @@ def wirepages(q):
             if groups=='EQ':
                 q.para(13,y+10,'上表沿用原 15 个保护接口。新增 CP01、CP02、导轨、箱门、两只电源和控制器等按 Bonding.csv 另行确认。不能只靠装配螺钉或带涂层的接触面。',394,11.0)
             q.notice(13,253,394,21,'填写方法',
+             '芯线栏同时有两种标记时先列延长芯色，再列原端标。按下料号领一次，先查针号和端子再核对两端。用 Continuity.csv 和 Bonding.csv 留档。' if drive_rows is not None else
              '新制 Q1-C 的长度改用 Wrist/Cut.csv。本页长度仅旧腕 P1 用。核对两端、导通、相邻隔离和夹持后打勾。记录见 Continuity.csv。',co=B,bg=PB,size=9.75)
     assert len(seen)==len(data)
-def channels(q):
+def channels(q,drive=False):
     begin(q,'06   /   逐芯接线','CP01   /   线槽分配与电源支路','N 为离板深度，线路从正面进槽。机箱侧到达点与附加余量可在 Terminals.csv 查询。线槽内按线号查 Runs.csv。')
     q.band(13,38,198,'通道占用','按整槽内全部编号上界合计')
-    ductdata=[r[:5]+[fmt(float(r[5]),1),r[7]+' %']for r in rows('Duct-Fill')]
+    ductdata=[r[:5]+[fmt(float(r[5]),1),r[7]+' %']for r in (read(ROOT/'wiring'/'Wrist'/'Duct-Fill.csv')if drive else rows('Duct-Fill'))]
     q.tbl(13,50,[19,55,24,22,22,29,27],['编号','分组','长','宽','根数','mm²','占比'],ductdata,9.55,10.1,em=(0,6))
     q.notice(13,163,198,46,'槽内余量',
      '线槽标称高度 60，计算高度取 51。25 宽按 918 mm²，40 宽按 1683 mm²。每束在经过的每个槽内计整根外径。实际槽口、转弯、绑扎、环境温度与额外保护布线须复核。',co=B,bg=PB)
@@ -374,14 +382,14 @@ def channels(q):
      'C83、C85、C88 走关节动力线。C81、C89 走传感与总线。LACE 为 CR1 下方绑扎区。BOND 是 VM0.8 到 B0.10 的单点工作参考。\nPE 单独布置。任何新增接地通路先核系统回流，不以 PE 代替信号参考。')
     x=220.
     q.band(x,38,187,'六轴馈线','48 V    /    直流估算')
-    q.tbl(x,50,[15,25,28,27,30,34,28],['轴','电机','单程 m','预算 A','候选 A','压降 V','损耗 W'],[r[:7]for r in rows('BranchPower')],10.2,10.,em=(0,5))
+    q.tbl(x,50,[15,25,28,27,30,34,28],['轴','电机','单程 m','预算 A','候选 A','压降 V','损耗 W'],[r[:7]for r in (read(ROOT/'assembly'/'Drive'/'BranchPower.csv')if drive else rows('BranchPower'))],10.2,10.,em=(0,5))
     q.para(x,131,'按 18 AWG、20 °C 时每米 24 mΩ、铜温 65 °C 计算来回两芯。未计电源、保护座、接触器、连接器与端子损耗。DC 预算总和 8 A，实际以动态峰值和温升为准。',187,10.5,6,end=154)
     for i,(s,t)in enumerate([
         ('关节','PS48 经 FM0 到外部 PROT，预充和受监控断能之后到 VM+。各轴独立熔断，回线直达 VM0。DSR 和 RD 并接保护下游。'),
         ('控制','PS24 经 BP 到 FU1–5。两只控制盒用前三路，第四路供 BD，第五路供 DC12。DC12 输出仅接 K4 与灯控触发。'),
         ('保护','熔体为比选候选。按最弱导线、电子限流、可用短路电流和直流开断能力验证保护配合，不得靠额定安数判定。')]):
         cell(q,x,158+39*i,187,'0'+str(i+1),s,t,39.,10.2)
-def edition(q):
+def edition(q,drive=False):
     begin(q,'01   /   柜装方案','拿到这套资料后先看这里','一台机器只能使用一套下料版本。CP 的前提为固定两块安装板，坐标取自工作台，不用于随意分置的独立柜。')
     q.img('CabinetControl.png',13,39,190,138)
     q.tbl(13,183,[42,86,62],['坐标','安装面左上原点 XYZ','U / V / N 方向'],[
@@ -396,6 +404,9 @@ def edition(q):
         ('改用柜装线标','只印 A350-Cabinet-Tags.pdf。上排为本端，下排为对端。每对左右各一张。必须对上柜内端 I 与气动端 F。'),
         ('备齐外部交接','确认台面承载、柜体、散热、地线、上游防护、锁定隔离与整机失能策略。工具托座、手动干预位置和清场空间都由实体确认。'),
         ('准备记录','带上面板孔表、Panel-Screws、Cut、Continuity、Unused、Bonding 及 1:1 线标。模型检查值不得填入实测栏。')]
+    if drive:
+        info[0]=('整站安装','只取 Drive 整站、E 光学架和 R01-V 接线托盘。双仓板件按 P 册开盖视图装入。先装台下导向和背面件，按 F 册挂装。')
+        info[2]=('Drive 整束备料','备料只用 Drive/Cut.csv。每个号只领一次。长管按第 14 页贯通到腕部，不在 P0 重切。第 26 至 31 页记录首件实长。')
     for j,(s,t)in enumerate(info):cell(q,213,38+j*39.6,194,'%02d'%(j+1),s,t,39.6,10.12)
 def cuts(q):
     data=rows('Cut')

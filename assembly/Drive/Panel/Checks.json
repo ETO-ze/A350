@@ -1,0 +1,20 @@
+{
+  "pages": 35,
+  "lines": 177,
+  "blanks": 140,
+  "fluid_routes": 37,
+  "panel_route_lengths": 30,
+  "overrides_from_CP": 22,
+  "extra_over_Q1C": 5,
+  "ducts": 10,
+  "axis_estimates": 6,
+  "links": 70,
+  "scope": "Rev. Drive paper and CSV references only. Pressures, source, harness tolerances and equipment selections not verified on hardware.",
+  "sha256": {
+    "A350-Drive-Panel.pdf": "cb97ffbad52e649f97aab2aebb757dfdcee76d668fec2b21b242ec7236012401",
+    "Change.csv": "d0561f7d7707a9e96511f8c13213ab68594ad0f00c67a47dd5c6a87051cc4d76",
+    "Pages.csv": "6e1914fa95d6263e89e02e611ebb5ee2e297beb96591105b1e6a332b3c7df7f3",
+    "TubeList.csv": "d4bc142612ff508305687e3dfcad9cc8fad70dce55cd1f2052fb32e1cad646a9",
+    "WireList.csv": "a7e75cdcb901580326d0d813c26f631ea6e105d579d6a00a6db79594473f7d07"
+  }
+}
