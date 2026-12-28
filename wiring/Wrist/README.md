@@ -14,6 +14,39 @@
 - [P0 截面](P0.csv) 台下保留 2.65 和 3.20 的通道。活动段按动力单芯外径不超过 2.30、CAN 对不超过 2.60，M2D 对不超过 2.10。按全长最严约束选线。[分段排布](Sections.csv) 和 [截面余量](Envelope.csv) 采用同一横截面坐标。P0–P6 是位置分段，段界不剪线。
 - [柜侧路径](Paths.csv) · [线槽估算](Duct-Fill.csv) · [端子侧长度](Cores.csv)。[早期 29 路](Route.csv)仅沿用 P0–P5、支路 M1–M6、D1/D2 和工具端三路。V1/V2 为旧光轴。Centreline、Breakouts、Plugs、Reserve、Delta、A350-Q1-Dress 供 Q1-B 复算，P6 和各尾线按本版分线。修配余量不得塞回随动段。
 
+## 从台面排到腕部
+
+[7 页 A3 试配册](A350-Strands.pdf) · [22 条主线 STEP](A350-Strands.step.zip) · [独立 Blender](../../blender/A350-Strands.blend) · [手填表](TrunkRecord.csv)
+
+![主线在夹口与肘部之间的走向](../../docs/images/StrandUpper.png)
+
+**装配定位。** T1 携 C6 托盒离开料座 32 mm。站在腕侧朝来线看，截面的 +u 向右、+v 向上。沿线先找 A 至 F 六个截面。B、C、D、E 各有进出两个里程，位置和方向相同。用 [21 个标记](StrandMarks.csv)找到分支、换位区和腕端 205 mm 的起点。表中中心坐标相对 W01，u、v 和 t 是单位方向。第 3 页画五个放大剖面，按 [Sections.csv](Sections.csv) 核对每个线位。
+
+**叠加方法。** 在 [Q1-C 总装](../../assembly/Q1C/)中隐藏第 02 组的 P1 到 P5 五个包络。保留第 09 组穿台线与第 02 组腕部末段。按原点插入解压的 STEP，保持比例、方向和位置。五段内每根气管、动力单芯和每组带外皮信号线或 CAN 绞对各一条路径。动力线中，AX-01 和 AX-02 只到 P0 里程 370，AX-03 和 AX-04 在 P2 分出。P1 入口共 20 路。把 Y12 和 Y21 两处前后两个料号分开，合计 22 个实体。每个实体只到分支投影处，实际压接、保护件和电机引线另行试配。
+
+**整站备料只查 [Cut.csv](Cut.csv)。** [22 条轨迹](StrandList.csv)按 [76 个分段](StrandStations.csv)展开，中轴起止里程沿该段中心轴，线段里程沿当前线号的模型从零起算。弯道内外圈长度不同。这些数字不含全长，切勿另加到柜内、穿台与支线用量。装夹后逐根核对 [82 处交接](StrandSeams.csv)，保留活动段的滑移量。
+
+| 核对项目 | 结果及使用范围 |
+|---|---|
+| [曲线与截面](Strands.json) · [轴线](StrandAxes.csv) · [节点](StrandNodes.csv) | 采用装配姿态 n=10 的形状设定。两条回弯取圆柱面解析中线。三次 Hermite 曲线在换向处匀顺，曲率半径下界 20.09 mm。与原中线的 0.000333 mm 最大偏差来自采样。 |
+| [扫掠积分](StrandSolids.csv) · [STEP 回读](StrandStep.csv) · [曲面核对](StrandFaces.csv) | 22 个有效实体，截面按有理圆的仿射变换生成，逐一回读 182,432 个曲面控制点。 |
+| [线间核算](StrandCheck.json) · [231 对](StrandGaps.csv) · [同路交接](StrandInterfaces.csv) | 将每段曲线细分，按控制点凸包投影相减并扣除外径、截面误差和数值余量。最高报 0.60 mm。AH3 与 SL7 计算下界 0.135926 mm。Y12、Y21 在同一路径上端面相接，前后各 12 mm 以共同端面分隔，外段再查净距。 |
+| [刚件检查](StrandShell.json) · [靠近列表](StrandShell.csv) · [现场定位坐标](StrandTight.csv) | 11,264 对中有 275 对进入精算。13 对下界不足 1.80 mm。第一处为 AX-06 和 J3S，外皮点相对台面约 (−4.66, 10.14, 362.97)，模型间隙 1.019 至 1.030 mm。夹紧形变、保护层、原厂 M01、支线和动态行程仍需另查。 |
+
+静态 STEP 用于试装定位。下方全主束的姿态计算另按 n=44 的装配曲线求解。两套检查分别覆盖参考构型和离散姿态。实际线材外径、允许弯曲半径、批次变化和运动寿命均须实测或按供应商资料确认。
+
+在仓库根执行以下命令复建。Blender 需要先按 [整站复建](../../assembly/Q1C/#复建)生成网格和路线数据。
+
+```powershell
+python -m engineering.strand_cad
+python -m engineering.strand_check
+python -m engineering.strand_shell
+python -m engineering.strand_marks
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/strand_scene.py -- write
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/strand_check.py
+python -m engineering.strand_book
+```
+
 ## 腕部八路散开
 
 以 K26 合孔中心 (u, d, v) = (0, 97, −89) 为基准，沿 +u 出口先走直线 10。成束方向见 [截面](Sections.csv) 的 P6 八行和 [标线](Reclock.csv) 末行。A62Q、K26 的合孔 Ø19.8，设计束径 Ø16.8，先实配衬材。P6 行中的中线 R 只保留为历史基准。出夹后八条曲线各自独立。另一端两根短线 QSL7、QSL8 随快换组件交付。

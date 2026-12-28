@@ -4,6 +4,7 @@
 
 | 记录 | 核对内容 | 使用边界 |
 |---|---|---|
+| [主线 STEP](../wiring/Wrist/StrandCheck.json) · [刚件](../wiring/Wrist/StrandShell.json) · [重开](../blender/A350-Strands-Checks.json) | 22 个实体，231 对线间距离，11,264 对刚件比较，7,616 个节点 | 上提 32 mm 的参考姿态。两个同路 CAN 端面按交接处理。无真实分接件、支线引出及包覆压缩 |
 | [整站 STEP](../assembly/Q1C/Assembly.json) · [Blender](../blender/A350-Q1C-Checks.json) | 九组 1,967 个实体，512 个台上变换，30 处中心线交接，10,897 个关节样本 | M01 只画轴向基准，实体数含包络和管线。实物接口未确认 |
 | [线束](../wiring/Wrist/Domain.json) · [固定分线](../wiring/Wrist/FanShape.csv) | 五条内圈轨迹合计 71,481 点，486 组合下 14 个 P3 拦截。CLI 核对 10 条静态曲线和 209 个成形点 | 采样不含疲劳、磨损、拉拽。P5 扫过区和线间距离取离线表 |
 | [P0–P5 主束](../wiring/Wrist/SpanSpace.json) · [试装验线](../wiring/Wrist/#从穿台到夹口的整束样线) | 六条轨迹逐帧提取姿态，主束内及交接处 1,680 组空间线距。27 项表和 15 项表分别拒绝 77、35 个反例 | 线序、外径、弯形及横截面假设须成立。三通只取投影。实测样束尚缺 |

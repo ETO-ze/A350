@@ -6,7 +6,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 ![A350 Q1-C 台上机构](docs/images/Q1Bench.png)
 
-**新制从这里开始**　[装配次序](assembly/Q1C/) · [腕部试装与逐点接线册](assembly/Q1C/A350-Q1C.pdf) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
+**新制从这里开始**　[装配次序](assembly/Q1C/) · [腕部试装与逐点接线册](assembly/Q1C/A350-Q1C.pdf) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [主线试配与实测表](wiring/Wrist/A350-Strands.pdf) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
 
 [整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,967 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
 

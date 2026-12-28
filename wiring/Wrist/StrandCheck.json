@@ -1,0 +1,15 @@
+{
+  "scope": "The 22 continuous P1-P5 solids in the +32 mm reference pose only. Centreline control-hull projection, radius inflation and STEP pole checks. Lower bounds capped at 0.60 mm. At two adjacent cuts on the same route check the common plane for 12 mm each side and space elsewhere. No external or physical test.",
+  "solid_count": 22,
+  "poles": 182432,
+  "max_pole_error_mm": 1e-10,
+  "atom_pairs": 2477610,
+  "pairs": 231,
+  "contact_planes": 2,
+  "lower_mm": 0.135926,
+  "interval_mm": 0.3,
+  "nearest": [
+    "AH3",
+    "SL7"
+  ]
+}

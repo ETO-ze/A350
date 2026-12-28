@@ -1,0 +1,11 @@
+{
+  "scope": "C6 at T1 lift 32, rigid Q1-C Placement versus the 22 STEP strand solids only. M01 is only an axial marker. No missing fittings, tap, sleeve, other harnesses, dynamics or installation variations.",
+  "pairs": 11264,
+  "envelopes": 275,
+  "CAD_queries": 18468,
+  "lower_capped_mm": 1.8,
+  "numerical_debit_mm": 0.0001,
+  "smallest_reported_mm": 1.019416,
+  "witness_upper_mm": 1.029034,
+  "below_cap": 13
+}

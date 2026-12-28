@@ -2,6 +2,12 @@
 
 **新制全站** 打开 [A350-Q1C.blend](A350-Q1C.blend)。钢架、双柜、穿台导向、22 条 P0、六条随动路径、十条腕端分线和 C6 统一在同一工程。设 25 fps，1–2725 帧。保存时位于第 1017 帧，回到第 1 帧从观察位开始。31 个相机中的 Q1Cell、Q1Bench、Q1Wrist、Q1Fan、Q1Camera、Q1Carrier、Q1Comb、Q1Rear 为新工位细节。[独立重开记录](A350-Q1C-Checks.json) · [STEP 对照与尺寸界限](../assembly/Q1C/)。
 
+**主线试装** 打开 [A350-Strands.blend](A350-Strands.blend)。这是 T1 提起 32 mm 的单帧装配。按 `core` 查线号、`cut` 查下料索引。01 是 22 个主线实体对应的曲线，02 和 03 是穿台段与腕端。隐藏 `40 | Reference hardware` 可单看线束，切到 StrandOnly 看全长。电机支线和三通件省略。原机架、停靠座、T2 和光学架有部分物体默认隐藏。外径和曲线以 [STEP 与坐标](../wiring/Wrist/#从台面排到腕部)为准。[独立重开与控制点校验](A350-Strands-Checks.json) · [7 页工位册](../wiring/Wrist/A350-Strands.pdf)
+
+| 组装走向 | 隐藏刚件 |
+|---|---|
+| ![台面至腕部](../docs/images/StrandArm.png) | ![全长主线](../docs/images/StrandOnly.png) |
+
 [六槽盒装配工程](A350-C6.blend)与[装盒影片](../simulation/A350-C6.mp4)单列拆装、装载和吊起。其余早期文件供查看共同工序，外形与线束以 Q1-C 为准。
 
 ![机械臂与腕部布线](../docs/images/Arm.png)

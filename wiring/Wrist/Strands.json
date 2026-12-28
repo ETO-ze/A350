@@ -1,0 +1,30 @@
+{
+  "name": "A350-Strands.step.zip",
+  "sha256": "5827288ef876e369a16cf089606979eb12efe05187b4c60ab32e7990a2ec44fc",
+  "readback": [
+    "A350-Strands.step",
+    22,
+    22,
+    324045.913,
+    324045.913,
+    "PASS"
+  ],
+  "pose_deg": [
+    -14.470294100065887,
+    80.40903429652025,
+    -99.39420574241376,
+    0.0,
+    -71.01482855410649,
+    14.470294100065887
+  ],
+  "hermite_nodes": 7616,
+  "length_sections": 76,
+  "seams": 82,
+  "max_seam_mm": 6.4e-08,
+  "max_centre_sample_mm": 0.000333,
+  "max_section_radius_error_mm": 4.706e-05,
+  "max_section_axial_error_mm": 3.057e-05,
+  "max_ppm": 0.5765,
+  "smallest_curve_R_bound_mm": 20.09832,
+  "scope": "At the T1 +32 mm assembly pose only. Hide P1-P5 bundle envelopes before overlay. Analytic rolling centre, n=10 assembly slack setting. Clipped at tap projections. Includes no tee hardware or branch lead-outs. Lengths are inside the runs already issued; never add a new cut. No physical test."
+}
