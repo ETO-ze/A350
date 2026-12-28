@@ -1,0 +1,7 @@
+{
+  "poses": 27186,
+  "batch_sha": "7546c4ddd1f4b30787bf6988eb6436e6cc0563cb7a72c68ed7bd6fe5ba045b2a",
+  "pairs": 138,
+  "min_mm": 0.127146,
+  "scope": "Three moving M6 leads against the nine other Y22 routes and each other. All 12 against eight cores on P4 s=0..32 and R8.4 parent thereafter. Immediate split-face exclusions recorded in CSV. Does not test crimp internals, cable tolerance, abrasion, force, flex life or unlisted poses."
+}

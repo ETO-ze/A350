@@ -1,0 +1,7 @@
+{
+  "poses": 27186,
+  "batch_sha": "7546c4ddd1f4b30787bf6988eb6436e6cc0563cb7a72c68ed7bd6fe5ba045b2a",
+  "min_mm": 1.134601,
+  "min_P5_mm": 2.405552,
+  "scope": "Only listed covers. P4 against new support, M6 leads against selected forearm covers, all Y22 leads against G5 covers and P5 bound at |J6|<=135 degrees. M6 face zone excludes final nine sampling intervals, checked separately at reference. All P5 records and covers approaching the broad-phase window (2.6 mm) are listed. No full body or tolerance certification."
+}

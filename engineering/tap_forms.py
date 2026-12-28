@@ -70,7 +70,7 @@ class Model:
         b1=b0+.5*np.cross(v0,a1-a0)
         numerator=np.maximum(np.maximum(mag(b0),mag(b1)),mag(b2))
         return (speed**3/np.maximum(numerator,1.e-10)).min(1)
-def interpolate(folder,tables_,charts):
+def interpolate(folder,tables_,charts,bc_type='not-a-knot'):
     # Each chart has a single varying angle. No extrapolation to unrelated
     # independent J3/J4 settings, and no wrapping across skipped positions.
     controls=read(folder/'Profiles.csv')[1:]
@@ -84,7 +84,7 @@ def interpolate(folder,tables_,charts):
     for letter,col in charts.items():
         rows=[v for v in vals if v[0].startswith(letter)]
         theta=np.array([r[col]for r in rows],float)
-        out[letter]={k:CubicSpline(theta,np.asarray([lut[r[0],k]for r in rows]),extrapolate=False)for k in tables_}
+        out[letter]={k:CubicSpline(theta,np.asarray([lut[r[0],k]for r in rows]),bc_type=bc_type,extrapolate=False)for k in tables_}
         if len(rows[0])>3:
             out[letter]['slide']=CubicSpline(theta,np.array([r[3:]for r in rows],float),extrapolate=False)
     return out

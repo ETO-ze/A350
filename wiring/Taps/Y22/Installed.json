@@ -1,0 +1,15 @@
+{
+  "sha256": "79b6141bdab054682349b48c099340fd7132d84b634d6ef485ba8afd086abd63",
+  "frame": "G4-L22",
+  "inserted": 22,
+  "revised_spine": [],
+  "leads": 12,
+  "knots": 154,
+  "lead_poles": 62544,
+  "pairs": 330,
+  "min_between_mm": 0.091485,
+  "wire_rigid_pairs": 6608,
+  "CAD_queries": 2098,
+  "min_to_rigid_mm": 1.0,
+  "scope": "Carrying pose, isolated patch with revised trunk. Reference envelopes for plug and protected splices. No contact force, real loom slack, flex life, terminal internals or powered test."
+}
