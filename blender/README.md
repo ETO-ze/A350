@@ -2,6 +2,8 @@
 
 [Drive 整站分拣](../simulation/A350-Drive.mp4) · [Beam 离机装料与称量](../simulation/A350-Beam.mp4) · [字幕与逐帧数据](../simulation/)
 
+**腕部装配与定位架**　[A350-J45.blend](A350-J45.blend) 有 21 个镜头和 1,225 帧。第 436 帧开始送入末轴，第 721 帧抽金色垫片，第 776 帧开始降柱，第 886 帧的 N4 从另一侧退出。模型按 [J45 合装册](../assembly/Drive/Jig45/) 的名义尺寸，图中省略独立支承。对应 [49 秒影片](../simulation/A350-J45.mp4)。
+
 **整站与六轴接线**　直接打开 [A350-Drive.blend](A350-Drive.blend)，按空格播放。初始画面在第 948 帧，T1 带着 C6 跨过台面。回第 1 帧从观察位开始。保存的 Full cycle 相机按原节拍切换 26 个镜头，25 fps，共 2,725 帧。播放不需要脚本和联网。
 
 - 在集合 `Individual drive conductors` 中选择 P1 至 P5，分别跟踪腰部回环到腕端的 75 段线。Y11、Y12、M3、Y21、Y22 包含 37 个安装实体和 43 段外部引线。用对象属性 `line_id`、`OD_mm`、`fitting` 定位线名、外径和安装件。

@@ -1,0 +1,63 @@
+{
+  "pair": "M5 MP-XT22 × F4 downstream 5/6 only, no tools or harness",
+  "downstream": [
+    "J5R",
+    "J6S",
+    "A53",
+    "A53.01",
+    "A53.02",
+    "A53.03",
+    "A53.04",
+    "M6",
+    "A54",
+    "A54.01",
+    "A54.02",
+    "A52",
+    "A52.07",
+    "A52.08",
+    "A52.09",
+    "A51",
+    "A52.01",
+    "A52.02",
+    "A52.03",
+    "A52.04",
+    "A52.05",
+    "A52.06",
+    "J6R_Ø30"
+  ],
+  "q6": "envelope Ø30 on y5=82.1 to 91.3",
+  "rejected_at_minus30_mm3": {
+    "A53": 210.1063,
+    "A53.03": 3.00259,
+    "A54.02": 1.37754
+  },
+  "assembly": {
+    "angle": -55.0,
+    "near": "A53",
+    "gap": 6.0568572808733965,
+    "n": 2
+  },
+  "file": "simulation/data/cycle.csv",
+  "sha256": "23d2b1fd4e9eb6dfcf69c8fbb312fdd331721ceb876d2a840692810d083b82f7",
+  "rows": 10897,
+  "cycle_range": [
+    -104.424221,
+    -52.883294
+  ],
+  "grid_deg": 0.5,
+  "domain": [
+    -106.0,
+    -51.0
+  ],
+  "count": 111,
+  "radius_upper_mm": 43.742562508970025,
+  "chord_mm": 0.19086278335357068,
+  "roundoff_mm": 0.001,
+  "closest_sample": {
+    "angle": -51.0,
+    "near": "A53",
+    "gap": 3.3550130633769686,
+    "n": 2
+  },
+  "continuous_nominal_lower_mm": 3.163
+}

@@ -48,6 +48,8 @@ def parse(argv=None):
     precut.command(commands)
     from . import pad
     pad.command(commands)
+    from . import jig45
+    jig45.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -116,6 +118,9 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='jig45':
+        from . import jig45
+        return jig45.execute(a)
     elif k=='pad':
         from . import pad
         return pad.execute(a)

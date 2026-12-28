@@ -1,0 +1,18 @@
+[
+  {
+    "file": "A350-J45-Scale-A3.pdf",
+    "pages": 1,
+    "rulers": 2,
+    "circles": 20,
+    "tip_boxes": 0,
+    "sha256": "d410cafe337aa03ee6253ed704cec131b06578d1a6f58b93ccbc18b984cc8bca"
+  },
+  {
+    "file": "A350-J45-Scale-A4.pdf",
+    "pages": 5,
+    "rulers": 10,
+    "circles": 50,
+    "tip_boxes": 4,
+    "sha256": "9493982705cc87a1ceddbd1cfa49669bcdac1cc559c26d707b0ff758b40bef32"
+  }
+]

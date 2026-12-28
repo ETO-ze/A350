@@ -10,6 +10,10 @@
 
 [离线工位包与 580 页手册](Bench/)将常用图纸、领料表、原寸打印件和板图分组收录。解压后可直接执行 `python bench.py CP02-7`。仓库里用 `python -m a350 bench CP02-7`。
 
+### 腕部合装时怎样定位
+
+[J45 可拆定位架](Jig45/)借用 W01E 上的六个孔，合装时在 A21、A31、A42、A52 下方定位。配套 [加工与装拆册](Jig45/A350-J45.pdf)、[A4 原寸纸](Jig45/A350-J45-Scale-A4.pdf)、[撤架动画](../../simulation/A350-J45.mp4)和[空载复测表](Jig45/Blank.csv)。用 `python -m a350 jig45` 查询板边定位尺寸。只在断能、独立支承下使用，F4 后取净，保留原机零件表。
+
 ### 配线先做一段样件
 
 用 `python -m a350 precut C02-B` 核对 Y21 至 Y22 的 24 AWG 双绞段。[试配册第 11 页](Trial/A350-Drive-FirstFit.pdf#page=11)有六条原寸样带，保留两端试配长度，待测量端头和路径后再复核。看 [FF 首件说明](Trial/) 分清毛坯、成品和专用尾线。用 `python -m a350 precut M2` 对照肩轴的独立接口，按[端面卡](Trial/A350-Drive-Axes.pdf)区分两个对插面和 MT4 焊盘号。只测完全脱离设备的无源样束。

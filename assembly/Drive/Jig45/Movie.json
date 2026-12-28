@@ -1,0 +1,10 @@
+{
+  "frames": 1225,
+  "worst_psnr_db": 41.03,
+  "mean_psnr_db": 42.108,
+  "worst_blend_frame": 414,
+  "sha256": "4072cd28ec73f73cba2115c97fe12551101012d425b255cfa10987bb771f3e7e",
+  "timeline": "60083c9ce42619a232174ad3a9916edb2c1a7db1b611c9dd91aeacf393fc6c1a",
+  "subtitle": "5aea820687a13a22abf6acceb74e0d4a988ee1ee6914fc6366eba48eb03092ec",
+  "metric": "Each decoded 8-bit BGR frame (limited BT.709 -> RGB) vs its 1600x900 Cycles PNG."
+}

@@ -1,0 +1,191 @@
+{
+  "pose": [
+    0.0,
+    45.0,
+    -60.0,
+    0.0,
+    -55.0,
+    0.0
+  ],
+  "travel_mm": 200.0,
+  "box_overlap_tolerance_mm": 1e-06,
+  "distance_margin_mm": 0.001,
+  "stages": [
+    {
+      "stage": "H3",
+      "previous": "H1",
+      "start_x": 200.0,
+      "moving": [
+        "J3S",
+        "J3R",
+        "A21",
+        "A21.09",
+        "A21.10",
+        "A21.11",
+        "A21.12",
+        "A21.13",
+        "A21.14",
+        "A21.15",
+        "A21.16",
+        "M3",
+        "A12"
+      ],
+      "insert_last": [
+        "A21.01",
+        "A21.02",
+        "A21.03",
+        "A21.04",
+        "A21.05",
+        "A21.06"
+      ],
+      "fixed_count": 158,
+      "pairs": 2054,
+      "boxes_requiring_distance": 1,
+      "exact_samples": 9
+    },
+    {
+      "stage": "H4",
+      "previous": "H3",
+      "start_x": 200.0,
+      "moving": [
+        "A22",
+        "A31"
+      ],
+      "insert_last": [
+        "A31.01",
+        "A31.02",
+        "A31.03",
+        "A31.04",
+        "A31.05",
+        "A31.06"
+      ],
+      "fixed_count": 187,
+      "pairs": 374,
+      "boxes_requiring_distance": 1,
+      "exact_samples": 11
+    },
+    {
+      "stage": "R5",
+      "previous": "H4",
+      "start_x": -200.0,
+      "moving": [
+        "J4S",
+        "J4R",
+        "A32",
+        "A32.01",
+        "A32.02",
+        "A32.03",
+        "A32.04",
+        "A32.05",
+        "A32.06",
+        "M4",
+        "A34",
+        "A34.01",
+        "A34.02",
+        "A34.03",
+        "A34.04",
+        "A34.05",
+        "A34.06",
+        "A33",
+        "RU42-O",
+        "RU42-O.01",
+        "RU42-O.02",
+        "RU42-O.03",
+        "RU42-O.04",
+        "RU42-O.05",
+        "RU42-O.06",
+        "RU42-I",
+        "A35",
+        "A41",
+        "A41.01",
+        "A41.02",
+        "A41.03",
+        "A41.04",
+        "A41.05",
+        "A41.06"
+      ],
+      "insert_last": [
+        "A31.08",
+        "A31.09",
+        "A31.10",
+        "A31.11"
+      ],
+      "fixed_count": 205,
+      "pairs": 6970,
+      "boxes_requiring_distance": 1,
+      "exact_samples": 15
+    },
+    {
+      "stage": "R6",
+      "previous": "R5",
+      "start_x": -200.0,
+      "moving": [
+        "A42"
+      ],
+      "insert_last": [
+        "A42.01",
+        "A42.02",
+        "A42.03"
+      ],
+      "fixed_count": 243,
+      "pairs": 243,
+      "boxes_requiring_distance": 4,
+      "exact_samples": 74
+    },
+    {
+      "stage": "R7",
+      "previous": "R6",
+      "start_x": 200.0,
+      "moving": [
+        "J5S",
+        "J5R",
+        "M5"
+      ],
+      "insert_last": [
+        "A42.04",
+        "A42.05",
+        "A42.06",
+        "A42.07"
+      ],
+      "fixed_count": 257,
+      "pairs": 771,
+      "boxes_requiring_distance": 0,
+      "exact_samples": 0
+    },
+    {
+      "stage": "F4",
+      "previous": "R7",
+      "start_x": 200.0,
+      "moving": [
+        "J6S",
+        "J6R",
+        "A53",
+        "A53.01",
+        "A53.02",
+        "A53.03",
+        "A53.04",
+        "M6",
+        "A54",
+        "A54.01",
+        "A54.02",
+        "A52",
+        "A52.07",
+        "A52.08",
+        "A52.09",
+        "A51"
+      ],
+      "insert_last": [
+        "A52.01",
+        "A52.02",
+        "A52.03",
+        "A52.04",
+        "A52.05",
+        "A52.06"
+      ],
+      "fixed_count": 264,
+      "pairs": 4224,
+      "boxes_requiring_distance": 10,
+      "exact_samples": 204
+    }
+  ]
+}

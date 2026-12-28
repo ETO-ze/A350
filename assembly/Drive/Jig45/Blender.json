@@ -1,0 +1,26 @@
+{
+  "sha256": "21929b16e4ce7c71379bfbc4c84a1f3e8269cb187b652cbd451fa02c9c304e5f",
+  "sources": {
+    "assembly/Drive/Jig45/Story.json": "6814223fda105c91b84745a4458b1fa1e26260fafdcce898c066655e3dd52d0b",
+    "assembly/Drive/Jig45/Locate.csv": "e080d6fdc95dd187f832137b4cc0e6b28ad314071cd3bc3f8cdbc7395466cc17",
+    "assembly/Drive/Jig45/STEP.csv": "253be5558ae17c66289d9f9f33c846de36aef740701c0c31be9838a144864c6e",
+    "assembly/Drive/Jig45/STEP/J45-F4.step": "9ee90cf545bb1d33a1613bb922609f4cc6e91671a464980e8a83fbc87abd9f5b",
+    "assembly/Drive/Jig45/Contact.csv": "0bfbc618229677d88eaea34694a97252173efc5674651358883f66e237bf5109",
+    "assembly/Drive/Jig45/Access.csv": "37bc6359334b8cdca31f4e4a6168191e5c50429f1621940cc610fff7ac606c89",
+    "assembly/Drive/Jig45/Infeed.csv": "df9b23ab56660ed488cad20984b3347777ac1e6fc83e174895477ff121fb4e8c",
+    "assembly/Drive/Jig45/Retract.csv": "762048f8e5bf733df5cabffdfcfb9413cf50886fb428cf3daf4aaaf7d676c733",
+    "assembly/Drive/Jig45/Datum.csv": "4ff4498df2d94194298a0c3a0c32c0dc32fb56194c5a559afe5d26e4871c7b28",
+    "assembly/Drive/Jig45/Checks.json": "35d0883d6fb243a9c4f845091a08baa9d1059470b6c89e1949e9302149ebae6c"
+  },
+  "frames": 1225,
+  "shots": 21,
+  "fps": 25,
+  "seconds": 49.0,
+  "distinct_renders": 494,
+  "objects": 296,
+  "marks": 31,
+  "checked_transforms": 316665,
+  "position_error_mm": 4.2880059083927335e-05,
+  "rotation_element_error": 2.7812299663310114e-07,
+  "geometry": 76
+}

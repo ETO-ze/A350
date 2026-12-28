@@ -1,0 +1,38 @@
+{
+  "pose": [
+    0.0,
+    45.0,
+    -60.0,
+    0.0,
+    -55.0,
+    0.0
+  ],
+  "rest": 53,
+  "work": 243,
+  "count": {
+    "removal": 17,
+    "tools": 108,
+    "pairs": 43660,
+    "static": 714
+  },
+  "volume_tolerance_mm3": 0.0001,
+  "max_intersection_mm3": 0.0,
+  "aabb_tolerance_mm": 1e-06,
+  "drop": 7.0,
+  "exit_distance": 152.0,
+  "deck_up": 10.0,
+  "deck_back": 390.0,
+  "paths": 80,
+  "access": 59,
+  "stand_screws": 30,
+  "handle_D": 20.0,
+  "handle_L": 50.0,
+  "patches": 5,
+  "adjacent_mm": 6,
+  "inputs_sha256": {
+    "assembly/Drive/Stages/Stages.csv": "ff281ff77a42de50e35d41ca52dc5e58dc039c46af2512ede6f17a0a038906ff",
+    "assembly/Drive/Stages/Operations.csv": "3520c122332cd03fe9a990034773ffa39bcf06f37c514d67d4e19d1d7b7c7c46",
+    "mechanical/Reach/Holes.csv": "4fa3108205b490998345d1028dbcfa078811d9714854e765e96eab9bba686d29",
+    "mechanical/Reach/W01E.step": "de3c6c32bb5f23e02c16f47d82fa30c966da0677d5d1a12b469b494e7137642b"
+  }
+}
