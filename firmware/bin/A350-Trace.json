@@ -1,0 +1,16 @@
+{
+  "model": "STM32G474VET6",
+  "profile": "trace",
+  "recipe_tag": "00000000",
+  "flash_base": "0x08000000",
+  "image_bytes": 3352,
+  "sha256": {
+    "A350-Trace.elf": "29cd5eb6658bc4b56d08149b4fe60195fc7acec7c48640e1060980c87336c2d6",
+    "A350-Trace.bin": "66b9a5f32f051bd647cfaf629ae79927511adf1f41287290fd73f991bebf0bdc"
+  },
+  "protocol": 2,
+  "bytes_per_record": 252,
+  "period_ms": 40,
+  "can_tx": false,
+  "uart_rx": false
+}

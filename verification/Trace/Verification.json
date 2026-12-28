@@ -1,0 +1,351 @@
+{
+  "scope": "Synthetic Cortex-M4 and MMIO inputs. No physical data or timing qualification.",
+  "image_sha256": "66b9a5f32f051bd647cfaf629ae79927511adf1f41287290fd73f991bebf0bdc",
+  "runs": [
+    {
+      "case": "normal",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 138,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {},
+      "source_sha256": "a80663f50f3be8ce21e557ed4a822e90e0a698b0336473c3b21502053a937c11"
+    },
+    {
+      "case": "single",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 23,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {},
+      "source_sha256": "afd9b0e7e33475a7029f2ed982e9b40834ebb70f5e163787e64a6aff0e2bf0d7"
+    },
+    {
+      "case": "loss",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 134,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "missing_axis": 1
+      },
+      "source_sha256": "28b9834bc4580f186fe402413c4a1249a724bc66b5b4659e403cd736b26775e7"
+    },
+    {
+      "case": "empty",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 24,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "missing_axis": 24
+      },
+      "source_sha256": "6c096ef793ea1a96d6699a566110e761a00990e0f694532647b6544a8d5ad709"
+    },
+    {
+      "case": "gap",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 136,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "sample_gap": 2
+      },
+      "source_sha256": "f9db6de32dea604a71d07d59f64175f5911e17b9ce0885e7097ef97e0810f557"
+    },
+    {
+      "case": "alarm",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 138,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "feedback_fault": 4,
+        "temperature": 2,
+        "mode_unknown": 1,
+        "alarm": 1,
+        "sample_gap": 1
+      },
+      "source_sha256": "e9e3db5582d378fd35cd53e09df30e4cab486cde1c426377cb36a4add8211d3f"
+    },
+    {
+      "case": "wrong",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 138,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "CAN1_other": 1,
+        "CAN1_wrong_bus": 1,
+        "CAN1_wrong_host": 1,
+        "CAN2_format": 2,
+        "CAN2_unknown_id": 2,
+        "sample_gap": 12,
+        "CAN1_format": 1,
+        "CAN2_wrong_host": 1
+      },
+      "source_sha256": "1aab1160aa141be0f6e240f97f68963abb0cb7ef33bb9ed411924fa50f26ae11"
+    },
+    {
+      "case": "extremes",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 138,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "temperature": 15
+      },
+      "source_sha256": "d4da98254538652214d6671063ee67535f89b9e343cee13c12ff26ec3f900161"
+    },
+    {
+      "case": "echo",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 138,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "missing_echo": 5
+      },
+      "source_sha256": "ad202adedbbee6c84e9197c9812c85746668e4cbffbdf4e49ba6f855c7e80dc9"
+    },
+    {
+      "case": "hse",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 0,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "board_fault": 5,
+        "missing_can_up": 5,
+        "missing_axis": 30
+      },
+      "source_sha256": "612756441e3e1bc52a09ddd2d2dab45b8ed9c0db8b1e1f24e8af5cd880522f6c"
+    },
+    {
+      "case": "fifo",
+      "packets": 5,
+      "feed_count": 23,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 138,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "board_fault": 4
+      },
+      "source_sha256": "39020e07a028aab68a5d73c8558cac0ec8b5920c1b7dcd105bcc424adba37c54"
+    },
+    {
+      "case": "blocked",
+      "packets": 5,
+      "feed_count": 27,
+      "frame_tx": [
+        0,
+        0
+      ],
+      "fifo_acked": 162,
+      "do_values": [
+        0
+      ],
+      "uart_rx": false,
+      "actuation_symbols": false,
+      "detected": {
+        "clock_gap": 1,
+        "window_length": 1,
+        "uart_backlog": 4,
+        "age_limit": 6
+      },
+      "source_sha256": "7c9796c5fc4f7657eb87fb5a10095ebbfe9455007fb9556914971a8d6927d545"
+    }
+  ],
+  "host": {
+    "held": {
+      "middle gap": {
+        "clock_gap": 1
+      },
+      "duplicate window": {
+        "clock_gap": 1
+      },
+      "foreign header": {
+        "unframed": 1
+      },
+      "short final": {
+        "incomplete": 1
+      },
+      "bad checksum": {
+        "header_or_crc": 1,
+        "unframed": 1
+      },
+      "no data": {
+        "short_capture": 1
+      },
+      "truncated header": {
+        "unframed": 1,
+        "short_capture": 1
+      },
+      "status masquerading as trace": {
+        "unframed": 1,
+        "short_capture": 1
+      },
+      "invalid tick": {
+        "header_fields": 1,
+        "unframed": 1
+      },
+      "missing mask": {
+        "mask": 1,
+        "unframed": 1
+      },
+      "bad axis reserved": {
+        "mask": 1,
+        "unframed": 1
+      },
+      "unknown last": {
+        "last_type": 1,
+        "unframed": 1
+      },
+      "contradictory source": {
+        "last_type": 1,
+        "unframed": 1
+      },
+      "impossible modes": {
+        "state_bits": 1,
+        "unframed": 1
+      },
+      "spoof fault": {
+        "state_bits": 1,
+        "unframed": 1
+      },
+      "impossible temperature": {
+        "extrema": 1,
+        "unframed": 1
+      },
+      "alarm mask": {
+        "mask": 1,
+        "unframed": 1
+      },
+      "stale alarm": {
+        "alarm_bytes": 1,
+        "unframed": 1
+      },
+      "trailing compression": {
+        "time_range": 1,
+        "unframed": 1
+      },
+      "boot stop": {
+        "stop_key": 1
+      },
+      "clock outage": {
+        "missing_can_up": 1
+      },
+      "rail warning": {
+        "missing_power": 1
+      },
+      "delayed port": {
+        "uart_backlog": 1
+      },
+      "reset controller": {
+        "board_fault": 1
+      },
+      "count clipped": {
+        "count_limit": 1
+      },
+      "empty slot with angle": {
+        "stale_measurement": 1,
+        "unframed": 1
+      },
+      "gap with no spread": {
+        "time_range": 1,
+        "unframed": 1
+      }
+    },
+    "fragmented_uart_inputs": 54,
+    "counter_wrap": true,
+    "no_uart_write": true,
+    "unique_directory": true
+  }
+}

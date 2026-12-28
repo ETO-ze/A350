@@ -5,6 +5,12 @@
 #include <string.h>
 #include "a350.h"
 #include "board_pins.h"
+#if A350_TRACE
+#include "trace.h"
+enum {PACKET_OUT=TRACE_LEN};
+#else
+enum {PACKET_OUT=RESPONSE};
+#endif
 
 #define BIT(n) (1u<<(n))
 #define REG(b,o) (*(volatile uint32_t *)(uintptr_t)((b)+(o)))
@@ -153,10 +159,18 @@ static void can_rx(unsigned i){
         wr32(rx.data,REG(base,8));wr32(rx.data+4,REG(base,12));
         REG(b,0x94)=f;
         if((h0&0xe0000000u)!=BIT(30)||((h1>>16)&63u)!=8){
+#if A350_TRACE
+            trace_bad_frame(i);
+#else
             if(unit.mode>=PHOTO)fail(&unit,E_CAN,0);
+#endif
             continue;
         }
+#if A350_TRACE
+        trace_rx(i,&rx,REG(TIM,0x24));
+#else
         feedback(&unit,i,&rx);
+#endif
     }
 }
 #if A350_ACTIVE
@@ -183,9 +197,16 @@ static bool transmit(void){
     return true;
 }
 #endif
+#if A350_TRACE
+static uint8_t tx[PACKET_OUT],sent;
+/* TX towards the recorder only. USART2 RX and its interrupt remain disabled. */
+void USART2_IRQHandler(void){Fault_Handler();}
+static void serial(uint32_t now){
+    (void)now;
+#else
 /* ISR only buffers bytes. An entire packet is parsed outside the interrupt. */
 static volatile uint8_t ring[256],head,tail,serial_fault;
-static uint8_t packet[REQUEST],partial,tx[RESPONSE],sent;
+static uint8_t packet[REQUEST],partial,tx[PACKET_OUT],sent;
 static uint32_t first;
 void USART2_IRQHandler(void){
     uint32_t s=REG(UART,0x1c);
@@ -211,7 +232,8 @@ static void serial(uint32_t now){
             if(partial==REQUEST){partial=0;command(&unit,packet);}
         }
     }
-    if(sent<RESPONSE&&(REG(UART,0x1c)&128u))REG(UART,0x28)=tx[sent++];
+#endif
+    if(sent<PACKET_OUT&&(REG(UART,0x1c)&128u))REG(UART,0x28)=tx[sent++];
 }
 static void init(void){
     isolate_io();
@@ -223,11 +245,16 @@ static void init(void){
     dir(RB_ERR_5V,0);dir(RB_ERR_3V,0);dir(RB_KEY_N,0);out(RB_STATUS,0);
     out(RB_SCK3,0);out(RB_MOSI3,0);out(RB_CS3_N,1);dir(RB_MISO3,0);
     challenge=0x5a;
-    alternate(RB_TX2,RB_TX2_AF);alternate(RB_RX2,RB_RX2_AF);
+    alternate(RB_TX2,RB_TX2_AF);
+#if A350_TRACE
+    REG(UART,0x0c)=139;REG(UART,0)=BIT(3)|1u;
+#else
+    alternate(RB_RX2,RB_RX2_AF);
     REG(GP(RB_RX2),12)=(REG(GP(RB_RX2),12)&~(3u<<12))|(1u<<12);
     REG(UART,0x0c)=139;REG(UART,0)=BIT(5)|BIT(3)|BIT(2)|1u;
     REG(0xe000e104u,0)=BIT(6); /* IRQ 38 */
-    sent=RESPONSE;
+#endif
+    sent=PACKET_OUT;
     can_up=setup_can();
     REG(TIM,0x28)=15;REG(TIM,0x2c)=0xffffffffu;
     REG(TIM,0x14)=1;REG(TIM,0)=1;
@@ -247,7 +274,12 @@ void Reset_Handler(void){
     if((REG(0xe000ed00u,0)&0xff0ffff0u)!=0x410fc240u||
        REG(0x20010f40u,0)!=0x217471a3u)Fault_Handler();
 #endif
-    init();begin(&unit);
+    init();
+#if A350_TRACE
+    unit.mode=BENCH;
+#else
+    begin(&unit);
+#endif
     if(!can_up)fail(&unit,E_CLOCK,0);
     uint32_t last=REG(TIM,0x24);
     for(;;){
@@ -259,13 +291,25 @@ void Reset_Handler(void){
         if((uint32_t)(now-last)>12000)fail(&unit,E_TIMING,0);
         last+=10000;
         if(!(REG(RCC,0)&BIT(17)))fail(&unit,E_CLOCK,0);
+#if A350_TRACE
+        unit.tick++;
+        unit.in=read_io();
+#else
         tick(&unit,read_io());
+#endif
         drive_io();
 #if A350_ACTIVE
         if(unit.need_tx&&can_up&&!transmit()){fail(&unit,E_CAN,0);drive_io();}
 #endif
         level(RB_STATUS,(unit.tick/(unit.mode==TRIPPED?6:40))&1);
-        if((unit.tick&3u)==0&&sent==RESPONSE){status(&unit,tx);sent=0;}
+#if A350_TRACE
+        if((unit.tick&3u)==0){
+            if(sent==PACKET_OUT){trace_report(&unit,tx,now,can_up);sent=0;}
+            else trace_late();
+        }
+#else
+        if((unit.tick&3u)==0&&sent==PACKET_OUT){status(&unit,tx);sent=0;}
+#endif
         REG(DOG,0)=0xaaaa;
     }
 }

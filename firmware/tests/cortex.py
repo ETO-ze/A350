@@ -20,8 +20,10 @@ CAN=[0x40006400,0x40006800];RAMCAN=0x4000a400
 GP=[0x48000000+i*1024 for i in range(6)]
 A,B,C,D,E,F=GP
 
-def run(image,tag,case):
+def run(image,tag,case,*,trace=None):
     active=bool(tag)
+    logger=trace is not None
+    assert not(active and logger)
     blob=image.read_bytes()
     sp,reset,trap=struct.unpack_from("<3I",blob)
     assert sp==RAM+65536 and reset&1 and trap&1
@@ -32,6 +34,9 @@ def run(image,tag,case):
             if seg.header.p_type=="PT_LOAD"and seg.header.p_filesz:
                 s=seg.header.p_paddr-FLASH
                 assert s>=0 and blob[s:s+seg.header.p_filesz]==seg.data()
+    if logger:
+        assert not {'motors','command','request_frame','plan_advance','transmit','feedback','site','tick'}&set(sym)
+        assert {'trace_rx','trace_report','trace_late','trace_bad_frame'}<=set(sym)
     irq=struct.unpack_from("<I",blob,4*54)[0]
     assert irq==sym["USART2_IRQHandler"]and reset==sym["Reset_Handler"]
     m=Uc(UC_ARCH_ARM,UC_MODE_THUMB|UC_MODE_MCLASS)
@@ -88,17 +93,28 @@ def run(image,tag,case):
             if not lead:feed(request(op,cookie,seq,tag,2 if op==Op.RUN else 0))
             seq+=1
         if len(reports)>95:raise RuntimeError(reports[-1])
+    def inject(i,h0,h1,data):
+        assert logger and len(data)==8 and i in (0,1)
+        b=CAN[i]
+        k=responded[b]%3;responded[b]+=1
+        assert len(table[b])<3
+        table[b].append(k)
+        ptr_rx=RAMCAN+848*i+176+k*72
+        m.mem_write(ptr_rx,struct.pack("<II",h0,h1)+data)
     def read(mu,t,a,w,v,ud):
         nonlocal now
         if a==TIM+0x24:
             now+=100
             wr(a,now)
+            if logger:
+                trace.bus(now,inject)
+                wr(UART+28,128 if trace.tx_ready(now)else 0)
         elif a==C+16:
             x=rd(a)&~(1<<11)
             wr(a,x|((0 if case=="echo"else shift&1)<<11))
         for b in CAN:
             if a==b+24 and not rd(a)&1:wr(a,rd(a)&~2)  # INIT exit clears CCE
-            if a==b+0x50:wr(a,0)
+            if a==b+0x50:wr(a,(1<<2)if logger and case=="fifo"and b==CAN[1]and 43000<=now<45000 else 0)
             if a==b+0xc4:wr(a,(fc[b]<<16)|3)
             if a==b+0x90:wr(a,(table[b][0]<<8)|len(table[b])if table[b]else 0)
     def write(mu,t,a,w,v,ud):
@@ -127,7 +143,11 @@ def run(image,tag,case):
             return
         if a==UART+0x28:
             tx.append(v&255)
-            if len(tx)==72:packet(report(tx));tx.clear()
+            if logger:
+                if len(tx)==252:
+                    reports.append(bytes(tx));tx.clear()
+                    if len(reports)>=trace.count:m.emu_stop()
+            elif len(tx)==72:packet(report(tx));tx.clear()
         if a==DWD and v==0xaaaa:countdog+=1
         for i,b in enumerate(CAN):
             if a==b+0x94:
@@ -157,7 +177,10 @@ def run(image,tag,case):
     m.emu_start(reset,0,count=18000000,timeout=60000000)
     if len(reports)<3:raise AssertionError((case,len(reports),hex(m.reg_read(UC_ARM_REG_PC)),now,tx[:12]))
     r=reports[-1]
-    if not active:
+    if logger:
+        assert outputs=={0}and not can_frames and rd(UART)==9
+        assert not rd(0xe000e104)&(1<<6)
+    elif not active:
         if case=="hse":assert r.fault=="CLOCK",r
         else:
             assert r.mode==Mode.BENCH and not r.outputs and not can_frames
@@ -175,6 +198,9 @@ def run(image,tag,case):
     assert echoes[:3]==[165,90,165],echoes[:4]
     assert countdog>=10
     assert rd(UART+12)==139
+    if logger:
+        return dict(case=case,packets=len(reports),feed_count=countdog,frame_tx=[allmsgs[b]for b in CAN],
+            fifo_acked=ack_count,do_values=sorted(outputs),uart_rx=False,actuation_symbols=False),b"".join(reports)
     # Exercise the compiled RX ISR, including the 8-bit wraparound and ORE.
     wr(UART+28,32);wr(UART+36,0x35)
     m.mem_write(sym["head"],b"\xff");m.mem_write(sym["tail"],b"\x01")

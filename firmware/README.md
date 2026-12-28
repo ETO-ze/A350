@@ -1,10 +1,11 @@
 # A350 P1 · S2 六轴控制器
 
-配套 [接线图册](../wiring/Station/A350-Wiring.pdf) 和 [上位机视觉流程](../vision/)。本目录有两种构建配置。首次装机先使用 [原 S2 板级自检](../hardware/S2/BringUp/) 测电源、传感器和无源通信。原自检监听 500 kbit/s，本应用针对两路 1 Mbit/s 经典 CAN。
+配套 [接线图册](../wiring/Station/A350-Wiring.pdf) 和 [上位机视觉流程](../vision/)。本目录有原只读版、独立监听版和单台控制版三种配置。首次装机先使用 [原 S2 板级自检](../hardware/S2/BringUp/) 测电源、传感器和无源通信。原自检监听 500 kbit/s，本应用针对两路 1 Mbit/s 经典 CAN。
 
 | 文件或入口 | 用途 |
 |---|---|
 | [A350-ReadOnly.bin](bin/A350-ReadOnly.bin) · [ELF](bin/A350-ReadOnly.elf) · [校验值](bin/A350-ReadOnly.json) | STM32G474VET6，基址 0x08000000。J7 发状态，J9 驱动移位寄存器，D5 指示。PD14、PD15 保持高，DO 为低，两个 CAN 的 TX 引脚不切到复用。该版本不发送驱动帧 |
+| [A350-Trace.bin](bin/A350-Trace.bin) · [协议和用法](Trace.md) · [构建信息](bin/A350-Trace.json) | 只监听两条关节总线，J7 仅发 252 字节记录。每 40 ms 分轴报告新反馈、缺失、时间间隔、力矩范围和温度峰值。不能运行控制命令 |
 | [board.c](board.c) · [引脚表](../hardware/S2/BringUp/board_pins.h) | 时钟、GPIO、FIO 串行读入、USART2、FDCAN、看门狗和异常向量 |
 | [control.c](control.c) · [drive.c](drive.c) | 会话、上电状态、故障锁存、限流与转矩参数读回、逐轴反馈 |
 | [robot.c](robot.c) · [动作表](Recipe.csv) | 逆解、定位治具窗口、姿态到位条件、工具和工件在位判定 |
@@ -62,6 +63,7 @@
 python -m firmware.build --tables
 python -m firmware.tests.run
 python -m firmware.tests.cortex
+python -m firmware.tests.trace
 python -m firmware.tests.session
 ~~~
 
@@ -71,6 +73,7 @@ python -m firmware.tests.session
 |---|---|
 | 便携控制核 | [4 轮模拟、54 个故障锁存和 6 个拒绝启动案例](../verification/Controller.json) |
 | Cortex-M4 指令级 | [两种构建与 6 个外设场景](../verification/Cortex.json)，包括只读目标、移位错误、晶振未就绪、主动停止、串口中断、六轴中的一轴无反馈 |
+| [Trace 台架监听](Trace.md) | [12 个指令场景](../verification/Trace/Verification.json)、27 组日志异常、54 种模拟串口接收分块。使用 `python -m a350 trace --example loss` 复现 J6 缺报 |
 | 主机到仿真关节 | [单轮双工具作业](../verification/HostLoop.json)，使用合成图、真实串口编解码、虚拟时间和驱动软件模型 |
 
 指令模拟器用虚拟寄存器模拟响应。真实 CAN 仲裁、寄存器时序、CPU 最坏时间、看门狗窗口、驱动电流和制动均需实测。运行库随附 [Newlib 与 Libgloss 声明](bin/Newlib-notices.txt)。

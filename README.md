@@ -16,6 +16,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 | 第二条 CAN | [第四轴 Y21 护瓦](wiring/Taps/Y21/) · [第五轴固定段和第六轴活动线](wiring/Taps/Y22/) · [五组腕部放样](wiring/Taps/Y22/Jig.csv) |
 | 六轴负载 | [四页载荷与称量册](assembly/Drive/Loads/A350-Drive-Loads.pdf) · [101 个工况](assembly/Drive/Loads/) · [关节对照](assembly/Drive/Loads/Envelope.csv) · `python -m a350 fit-mass --design` |
 | 关节断电核线 | [MT4 嘉立创工程、制板与托座](hardware/MT4/) · [8 页图册](hardware/MT4/A350-MT4.pdf) · [端标和记录表](hardware/MT4/Test/) · `python -m a350 loom-check bare --design` |
+| 六轴反馈记录 | [S2 独立监听固件与接线](firmware/Trace.md) · [四套虚拟串口数据](verification/Trace/) · `python -m a350 trace --example` 可离线复现 |
 | 托具装料 | [14 页导柱装料与单秤翻向图册](mechanical/Beam/A350-Beam.pdf) · [加工与离机拍照](mechanical/Beam/) · [称量台 Blender](blender/A350-Beam.blend) · `python -m a350 beam-photo --example` |
 | 装配参考 | [主线实测册](wiring/Wrist/A350-Strands.pdf) · [Q1-C 工位册](assembly/Q1C/A350-Q1C.pdf) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) |
 

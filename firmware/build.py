@@ -1,4 +1,4 @@
-"""Build offline tests, a receive-only image, or a unit-specific controller.
+"""Build offline tests, two receive-only variants, or a unit-specific controller.
 
 Run from the repository root. Live builds require a complete local measurement
 file. No tool here downloads or flashes an image, opens a COM port or powers a drive.
@@ -71,12 +71,15 @@ def host():
     run([*cmd,"-std=c11","-shared","-O2","-g0","-Wall","-Wextra","-Werror",
          "-fPIC","-I.","-I",out,*SRC,out/"site.c","tests/bridge.c","-o",dest,"-lm"])
     return dest,tag
-def target(site=None,*,testing=False,table=False):
-    mode="lab"if not site else "unit"
+def target(site=None,*,testing=False,table=False,trace=False):
+    if trace and (testing or site is not None):raise ValueError("trace accepts no motion profile")
+    if site is not None and not site:raise ValueError("empty site profile")
+    mode="trace"if trace else "lab"if site is None else "unit"
     if testing:mode="emulation"
     out=DEV/mode;tag=config(out,site,testing=testing,table=table)
-    outname={"emulation":"nondeploy","unit":f"A350-{tag:08x}","lab":"A350-ReadOnly"}[mode]
-    dest=out if mode!="lab"else ROOT/"bin"
+    outname={"emulation":"nondeploy","unit":f"A350-{tag:08x}","lab":"A350-ReadOnly","trace":"A350-Trace"}[mode]
+    passive=mode in ("lab","trace")
+    dest=out if not passive else ROOT/"bin"
     dest.mkdir(exist_ok=True,parents=True)
     elf=dest/(outname+".elf");image=dest/(outname+".bin")
     cc=compiler()
@@ -84,11 +87,11 @@ def target(site=None,*,testing=False,table=False):
     run([cc,"-mcpu=cortex-m4","-mthumb","-mfpu=fpv4-sp-d16","-mfloat-abi=hard",
          "-std=gnu11","-Os","-g0","-ffunction-sections","-fdata-sections",
          "-ffreestanding","-fno-unwind-tables","-Wall","-Wextra","-Werror","-Wdouble-promotion",
-         "-I.","-I",out,"-I",PIN.parent,"-DA350_ACTIVE="+str(int(mode!="lab")),
+         "-I.","-I",out,"-I",PIN.parent,"-DA350_ACTIVE="+str(int(not passive)),"-DA350_TRACE="+str(int(trace)),
          "-DA350_TEST_IMAGE="+str(int(testing)),
          "-nostartfiles","--specs=nano.specs","--specs=nosys.specs","-Tg474.ld",
          "-Wl,--gc-sections","-Wl,--build-id=none","-Wl,-Map,"+str(out/"image.map"),
-         "board.c",*SRC,out/"site.c","-lm","-lc","-lnosys","-o",elf])
+         "board.c",*SRC,*(["trace.c"]if trace else []),out/"site.c","-lm","-lc","-lnosys","-o",elf])
     run([tools+"objcopy","-O","binary",elf,image])
     run([tools+"size",elf])
     b=image.read_bytes()
@@ -97,6 +100,7 @@ def target(site=None,*,testing=False,table=False):
     meta={"model":"STM32G474VET6","profile":mode,"recipe_tag":f"{tag:08x}",
           "flash_base":"0x08000000","image_bytes":len(b),
           "sha256":{p.name:hashlib.sha256(p.read_bytes()).hexdigest()for p in (elf,image)}}
+    if trace:meta.update(protocol=2,bytes_per_record=252,period_ms=40,can_tx=False,uart_rx=False)
     if site:meta.update(unit=site["unit"],scale=site["scale"])
     (dest/(outname+".json")).write_text(json.dumps(meta,indent=2)+"\n",encoding="ascii",newline="\n")
     print(outname,len(b),"bytes")
@@ -104,10 +108,14 @@ def target(site=None,*,testing=False,table=False):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--site",type=Path,help="local measurements for a specific machine")
-    p.add_argument("--host",action="store_true",help="build the host test library only")
+    g=p.add_mutually_exclusive_group()
+    g.add_argument("--trace",action="store_true",help="listen-only CAN window logger with J7 transmit only")
+    g.add_argument("--site",type=Path,help="local measurements for a specific machine")
+    g.add_argument("--host",action="store_true",help="build the host test library only")
     p.add_argument("--tables",action="store_true",help="rebuild Recipe.csv and measurement template")
     a=p.parse_args()
     if a.tables:(ROOT/"Site.blank.json").write_text(json.dumps(DEF,indent=2)+"\n",encoding="ascii",newline="\n")
     if a.host:print(host())
-    else:target(json.loads(a.site.read_text(encoding="utf-8-sig"))if a.site else None,table=a.tables)
+    else:
+        profile=validate(json.loads(a.site.read_text(encoding="utf-8-sig")))if a.site else None
+        target(profile,table=a.tables,trace=a.trace)
