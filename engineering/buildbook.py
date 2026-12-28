@@ -117,9 +117,9 @@ def plate(s,v):
         ids=list(dict.fromkeys(p.tf[n]['part']for w in steps for n in w.new))
         pages={r[0]:r[2]for r in read(CAD/'Index.csv')}
         r=sorted((k for k in ids if k in pages),key=lambda k:int(pages[k]))
-        for j in range(0,len(r),7):
-            refs='    /    '.join(k+' · '+pages[k] for k in r[j:j+7])
-            s.text(13,bottom+7+j,'加工图页码      '+refs,9.7,T,'Bold',maxw=229)
+        for first in range(0,len(r),7):
+            refs='    /    '.join(k+' · '+pages[k] for k in r[first:first+7])
+            s.text(13,bottom+7+first,'加工图页码      '+refs,9.7,T,'Bold',maxw=229)
     s.text(13,275,'编号、孔位与拆卸挡件见 '+p.name+'-tools.csv。卷末按上表行次记录实际螺钉和紧固条件。',9.6,T,maxw=228)
     x=253;w=154
     s.band(x,37,w,'按序装配','右上角为前置工序')
@@ -279,6 +279,9 @@ def main():
         with fitz.open(DEST)as src,fitz.open(path)as doc:
             assert len(src)==len(doc)==len(doc.get_toc())==31
             assert len(doc[0].get_links())==24
+            for i,(title,note)in enumerate(TEXT,2):
+                printed="".join(doc[i].get_text().split())
+                assert all("".join(s.split())in printed for s in (title,note)),(i+1,title)
             for a,b in zip(src,doc):
                 assert a.get_text()==b.get_text()
                 assert sorted(t[2:4]for t in a.get_images())==sorted(t[2:4]for t in b.get_images())
