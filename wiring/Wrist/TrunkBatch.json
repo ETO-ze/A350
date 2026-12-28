@@ -1,0 +1,144 @@
+{
+  "version": "Q1-C / P0-K26-1",
+  "drawing_id": "a746fd0b350b7a6f45e11aad705a4bfbc22678a4d81025b7bc36d0e0c18db337",
+  "job": "",
+  "radial_cover_max_mm": null,
+  "stationary_cover_max_mm": null,
+  "items": {
+    "AH3": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AH4": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AH5": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AHLOCK": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AHUNLOCK": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-01": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-02": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-03": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-04": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-05": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-06": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-07": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-08": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-09": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-10": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-11": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-12": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "C01-A": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "C01-B": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "C01-C": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "C02-A": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "C02-B": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "EM": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "QSL7": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "QSL8": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "SL7": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "SL8": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    }
+  }
+}

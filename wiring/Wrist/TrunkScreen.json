@@ -1,0 +1,780 @@
+{
+  "scope": "Nominal and synthetic only. No physical acceptance or device IO.",
+  "design": {
+    "version": "Q1-C / P0-K26-1",
+    "drawing_id": "a746fd0b350b7a6f45e11aad705a4bfbc22678a4d81025b7bc36d0e0c18db337",
+    "job": "DESIGN",
+    "status": "design_only",
+    "line_count": 27,
+    "limiting": "P3-space",
+    "minimum_mm": 0.134822,
+    "sections": {
+      "P3x-wall": {
+        "pair": [
+          "C02"
+        ],
+        "margin_mm": 0.383346,
+        "counts": 13
+      },
+      "P3x-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.136558,
+        "counts": 78
+      },
+      "P4-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.374633,
+        "counts": 8
+      },
+      "P4-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.136558,
+        "counts": 28
+      },
+      "P5-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.374633,
+        "counts": 8
+      },
+      "P5-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.136558,
+        "counts": 28
+      },
+      "P6-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.44937,
+        "counts": 8
+      },
+      "P6-pair": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.388731,
+        "counts": 28
+      },
+      "K26Gaps": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.134961,
+        "counts": 28
+      },
+      "K26Join": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.338521,
+        "counts": 80
+      },
+      "FanGap": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.35352,
+        "counts": 45
+      },
+      "P0-wall": {
+        "pair": [
+          "C02-A"
+        ],
+        "margin_mm": 0.28558,
+        "counts": 22
+      },
+      "P1-wall": {
+        "pair": [
+          "AX-10"
+        ],
+        "margin_mm": 1.508441,
+        "counts": 20
+      },
+      "P2-wall": {
+        "pair": [
+          "AX-10"
+        ],
+        "margin_mm": 0.708441,
+        "counts": 20
+      },
+      "P3-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.635174,
+        "counts": 18
+      },
+      "P1-space": {
+        "pair": [
+          "AX-03",
+          "AX-04"
+        ],
+        "margin_mm": 0.367989,
+        "counts": 190
+      },
+      "P1-P2-space": {
+        "pair": [
+          "AX-03",
+          "AX-04"
+        ],
+        "margin_mm": 0.367892,
+        "counts": 190
+      },
+      "P2-space": {
+        "pair": [
+          "AX-05",
+          "AX-06"
+        ],
+        "margin_mm": 0.168225,
+        "counts": 190
+      },
+      "P2-P3-space": {
+        "pair": [
+          "AHUNLOCK",
+          "AX-05"
+        ],
+        "margin_mm": 0.294878,
+        "counts": 153
+      },
+      "P3-space": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.134822,
+        "counts": 153
+      },
+      "P3-P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136504,
+        "counts": 68
+      },
+      "P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136532,
+        "counts": 28
+      },
+      "P4-P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136532,
+        "counts": 28
+      },
+      "P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136546,
+        "counts": 28
+      },
+      "U0-P0-space": {
+        "pair": [
+          "AHUNLOCK",
+          "EM"
+        ],
+        "margin_mm": 0.399988,
+        "counts": 231
+      },
+      "P0-P1-space": {
+        "pair": [
+          "AX-03",
+          "AX-04"
+        ],
+        "margin_mm": 0.367989,
+        "counts": 190
+      },
+      "P0-space": {
+        "pair": [
+          "C01-B",
+          "C02-A"
+        ],
+        "margin_mm": 0.18606,
+        "counts": 231
+      }
+    },
+    "issues": [],
+    "scope": "P0 到 K26 和出夹段。CAN 分段分别输入。P3x 的 C02 指 Y21 到 Y22 的 C02-B。只在原线序和原曲线成立时适用。护层计在束外，单线的附加层须计入实测外径。未覆盖实际弯曲寿命、压力、接头、外部障碍、运动载荷及安装误差来源，不能据此上电或放行。"
+  },
+  "synthetic_006_mm": {
+    "version": "Q1-C / P0-K26-1",
+    "drawing_id": "a746fd0b350b7a6f45e11aad705a4bfbc22678a4d81025b7bc36d0e0c18db337",
+    "job": "SYNTHETIC-ONLY",
+    "status": "geometry_only",
+    "line_count": 27,
+    "limiting": "P4-wall",
+    "minimum_mm": 0.014633,
+    "sections": {
+      "P3x-wall": {
+        "pair": [
+          "C02"
+        ],
+        "margin_mm": 0.023346,
+        "counts": 13
+      },
+      "P3x-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.016558,
+        "counts": 78
+      },
+      "P4-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.014633,
+        "counts": 8
+      },
+      "P4-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.016558,
+        "counts": 28
+      },
+      "P5-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.014633,
+        "counts": 8
+      },
+      "P5-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.016558,
+        "counts": 28
+      },
+      "P6-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.08937,
+        "counts": 8
+      },
+      "P6-pair": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.268731,
+        "counts": 28
+      },
+      "K26Gaps": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.014961,
+        "counts": 28
+      },
+      "K26Join": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.218521,
+        "counts": 80
+      },
+      "FanGap": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.23352,
+        "counts": 45
+      },
+      "P0-wall": {
+        "pair": [
+          "C02-A"
+        ],
+        "margin_mm": 0.025579,
+        "counts": 22
+      },
+      "P1-wall": {
+        "pair": [
+          "AX-10"
+        ],
+        "margin_mm": 1.148441,
+        "counts": 20
+      },
+      "P2-wall": {
+        "pair": [
+          "AX-10"
+        ],
+        "margin_mm": 0.348441,
+        "counts": 20
+      },
+      "P3-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.275174,
+        "counts": 18
+      },
+      "P1-space": {
+        "pair": [
+          "AX-03",
+          "AX-04"
+        ],
+        "margin_mm": 0.247989,
+        "counts": 190
+      },
+      "P1-P2-space": {
+        "pair": [
+          "AX-03",
+          "AX-04"
+        ],
+        "margin_mm": 0.247892,
+        "counts": 190
+      },
+      "P2-space": {
+        "pair": [
+          "AX-05",
+          "AX-06"
+        ],
+        "margin_mm": 0.048224,
+        "counts": 190
+      },
+      "P2-P3-space": {
+        "pair": [
+          "AHUNLOCK",
+          "AX-05"
+        ],
+        "margin_mm": 0.174877,
+        "counts": 153
+      },
+      "P3-space": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.014822,
+        "counts": 153
+      },
+      "P3-P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016503,
+        "counts": 68
+      },
+      "P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016531,
+        "counts": 28
+      },
+      "P4-P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016531,
+        "counts": 28
+      },
+      "P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016546,
+        "counts": 28
+      },
+      "U0-P0-space": {
+        "pair": [
+          "AHUNLOCK",
+          "EM"
+        ],
+        "margin_mm": 0.279988,
+        "counts": 231
+      },
+      "P0-P1-space": {
+        "pair": [
+          "AX-03",
+          "AX-04"
+        ],
+        "margin_mm": 0.247989,
+        "counts": 190
+      },
+      "P0-space": {
+        "pair": [
+          "C01-B",
+          "C02-A"
+        ],
+        "margin_mm": 0.06606,
+        "counts": 231
+      }
+    },
+    "issues": [],
+    "scope": "P0 到 K26 和出夹段。CAN 分段分别输入。P3x 的 C02 指 Y21 到 Y22 的 C02-B。只在原线序和原曲线成立时适用。护层计在束外，单线的附加层须计入实测外径。未覆盖实际弯曲寿命、压力、接头、外部障碍、运动载荷及安装误差来源，不能据此上电或放行。"
+  },
+  "synthetic_two_00675_mm": {
+    "version": "Q1-C / P0-K26-1",
+    "drawing_id": "a746fd0b350b7a6f45e11aad705a4bfbc22678a4d81025b7bc36d0e0c18db337",
+    "job": "SYNTHETIC-ONLY",
+    "status": "hold",
+    "line_count": 27,
+    "limiting": "P3-space",
+    "minimum_mm": -0.000179,
+    "sections": {
+      "P3x-wall": {
+        "pair": [
+          "C02"
+        ],
+        "margin_mm": 0.023346,
+        "counts": 13
+      },
+      "P3x-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.009058,
+        "counts": 78
+      },
+      "P4-wall": {
+        "pair": [
+          "EM"
+        ],
+        "margin_mm": 0.0075,
+        "counts": 8
+      },
+      "P4-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.009058,
+        "counts": 28
+      },
+      "P5-wall": {
+        "pair": [
+          "EM"
+        ],
+        "margin_mm": 0.0075,
+        "counts": 8
+      },
+      "P5-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.009058,
+        "counts": 28
+      },
+      "P6-wall": {
+        "pair": [
+          "EM"
+        ],
+        "margin_mm": 0.0825,
+        "counts": 8
+      },
+      "P6-pair": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.253731,
+        "counts": 28
+      },
+      "K26Gaps": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.007461,
+        "counts": 28
+      },
+      "K26Join": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.203521,
+        "counts": 80
+      },
+      "FanGap": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.21852,
+        "counts": 45
+      },
+      "P0-wall": {
+        "pair": [
+          "EM"
+        ],
+        "margin_mm": 0.020049,
+        "counts": 22
+      },
+      "P1-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 1.141416,
+        "counts": 20
+      },
+      "P2-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.341416,
+        "counts": 20
+      },
+      "P3-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.267674,
+        "counts": 18
+      },
+      "P1-space": {
+        "pair": [
+          "AX-09",
+          "SL7"
+        ],
+        "margin_mm": 0.24089,
+        "counts": 190
+      },
+      "P1-P2-space": {
+        "pair": [
+          "AX-09",
+          "SL7"
+        ],
+        "margin_mm": 0.240788,
+        "counts": 190
+      },
+      "P2-space": {
+        "pair": [
+          "AX-05",
+          "AX-06"
+        ],
+        "margin_mm": 0.048224,
+        "counts": 190
+      },
+      "P2-P3-space": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.160603,
+        "counts": 153
+      },
+      "P3-space": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": -0.000179,
+        "counts": 153
+      },
+      "P3-P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.009003,
+        "counts": 68
+      },
+      "P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.009031,
+        "counts": 28
+      },
+      "P4-P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.009031,
+        "counts": 28
+      },
+      "P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.009045,
+        "counts": 28
+      },
+      "U0-P0-space": {
+        "pair": [
+          "AHUNLOCK",
+          "EM"
+        ],
+        "margin_mm": 0.272488,
+        "counts": 231
+      },
+      "P0-P1-space": {
+        "pair": [
+          "AX-09",
+          "SL7"
+        ],
+        "margin_mm": 0.240888,
+        "counts": 190
+      },
+      "P0-space": {
+        "pair": [
+          "C01-B",
+          "C02-A"
+        ],
+        "margin_mm": 0.06606,
+        "counts": 231
+      }
+    },
+    "issues": [
+      "P3-space 无正余量 EM / SL7"
+    ],
+    "scope": "P0 到 K26 和出夹段。CAN 分段分别输入。P3x 的 C02 指 Y21 到 Y22 的 C02-B。只在原线序和原曲线成立时适用。护层计在束外，单线的附加层须计入实测外径。未覆盖实际弯曲寿命、压力、接头、外部障碍、运动载荷及安装误差来源，不能据此上电或放行。"
+  },
+  "tap_alias_check": {
+    "C01-A": [
+      "P0",
+      "U0-P0"
+    ],
+    "C01-B": [
+      "P0",
+      "P0-P1",
+      "P1",
+      "P1-P2",
+      "P2"
+    ],
+    "C01-C": [
+      "P2",
+      "P2-P3",
+      "P3"
+    ],
+    "C02-A": [
+      "P0",
+      "P0-P1",
+      "P1",
+      "P1-P2",
+      "P2",
+      "P2-P3",
+      "P3",
+      "U0-P0"
+    ],
+    "C02-B": [
+      "P3",
+      "P3-P4"
+    ]
+  },
+  "failures_detected": 77,
+  "negative_tests": [
+    "blank",
+    "incompatible version",
+    "invalid cover",
+    "excess cover",
+    "OD AH3",
+    "missing AH3",
+    "OD AH4",
+    "missing AH4",
+    "OD AH5",
+    "missing AH5",
+    "OD AHLOCK",
+    "missing AHLOCK",
+    "OD AHUNLOCK",
+    "missing AHUNLOCK",
+    "OD AX-01",
+    "missing AX-01",
+    "OD AX-02",
+    "missing AX-02",
+    "OD AX-03",
+    "missing AX-03",
+    "OD AX-04",
+    "missing AX-04",
+    "OD AX-05",
+    "missing AX-05",
+    "OD AX-06",
+    "missing AX-06",
+    "OD AX-07",
+    "missing AX-07",
+    "OD AX-08",
+    "missing AX-08",
+    "OD AX-09",
+    "missing AX-09",
+    "OD AX-10",
+    "missing AX-10",
+    "OD AX-11",
+    "missing AX-11",
+    "OD AX-12",
+    "missing AX-12",
+    "OD C01-A",
+    "missing C01-A",
+    "OD C01-B",
+    "missing C01-B",
+    "OD C01-C",
+    "missing C01-C",
+    "OD C02-A",
+    "missing C02-A",
+    "OD C02-B",
+    "missing C02-B",
+    "OD EM",
+    "missing EM",
+    "OD QSL7",
+    "missing QSL7",
+    "OD QSL8",
+    "missing QSL8",
+    "OD SL7",
+    "missing SL7",
+    "OD SL8",
+    "missing SL8",
+    "EM SL7 only in bend",
+    "travel C01-A",
+    "travel C01-B",
+    "travel C01-C",
+    "travel C02-A",
+    "travel C02-B",
+    "SpanPairs repeated",
+    "SpanPairs deleted",
+    "SpanPairs invalid",
+    "SpanDesk repeated",
+    "SpanDesk deleted",
+    "SpanDesk invalid",
+    "CombCheck repeated",
+    "CombCheck deleted",
+    "CombCheck invalid",
+    "CombPairs repeated",
+    "CombPairs deleted",
+    "CombPairs invalid",
+    "overwrite record"
+  ]
+}

@@ -20,8 +20,10 @@ A=np.array([[0.,-3.973],[0.,2.086],[6.036,-4.],[3.736,-7.173],[3.884,.087],[5.35
             [7.754,-.646],[8.098,2.001],[1.727,5.491],[3.866,7.391],[1.334,8.234]])
 B=np.array([[0.,-3.631],[0.,1.919],[5.791,-3.399],[3.772,-6.672],[4.159,.844],[4.743,5.1],
             [7.633,.160],[7.267,2.734],[1.298,5.11],[1.298,7.706]])
-C=np.array([[0.,-4.734],[0.,2.055],[5.181,-2.458],[4.262,-6.633],[4.106,1.773],[2.058,5.62],
-            [7.633,.160],[7.267,2.734]])
+# Keep P3x and P4 in register. Reserve 0.30 mm at the outside and
+# 0.06 mm of radial motion per centre, including on the two blends.
+C=np.array([[0.,-4.775],[0.,2.076],[5.212,-2.486],[4.297,-6.649],[4.126,1.764],[2.069,5.659],
+            [7.633,.160],[7.269,2.735]])
 # At the exit only the eight supplied services remain. Roll them into a
 # wider, symmetric pattern on the last constant-radius arc of P5. P3x and
 # P4 still need the compact core to clear C02 and both 48 V pairs at K16.
@@ -93,6 +95,8 @@ def checks():
             mass+=d*d
             rows.append([k,key,x,y,d,round(edge,4),l,round(g,4)if l else'',round(low,4),need])
         assert mingap>=.099 and minrim>=.299 and minrad>0.,(k,minrim,mingap,minrad)
+        if k in ('P3x','P4','P5','P6'):
+            assert minrim>.374 and mingap>.136,(k,minrim,mingap)
         values.append([k,dia,len(S),round(100*mass/dia**2,2),round(minrim,4),round(mingap,4)if mingap<99 else'',R,round(minrad,4)])
     save('Sections','区段 线号 u_mm v_mm 外径_mm 至外圆_mm 最近线 至邻线_mm 内弯下界_mm 选型目标_mm',rows)
     save('Envelope','区段 外径_mm 组数 面积比_pct 最小边厚_mm 最小间距_mm 中线R_mm 最小半径余量_mm',values)

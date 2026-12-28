@@ -21,8 +21,8 @@ def run():
     zero=f.form()
     case=sample()
     result=f.screen(case)
-    assert result['status']=='geometry_only' and .033<result['sections']['K26Gaps']['margin_mm']<.034
-    assert len(result['sections'])==11
+    assert result['status']=='geometry_only' and .0549<result['sections']['K26Gaps']['margin_mm']<.055
+    assert len(result['sections'])==16
     failures=[]
     def bad(name,data,kind='invalid'):
         try:r=f.screen(data)
@@ -46,11 +46,29 @@ def run():
     for k in case['items']:
         bad_case=deepcopy(case);bad_case['items'][k]['od_max_reading_mm']+=.06
         bad('OD '+k,bad_case,'hold')
-    bad_case=deepcopy(case)
-    for k in ('SL7','SL8','AH3','AHLOCK'):bad_case['items'][k]['centre_error_mm']=.06
-    bad('placement +/-0.06 mm',bad_case,'hold')
-    near=f.screen(bad_case)['sections']
-    assert near['K26Gaps']['margin_mm']<0.<near['FanGap']['margin_mm']
+    # Retest the old four-line interference, then use the same error on all
+    # 15 lines. The remaining margin on the P4/5 wall is slightly smaller
+    # than the pair margin. A second increase must stop either arrangement.
+    affected=('SL7','SL8','AH3','AHLOCK')
+    trials={}
+    for name,which in [('four',affected),('all',case['items'])]:
+        for amount in (.06,.08):
+            trial=deepcopy(case)
+            for k in which:trial['items'][k]['centre_error_mm']=amount
+            reading=f.screen(trial)
+            sections=reading['sections']
+            assert sections['FanGap']['margin_mm']>0.
+            if amount==.06:
+                assert reading['status']=='geometry_only'
+                assert .0149<sections['K26Gaps']['margin_mm']<.015
+                assert all(a['margin_mm']>.0146 for a in sections.values())
+                near=sections
+            else:
+                bad_case=trial
+                bad(name+' placement +/-0.08 mm',bad_case,'hold')
+                assert sections['K26Gaps']['margin_mm']<-.025
+            trials[name+f'_{amount:.2f}']=sections
+    assert near==trials['all_0.06'] and .0146<near['P5-wall']['margin_mm']<.0147
     with TemporaryDirectory()as tmp:
         path=Path(tmp)/'batch.json'
         path.write_text('{"items":{},"items":{}}',encoding='utf8')
@@ -64,7 +82,9 @@ def run():
             assert json.loads(out.getvalue())==f.screen(x)
     write(f.D/'Batch.json',zero)
     write(f.D/'Screen.json',dict(scope='Design and synthetic cases only. No measurements or signoff.',
-        design=baseline,synthetic_004_mm=result['sections'],synthetic_006_mm=near,stopped=failures))
+        design=baseline,synthetic_004_mm=result['sections'],synthetic_006_mm=near,
+        synthetic_008_mm=trials['all_0.08'],four_line_retest={k:v for k,v in trials.items() if k.startswith('four')},
+        stopped=failures))
     print('Cold geometry:',len(result['sections']),'groups,',len(failures),'injected errors caught')
     print('Upstream +/-0.04 then +/-0.06. Exit separately.',
         result['sections']['K26Gaps'],near['K26Gaps'],near['FanGap'])

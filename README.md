@@ -19,7 +19,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 </details>
 
-在[工位册](assembly/Q1C/#工位上怎样查图)可查 273 条连接。要追线，可以在仓库根运行 `python -m a350 wire LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire V1.1 --family AIR`。查灯光触发可用 `python -m a350 wire RW4.P2`，从 K4.14 沿 LT-02、LT-06 找到 PD4.T1+，再对照 [CR4 负载与进线](wiring/Cabinet/#cr4-五只继电器的分料)。量好来料后用[样线尺寸命令](wiring/Wrist/#样线尺寸检查)复核前臂和夹口余量。
+在[工位册](assembly/Q1C/#工位上怎样查图)可查 273 条连接。要追线，可以在仓库根运行 `python -m a350 wire LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire V1.1 --family AIR`。查灯光触发可用 `python -m a350 wire RW4.P2`，从 K4.14 沿 LT-02、LT-06 找到 PD4.T1+，再对照 [CR4 负载与进线](wiring/Cabinet/#cr4-五只继电器的分料)。量好来料后用[样线尺寸命令](wiring/Wrist/#样线尺寸检查)复核前臂和夹口余量。整束试装可运行 `python -m a350 fit-loom --trunk --design` 查看最紧的线对，再按 [27 项表](wiring/Wrist/#从穿台到夹口的整束样线)记录实测外径和偏差。
 
 ### 先选要搬的工件
 

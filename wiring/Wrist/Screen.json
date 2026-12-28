@@ -1,17 +1,19 @@
 {
   "scope": "Design and synthetic cases only. No measurements or signoff.",
   "design": {
-    "version": "Q1-C / K26-2",
-    "drawing_id": "4445bf959221d15f2722928250a2cd183c2e15749c78b87eef98a9075b88abb4",
+    "version": "Q1-C / K26-3",
+    "drawing_id": "a746fd0b350b7a6f45e11aad705a4bfbc22678a4d81025b7bc36d0e0c18db337",
     "job": "DESIGN",
     "status": "design_only",
     "line_count": 15,
+    "limiting": "P3-space",
+    "minimum_mm": 0.134822,
     "sections": {
       "P3x-wall": {
         "pair": [
           "C02"
         ],
-        "margin_mm": 0.415754,
+        "margin_mm": 0.383346,
         "counts": 13
       },
       "P3x-pair": {
@@ -19,14 +21,14 @@
           "SL7",
           "AH3"
         ],
-        "margin_mm": 0.11543,
+        "margin_mm": 0.136558,
         "counts": 78
       },
       "P4-wall": {
         "pair": [
           "AH4"
         ],
-        "margin_mm": 0.415038,
+        "margin_mm": 0.374633,
         "counts": 8
       },
       "P4-pair": {
@@ -34,14 +36,14 @@
           "SL7",
           "AH3"
         ],
-        "margin_mm": 0.11543,
+        "margin_mm": 0.136558,
         "counts": 28
       },
       "P5-wall": {
         "pair": [
           "AH4"
         ],
-        "margin_mm": 0.415038,
+        "margin_mm": 0.374633,
         "counts": 8
       },
       "P5-pair": {
@@ -49,7 +51,7 @@
           "SL7",
           "AH3"
         ],
-        "margin_mm": 0.11543,
+        "margin_mm": 0.136558,
         "counts": 28
       },
       "P6-wall": {
@@ -72,7 +74,7 @@
           "SL7",
           "AH3"
         ],
-        "margin_mm": 0.113814,
+        "margin_mm": 0.134961,
         "counts": 28
       },
       "K26Join": {
@@ -90,17 +92,57 @@
         ],
         "margin_mm": 0.35352,
         "counts": 45
+      },
+      "P3-space": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.134822,
+        "counts": 78
+      },
+      "P3-P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136504,
+        "counts": 68
+      },
+      "P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136532,
+        "counts": 28
+      },
+      "P4-P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136532,
+        "counts": 28
+      },
+      "P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.136546,
+        "counts": 28
       }
     },
     "issues": [],
-    "scope": "P3x 至 K26、出夹 10 路的截面与线间距筛查。P3x 的 C02 指 Y21 到 Y22 的 C02-B。只在原线序和原曲线成立时适用。护层计在束外，单线的附加层须计入实测外径。未覆盖实际弯曲寿命、压力、接头、外部障碍、运动载荷及安装误差来源，不能据此上电或放行。"
+    "scope": "P3x 至 K26 及出夹段。P3x 的 C02 指 Y21 到 Y22 的 C02-B。只在原线序和原曲线成立时适用。护层计在束外，单线的附加层须计入实测外径。未覆盖实际弯曲寿命、压力、接头、外部障碍、运动载荷及安装误差来源，不能据此上电或放行。"
   },
   "synthetic_004_mm": {
     "P3x-wall": {
       "pair": [
         "C02"
       ],
-      "margin_mm": 0.075754,
+      "margin_mm": 0.043346,
       "counts": 13
     },
     "P3x-pair": {
@@ -108,14 +150,14 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": 0.03543,
+      "margin_mm": 0.056558,
       "counts": 78
     },
     "P4-wall": {
       "pair": [
         "AH4"
       ],
-      "margin_mm": 0.075038,
+      "margin_mm": 0.034633,
       "counts": 8
     },
     "P4-pair": {
@@ -123,14 +165,14 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": 0.03543,
+      "margin_mm": 0.056558,
       "counts": 28
     },
     "P5-wall": {
       "pair": [
         "AH4"
       ],
-      "margin_mm": 0.075038,
+      "margin_mm": 0.034633,
       "counts": 8
     },
     "P5-pair": {
@@ -138,7 +180,7 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": 0.03543,
+      "margin_mm": 0.056558,
       "counts": 28
     },
     "P6-wall": {
@@ -161,7 +203,7 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": 0.033814,
+      "margin_mm": 0.05496,
       "counts": 28
     },
     "K26Join": {
@@ -179,6 +221,46 @@
       ],
       "margin_mm": 0.27352,
       "counts": 45
+    },
+    "P3-space": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.054821,
+      "counts": 78
+    },
+    "P3-P4-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.056503,
+      "counts": 68
+    },
+    "P4-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.056531,
+      "counts": 28
+    },
+    "P4-P5-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.056531,
+      "counts": 28
+    },
+    "P5-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.056545,
+      "counts": 28
     }
   },
   "synthetic_006_mm": {
@@ -186,7 +268,7 @@
       "pair": [
         "C02"
       ],
-      "margin_mm": 0.075754,
+      "margin_mm": 0.023346,
       "counts": 13
     },
     "P3x-pair": {
@@ -194,14 +276,14 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": -0.00457,
+      "margin_mm": 0.016558,
       "counts": 78
     },
     "P4-wall": {
       "pair": [
-        "SL7"
+        "AH4"
       ],
-      "margin_mm": 0.055496,
+      "margin_mm": 0.014633,
       "counts": 8
     },
     "P4-pair": {
@@ -209,14 +291,14 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": -0.00457,
+      "margin_mm": 0.016558,
       "counts": 28
     },
     "P5-wall": {
       "pair": [
-        "SL7"
+        "AH4"
       ],
-      "margin_mm": 0.055496,
+      "margin_mm": 0.014633,
       "counts": 8
     },
     "P5-pair": {
@@ -224,22 +306,22 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": -0.00457,
+      "margin_mm": 0.016558,
       "counts": 28
     },
     "P6-wall": {
       "pair": [
-        "SL7"
+        "AH4"
       ],
-      "margin_mm": 0.090267,
+      "margin_mm": 0.08937,
       "counts": 8
     },
     "P6-pair": {
       "pair": [
-        "SL7",
-        "AH3"
+        "EM",
+        "SL7"
       ],
-      "margin_mm": 0.269014,
+      "margin_mm": 0.268731,
       "counts": 28
     },
     "K26Gaps": {
@@ -247,24 +329,444 @@
         "SL7",
         "AH3"
       ],
-      "margin_mm": -0.006187,
+      "margin_mm": 0.014961,
       "counts": 28
     },
     "K26Join": {
       "pair": [
-        "AH3",
+        "EM",
         "SL7"
       ],
-      "margin_mm": 0.218804,
+      "margin_mm": 0.218521,
       "counts": 80
     },
     "FanGap": {
       "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.23352,
+      "counts": 45
+    },
+    "P3-space": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.014822,
+      "counts": 78
+    },
+    "P3-P4-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.016503,
+      "counts": 68
+    },
+    "P4-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.016531,
+      "counts": 28
+    },
+    "P4-P5-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.016531,
+      "counts": 28
+    },
+    "P5-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.016546,
+      "counts": 28
+    }
+  },
+  "synthetic_008_mm": {
+    "P3x-wall": {
+      "pair": [
+        "C02"
+      ],
+      "margin_mm": 0.003346,
+      "counts": 13
+    },
+    "P3x-pair": {
+      "pair": [
         "SL7",
         "AH3"
       ],
-      "margin_mm": 0.2338,
+      "margin_mm": -0.023442,
+      "counts": 78
+    },
+    "P4-wall": {
+      "pair": [
+        "AH4"
+      ],
+      "margin_mm": -0.005367,
+      "counts": 8
+    },
+    "P4-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.023442,
+      "counts": 28
+    },
+    "P5-wall": {
+      "pair": [
+        "AH4"
+      ],
+      "margin_mm": -0.005367,
+      "counts": 8
+    },
+    "P5-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.023442,
+      "counts": 28
+    },
+    "P6-wall": {
+      "pair": [
+        "AH4"
+      ],
+      "margin_mm": 0.06937,
+      "counts": 8
+    },
+    "P6-pair": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.228731,
+      "counts": 28
+    },
+    "K26Gaps": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.025039,
+      "counts": 28
+    },
+    "K26Join": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.17852,
+      "counts": 80
+    },
+    "FanGap": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.193519,
       "counts": 45
+    },
+    "P3-space": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": -0.025179,
+      "counts": 78
+    },
+    "P3-P4-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": -0.023497,
+      "counts": 68
+    },
+    "P4-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": -0.023469,
+      "counts": 28
+    },
+    "P4-P5-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": -0.023469,
+      "counts": 28
+    },
+    "P5-space": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": -0.023455,
+      "counts": 28
+    }
+  },
+  "four_line_retest": {
+    "four_0.06": {
+      "P3x-wall": {
+        "pair": [
+          "C02"
+        ],
+        "margin_mm": 0.043346,
+        "counts": 13
+      },
+      "P3x-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.016558,
+        "counts": 78
+      },
+      "P4-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.015474,
+        "counts": 8
+      },
+      "P4-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.016558,
+        "counts": 28
+      },
+      "P5-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.015474,
+        "counts": 8
+      },
+      "P5-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.016558,
+        "counts": 28
+      },
+      "P6-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.090267,
+        "counts": 8
+      },
+      "P6-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.269014,
+        "counts": 28
+      },
+      "K26Gaps": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.014961,
+        "counts": 28
+      },
+      "K26Join": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.218804,
+        "counts": 80
+      },
+      "FanGap": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.2338,
+        "counts": 45
+      },
+      "P3-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016471,
+        "counts": 78
+      },
+      "P3-P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016503,
+        "counts": 68
+      },
+      "P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016531,
+        "counts": 28
+      },
+      "P4-P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016531,
+        "counts": 28
+      },
+      "P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.016546,
+        "counts": 28
+      }
+    },
+    "four_0.08": {
+      "P3x-wall": {
+        "pair": [
+          "C02"
+        ],
+        "margin_mm": 0.043346,
+        "counts": 13
+      },
+      "P3x-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": -0.023442,
+        "counts": 78
+      },
+      "P4-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": -0.004526,
+        "counts": 8
+      },
+      "P4-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": -0.023442,
+        "counts": 28
+      },
+      "P5-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": -0.004526,
+        "counts": 8
+      },
+      "P5-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": -0.023442,
+        "counts": 28
+      },
+      "P6-wall": {
+        "pair": [
+          "SL7"
+        ],
+        "margin_mm": 0.070267,
+        "counts": 8
+      },
+      "P6-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.229014,
+        "counts": 28
+      },
+      "K26Gaps": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": -0.025039,
+        "counts": 28
+      },
+      "K26Join": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": 0.178803,
+        "counts": 80
+      },
+      "FanGap": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.193799,
+        "counts": 45
+      },
+      "P3-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": -0.023529,
+        "counts": 78
+      },
+      "P3-P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": -0.023497,
+        "counts": 68
+      },
+      "P4-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": -0.023469,
+        "counts": 28
+      },
+      "P4-P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": -0.023469,
+        "counts": 28
+      },
+      "P5-space": {
+        "pair": [
+          "AH3",
+          "SL7"
+        ],
+        "margin_mm": -0.023455,
+        "counts": 28
+      }
     }
   },
   "stopped": [
@@ -300,7 +802,8 @@
     "OD AX-10",
     "OD QSL7",
     "OD QSL8",
-    "placement +/-0.06 mm",
+    "four placement +/-0.08 mm",
+    "all placement +/-0.08 mm",
     "duplicate field"
   ]
 }

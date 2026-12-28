@@ -72,13 +72,13 @@ def bounds():
     gap=14.;a=2.*lower*math.sin(gap/(2.*R))/gap
     assert gap<=ARC<math.pi*R and a*gap>max(A[k][2]for k in A)+2.
     minwall=min(8.4-norm(t[k][:2])-t[k][2]*.5 for t in (A,B)for k in A)
-    assert minwall>.414 and bend>55. and acc<.016
+    assert minwall>.374 and bend>55. and acc<.016
     pairs=[]
     for left,right in itertools.combinations(A,2):
         direct,w=closest(left,right)
         radius=(A[left][2]+A[right][2])*.5
         lower_gap=direct*a/np.hypot(a,h)-radius
-        assert lower_gap>.11,(left,right,lower_gap)
+        assert lower_gap>.134,(left,right,lower_gap)
         pairs.append([left,right,*np.round([direct-radius,w,lower_gap],6)])
     # Bore in A62Q and K26 spans u = -5.6..+5.6. At a given u and d the
     # radial offset of any point on the swept Ø16.8 bundle increases by at

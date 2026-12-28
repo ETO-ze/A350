@@ -18,12 +18,12 @@
   "join_pairs": 80,
   "join_gap_mm": 0.338531,
   "max_join_error_mm": 0.0,
-  "rim_mm": 0.415039,
-  "max_shift_mm": 1.485124,
-  "gap_mm": 0.113824,
-  "R_min_mm": 60.03848,
+  "rim_mm": 0.374633,
+  "max_shift_mm": 1.472487,
+  "gap_mm": 0.134971,
+  "R_min_mm": 60.08953,
   "bore_half_width_mm": 5.6,
   "radial_room_mm": 1.305224,
-  "speed_upper": 1.1189380979227235,
-  "acceleration_upper": 0.013660303730999784
+  "speed_upper": 1.118729150781715,
+  "acceleration_upper": 0.013648698533805856
 }

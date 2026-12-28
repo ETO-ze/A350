@@ -54,7 +54,7 @@
 | 要做的事 | 页码 | 原始文件 |
 |---|---|---|
 | 腕端离机试合 | 02–05 | [合装](Bench/Q1-Fit.step) · [分解](Bench/Q1-Exploded.step) · [装入方向](Bench/Approach.csv) · [工具](Bench/Access.csv) |
-| 台下穿线、分支与成形 | 06–08 | [穿台](../../wiring/Wrist/P0.csv) · [截面](../../wiring/Wrist/Sections.csv) · [退让](../../wiring/Wrist/Travel.csv) |
+| 台下穿线、分支与成形 | 06–08 | [穿台](../../wiring/Wrist/P0.csv) · [截面](../../wiring/Wrist/Sections.csv) · [退让](../../wiring/Wrist/Travel.csv) · [27 路测量](../../wiring/Wrist/#从穿台到夹口的整束样线) |
 | K26 夹口分线 | 09–14 | [209 处三维标位](../../wiring/Wrist/FanJig.csv) · [曲率与长度](../../wiring/Wrist/FanShape.csv) · [两两净距](../../wiring/Wrist/FanGap.csv) |
 | 六关节、腕端 14 芯和两种工具 | 15–18 | [唯一领料表](../../wiring/Wrist/Cut.csv) · [140 行领料记录](CutRecord.csv) · [针号和芯色](../../wiring/Wrist/Termination.csv) |
 | 按编号追线 | 19–32 | [273 行逐点表](Lines.csv) · [留底表](PointCheck.csv) · [柜装双端标](../../wiring/Cabinet/A350-Cabinet-Tags.pdf) · [数据检查](Lines.json) |

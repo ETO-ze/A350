@@ -1,0 +1,109 @@
+{
+  "scope": "Geometric calculation only. Round sections following nominal curves. No tap hardware, breakout beyond the centre projection, external obstacles, preload, compression, wear, fatigue or actual hose shape. P0 and P6 separately evaluated.",
+  "near_mm": 12.0,
+  "far_mm": 34.0,
+  "interface_each_mm": 27.0,
+  "pair_checks": 1028,
+  "desk_links": 421,
+  "limits": {
+    "P1": {
+      "pairs": 190,
+      "worst": [
+        "AX-03",
+        "AX-04",
+        0.367999,
+        0.367999
+      ],
+      "fold_back_mm": 4.435506,
+      "spin_rad_per_mm": 3.286891313818321e-08
+    },
+    "P1-P2": {
+      "pairs": 190,
+      "worst": [
+        "AX-03",
+        "AX-04",
+        0.367902,
+        0.367999
+      ],
+      "fold_back_mm": 3.930635,
+      "spin_rad_per_mm": 0.0006971399310638543
+    },
+    "P2": {
+      "pairs": 190,
+      "worst": [
+        "AX-05",
+        "AX-06",
+        0.168235,
+        0.168604
+      ],
+      "fold_back_mm": 3.930635,
+      "spin_rad_per_mm": 0.0006971399310638543
+    },
+    "P2-P3": {
+      "pairs": 153,
+      "worst": [
+        "AHUNLOCK",
+        "AX-05",
+        0.294888,
+        0.294892
+      ],
+      "fold_back_mm": 4.045608,
+      "spin_rad_per_mm": 0.0006971399310638543
+    },
+    "P3": {
+      "pairs": 153,
+      "worst": [
+        "EM",
+        "SL7",
+        0.134832,
+        0.13724
+      ],
+      "fold_back_mm": 3.769088,
+      "spin_rad_per_mm": 0.0006674271479501995
+    },
+    "P3-P4": {
+      "pairs": 68,
+      "worst": [
+        "AH3",
+        "SL7",
+        0.136514,
+        0.136558
+      ],
+      "fold_back_mm": 2.98063,
+      "spin_rad_per_mm": 0.0006674271479501995
+    },
+    "P4": {
+      "pairs": 28,
+      "worst": [
+        "AH3",
+        "SL7",
+        0.136542,
+        0.136558
+      ],
+      "fold_back_mm": 2.98063,
+      "spin_rad_per_mm": 0.0003962502563529331
+    },
+    "P4-P5": {
+      "pairs": 28,
+      "worst": [
+        "AH3",
+        "SL7",
+        0.136542,
+        0.136558
+      ],
+      "fold_back_mm": 2.98063,
+      "spin_rad_per_mm": 0.0003962502563529331
+    },
+    "P5": {
+      "pairs": 28,
+      "worst": [
+        "AH3",
+        "SL7",
+        0.136556,
+        0.136558
+      ],
+      "fold_back_mm": 3.111635,
+      "spin_rad_per_mm": 1.3685849883499797e-06
+    }
+  }
+}

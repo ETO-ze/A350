@@ -55,7 +55,9 @@ def track(tag,q,r,n,*,route=flex.paths):
     err=math.degrees(math.atan2(-H[-1]@M[:,j],N[-1]@M[:,j]))
     mid=CLOCK[tag][3]
     residual=(err-mid+180)%360-180
-    phase=math.radians(CLOCK[tag][-1]+mid)+np.radians(residual)*s/s[-1]
+    # Keep the last 205 mm co-clocked with the K26 trial piece.
+    fraction=np.minimum(1.,s/(s[-1]-(205. if tag=='P5'else 0.)))
+    phase=math.radians(CLOCK[tag][-1]+mid)+np.radians(residual)*fraction
     # Positive angle rotates H to N in this right-handed transverse frame.
     ca,sa=np.cos(phase)[:,None],np.sin(phase)[:,None]
     U,V=H*ca+N*sa,N*ca-H*sa
