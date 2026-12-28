@@ -1,6 +1,6 @@
 # A350 Drive · 六轴接线与装配
 
-[整站 STEP 压缩包](A350-Drive.step.zip) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)
+[整站 STEP 压缩包](A350-Drive.step.zip) · [整站动画源工程](../../blender/A350-Drive.blend) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)
 
 在 Q1-C 的装配基准上，Drive 将六个电机的外部引线分别画到插头尾套面。主干从柜端穿过台面，经底座、肩、肘和前臂到达腕部。夹具为有盖六槽盒 C6，T1 在取料点上方 32 mm。**这是断能试配和询价用的数字总装。** M01 只标轴线，T13 两侧各 0.35 为计算示例。快换体、压接内部、动力保护和实际摆动仍要用供方资料及样机验证。
 
@@ -27,6 +27,22 @@
 4. [Y22](../../wiring/Taps/Y22/) 换装 K16Y，保留 K15 和两颗 M3×30。两极分槽，固定段沿前臂接 M5，核 RT2。三根活动段从外侧接 M6，按五个 J5 姿态逐根核对。
 5. 从 S2.J14 和 J16 对照两条 CAN 总线。两路分别在 M3 和 M5 核对末端，M6 是支线。核查实际内置终端、插头针脚和分接压点。支线从三通到收发器的项目上限为 300，外部长度见 [Spurs.csv](Spurs.csv)。剩余长度还须容纳尾套、端子和电机内部布线。
 6. 把实际切长、尾量和工装规格写入 [CutRecord.csv 的副本](CutRecord.csv)。在支具上核完每根活动线的两端，检查压点、标记、应力释放、拉脱、通断和隔离。保留现场接线与保护功能的独立测试记录。
+
+## 六轴联动回放
+
+在 [Blender 工程](../../blender/)中选择 Full cycle，相机贯穿取 T1、搬运六槽盒、归还 T1、取 T2、转移薄片和回位。每个整数帧对应 `simulation/data/cycle.csv` 的第 `4 × (帧号 − 1)` 个 tick，从 0 计数。最后一帧的动作时刻为 108.96 s。
+
+[角度取样](Sampling.json)覆盖 691 个角度键，俯仰和翻转交替时分开处理。[播放偏差](Playback.csv)按 10,897 个时刻核对 130 项交接与 18 个尾套入线位置。单芯接到成对护套时保留设计偏心，同时查两芯中点。[独立重开](Blender.json)在 2,725 帧中逐个量取 118 段曲线的截面。检查动画位置时采用插值后的控制点，做线仍用各分接目录的 Knots、Shape、Jig 与本目录下的 Cut。C01-B 现在止于 P1，退让预算保留旧版较大值。
+
+在完整工程环境的独立副本按 [Q1-C 的重建步骤](../Q1C/)生成机架、台下引线和 Q1C 的 Track、Rig、C6 数据后，执行下列命令。重新渲染插图可再运行 `blender/drive_frames.py -- plates`。
+
+~~~sh
+python -m engineering.drive_pose
+python -m engineering.drive_stage
+python -m engineering.drive_match
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/drive_scene.py -- write skip
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P blender/drive_readback.py
+~~~
 
 ## 与 Q1-C 相比，五对线需要加长
 

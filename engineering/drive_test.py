@@ -38,8 +38,25 @@ class DriveTests(unittest.TestCase):
         self.assertEqual([a[:5]+a[6:]for a in old],[a[:5]+a[6:]for a in new])
         self.assertEqual({a[0]:a[1]for a in wires.read(P/'CutRecord.csv')},{k:r[8]for k,r in stock.items()})
         self.assertEqual({u[0]for u in wires.read(P/'Travel.csv')if u[-2]!=u[-1]},{'AX-12','C01-C'})
+        self.assertEqual({r[0]:r[1]for r in wires.read(P/'Travel.csv')if r[0].startswith('C01-')},
+                         {'C01-B':'P1','C01-C':'P2 P3'})
         self.assertEqual(len(wires.read(P/'Joins.csv')),29)
         self.assertEqual(len(wires.read(P/'Pairs.csv')),1485)
+    def test_animation(self):
+        m=json.loads((P/'Blender.json').read_bytes())
+        with (ROOT/'blender'/m['file']).open('rb')as f:
+            self.assertEqual(hashlib.file_digest(f,'sha256').hexdigest(),m['sha256'])
+        self.assertEqual((m['native_keys'],m['fittings'],m['curves'],m['evaluated_frames']),(85,37,118,2725))
+        for k in ('centre_mm_line_tick','radius_mm_line_tick'):self.assertLess(m[k][0],.001)
+        a=json.loads((P/'Sampling.json').read_bytes())
+        self.assertEqual([r['axis']for r in a['charts']],list(range(1,7)))
+        for c in a['charts']:
+            self.assertLessEqual(c['control_mid_mm'],.01)
+            self.assertLess(c['fit_sample_mm'],.001)
+        rows=wires.read(P/'Playback.csv')
+        self.assertEqual(Counter(r[0]for r in rows),{'交接':130,'尾套':18})
+        self.assertLess(max(float(r[-1])for r in rows),.02)
+        self.assertEqual({s[2]for s in rows if s[0]=='尾套'},{'M'+str(i)for i in range(1,7)})
     def test_topology(self):
         for i,order in [(14,['M1','M2D','M3']),(16,['M4','M5','M6'])]:
             for j,mark in [(1,'H'),(2,'L')]:

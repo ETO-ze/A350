@@ -1,6 +1,13 @@
 # Blender 工程
 
-**新制全站** 打开 [A350-Q1C.blend](A350-Q1C.blend)。钢架、双柜、穿台导向、22 条 P0、六条随动路径、十条腕端分线和 C6 统一在同一工程。设 25 fps，1–2725 帧。保存时位于第 1017 帧，回到第 1 帧从观察位开始。31 个相机中的 Q1Cell、Q1Bench、Q1Wrist、Q1Fan、Q1Camera、Q1Carrier、Q1Comb、Q1Rear 为新工位细节。[独立重开记录](A350-Q1C-Checks.json) · [STEP 对照与尺寸界限](../assembly/Q1C/)。
+**整站与六轴接线**　直接打开 [A350-Drive.blend](A350-Drive.blend)，按空格播放。初始画面在第 948 帧，T1 带着 C6 跨过台面。回第 1 帧从观察位开始。保存的 Full cycle 相机按原节拍切换 26 个镜头，25 fps，共 2,725 帧。播放不需要脚本和联网。
+
+- 在集合 `Individual drive conductors` 中选择 P1 至 P5，分别跟踪腰部回环到腕端的 75 段线。Y11、Y12、M3、Y21、Y22 包含 37 个安装实体和 43 段外部引线。用对象属性 `line_id`、`OD_mm`、`fitting` 定位线名、外径和安装件。
+- 85 段线用原生形态键跟随关节，S21 支座跟随主束，其他固定段跟随所属夹座。P3 的俯仰和翻转分开插值，避免两段动作接替时跳到无关姿态。形态键只涵盖本动作，改轨迹时需要重新求解。
+- 想查看单个工位可选固定相机。第 876 帧对应 DriveBase、DriveShoulder、DriveRoll、DriveWrist 和 DriveTool 的取景位置。第 948 帧适合 DriveHero。相关纸图、CAD 和线长见[六轴工位](../assembly/Drive/)。
+- [重开网格记录](../assembly/Drive/Blender.json)核对每个整数帧的线缆截面和相机。[逐项位置核对](../assembly/Drive/Playback.csv)在 100 Hz 的轨迹上检查接头偏心、端面与尾套。它们只说明数字场景的还原情况。有效外径、疲劳、干涉和接头工艺仍按试装记录确认。
+
+**早期 Q1-C 全站** 打开 [A350-Q1C.blend](A350-Q1C.blend)。钢架、双柜、穿台导向、22 条 P0、六条随动路径、十条腕端分线和 C6 统一在同一工程。设 25 fps，1–2725 帧。保存时位于第 1017 帧，回到第 1 帧从观察位开始。31 个相机中的 Q1Cell、Q1Bench、Q1Wrist、Q1Fan、Q1Camera、Q1Carrier、Q1Comb、Q1Rear 为新工位细节。[独立重开记录](A350-Q1C-Checks.json) · [STEP 对照与尺寸界限](../assembly/Q1C/)。
 
 **底座双槽与分线**　[A350-Y11.blend](A350-Y11.blend) 在 395 帧内切换 8 个镜头。第 1 帧看拆开的 H、L，第 30 帧看分解图，第 81 帧看定位柱。第 131 帧起两侧分次旋入，第 304 帧看 M1 和 K03，第 345 帧看主线合盖。两螺钉按每转 0.5 mm 进入，实际螺纹、接触力和穿线手势省略，成套线束通过不同视图显示。[重开检查](A350-Y11-Checks.json) · [影片](../simulation/A350-Y11.mp4) · [加工、接线与下料](../wiring/Taps/Y11/)
 
@@ -10,7 +17,7 @@
 |---|---|
 | ![台面至腕部](../docs/images/StrandArm.png) | ![全长主线](../docs/images/StrandOnly.png) |
 
-[六槽盒装配工程](A350-C6.blend)与[装盒影片](../simulation/A350-C6.mp4)单列拆装、装载和吊起。其余早期文件供查看共同工序，外形与线束以 Q1-C 为准。
+[六槽盒装配工程](A350-C6.blend)与[装盒影片](../simulation/A350-C6.mp4)单列拆装、装载和吊起。其余早期文件供查看共同工序，现行外部引线和安装件取 Drive。
 
 ![机械臂与腕部布线](../docs/images/Arm.png)
 

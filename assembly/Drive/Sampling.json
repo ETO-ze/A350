@@ -1,0 +1,64 @@
+{
+  "reference_mm": 1.945e-07,
+  "samples": 10897,
+  "cubic_points": 592075,
+  "charts": [
+    {
+      "axis": 1,
+      "low": -102.66506376504238,
+      "high": 115.7007407595829,
+      "poses": 223,
+      "midpoints": 222,
+      "control_mid_mm": 0.00461804,
+      "fit_sample_mm": 4.159e-05
+    },
+    {
+      "axis": 2,
+      "low": 61.63679702677031,
+      "high": 87.25193439873085,
+      "poses": 19,
+      "midpoints": 18,
+      "control_mid_mm": 0.00859443,
+      "fit_sample_mm": 6.351e-05
+    },
+    {
+      "axis": 3,
+      "low": -105.17887350771157,
+      "high": -53.194021809087296,
+      "poses": 84,
+      "midpoints": 83,
+      "control_mid_mm": 0.00826286,
+      "fit_sample_mm": 0.00010217
+    },
+    {
+      "axis": 4,
+      "low": -12.0,
+      "high": 20.0,
+      "poses": 44,
+      "midpoints": 43,
+      "control_mid_mm": 0.00997992,
+      "fit_sample_mm": 0.00010565
+    },
+    {
+      "axis": 5,
+      "low": -104.42422081325569,
+      "high": -52.88329436451474,
+      "poses": 98,
+      "midpoints": 97,
+      "control_mid_mm": 0.00999135,
+      "fit_sample_mm": 6.899e-05
+    },
+    {
+      "axis": 6,
+      "low": -115.7007407595829,
+      "high": 102.66506376504238,
+      "poses": 223,
+      "midpoints": 222,
+      "control_mid_mm": 0.00348399,
+      "fit_sample_mm": 0.00011714
+    }
+  ],
+  "control_mid": "per accepted interpolation interval, control polygon mid-angle deviation in mm",
+  "fit_sample": "cubic vs analytical trunk centre at 7 samples per segment plus endpoint, for keys and their mid-angles",
+  "scope": "Viewport approximation. This file is not used to specify cuts or demonstrate clearance."
+}

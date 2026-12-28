@@ -49,7 +49,10 @@ def slip():
     tr=[];service=[];aux={}
     for k,(name,tags,base,excursion,target)in prev.items():
         travel=plus(max(float(excursion),sweep[k]))
-        tr.append([k,tags,float(excursion),travel,int(target),max(int(target),ceil5(travel+3.))])
+        # The installed C01-B now stops on P1. Still retain the older P2
+        # excursion in the conservative numerical budget, not in its route.
+        path='P1'if k=='C01-B'else tags
+        tr.append([k,path,float(excursion),travel,int(target),max(int(target),ceil5(travel+3.))])
         if k not in SERVICE:continue
         b=BASIS[k]
         orig=float(b[6])

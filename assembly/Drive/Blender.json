@@ -1,0 +1,25 @@
+{
+  "file": "A350-Drive.blend",
+  "sha256": "4c58314f40523e5e34e94bb78e22cc01f407e78ffcf7b4a9ddd74d228e8f2835",
+  "blender": "5.0.1",
+  "autoexec": false,
+  "objects": 2782,
+  "native_keys": 85,
+  "curves": 118,
+  "fittings": 37,
+  "camera_max_mm": 0.00035570153810009046,
+  "aim_max_mm": 0.0014287963758202668,
+  "evaluated_frames": 2725,
+  "readback_rings": 59290550,
+  "centre_mm_line_tick": [
+    0.00010809514514791848,
+    "P5/AH5",
+    8784
+  ],
+  "radius_mm_line_tick": [
+    1.7408354735515275e-05,
+    "P3/AH3",
+    7704
+  ],
+  "scope": "Saved scene. Ring centroids and radii of evaluated Drive Beziers at each frame in world space vs playback tables. No physical wire clearance or fatigue inference."
+}
