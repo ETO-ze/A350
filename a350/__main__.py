@@ -28,6 +28,8 @@ def parse(argv=None):
     wire_command(commands)
     from .wristfit import command as wrist_command
     wrist_command(commands)
+    from . import continuity
+    continuity.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -96,6 +98,11 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='loom-check':
+        from . import continuity
+        d=continuity.run(a)
+        dump(d)
+        return 2 if d['status']=='hold' else 0
     elif k=='weigh':
         from . import beamcheck
         d=beamcheck.run(a)

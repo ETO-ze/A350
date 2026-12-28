@@ -1,0 +1,16 @@
+{
+ "source_step_sha256": "ca67524d96032a18c6fd4582c920275517468cf44bc99dd0d005abfc971ac01f",
+ "blender": "5.0.1",
+ "solids": 28,
+ "frames_checked": [
+  1,
+  36,
+  61,
+  77,
+  96,
+  120
+ ],
+ "packed_maps": 6,
+ "max_mesh_bound_deviation_mm": 0.00157,
+ "purpose": "Exploded and assembled bench views only"
+}

@@ -41,6 +41,8 @@
 
 ## 2　六轴插头与总线
 
+压合前可按 [MT4 端标和散线表](../../hardware/MT4/Test/) 核对 34 条线。压合后用 [MT4 无源核线板](../../hardware/MT4/) 检查从全部设备拆下的样束。下文的约 60 Ω 对应两端均有终端的完整断电总线，拆下的样束按实际保留的终端另测。
+
 | 轴 | 关节 | 供电端 | CAN 连接 | 地址 |
 |---|---|---|---|---:|
 | 1 底座 | RS00 | M1 | C01-S1 从 Y11 分出 | 1 |
@@ -56,8 +58,8 @@
 - **C02**　S2 J16 → Y21 → Y22 → M5。Y21 支线接 M4，Y22 支线接 M6。M5 线长大于 M6，终端放在 M5。总线起点 J17 选通。
 - **线对**　J14、J16 的 1 为 H 白、2 为 L 蓝、3 为信号参考黑。每处分接用 H 三通、L 三通，分开放在受支撑的直段并绝缘。Y 表示线束分接位置，不能用三路等长星形集线器。两端各一只 120 Ω，断电复核 H–L 约 60 Ω。支线含插头和板内长度目标小于 300 mm，依据 [TI SLLA486C 第 13 节](https://www.ti.com/lit/an/slla486c/slla486c.pdf)。禁止在已内置终端的关节上重复并联。
 - **采购**　总线柔性段按 120 Ω、24 AWG 绞对、绝缘外径每芯不超过 1.20、支持活动半径 ≤24 mm 向线束厂询样。压接段按端子要求选线。现场用示波器检查支线反射与共模。普通成品 CAN 拖链线未必适用。例如 [LAPP 2170272](https://imager.lapp.com/e/lapp/092MMD9rkW8C16hqIZ9OaQ~~/DB2170272EN.pdf) 的外径 6.5 mm，持续弯曲半径为外径 15 倍，无法直接塞入这套走线。
-- **插头**　下面的方向全按直视电机上的插座，线束端须按针号核线。RS00、RS06 拟选 [XT30(2+2)-F.G.B](https://datasheet.lcsc.com/datasheet/pdf/8a36c80ffc29e926cf78cd59e3e4c412.pdf?productCode=C19268028)。按手册图，信号对在右，定位槽在下，功率左正右负，信号上 L 下 H。RS05 的尾套位置按原厂 STEP，所用手册没有同等清晰的针位图。**M6 必须用配套线和供应商针号图逐针复测后再接电。**
-- **RS03**　独立 XT30UW-F.G.B 和 GH 1.25 两芯。电机插座斜边朝左时左负右正。信号座主键在上时左 H 右 L。GH 候选为 [GHR-02V-S、SSHL-002T-P0.2](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf)，用 26 AWG，绝缘外径 0.76–1.00。实际插头须与厂家线束试配。具体图见 [RobStride 原始资料](https://github.com/RobStride/Product_Information/tree/500f0ff470bcde4050efdabd37adabc5b977c3c9/Product%20Literature/CAN2.0) 的 RS00、03 手册 PDF 第 10 页及 RS06 第 11 页。现场不得按颜色或插头外观猜极性。
+- **插头**　下面的方向全按直视电机上的插座，线束端须按针号核线。RS00、RS06 和 RS05 拟选 [XT30(2+2)-F.G.B](https://datasheet.lcsc.com/datasheet/pdf/8a36c80ffc29e926cf78cd59e3e4c412.pdf?productCode=C19268028)。按手册图，信号对在右，定位槽在下，功率左正右负，信号上 L 下 H。M6 的尾套按原厂 STEP，针位见 [RS05 中文手册 261023，PDF 第 11 页](https://github.com/RobStride/Product_Information/blob/500f0ff470bcde4050efdabd37adabc5b977c3c9/%E4%BA%A7%E5%93%81%E8%B5%84%E6%96%99/CAN2.0/RS05/RS05%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6261023.pdf#page=11)（印刷页 10，§2.1 上方）。**直视线端母头时左右会反转。六轴均须用配套线和供应商针号图断电逐针复测。**
+- **RS03**　独立 XT30UW-F.G.B 和 GH 1.25 两芯。电机插座斜边朝左时左负右正。信号座主键在上时左 H 右 L。GH 候选为 [GHR-02V-S、SSHL-002T-P0.2](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf)，用 26 AWG，绝缘外径 0.76–1.00。实际插头须与厂家线束试配。其余插座图见 261023 中文手册的 [RS00 第 10 页](https://github.com/RobStride/Product_Information/blob/500f0ff470bcde4050efdabd37adabc5b977c3c9/%E4%BA%A7%E5%93%81%E8%B5%84%E6%96%99/CAN2.0/RS00/RS00%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6261023.pdf#page=10)、[RS03 第 10 页](https://github.com/RobStride/Product_Information/blob/500f0ff470bcde4050efdabd37adabc5b977c3c9/%E4%BA%A7%E5%93%81%E8%B5%84%E6%96%99/CAN2.0/RS03/RS03%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6261023.pdf#page=10)、[RS06 第 11 页](https://github.com/RobStride/Product_Information/blob/500f0ff470bcde4050efdabd37adabc5b977c3c9/%E4%BA%A7%E5%93%81%E8%B5%84%E6%96%99/CAN2.0/RS06/RS06%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6261023.pdf#page=11)（均为 PDF 页码）。RS03 的 §2.4 将电源和 CAN 合并列为四个功能编号，不能直接用作两个独立插座的焊盘号。现场不得按颜色或插头外观猜极性。
 
 ## 3　腕部接管
 

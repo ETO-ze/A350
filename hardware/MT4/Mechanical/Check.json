@@ -1,0 +1,71 @@
+{
+ "revision": "MT4-01",
+ "purpose": "isolated harness check only",
+ "physical_fit": false,
+ "simplified": [
+  "socket interiors and contacts",
+  "all threaded interfaces",
+  "labels",
+  "solder and leads"
+ ],
+ "pcb": [
+  72.0,
+  48.0,
+  1.6
+ ],
+ "base_mm": [
+  78.0,
+  62.0,
+  11.2
+ ],
+ "deck_mm": 11.2,
+ "gauge_envelope_depth_mm": 2.4,
+ "closest_pad_gap_mm": 1.05,
+ "tool_head_OD_mm": 5.5,
+ "nominal_screw_tip_above_table_mm": 1.3,
+ "nut_engagement_surplus_mm": 0.9,
+ "mesh_watertight": true,
+ "mesh_triangles": 5588,
+ "mesh_volume_mm3": 30303.3201,
+ "solid_volume_mm3": 30309.7053,
+ "base_mass_solid_PETG_g": 38.493,
+ "checks": {
+  "combinations": 378,
+  "boolean_checks": 41,
+  "intersections": 0
+ },
+ "step_reread": [
+  [
+   "MTB.step",
+   1,
+   1,
+   30309.705,
+   30309.705,
+   "PASS"
+  ],
+  [
+   "MT4-A.step",
+   20,
+   20,
+   36994.48,
+   36994.48,
+   "PASS"
+  ],
+  [
+   "MT4-B.step",
+   23,
+   23,
+   36989.723,
+   36989.723,
+   "PASS"
+  ],
+  [
+   "MT4-AB.step",
+   28,
+   28,
+   37345.599,
+   37345.599,
+   "PASS"
+  ]
+ ]
+}

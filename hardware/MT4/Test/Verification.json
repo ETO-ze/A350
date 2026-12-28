@@ -1,0 +1,367 @@
+{
+ "scope": "Synthetic passive graph. Distinct classes tested separately, bare loom only. Neither contact quality nor insulation inferred.",
+ "example_templates": {
+  "loose-base": [
+   50,
+   {
+    "wire": 34,
+    "open": 16
+   },
+   "loose-base-4644b05d286da8"
+  ],
+  "loose-full": [
+   2278,
+   {
+    "open": 2244,
+    "wire": 34
+   },
+   "loose-full-4644b05d286da8"
+  ],
+  "bare-base": [
+   179,
+   {
+    "wire": 26,
+    "open": 153
+   },
+   "bare-base-4644b05d286da8"
+  ],
+  "bare-full": [
+   946,
+   {
+    "open": 908,
+    "wire": 38
+   },
+   "bare-full-4644b05d286da8"
+  ],
+  "rt1-base": [
+   179,
+   {
+    "wire": 26,
+    "open": 152,
+    "rt1": 1
+   },
+   "rt1-base-4644b05d286da8"
+  ],
+  "rt1-full": [
+   946,
+   {
+    "open": 892,
+    "wire": 38,
+    "rt1": 16
+   },
+   "rt1-full-4644b05d286da8"
+  ],
+  "rt2-base": [
+   179,
+   {
+    "wire": 26,
+    "open": 152,
+    "rt2": 1
+   },
+   "rt2-base-4644b05d286da8"
+  ],
+  "rt2-full": [
+   946,
+   {
+    "open": 892,
+    "wire": 38,
+    "rt2": 16
+   },
+   "rt2-full-4644b05d286da8"
+  ],
+  "both-base": [
+   179,
+   {
+    "wire": 26,
+    "open": 151,
+    "rt1": 1,
+    "rt2": 1
+   },
+   "both-base-4644b05d286da8"
+  ],
+  "both-full": [
+   946,
+   {
+    "open": 876,
+    "wire": 38,
+    "rt1": 16,
+    "rt2": 16
+   },
+   "both-full-4644b05d286da8"
+  ],
+  "A-base": [
+   10,
+   {
+    "wire": 4,
+    "open": 6
+   },
+   "A-base-4644b05d286da8"
+  ],
+  "A-full": [
+   28,
+   {
+    "open": 24,
+    "wire": 4
+   },
+   "A-full-4644b05d286da8"
+  ],
+  "B-base": [
+   10,
+   {
+    "wire": 4,
+    "open": 6
+   },
+   "B-base-4644b05d286da8"
+  ],
+  "B-full": [
+   28,
+   {
+    "open": 24,
+    "wire": 4
+   },
+   "B-full-4644b05d286da8"
+  ],
+  "AB-base": [
+   36,
+   {
+    "wire": 8,
+    "open": 28
+   },
+   "AB-base-4644b05d286da8"
+  ],
+  "AB-full": [
+   120,
+   {
+    "open": 112,
+    "wire": 8
+   },
+   "AB-full-4644b05d286da8"
+  ]
+ },
+ "graph": {
+  "nodes": 52,
+  "touch_points": 44,
+  "conductors": 34,
+  "connected_sets": 18,
+  "single_open": 34,
+  "hard_bridge_different_sets": 1252,
+  "transposed_endpoints_different_sets": 908,
+  "missed_in_above_three_classes": 0,
+  "same_set_transpositions_indistinguishable": 38,
+  "min_mismatch_rows": [
+   1,
+   1,
+   2
+  ]
+ },
+ "rejections": 51,
+ "invalid_or_held": [
+  [
+   "ZERO0 .31",
+   "hold"
+  ],
+  [
+   "ZERO1 1.11",
+   "hold"
+  ],
+  [
+   "U1 0",
+   "hold"
+  ],
+  [
+   "U1 .21",
+   "hold"
+  ],
+  [
+   "U2 2.1",
+   "hold"
+  ],
+  [
+   "U3 -1",
+   "input_rejected"
+  ],
+  [
+   "OPEN0 0",
+   "hold"
+  ],
+  [
+   "OPEN1 0.1",
+   "hold"
+  ],
+  [
+   "OLMIN 200",
+   "hold"
+  ],
+  [
+   "SAFE NO",
+   "hold"
+  ],
+  [
+   "FIX NO",
+   "hold"
+  ],
+  [
+   "CHECK1 121.3",
+   "hold"
+  ],
+  [
+   "CHECK0 0",
+   "hold"
+  ],
+  [
+   "STD 122",
+   "hold"
+  ],
+  [
+   "LOT ",
+   "hold"
+  ],
+  [
+   "P001 OL",
+   "hold"
+  ],
+  [
+   "P001 1.02",
+   "hold"
+  ],
+  [
+   "P001 =1+1",
+   "input_rejected"
+  ],
+  [
+   "P001 nan",
+   "input_rejected"
+  ],
+  [
+   "P001 1e1",
+   "input_rejected"
+  ],
+  [
+   "P001 ",
+   "hold"
+  ],
+  [
+   "dropped row",
+   "input_rejected"
+  ],
+  [
+   "duplicate row",
+   "input_rejected"
+  ],
+  [
+   "swapped fixed id",
+   "input_rejected"
+  ],
+  [
+   "swapped label",
+   "input_rejected"
+  ],
+  [
+   "wrong template mode",
+   "input_rejected"
+  ],
+  [
+   "bridge FM1.2 VM0.2",
+   "hold"
+  ],
+  [
+   "bridge S2.J14.1 S2.J14.2",
+   "hold"
+  ],
+  [
+   "bridge S2.J14.3 S2.J16.3",
+   "hold"
+  ],
+  [
+   "bridge S2.J14.1 S2.J16.1",
+   "hold"
+  ],
+  [
+   "bridge S2.J14.1 VM0.6",
+   "hold"
+  ],
+  [
+   "termination rt1 60",
+   "hold"
+  ],
+  [
+   "termination rt1 OL",
+   "hold"
+  ],
+  [
+   "termination rt1 0.19",
+   "hold"
+  ],
+  [
+   "termination rt1 114.8",
+   "hold"
+  ],
+  [
+   "termination rt1 125.1",
+   "hold"
+  ],
+  [
+   "termination rt2 60",
+   "hold"
+  ],
+  [
+   "termination rt2 OL",
+   "hold"
+  ],
+  [
+   "termination rt2 0.19",
+   "hold"
+  ],
+  [
+   "termination rt2 114.8",
+   "hold"
+  ],
+  [
+   "termination rt2 125.1",
+   "hold"
+  ],
+  [
+   "broken upstream",
+   "hold"
+  ],
+  [
+   "broken last",
+   "hold"
+  ],
+  [
+   "reference joined",
+   "hold"
+  ],
+  [
+   "mixed H and L",
+   "hold"
+  ],
+  [
+   "motor negative joined",
+   "hold"
+  ],
+  [
+   "transposition M6.H M6.L",
+   "hold"
+  ],
+  [
+   "transposition M2V.GND M2V.VBAT+",
+   "hold"
+  ],
+  [
+   "transposition M1.GND M3.GND",
+   "hold"
+  ],
+  [
+   "pre-splice open",
+   "hold"
+  ],
+  [
+   "pre-splice pair bridge",
+   "hold"
+  ]
+ ],
+ "physical_samples": 0,
+ "enable_power": false,
+ "enable_motion": false
+}

@@ -1,0 +1,4 @@
+﻿Ref,MPN,Manufacturer,LCSC,Mount,A,B,AB,Six_cards,Unit_CNY,Price_basis,Note,Drawing
+J1,XT30PB(2+2)-M,AMASS,C3040128,THT,1,0,1,5,2.13,商城快照,A，槽朝下，信号在右,https://datasheet.lcsc.com/datasheet/pdf/5f1674fd1db09ec4f5157c5e261dbc08.pdf?productCode=C3040128
+J2,XT30AW-M.G.Y,AMASS,C19268026,THT,0,1,1,1,4.0,预留,B，带锁，斜边在左，+ 在右,https://www.china-amass.com/public/upload/20240530/36ee77aa0c19633134b5fdf5179c5a85.pdf
+J3,BM02B-GHS-TBT(LF)(SN),JST,C161690,SMT,0,1,1,1,0.5382,商城快照,B，锁扣朝上，编号 1 左下,https://datasheet.lcsc.com/datasheet/pdf/6c69dfd9744c15167b2bdb9469440f45.pdf?productCode=C161690

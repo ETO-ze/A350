@@ -1,0 +1,75 @@
+{
+ "outline_mm": [
+  72.0,
+  48.0
+ ],
+ "plated": {
+  "1.9": 4,
+  "1.2": 2,
+  "1.1": 8
+ },
+ "NPTH": 4,
+ "duplicate_via_drill_subset": 0,
+ "layers": {
+  "GTL": {
+   "regions": 14,
+   "min_ring_mm": 0.25,
+   "exposed_mm2": 174.668,
+   "min_gap_mm": 0.3,
+   "mount_clearance_mm": 7.4021
+  },
+  "GBL": {
+   "regions": 10,
+   "min_ring_mm": 0.25,
+   "exposed_mm2": 167.107,
+   "min_gap_mm": 0.3,
+   "mount_clearance_mm": 7.4021
+  }
+ },
+ "mask_and_paste": {
+  "GTS": {
+   "count": 22,
+   "min_gap_mm": 0.2238,
+   "silk_clearance_mm": 0.2894,
+   "silk_under_0.12_mm": []
+  },
+  "GBS": {
+   "count": 18,
+   "min_gap_mm": 0.2238,
+   "silk_clearance_mm": 0.6469,
+   "silk_under_0.12_mm": []
+  },
+  "GTP": {
+   "count": 4,
+   "min_gap_mm": 0.6
+  }
+ },
+ "nets": 8,
+ "opens": [],
+ "shorts": [],
+ "islands": [],
+ "native_version": "4.1.128",
+ "symbols": 5,
+ "components_both_banks": 3,
+ "pins": 18,
+ "ipc_pins": 18,
+ "via_count": 0,
+ "paths": 8,
+ "copper_segments": 26,
+ "layers_signal": 2,
+ "saved_and_reopened": true,
+ "erc_issues": 0,
+ "drc_issues": 0,
+ "unconnected": 0,
+ "fab_zip_sha256": "8be0052a348607c68f1bdbd6564164de6cebfc016e9d22aaa3a6b16295d2d89c",
+ "sources_sha256": {
+  "A350-MT4.eprj3": "26219dd0be154e4c3ff69b296e464423b8a862176903fa73e51af63af16cb4d7",
+  "pcb/PCB1.epcb2": "a94ed05fd5bddaa43a1c97541c9d27435a4398ef8402d8c9ff02d9d36f8437ea",
+  "sch/MT4/MT4.ecfg": "016ed02f19008f0468d7c7b224f8c84475efaf032033c3d547d46c24e1078319",
+  "sch/MT4/MT4.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sch/MT4/Probes.esch2": "b35b629ee15134a0cf32d55cc2dd84aa5e4cdaa4308d696a001e99d90143b7e3"
+ },
+ "exposed_copper_mm2": 341.775,
+ "nominal_walls_mm2": 94.499,
+ "one_face_equivalent_percent": 12.624
+}
