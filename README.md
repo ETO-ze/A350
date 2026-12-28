@@ -8,7 +8,9 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 **新制从这里开始**　[装配次序](assembly/Q1C/) · [腕部试装与逐点接线册](assembly/Q1C/A350-Q1C.pdf) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [主线试配与实测表](wiring/Wrist/A350-Strands.pdf) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
 
-**按线追到第一轴**　[带独立主线和底座分接的整站 STEP](assembly/Routing/A350-Routing.step.zip)已经合入 22 根主线与第一轴新分接座。查看 [Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf)或[带字幕的装配短片](simulation/#第一轴分接装配)，按[增减料单](wiring/Taps/Y11/Extras.csv)做一套断能样件。在仓库根运行 `python -m a350 fit-tap --design` 查分线尺寸和毛坯余量。量表与接线说明在 [Y11](wiring/Taps/Y11/)，其余电机分支仍为包络。
+**按线追到第一轴**　[带独立主线和底座分接的整站 STEP](assembly/Routing/A350-Routing.step.zip)已经合入 22 根主线与第一轴新分接座。查看 [Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf)或[带字幕的装配短片](simulation/#第一轴分接装配)，按[增减料单](wiring/Taps/Y11/Extras.csv)做一套断能样件。在仓库根运行 `python -m a350 fit-tap --design` 查分线尺寸和毛坯余量。量表与接线说明在 [Y11](wiring/Taps/Y11/)。
+
+**从底座到肘部**　[第一条总线的 16 根接线与备料](wiring/Taps/Bus1/)包含肩部 Y12 的[新夹座与分线](wiring/Taps/Y12/)和第三轴的[终端尾线](wiring/Taps/M3/)。按此版试做，C01-S2 和 C01-C 毛坯分别取 195、585 mm，覆盖 Q1-C 旧尺寸。M4 至 M6 在 Routing 整站中仍用占位线束。
 
 [整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,967 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
 

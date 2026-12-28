@@ -1,0 +1,20 @@
+{
+  "frames": 78702,
+  "different": 27641,
+  "with_integer": 27700,
+  "batch_sha": "7546c4ddd1f4b30787bf6988eb6436e6cc0563cb7a72c68ed7bd6fe5ba045b2a",
+  "hold_mm": 91.2,
+  "ramp_mm": 24.0,
+  "min_straight_to_mm": 91.496095,
+  "linear_reference_deg_mm": -0.00615732734,
+  "max_roll_deg": 18.1318695,
+  "twist_deg_m": 48.6081181,
+  "at_deg": [
+    -101.895712,
+    20.0
+  ],
+  "min_gap_mm": 0.284613,
+  "radius_mm": 9.6,
+  "axis_sampling_mm": 0.42,
+  "scope": "Moving P3 from 91.2 mm versus static M3 cubics. Fixed front checked separately. Not a flex-life assessment."
+}

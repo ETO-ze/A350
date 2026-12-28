@@ -1,0 +1,14 @@
+{
+  "key_count": 8,
+  "piece_count": 16,
+  "altered": [
+    "C01-S2",
+    "C01-C"
+  ],
+  "affected_boards": 0,
+  "tip_trial_mm": 4.2,
+  "opaque_half_mm": 7.0,
+  "changed_stock_metres": {},
+  "reference": "Q1-C | wiring/Wrist/Cut.csv",
+  "scope": "Keep longer previous blanks. Measure terminals, twist, actual stock, strain relief, pigtails and service movement on cold samples. No automatic cutting."
+}

@@ -1,0 +1,27 @@
+{
+  "frames": 78702,
+  "different": 31537,
+  "with_integer": 31611,
+  "batch_sha": "7546c4ddd1f4b30787bf6988eb6436e6cc0563cb7a72c68ed7bd6fe5ba045b2a",
+  "in_G1": [
+    [
+      -67.34731,
+      -143.601,
+      149.199
+    ],
+    [
+      26.001,
+      -47.2488,
+      206.70177
+    ]
+  ],
+  "front_wire_lower_mm": 0.277958,
+  "clock_lock_mm": 47.5,
+  "ramp_mm": 16.0,
+  "linear_reference_deg_mm": 0.007299471173,
+  "redistributed_P2_envelope_deg_m": 48.6107167,
+  "cut_station_mm": 43.145865,
+  "smallest_remaining_mm": 5.026462,
+  "min_later_mm": 4.934902,
+  "scope": "P2 centre at 10-point fillet solves plus integer poses. First arc continuous, remaining arcs bounded by sag. Radius 10.2 section. Holding clock through 47.5 is a proposed restraint, not an elastic or fatigue model."
+}

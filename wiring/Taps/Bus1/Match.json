@@ -1,0 +1,24 @@
+{
+  "replacement": [
+    "AX-04",
+    "C01-B",
+    "AX-05",
+    "AX-06",
+    "AX-03",
+    "C01-C"
+  ],
+  "archive": "Bus1-Trunk.step.zip",
+  "sha256": "78438de2c6dbe6f1011b137cc77938603412ee16ff8baa6bf5a42448fe04201b",
+  "items": 6,
+  "poles": 22992,
+  "highest_deviation_mm": 7.84e-06,
+  "parts": 34,
+  "pairs": 561,
+  "interfaces": 12,
+  "closest": [
+    "Y12-S-H",
+    "Y12-S-L"
+  ],
+  "gap_mm": 0.077698,
+  "scope": "W01. Updated six of 22 carrying-pose arm runs. P0 and Y11 unchanged. Does not include other motor tails or plug internals."
+}
