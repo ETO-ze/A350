@@ -6,6 +6,8 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 ![A350 Drive 整站机械臂带起 C6 六槽盒](docs/images/DriveHero.png)
 
+[整站分拣与自动换工具 · 109 秒](simulation/A350-Drive.mp4)　[六槽盒装料与四向称量 · 34 秒](simulation/A350-Beam.mp4)　[字幕、时间点与动画源文件](simulation/)
+
 **新制从这里开始**　[按配置下载五个加工包](https://github.com/ETO-ze/A350/releases/tag/drive-make-01) · [16 页六轴工位册](assembly/Drive/A350-Drive.pdf) · [装配顺序](assembly/Drive/) · [197 页加工册](fabrication/Drive/A350-Drive-Make.pdf) · [分工艺提取](fabrication/Drive/) · [全程 Blender](blender/A350-Drive.blend) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
 
 **本次整合**　Drive 在原 Q1-C 上加入四处分接与六轴外部引线，把柜端、台架和机械臂放在同一个 2,054 实体的装配中。先查[五个修订线长](assembly/Drive/Change.csv)和[夹座替换](assembly/Drive/Extras.csv)。M01 快换体仍以轴线定位，T13 两侧各 0.35 mm 为样例。带盖六槽盒 C6 装六条 P14 试重件，合盖前须清点、称量和核对重心。

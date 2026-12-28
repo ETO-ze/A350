@@ -1,0 +1,74 @@
+[
+  {
+    "file": "A350-Drive-zh.mp4",
+    "source_sha256": "94ebaf977e1df0e47fa0c3418486e65c798d4260009ee3ed2fe9bf5eb2dfc13e",
+    "master": true,
+    "chapters": 26,
+    "subtitle_cues": 26,
+    "subtitle": "mov_text / zho",
+    "frames": 2725,
+    "video_packets_sha256": "5d020a5e30dce76bb2c7ce07350192fdc56c5439fdd2c8939eab4448477ff9b0",
+    "bytes": 99130699,
+    "sha256": "3d34af203382c9a3be9293043aa42e0ca22d80aa4afdb3469885d065b1ee2d2e"
+  },
+  {
+    "file": "A350-Beam-zh.mp4",
+    "source_sha256": "713a67577b4158bc1bc2a16b0ad888faafb5c809668075a03a723dffd360d445",
+    "master": false,
+    "chapters": 16,
+    "subtitle_cues": 16,
+    "subtitle": "mov_text / zho",
+    "frames": 850,
+    "video_packets_sha256": "d3459582787d4af97778fcfc18226b87ca0b3c87eece45604fdf034e7a19499b",
+    "bytes": 8393768,
+    "sha256": "4501cf718c97bf8733984190fc8923bbfbf745de19347c8f500b8eda2f43ff2a"
+  },
+  {
+    "file": "A350-Y11-zh.mp4",
+    "source_sha256": "1c0380d1ecc1d34d76e58a1bcddcc0b9e9d7731510ba79124b5d10ae2c301913",
+    "master": false,
+    "chapters": 8,
+    "subtitle_cues": 8,
+    "subtitle": "mov_text / zho",
+    "frames": 395,
+    "video_packets_sha256": "49e36494abec7767c143fcf704ea3a4d708726715b01051d067a0c0dc1430703",
+    "bytes": 2795986,
+    "sha256": "23d679ebd95905fa517d87c66b20146956d0791075c418035feb968002266173"
+  },
+  {
+    "file": "A350-C6-zh.mp4",
+    "source_sha256": "66b35fff2aa3ba865a5091c8113d32339125ecdde3fe35b74694fde3ec39a7a6",
+    "master": false,
+    "chapters": 15,
+    "subtitle_cues": 15,
+    "subtitle": "mov_text / zho",
+    "frames": 820,
+    "video_packets_sha256": "9c0dfa707131c45be017b91c12b615914401936d23b4d455df32bbfbb7079a69",
+    "bytes": 10433051,
+    "sha256": "186d10e29634dd7069b785dfd6119b0fe5f77ee083a84e58e947189acee19ae9"
+  },
+  {
+    "file": "A350-B99-zh.mp4",
+    "source_sha256": "a3b326901164367a369dddc7eb9ac4f2fc3d8c3337427902541a8bfd8bfdf1b4",
+    "master": false,
+    "chapters": 12,
+    "subtitle_cues": 12,
+    "subtitle": "mov_text / zho",
+    "frames": 742,
+    "video_packets_sha256": "d242b7ca92ce243ac14370063a632d37c2caa19f798874f49c90c7a429db4d54",
+    "bytes": 21433748,
+    "sha256": "e21986e40d9868bad96cc77ca46b174d553e852154f66dee1e9b750838d7092b"
+  },
+  {
+    "file": "A350-studio-zh.mp4",
+    "source_sha256": "0bc47fd0965e6e14bb1c0bb4b487f5d737ba0f5d9ec06432307d030b1ffe962a",
+    "master": true,
+    "chapters": 21,
+    "subtitle_cues": 21,
+    "subtitle": "mov_text / zho",
+    "frames": 1262,
+    "video_packets_sha256": "4ab0f492a6fb1f10a069b00f78f1208df86a845c68758b3d3fc1afdfca40c7e4",
+    "bytes": 36896590,
+    "sha256": "b76e73fb97152f011f2ad622a5485112d9128a4554484b811c618080b263490d"
+  }
+]

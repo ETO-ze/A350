@@ -1,0 +1,49 @@
+{
+  "film": "Drive",
+  "scene_sha256": "4c58314f40523e5e34e94bb78e22cc01f407e78ffcf7b4a9ddd74d228e8f2835",
+  "timeline_sha256": "6322ff7b75875b73ef93f28d98bfecb8dca624c3ab7236cbc254d56b3c72bf81",
+  "sources": 2725,
+  "frames": 2725,
+  "sequence_sha256": "6916fcd7bf6a50f06a3c750d712119f891b1866f4ccf246f64abdd7ad8815994",
+  "basis": "For each displayed frame, hash its PNG, concatenate the binary digests in timeline order, SHA-256. Full and 1/8 dimensions compare decoded 8-bit BGR against corresponding PNG. One-based frame indices. Digital image comparison only.",
+  "results": {
+    "repository": {
+      "bytes": 64943383,
+      "sha256": "40381b4393807c31b56b66d9f0588e1817f3b217d432ee07bbeac48f49a0f4da",
+      "codec": "H.264, yuv420p, BT.709",
+      "rate_kbps": 4763.95,
+      "frames": 2725,
+      "rgb": {
+        "minimum_db": 35.2044,
+        "worst_frame": 330,
+        "median_db": 38.5001,
+        "p05_db": 36.4712
+      },
+      "rgb_1_8": {
+        "minimum_db": 42.9425,
+        "worst_frame": 330,
+        "median_db": 45.4331,
+        "p05_db": 44.4822
+      }
+    },
+    "master": {
+      "bytes": 99125624,
+      "sha256": "94ebaf977e1df0e47fa0c3418486e65c798d4260009ee3ed2fe9bf5eb2dfc13e",
+      "codec": "H.264, yuv420p, BT.709",
+      "rate_kbps": 7272.71,
+      "frames": 2725,
+      "rgb": {
+        "minimum_db": 36.3496,
+        "worst_frame": 1902,
+        "median_db": 38.9919,
+        "p05_db": 37.6244
+      },
+      "rgb_1_8": {
+        "minimum_db": 44.4712,
+        "worst_frame": 1905,
+        "median_db": 45.7183,
+        "p05_db": 44.9945
+      }
+    }
+  }
+}

@@ -8,6 +8,7 @@ hardware/S2/** -text
 *.stp binary
 *.svg binary
 *.mp4 binary
+*.srt text eol=lf
 *.webm binary
 *.bin binary
 *.elf binary

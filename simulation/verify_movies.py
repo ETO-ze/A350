@@ -43,6 +43,9 @@ def main():
     assert seq[0][0]==0 and seq[-1][1]==10896
     total=sum(math.ceil((b-a)/10)for a,b in seq)+29
     output=[decode(D/'A350-cycle.mp4',1600,900,30,total),decode(D/'A350-studio.mp4',1920,1080,25,len(rows))]
-    (ROOT/'verification'/'Movies.json').write_text(json.dumps(output,indent=2)+'\n',encoding='utf8',newline='\n')
+    # The master report now covers every film, keep this legacy pair in the build directory.
+    path=ROOT/'build'/'simulation'
+    path.mkdir(parents=True,exist_ok=True)
+    (path/'StudioPair.json').write_text(json.dumps(output,indent=2)+'\n',encoding='utf8',newline='\n')
     print([(r['name'],r['decoded'],r['seconds'])for r in output])
 if __name__=='__main__':main()

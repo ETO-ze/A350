@@ -1,5 +1,14 @@
 # A350 · 在本机看动作和装配
 
+| 工作台上的问题 | 影片与字幕 | 对照资料 |
+|---|---|---|
+| 六轴如何分拣、换工具，线束怎么走 | [Drive · 109 秒](A350-Drive.mp4) · [中文](A350-Drive.zh.srt) | [逐帧动作](data/Drive.csv) · [Blender 工程](../blender/A350-Drive.blend) · [接线与装配册](../assembly/Drive/A350-Drive.pdf) |
+| 六槽盒怎么装，如何称量重心 | [Beam · 34 秒](A350-Beam.mp4) · [中文](A350-Beam.zh.srt) | [逐帧姿态](data/Beam.csv) · [Blender 工程](../blender/A350-Beam.blend) · [上料与称量册](../mechanical/Beam/A350-Beam.pdf) |
+
+Drive 全片按 25 fps 保留 2,725 帧，1920 × 1080。第 1 帧对应零秒，末帧从 108.96 秒保持到 109 秒。去 **17.60 秒**看 T1 对接，**32.40 秒**看提盒，**48.40 秒**看归还，**58.20 秒**看腰部线束，**66.80 秒**看 T2 对接，**79.48 秒**看吸盘试提。接合和反馈均为模拟，M01 仅作轴线占位。
+
+Beam 共 850 帧，1440 × 1080。去 **4.92 秒**看底托导柱，**12.04 秒**看对角紧固，**18.04 秒**起依次观察 X+、X−、Y+、Y−。每次翻转前取下托具，换向后重新记录空座。12 个机位覆盖 16 条字幕，停留时画面静止。两部动画均无声，下载 MP4 并在播放器中加载同名的 zh.srt 文件即可。
+
 [六槽托盒装配与搬运](A350-C6.mp4) · [字幕](A350-C6.zh.srt) · [可编辑拆装](../blender/A350-C6.blend) · [新制全站](../blender/A350-Drive.blend)。六槽版为 1440 × 1440、25 fps、820 帧，时长 32.80 秒。整站 Blender 保存 108.96 秒的名义动作，采用 E 版光学与 Q1-C 分线。后面的 HTML 和早期影片以原版几何展示通用动作。
 
 下载 [A350.html](A350.html)，保存为一个文件后用近期的 Chrome 或 Edge 打开，启用 WebGL 2。462 个装配实体、29 组管线的轨迹、脚本、字体回退和动作数据都在文件内。GitHub 的源码预览页无法执行交互脚本。手机或无 WebGL 的电脑可直接看 [Blender 版](A350-studio.mp4)或[三维回放版](A350-cycle.mp4)。
@@ -27,7 +36,7 @@
 
 标准动画、离线页面、Workcell 与 B99 影片用于核对机构与动作。实际提手肩缘按 [R1 补图](../mechanical/Grip/A350-Grip.pdf) 局部去角，小件盒实装选用 [可切换的配平版](../blender/A350-R1-Station.blend)。
 
-[影片校验](../verification/Movies.json)包含三部 MP4 逐帧解码、尺寸、时长、文件摘要以及两份字幕的时间检查。[全站关键帧](../verification/Studio.json) 和 [B99 关键帧](../verification/FilmB99.json) 从保存后的 Blender 工程逐轴读取数值，B99 的 388 帧搬运镜头与名义轨迹最大角差约 0.000004°。该差值是动画数据回读误差。现场精度另行测量。
+[影片校验](../verification/Movies.json)记录七部 MP4 共 7,913 帧的逐帧解码、尺寸、时长、文件摘要以及六份字幕的时间检查。[Drive 画面对照](../verification/DriveMovie.json) 和 [Beam 画面对照](../verification/BeamMovie.json) 使用 FFmpeg 解码后逐帧比对 Blender 输出。[带章节影片清单](../verification/FilmDistribution.json) 给出六份带可选中文字幕的 MP4 校验值。[全站关键帧](../verification/Studio.json) 和 [B99 关键帧](../verification/FilmB99.json) 从保存后的 Blender 工程逐轴读取数值，B99 的 388 帧搬运镜头与名义轨迹最大角差约 0.000004°。该差值是动画数据回读误差。现场精度另行测量。
 
 ## 数据
 
@@ -46,6 +55,19 @@ python -m simulation.prepare
 node simulation/check.cjs
 node simulation/movie.cjs --proof
 node simulation/movie.cjs
+~~~
+
+要用仓库中的影片生成六部带可切换中文字幕和章节的 MP4，先将 FFmpeg、ffprobe 加入 PATH，在仓库根目录运行 `python -m engineering.film_release --review`。输出目录为 `build/release/Films-review`。脚本直接复制视频流，回读字幕、章节起止时间和压缩帧摘要。预发布文件中 Drive 和 studio 采用体积更大的母版，两者的文件摘要会与从仓库复建的版本不同。
+
+仅在需要重新渲染时执行以下命令。建议在单独副本中操作，编码和校验会更新仓库中的影片、字幕与记录。Blender 5.0.1 直接打开打包的工程，帧缓存在 `build/blender` 下，按工程摘要分目录。完整渲染需要数 GB 空间。
+
+~~~sh
+blender -b --factory-startup --python-exit-code 1 -P blender/drive_frames.py -- 1 2725
+blender -b --factory-startup --python-exit-code 1 -P blender/beam_frames.py -- 1 850
+python -m engineering.drive_movie encode
+python -m engineering.beam_movie encode
+python -m engineering.movies
+python -m engineering.movie_check
 ~~~
 
 [prepare.py](prepare.py) 直接从 [CAD](../engineering/station.py) 三角化，单独处理各刚体的局部变换。[player.js](player.js) 依据关节角和工具状态逐帧求位姿。前端使用 [Three.js](Three-LICENSE.txt)。

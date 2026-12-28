@@ -1,0 +1,30 @@
+{
+  "film": "Beam",
+  "scene_sha256": "0c3e07d51f13522173bf2d0d20ca8ac26e27d327f525e15f061778d309e588ec",
+  "timeline_sha256": "793bd87d4795e449f327b7ba45b982ea1616524d1761b02d79ddd02bfb414e2a",
+  "sources": 426,
+  "frames": 850,
+  "sequence_sha256": "7b99757af6647d6583575d16b9d4cf3b248ca787e73810ce8bfc02bc725463cc",
+  "basis": "For each displayed frame, hash its PNG, concatenate the binary digests in timeline order, SHA-256. Full and 1/8 dimensions compare decoded 8-bit BGR against corresponding PNG. One-based frame indices. Digital image comparison only.",
+  "results": {
+    "repository": {
+      "bytes": 8390481,
+      "sha256": "713a67577b4158bc1bc2a16b0ad888faafb5c809668075a03a723dffd360d445",
+      "codec": "H.264, yuv420p, BT.709",
+      "rate_kbps": 1971.61,
+      "frames": 850,
+      "rgb": {
+        "minimum_db": 39.531,
+        "worst_frame": 571,
+        "median_db": 41.2604,
+        "p05_db": 39.7809
+      },
+      "rgb_1_8": {
+        "minimum_db": 45.3207,
+        "worst_frame": 67,
+        "median_db": 45.924,
+        "p05_db": 45.4363
+      }
+    }
+  }
+}

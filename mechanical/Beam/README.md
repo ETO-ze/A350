@@ -2,7 +2,7 @@
 
 T1 拿的是带提手的完整托具。用这套工装可以在托具进入机械臂工作范围之前，先查装料、再称重、再确认重心有没有偏离提手。**它放在独立工作台上，不连机械臂，不给出运动许可。** 已有可靠双秤工装的用户可继续用 [balance](../Grip/#称量命令)。两种方法的原始读数不能互换。
 
-[14 页加工、装配和空白记录表](A350-Beam.pdf) · [量座贴片](A350-GB7.pdf) · [相机标定板](A350-GB-Camera.pdf) · [可编辑的 Blender 工程](../../blender/A350-Beam.blend) · [结构件清单](Parts.csv) · [装料件清单](Loading/Parts.csv)
+[14 页加工、装配和空白记录表](A350-Beam.pdf) · [量座贴片](A350-GB7.pdf) · [相机标定板](A350-GB-Camera.pdf) · [装料及称量影片](../../simulation/A350-Beam.mp4) · [中文字幕](../../simulation/A350-Beam.zh.srt) · [可编辑的 Blender 工程](../../blender/A350-Beam.blend) · [结构件清单](Parts.csv) · [装料件清单](Loading/Parts.csv)
 
 ![红色桥板左端用两只脚支在金色定高座上，右端一只脚支在秤盘中心](../../docs/images/BeamHero.png)
 

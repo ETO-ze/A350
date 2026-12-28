@@ -1,6 +1,6 @@
 # A350 Drive · 六轴接线与装配
 
-[16 页 A3 接线与试装册](A350-Drive.pdf) · [整站 STEP 压缩包](A350-Drive.step.zip) · [整站动画源工程](../../blender/A350-Drive.blend) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)
+[16 页 A3 接线与试装册](A350-Drive.pdf) · [整站 STEP 压缩包](A350-Drive.step.zip) · [整站影片](../../simulation/A350-Drive.mp4) · [中文字幕](../../simulation/A350-Drive.zh.srt) · [整站动画源工程](../../blender/A350-Drive.blend) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)
 
 在 Q1-C 的装配基准上，Drive 将六个电机的外部引线分别画到插头尾套面。主干从柜端穿过台面，经底座、肩、肘和前臂到达腕部。夹具为有盖六槽盒 C6，T1 在取料点上方 32 mm。**这是断能试配和询价用的数字总装。** M01 只标轴线，T13 两侧各 0.35 为计算示例。快换体、压接内部、动力保护和实际摆动仍要用供方资料及样机验证。
 

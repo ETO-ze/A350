@@ -1,11 +1,15 @@
 # Blender 工程
 
+[Drive 整站分拣](../simulation/A350-Drive.mp4) · [Beam 离机装料与称量](../simulation/A350-Beam.mp4) · [字幕与逐帧数据](../simulation/)
+
 **整站与六轴接线**　直接打开 [A350-Drive.blend](A350-Drive.blend)，按空格播放。初始画面在第 948 帧，T1 带着 C6 跨过台面。回第 1 帧从观察位开始。保存的 Full cycle 相机按原节拍切换 26 个镜头，25 fps，共 2,725 帧。播放不需要脚本和联网。
 
 - 在集合 `Individual drive conductors` 中选择 P1 至 P5，分别跟踪腰部回环到腕端的 75 段线。Y11、Y12、M3、Y21、Y22 包含 37 个安装实体和 43 段外部引线。用对象属性 `line_id`、`OD_mm`、`fitting` 定位线名、外径和安装件。
 - 85 段线用原生形态键跟随关节，S21 支座跟随主束，其他固定段跟随所属夹座。P3 的俯仰和翻转分开插值，避免两段动作接替时跳到无关姿态。形态键只涵盖本动作，改轨迹时需要重新求解。
 - 想查看单个工位可选固定相机。第 876 帧对应 DriveBase、DriveShoulder、DriveRoll、DriveWrist 和 DriveTool 的取景位置。第 948 帧适合 DriveHero。相关纸图、CAD 和线长见[六轴工位](../assembly/Drive/)。
 - [重开网格记录](../assembly/Drive/Blender.json)核对每个整数帧的线缆截面和相机。[逐项位置核对](../assembly/Drive/Playback.csv)在 100 Hz 的轨迹上检查接头偏心、端面与尾套。它们只说明数字场景的还原情况。有效外径、疲劳、干涉和接头工艺仍按试装记录确认。
+
+**装料与称量**　打开 [A350-Beam.blend](A350-Beam.blend)。第 124 帧起看导柱和装料顺序，第 452 帧起看四个摆放方向，第 770 帧起看小托片窄座。850 帧包含停留，便于对照[称量册](../mechanical/Beam/A350-Beam.pdf)。
 
 **早期 Q1-C 全站** 打开 [A350-Q1C.blend](A350-Q1C.blend)。钢架、双柜、穿台导向、22 条 P0、六条随动路径、十条腕端分线和 C6 统一在同一工程。设 25 fps，1–2725 帧。保存时位于第 1017 帧，回到第 1 帧从观察位开始。31 个相机中的 Q1Cell、Q1Bench、Q1Wrist、Q1Fan、Q1Camera、Q1Carrier、Q1Comb、Q1Rear 为新工位细节。[独立重开记录](A350-Q1C-Checks.json) · [STEP 对照与尺寸界限](../assembly/Q1C/)。
 
@@ -107,7 +111,7 @@ python -m engineering.buildbook
 
 ## 从关键帧制作分拣影片
 
-[高清影片](../simulation/A350-studio.mp4)使用 Vision 的 462 件工作站。时间轴按正序采样，以 21 个镜头覆盖从第 1 帧到 2725 帧的整个循环。[F 曲线检验](../verification/Studio.json)重新读取六个关节在剪辑表全部 1262 个时刻的角度，对照 10 ms 参考数据插值，最大差 0.000152° 以内。这个差值只反映关键帧和数值换算，无法推断实体精度。[视频核验](../verification/Movies.json)记录两份 MP4 的解码帧数、尺寸和散列。
+[高清影片](../simulation/A350-studio.mp4)使用 Vision 的 462 件工作站。时间轴按正序采样，以 21 个镜头覆盖从第 1 帧到 2725 帧的整个循环。[F 曲线检验](../verification/Studio.json)重新读取六个关节在剪辑表全部 1262 个时刻的角度，对照 10 ms 参考数据插值，最大差 0.000152° 以内。这个差值只反映关键帧和数值换算，无法推断实体精度。[视频核验](../verification/Movies.json)记录七部 MP4 的解码帧数、尺寸和散列。
 
 ~~~powershell
 blender -b --factory-startup --disable-autoexec blender/A350-Station-Vision.blend --python-exit-code 1 -P blender/motion.py -- 0 1262

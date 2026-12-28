@@ -1,5 +1,44 @@
 [
   {
+    "name": "A350-Drive.mp4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 25,
+    "decoded": 2725,
+    "seconds": 109.0,
+    "min_sample_stddev": 34.107,
+    "median_consecutive_diff": 1.418,
+    "sha256": "40381b4393807c31b56b66d9f0588e1817f3b217d432ee07bbeac48f49a0f4da",
+    "cues": 26,
+    "subtitle_sha256": "08bbd294fbaedced4baa7661e4584b3a62101925d0eb9ff7f769c5f27dfb62bf",
+    "shots": 26,
+    "timeline_sha256": "6322ff7b75875b73ef93f28d98bfecb8dca624c3ab7236cbc254d56b3c72bf81",
+    "blend_sha256": "4c58314f40523e5e34e94bb78e22cc01f407e78ffcf7b4a9ddd74d228e8f2835"
+  },
+  {
+    "name": "A350-Beam.mp4",
+    "resolution": [
+      1440,
+      1080
+    ],
+    "fps": 25,
+    "decoded": 850,
+    "seconds": 34.0,
+    "min_sample_stddev": 44.139,
+    "median_consecutive_diff": 0.0036,
+    "sha256": "713a67577b4158bc1bc2a16b0ad888faafb5c809668075a03a723dffd360d445",
+    "cues": 16,
+    "subtitle_sha256": "8a4afb08102df1f66b4ff34cd5771b7cf48b0d37070268ab3c2bf6f74229b4ed",
+    "shots": 12,
+    "timeline_sha256": "793bd87d4795e449f327b7ba45b982ea1616524d1761b02d79ddd02bfb414e2a",
+    "blend_sha256": "0c3e07d51f13522173bf2d0d20ca8ac26e27d327f525e15f061778d309e588ec",
+    "rendered_states": 426,
+    "median_transition_diff": 0.5687,
+    "max_held_frame_diff": 0.0286
+  },
+  {
     "name": "A350-Y11.mp4",
     "resolution": [
       1440,

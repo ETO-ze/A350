@@ -5,7 +5,9 @@ import numpy as np
 from a350.spec import ROOT
 from a350.vision import write
 SOURCE=ROOT/'simulation'
-PROFILES={'Y11':(1440,960,25,395,'Y11.csv',8,8),
+PROFILES={'Drive':(1920,1080,25,2725,'Drive.csv',26,26),
+          'Beam':(1440,1080,25,850,'Beam.csv',12,16),
+          'Y11':(1440,960,25,395,'Y11.csv',8,8),
           'cycle':(1600,900,30,1119,None,0,0),
           'studio':(1920,1080,25,1262,'edl.csv',21,21),
           'C6':(1440,1440,25,820,'C6.csv',15,15),
@@ -27,6 +29,31 @@ def cue(file,n,fps,expected):
     return len(data)
 def digest(file):
     with file.open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
+def signal(f):
+    """Ensure SPS and container both carry the intended limited-range BT.709.
+    Some libavfilter builds drop primaries and transfer tags set on output.
+    Compare unmodified YUV samples for all decoded frames after remux.
+    """
+    import json,subprocess
+    f=f.resolve()
+    def inspect(p):
+        info=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(p)]))
+        v,=info['streams']
+        assert v['color_space']=='bt709'and v['color_range']=='tv'and v['codec_name']=='h264'
+        return all(v.get(k)=='bt709'for k in ('color_primaries','color_transfer'))
+    if inspect(f):return
+    out=f.with_name(f.stem+'.709.mp4')
+    subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',str(f),'-map','0:v:0','-c:v','copy',
+        '-bsf:v','h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0',
+        '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-movflags','+faststart',str(out)],check=True)
+    assert inspect(out)
+    def decoded(p):
+        return subprocess.check_output(['ffmpeg','-nostdin','-v','error','-threads','3','-i',str(p),'-map','0:v:0',
+            '-fps_mode','passthrough','-pix_fmt','yuv420p','-threads','1','-f','streamhash','-hash','sha256','-'])
+    a=decoded(f)
+    assert b'SHA256='in a and decoded(out)==a
+    print('verified unmodified decoded YUV',f.name,a.decode().strip(),flush=True)
+    out.replace(f)
 def verify(k,path=None):
     w,h,fps,n,edit,shots,subs=PROFILES[k]
     f=path or SOURCE/('A350-'+k+'.mp4')
@@ -46,7 +73,8 @@ def verify(k,path=None):
             std.append(float(thumb.std()))
             if before is not None:delta.append(cv.absdiff(thumb,before).mean().item())
             before=thumb
-        assert len(std)==n and min(std)>5.0 and np.median(delta)>.025,(len(std),min(std),np.median(delta))
+        assert len(std)==n and min(std)>5.0,(len(std),min(std))
+        if k!='Beam':assert np.median(delta)>.025,(k,np.median(delta))
     finally:
         player.release()
     result=dict(name=f.name,resolution=[w,h],fps=fps,decoded=n,seconds=n/fps,
@@ -58,6 +86,30 @@ def verify(k,path=None):
         with table.open(encoding='utf-8-sig')as s:rows=list(csv.DictReader(s))
         assert len(rows)==n and len(set(x['shot']for x in rows))==shots
         result.update(shots=shots,timeline_sha256=digest(table))
+        if k=='Beam':
+            from .beam_movie import timeline,captions
+            _,refs,key=timeline(table)
+            assert sub.read_text(encoding='utf-8')==captions()
+            moving=np.diff(refs)>0
+            assert int(moving.sum())==425
+            transition=float(np.median(np.asarray(delta)[moving]))
+            hold=float(np.max(np.asarray(delta)[~moving]))
+            assert transition>.025 and hold<1.,(transition,hold)
+            result.update(blend_sha256=key,rendered_states=len(set(refs)),
+                          median_transition_diff=round(transition,4),max_held_frame_diff=round(hold,4))
+        if k=='Drive':
+            from blender.drive_story import TAKES,shot
+            from .drive_movie import TEXT
+            timing=sub.read_text(encoding='utf-8').strip().split('\n\n')
+            with (SOURCE/'data'/'cycle.csv').open(encoding='utf-8-sig')as s:cycle=list(csv.DictReader(s))
+            for i,r in enumerate(rows):
+                t=4*i;j,e=shot(t)
+                assert (int(r['frame']),int(r['blend_frame']),float(r['film_s']),int(r['tick']))==(i,i+1,i/fps,t)
+                assert (int(r['shot']),r['camera'])==(j+1,TAKES[j][1])
+                assert all(r[k]==cycle[t][k]for k in ('action','tool','carried'))
+                a,b=map(wms,timing[j].splitlines()[1].split(' --> '))
+                assert (a,b)==(TAKES[j][0]*10,e*10)and a<=t*10<b and timing[j].splitlines()[2]==TEXT[j]
+            result.update(blend_sha256=digest(ROOT/'blender'/'A350-Drive.blend'))
         if k=='Y11':
             times=[tuple(map(wms,t.splitlines()[1].split(' --> ')))for t in
                    sub.read_text(encoding='utf-8-sig').strip().split('\n\n')]
