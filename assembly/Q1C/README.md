@@ -49,7 +49,7 @@
 
 ## 工位上怎样查图
 
-[32 页 A3 工位图册](A350-Q1C.pdf)沿用基础装配册的工序号。点击页首 A350 返回目录，第 18 页按接线类别跳转。第 11 到 14 页的横、纵标尺应分别是 100、50 mm。按实际大小打印，勿选适合纸张。图上两幅投影都以 v 为横轴，分别量 u、d。投影长度不能直接拿来裁线。
+[34 页 A3 工位图册](A350-Q1C.pdf)沿用基础装配册的工序号。点击页首 A350 返回目录，第 18 页按接线类别跳转。第 11 到 14 页的横、纵标尺应分别是 100、50 mm。按实际大小打印，勿选适合纸张。图上两幅投影都以 v 为横轴，分别量 u、d。投影长度不能直接拿来裁线。
 
 | 要做的事 | 页码 | 原始文件 |
 |---|---|---|
@@ -58,6 +58,7 @@
 | K26 夹口分线 | 09–14 | [209 处三维标位](../../wiring/Wrist/FanJig.csv) · [曲率与长度](../../wiring/Wrist/FanShape.csv) · [两两净距](../../wiring/Wrist/FanGap.csv) |
 | 六关节、腕端 14 芯和两种工具 | 15–18 | [唯一领料表](../../wiring/Wrist/Cut.csv) · [136 行领料记录](CutRecord.csv) · [针号和芯色](../../wiring/Wrist/Termination.csv) |
 | 按编号追线 | 19–32 | [269 行逐点表](Lines.csv) · [留底表](PointCheck.csv) · [柜装双端标](../../wiring/Cabinet/A350-Cabinet-Tags.pdf) · [数据检查](Lines.json) |
+| 八路弯入和离机试衬 | 33–34 | [弯形试合模型](Bench/K26-Curved.step) · [试衬半件](Bench/L26-Trial.step) · [56 处标位](../../wiring/Wrist/K26Marks.csv) · [样线检查](../../wiring/Wrist/#样线尺寸检查) |
 
 **离机件和装机件分开。** [试合包](Bench/)把 A61 固定，带两根 Ø12 × 48 的假插头和 Ø16.8 × 38 的直量棒。13 道操作检查了 532 个采样位置，740 对实体按交叠体积 0.001 mm³ 筛查，另查 10 个工具位置。未检出超限交叠。[检查条件](Bench/Bench.json)只含 22 个简化刚体，不含原厂主盘、J6 本体、真实线缆、公差、预紧和人手。试合后取出三件量样。上机时先完成 F5、F6，在 F7 前固定 Q61。原厂接口未经确认时停在端面。K26 要先穿线再合盖，之后才接 M8。
 
@@ -98,6 +99,9 @@ blender --background --factory-startup --disable-autoexec --python-exit-code 1 -
 blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/q1_check.py
 python -m engineering.q1_sight
 python -m engineering.q1_trial
+python -m engineering.wrist_throat
+python -m engineering.wrist_throat_step
+python -m engineering.wrist_batch
 python -m engineering.q1_lines
 python -m engineering.q1_book
 ~~~

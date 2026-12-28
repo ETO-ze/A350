@@ -18,6 +18,8 @@ def parse(argv=None):
     quote_command(commands)
     from .linebook import command as wire_command
     wire_command(commands)
+    from .wristfit import command as wrist_command
+    wrist_command(commands)
     loom.command(commands)
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
     d.add_argument("--out",type=Path)
@@ -79,6 +81,13 @@ def main(argv=None):
             write(a.save,d)
         dump(d)
         return 0 if d['status']=='within_screen' else 2
+    elif k=='fit-loom':
+        from . import wristfit
+        data=wristfit.load(a.batch) if a.batch else None
+        if a.batch and data is None:raise ValueError('缺少样件数据')
+        d=wristfit.screen(data)
+        dump(d)
+        return 2 if d['status']=='hold' else 0
     elif k=='wire':
         from .linebook import trace
         d=trace(a.key,direct=a.direct,family=a.family)

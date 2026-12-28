@@ -50,7 +50,7 @@ def start(q):
     entries=[(2,'看分解顺序与合装姿态'),(3,'核 A62Q 加工面、根部螺钉和电缆夹'),
         (4,'试装 Q61、Q62、Q63 与两只插头'),(5,'按 13 道工序试合，核对工具空间'),
         (6,'台下穿线，分出 M1 和第一只 CAN 三通'),(7,'按 P1 至 P5 截面排布和标线'),
-        (8,'前臂退让、J5 形状与见证线'),(9,'K26 出口八路分线，检查两处最紧位置'),
+        (8,'前臂退让、J5 形状与见证线'),(9,'K26 夹口八路，进夹弧和试衬见 33–34 页'),
         (10,'十条曲线长度、弯曲和三维端点'),(11,'11 至 14 页，按原比例核对投影与深度'),
         (15,'备动力线与 CAN 线，识别分支和终端'),(16,'腕端三束 14 芯、接头与柜端'),
         (17,'工具内接线、无源编码与五条气管'),(18,'冷态检查记录、资料与未决事项'),
@@ -247,7 +247,7 @@ def base(q):
     q.notice(xx,237,w,34,'预留空间不代表允许线径',
         f'平段计算最小线间距 {min(float(i[10])for i in b):.3f}，距外包络 {min(float(i[8])for i in b):.3f}，全段弯曲半径下界 {min(float(i[7])for i in b):.2f}。须另核护套、压接和分岔处的实际尺寸。颜色仅用于读图，不能直接凭色接线。')
 def path(q):
-    begin(q,'P1 到 P5    /    依次分出六个关节','u × v 指向从基座到腕部的前进切向。图面为垂直于该切向的局部截面，观察者位于下游。P3x 为 P3 后段。P4、P5 保持同一八路排布。','成形')
+    begin(q,'P1 到 P5    /    依次分出六个关节','u × v 指向从基座到腕部的前进切向。图面为垂直于该切向的局部截面，观察者位于下游。P3x 为 P3 后段。P4、P5 前段为同一八路排布，P5 后段按 33 页过渡。','成形')
     env=db('Envelope');names=['P1','P2','P3','P3x','P4','P5']
     r=rows('Sections')
     for i,seg in enumerate(names[:4]+['P4']):
@@ -321,17 +321,19 @@ def end(q):
         q.circle(x,y,5.5,'','F3B827',.92)
         q.circle(x,y,4.3,'',WT,.42)
         q.circle(x,y,6.5,'',R,.29)
-    q.text(116,265,'灰圈为护层可用位置。金圈标出两处紧邻点。',10.5,T,'Bold','C')
+    q.text(116,265,'灰圈为护层可用位置。金圈标出两处最紧点。',10.5,T,'Bold','C')
     x=229;w=178
     q.band(x,38,w,'各路中心    /    起点同为 u = 0','直行 10 再弯')
     q.tbl(x,50,[34,23,28,33,32,28],['组号','简记','OD','d','v','实测'],[
         [k,label(k),str(r.dia),*['%.3f'%i for i in r.anchor[1:]],'']for k,r in groups.items()],9.9,10.4,em=(0,),align=(1,2,3,4))
-    q.notice(x,147,w,39,'两对重点实测    /    SL7 与 AH3，SL8 与 AHLOCK',
-        f"名义截面间距 0.1154，空间曲线保守下界 {check['tabulated_min_gap_mm']:.5f}。来料公差、护套、弯曲椭圆度与偏心均可能吃完余量。按来料最大外径排样，禁止靠压扁线管闭合夹口。")
+    q.notice(x,147,w,39,'两对重点实测    /    EM 与 SL7、SL8',
+        f"夹口名义截面间距 {db('Envelope')['P6'][5]}，出夹后空间曲线保守下界 {check['tabulated_min_gap_mm']:.5f}。来料公差、护套、弯曲椭圆度与偏心均可能吃完余量。按来料最大外径排样，禁止靠压扁线管闭合夹口。")
     guide(q,x,195,w,[
         ('先对相位和护层','用软质护层补合孔和束径之差，贴合后量管腔和退出量。线标移到束外。护套、接缝、护边与防脱须试验。'),
         ('再比对回转扫过区',f"J6 −116° 至 +103°，扣除共用过渡区后，{check['near_P5']} 到 P5 回转端下界 {check['tabulated_min_P5_mm']:.4f}。另查实际下垂、扭转、插头、支承和磨耗。"),
-        ('发现偏差后','停在离机试样，记录实测截面和弯形。调整布局后重算间隙、运动和长度。')])
+        ('遇到偏差先停下','记下弯形和外径，重排后再查间隙、运动和长度。')])
+    q.text(x+11,270,'转到第 33 页，查看进夹方向和可选防磨试衬',10.6,B,'Bold')
+    link(q,x,263,406,277,33)
 PAIRS=[('AHLOCK','AHUNLOCK'),('AH3','AH4'),('AH5','EM'),('SL7','SL8','QSL7','QSL8')]
 def fan_size(q):
     begin(q,'分线段    /    从哪一点量到哪一点','起点与终点写为 (u, d, v)。中线自由长不含另配的接头插入量。直段属于自由长，禁止重复叠加。末两根短尾随原开关交付，不现场截短。','成形')
@@ -594,10 +596,83 @@ def lists(q):
             q.text(13,270,'点击返回查线说明和工况记录',10.2,B,'Bold')
             link(q,13,261,79,274,18)
             q.text(407,270,'每条留底 PointCheck.csv    /    下料只取 Wrist/Cut.csv    /    键相同，核根数，不叠加',10,T,'Cn','R')
+def inner(q):
+    begin(q,'K26 夹口前 205    /    沿各线从夹口回量','上排沿 P5 到 K26 的方向读。用与第 07 页相同的局部横、竖坐标比较线序。各路先按夹口对齐，再沿自己的弧长回量。3D 坐标见 K26Marks.csv。','夹口附图')
+    data=rows('K26Marks')
+    r=results('K26')
+    assert len(data)==56 and len(rows('K26Join'))==80
+    dia={k:float(d) for k,d,*_ in rows('K26Arc')}
+    for j,idx in enumerate(range(1,6)):
+        base=[row for row in data if int(row[1])==idx]
+        assert len(base)==8
+        x=13.+79.6*j
+        q.band(x,38,75.,'标位 '+str(idx),'s '+fmt(float(base[0][2]),2))
+        section(q,x+35,87,16.8,3.75,[(row[0],row[5],row[6],dia[row[0]])for row in base],('u','v'),10.6)
+        q.text(x+36,125.6,'中线回量  '+fmt(float(base[0][3]),2),10.,T,'Bold','C')
+    x=13;w=255
+    q.band(x,135,w,'从 K26 回量到标位    /    实际线身弧长','先做标位 5，再倒序向前')
+    wt=[]
+    for k in dia:
+        u=sorted((int(r[1]),float(r[4]))for r in data if r[0]==k)
+        assert u[-1]==(6,0.) and u[0][0]==0
+        wt.append([k,*['%.2f'%a for _,a in u[-2::-1]],''])
+    q.tbl(x,147,[38,32,32,32,32,32,38,19],['线名','5','4','3','2','1','0 参考端','检'],wt,9.85,10.55,em=(0,),align=(1,2,3,4,5,6),box=True)
+    q.notice(x,243,w,28,'205 是整束中线的参考长度，不另裁一段',
+        '表内 0 点在夹口前 205。P5 全长按 R89 中线约 524.49。只在 s = 360 到 455 之间用半余弦渐变，横移最大 1.49。标位 5 至夹口均按新排布。')
+    x=278;w=129
+    q.band(x,135,w,'只查这段可用余量','设计计算')
+    q.tbl(x,147,[74,55],['条件','值'],[
+        ['末轴角度比对','220 个整度'],
+        ['最短出口圆弧',fmt(r['final_arc_min_mm'],3)],
+        ['同弧 28 对下界',fmt(r['gap_mm'],5)],
+        ['跨口 80 组下界',fmt(r['join_gap_mm'],5)],
+        ['末 205 弯曲半径下界',fmt(r['R_min_mm'],2)],
+        ['不加内衬，孔中径向余量',fmt(r['radial_room_mm'],3)]],10.25,10.4,em=(1,))
+    q.notice(x,226,w,30,'仍在上游检查到紧邻位置',
+        '标位 1 前仍用紧凑截面，先按到货最大外径排样。相邻线管不得挤扁。管线带标记后复查。')
+    q.text(x,268,'回第 09 页夹口',10.3,B,'Bold');link(q,x,260,x+56,274,9)
+    q.text(x+w,268,'下一页选配试衬',10.3,R,'Bold','R');link(q,x+60,260,x+w,274,34)
+def liner(q):
+    begin(q,'L26    /    夹口防磨衬，选做冷态样件','仅用于离机配作，用一只圆坯沿直径剖成两半，第二片绕 u 转 180°。试件列入现场护套样品。未经保持、摩擦、耐磨和夹紧验证不得装入运行机构。','夹口附图')
+    q.band(13,38,98,'半片视图    /    从 +u 看','以孔心为零')
+    p=view(q,'L26-Trial','R',43,118,5.42,True,BN)
+    q.line(43,54,43,182,L,.19,(3,1,1,1))
+    cross(q,43,118,3.,T)
+    q.text(40,119.4,'O',10.6,T,'Mono','R')
+    leader(q,[(43+9.1*5.42,118),(83,118),(64,118)],'R9.10',B)
+    q.text(61,190,'切口到轴 0.15',10.,T,'Bold','C')
+    q.band(117,38,111,'轴向剖面    /    整圈后切','上半详图')
+    profile=[(float(u),float(r))for u,r in rows('L26Turn',BN)]
+    p=Plan(q,171,175,6.5)
+    q.lines([p(u,r)for u,r in profile],BK,.34,True,PB)
+    q.lines([p(u,-r)for u,r in profile],T,.22,True,LG)
+    q.line(118,175,225,175,L,.2,(5,1,1,1))
+    a,y=p(-7.2,10.60);b=p(7.2,10.60)[0]
+    dim(q,a,b,y,-35,'14.40')
+    dim(q,p(-5.8,10.60)[0],p(5.8,10.60)[0],y,-16,'槽宽 11.60',B)
+    leader(q,[p(0.,9.10),(165,134),(156,134)],'Ø18.20',B)
+    leader(q,[p(0.,9.78),(184,123),(193,123)],'Ø19.56',R)
+    leader(q,[p(6.3,-10.60),(196,255),(185,255)],'凸缘 Ø21.20',B)
+    q.text(171,190,'穿过 Ø16.8 包络',10.7,T,'Bold','C')
+    within(q,'L26-Trial','I',18,198,86,70,folder=BN)
+    x=237;w=170
+    q.band(x,38,w,'图样名义值    /    两片配对使用','POM-C 试样')
+    q.tbl(x,49,[68,58,44],['项目','名义值','实测'],[r+[''] for r in [
+        ['对开后分缝','0.30'],['合孔 / 衬外径','19.80 / 19.56'],
+        ['夹座宽 / 槽宽','11.20 / 11.60'],['衬内径 / 最大束径','18.20 / 16.80'],
+        ['单侧凸缘宽度','1.40'],['入口内角 / 轴端外角','0.35 / 0.18 × 45°'],
+        ['半件体积','355.70 mm³']]],9.6,10.3,em=(0,))
+    guide(q,x,133,w,[
+        ('先测配作基准','先合拢空夹口，量最小有效通径、槽宽、同轴差和圆角。按 L26Turn.csv 的轴向和半径车整件后剖开，去毛刺并清除碎屑。'),
+        ('只作离机试装','依次放入内半衬、直量棒、外半衬和 K26。槽口前后凸缘均须完全越过夹座。再用实际弯形和护套试穿，查滑移、防脱、切口与最大压痕。'),
+        ('留给实测的空间','名义轴向总游隙 0.40，径向游隙 0.12。居中不偏斜的圆束过两端时径向余量下界约 0.378，偏斜、材料变化和偏心另扣。')])
+    q.notice(x,233,w,38,'整站模型不含这一副试衬',
+        'K26-Curved.step 是独立样件，含两半衬和八条弯入段。它替换了离机直量棒，不能再与旧样件叠加。两半衬若可游脱或擦管，停止试装并重定配合。')
+    q.text(13,275,'返回第 33 页',9.8,B,'Bold');link(q,13,268,62,278,33)
 def main():
     q=Sheet(BOOK,'A350   /   腕部装配与整站线表','QW')
-    for fn in (start,parts,root_part,support,fit,base,path,slides,end,fan_size,plots,stock,terminal,tool,record,lists):fn(q)
-    assert q.num==32
+    for fn in (start,parts,root_part,support,fit,base,path,slides,end,fan_size,plots,stock,terminal,tool,record,lists,inner,liner):fn(q)
+    assert q.num==34
     q.save()
     import fitz
     # JPEG for the three photographic cover views only. The dimensions,
@@ -610,21 +685,23 @@ def main():
     if buf:BOOK.write_bytes(buf)
     audit(BOOK)
     with fitz.open(BOOK)as doc:
-        assert len(doc.get_toc())==len(doc)==32
+        assert len(doc.get_toc())==len(doc)==34
         for j,p in enumerate(doc):
             links={int(x['page'])-1 if isinstance(x['page'],str) else x['page'] for x in p.get_links()}
             assert 0 in links and min(links)>=0 and max(links)<len(doc)
             if j==0:assert {1,2,3,4,5,6,7,8,9,10,14,15,16,17,18}<=links
             if j==17:assert {18,21,29,30}<=links
-            if j>=18:assert 17 in links
+            if 18<=j<32:assert 17 in links
+            if j==8:assert 32 in links
+            if j==32:assert 33 in links
         for p in doc[10:14]:
             lines=[(a[1],a[2]) for d in p.get_drawings()for a in d['items']if a[0]=='l'and abs(a[1].x/U-286.)<.01 and abs(a[1].y/U-267.)<.01]
             for x,y in ((100,0),(0,-50)):
                 assert any(max(abs((b.x-a.x)/U-x),abs((b.y-a.y)/U-y))<.001 for a,b in lines)
         # Independent IDs at the left edge of the list pages, in order.
-        obs=[word[4] for p in list(doc)[18:]for word in p.get_text('words')
+        obs=[word[4] for p in list(doc)[18:32]for word in p.get_text('words')
             if abs(word[0]/U-15.4)<.12 and 54.6<word[1]/U<246.]
         expected=[r[0]for r in rows('Lines',D)]
         assert expected==obs,(len(obs),set(expected)-set(obs),set(obs)-set(expected))
-        print('QW checked 32 page targets, 8 scale bars and',len(obs),'identifiers')
+        print('QW checked 34 page targets, 8 scale bars and',len(obs),'identifiers')
 if __name__=='__main__':main()

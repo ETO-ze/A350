@@ -17,7 +17,8 @@ TMP=s.ROOT/'build'/'c6-runs'
 def version():
     return hashlib.sha256(signature().encode()+b''.join((s.ROOT/f).read_bytes() for f in (
         'engineering/cassette.py','engineering/c6_motion.py','engineering/reactions.py',
-        'a350/c6marks.py','a350/fan.py','a350/fixtures.py','a350/seating.py'))).hexdigest()
+        'a350/c6marks.py','a350/fan.py','a350/fixtures.py','a350/seating.py',
+        'wiring/Wrist/Sections.csv','wiring/Wrist/Reclock.csv','wiring/Wrist/FanControl.csv'))).hexdigest()
 
 def scenario(i):
     if i==5:return reach.Reach()

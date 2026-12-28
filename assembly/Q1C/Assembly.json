@@ -1,7 +1,7 @@
 {
   "file": "A350-Q1C.step.zip",
-  "bytes": 10360897,
-  "step_sha256": "5a19963fb4869328a47eb8f65bafee1c9e8271b8325ad99d771f99443e2f455e",
+  "bytes": 10345578,
+  "step_sha256": "af056875b33e9d748e8e1763fcbb1813de9c6c7ab06d2663b1960fbc5bbae553",
   "solids": 1959,
   "name": "A350-Q1C-C6",
   "BB_mm": [
@@ -64,8 +64,8 @@
     }
   },
   "inputs": {
-    "Arm": "72f72dda4897a8214f9e7ff7fc6a52087c9931f9238889f77b871b389413fe6e",
-    "Dress": "37dd7f810496ff89cf4f7dcf31ef8ce9b552de65ed9eda2e143113539f4fe402",
+    "Arm": "0f729167e196d4c5fbcd31e4c8b3c8a15727321c891560779dc603fdea707361",
+    "Dress": "acd729807680d03e8fba9aa4f1507967b9f92b4cb090e85c01a8cda1a1b8de3b",
     "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
     "DC": "62b2de6ab5f20ce032352e85034c1abde0130a2c6c5bd7a3cd3277d1ac298fd4",
     "Air": "5436411c921e65f0b601008c6a80687baeec769ef0beec35624d6f850d1ffc33",

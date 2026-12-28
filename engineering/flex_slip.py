@@ -2,12 +2,12 @@
 
 A normal transported along the axis avoids adding twist from coordinates.
 For offset p, first variation of length is -integral(p dot dt). A raised
-cosine interpolates the two local pack changes. A separate sampled-space
+cosine interpolates all three local pack changes. A separate sampled-space
 length check quantifies the neglected terms. No traction/friction model.
 """
 import math
 import numpy as np
-from .flex_pack import profile,D,read,save
+from .flex_pack import profile,D,read,save,P5_START,P5_BLEND
 from a350 import flex,dress
 from a350.kinematics import rx,ry,rz
 from a350.vision import write
@@ -63,15 +63,15 @@ def track(tag,q,r,n,*,route=flex.paths):
     assert np.allclose(M[:,j]*math.cos(math.radians(CLOCK[tag][-1]))-
            np.cross(M[:,j],tang[-1])*math.sin(math.radians(CLOCK[tag][-1])),V[-1],atol=2.e-6)
     return p,s,tang,U,V,residual
-def blend(x,start):
-    return .5-.5*np.cos(math.pi*np.clip((x-start)/95.,0.,1.))
+def blend(x,start,length=95.):
+    return .5-.5*np.cos(math.pi*np.clip((x-start)/length,0.,1.))
 def one(tag,q,r,phase=None,n=24,*,tap=None,route=flex.paths):
     p,s,t,U,V,res=track(tag,q,r,n,route=route)
     ix={'P1':0,'P2':1,'P3':2,'P4':4,'P5':5}[tag]
     pre=profile(ix);post=profile(ix+1)
     uv0=np.array([e[:2]for e in pre.values()])
     ds=np.array([np.asarray(post.get(k,v)[:2])-v[:2]for k,v in pre.items()])
-    b=blend(s,210. if tag=='P2'else 360.)
+    b=blend(s,P5_START,P5_BLEND) if tag=='P5' else blend(s,210. if tag=='P2'else 360.)
     uv=uv0[None,:,:]+b[:,None,None]*ds[None,:,:]
     stop={('P2','AX-03'):77.5,('P2','AX-04'):77.5,
           ('P3','AX-05'):130.5,('P3','AX-06'):130.5,('P3','C01'):130.5,

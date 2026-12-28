@@ -1,0 +1,11 @@
+{
+  "scope": "Trial only, no production release. Nominal concentric half-shells on 11.2 wide clamp. No contact stress, axial drift, creep, retention, wear or tolerance verification. SITE-WIRE loose trial allowance only.",
+  "sample_count": 2,
+  "axial_nominal_play_mm": 0.4,
+  "radial_nominal_play_mm": 0.12,
+  "centred_bundle_radial_clearance_mm": 0.37777,
+  "half_mm3": 355.6993,
+  "test_paths": 4,
+  "interference_pairs_checked": 112,
+  "material": "POM-C trial, turn then slit, edges smooth"
+}

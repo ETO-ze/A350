@@ -1,0 +1,3 @@
+﻿name,instances,solids,CAD_mm3,STEP_mm3,status
+L26-Trial.step,1,1,355.699,355.699,PASS
+K26-Curved.step,41,41,136644.957,136644.957,PASS

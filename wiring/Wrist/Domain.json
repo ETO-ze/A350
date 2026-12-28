@@ -44,16 +44,16 @@
       "static_paths": 10,
       "jig_positions": 209,
       "max_jig_interpolation_mm": 0.0003301,
-      "tabulated_min_bend_margin_mm": 3.5,
-      "tabulated_min_gap_mm": 0.08023,
+      "tabulated_min_bend_margin_mm": 3.4804,
+      "tabulated_min_gap_mm": 0.35353,
       "pairs": [
         [
-          "SL8",
-          "AHLOCK"
+          "EM",
+          "SL8"
         ],
         [
-          "SL7",
-          "AH3"
+          "EM",
+          "SL7"
         ]
       ],
       "tabulated_min_P5_mm": 2.9628,

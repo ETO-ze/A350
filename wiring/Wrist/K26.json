@@ -1,0 +1,29 @@
+{
+  "scope": "P5 last 205 mm on the exit R89 arc in J6. Constant local clock, round tubes. K26 centre u=0 d=97 v=-89. No preload, elastic contact, installation error, life or measured OD here. Read FanGap for downstream, Sections for upstream.",
+  "J6_checks": 220,
+  "J6_curve_error_mm": 0.0,
+  "centre_length_mm": 524.488894,
+  "final_arc_min_mm": 241.544842,
+  "transition_mm": [
+    360.0,
+    455.0
+  ],
+  "from_K26_mm": [
+    164.48889,
+    69.48889
+  ],
+  "exit_angle_deg": 56.175,
+  "grid_count": 56,
+  "same_arc_pairs": 28,
+  "join_pairs": 80,
+  "join_gap_mm": 0.338531,
+  "max_join_error_mm": 0.0,
+  "rim_mm": 0.415039,
+  "max_shift_mm": 1.485124,
+  "gap_mm": 0.113824,
+  "R_min_mm": 60.03848,
+  "bore_half_width_mm": 5.6,
+  "radial_room_mm": 1.305224,
+  "speed_upper": 1.1189380979227235,
+  "acceleration_upper": 0.013660303730999784
+}

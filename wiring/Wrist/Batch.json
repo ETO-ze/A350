@@ -1,0 +1,83 @@
+{
+  "version": "Q1-C / K26-2",
+  "drawing_id": "4445bf959221d15f2722928250a2cd183c2e15749c78b87eef98a9075b88abb4",
+  "job": "",
+  "radial_cover_max_mm": null,
+  "items": {
+    "EM": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AHUNLOCK": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "SL8": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "C02": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AHLOCK": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AH5": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-11": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-12": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "SL7": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AH3": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AH4": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-09": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "AX-10": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "QSL7": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    },
+    "QSL8": {
+      "od_max_reading_mm": null,
+      "od_uncertainty_mm": null,
+      "centre_error_mm": null
+    }
+  }
+}

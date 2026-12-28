@@ -271,7 +271,7 @@ LINE-18,,wiring/Wrist/Stock.csv,C01-S2,每对按一根双绞线采购,wiring/Wri
 LINE-19,,wiring/Wrist/Stock.csv,HA-V1 HA-V2 HA-V3,一端实量后再修整,wiring/Wrist/Cut.csv,4.92,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5
 LINE-20,,wiring/Wrist/Stock.csv,HA-PS0 HA-PS1 HA-PS2 HA-PS6A HA-PS6B,一端实量后再修整,wiring/Wrist/Cut.csv,5.32,6,6,6,6,6,6,6,6,6,6,6
 LINE-21,,wiring/Wrist/Stock.csv,C01-A C01-S1 C01-B C01-C C02-A C02-S1 C02-B C02-S2 C02-C,每对按一根双绞线采购,wiring/Wrist/Cut.csv,6.905,8,8,8,8,8,8,8,8,8,8,8
-LINE-22,,wiring/Wrist/Stock.csv,AA05 AP1A AP1B AP2A AP2B AV3A AV3F AV3B AV4A AV4F AV4B AHLOCK AHUNLOCK AH5 AH3 AH4 AT1 AT3 AT4,一端实量后再修整,wiring/Wrist/Cut.csv,23.525,26,26,26,26,26,26,26,26,26,26,26
+LINE-22,,wiring/Wrist/Stock.csv,AA05 AP1A AP1B AP2A AP2B AV3A AV3F AV3B AV4A AV4F AV4B AHLOCK AHUNLOCK AH5 AH3 AH4 AT1 AT3 AT4,一端实量后再修整,wiring/Wrist/Cut.csv,23.52,26,26,26,26,26,26,26,26,26,26,26
 LINE-23,,wiring/Wrist/Stock.csv,AA06 AA07 AA08 AE1 AE3 AE4,一端实量后再修整,wiring/Wrist/Cut.csv,2.37,3,3,3,3,3,3,3,3,3,3,3
 LINE-24,,wiring/Wrist/Stock.csv,48-1 48-2 48-3 48-4 48-5 48-6,一端实量后再修整,wiring/Wrist/Cut.csv,16.295,18,18,18,18,18,18,18,18,18,18,18
 LINE-25,,wiring/Wrist/Stock.csv,48-1 48-2 48-3 48-4 48-5 48-6,一端实量后再修整,wiring/Wrist/Cut.csv,16.295,18,18,18,18,18,18,18,18,18,18,18

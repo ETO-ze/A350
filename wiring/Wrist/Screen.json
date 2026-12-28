@@ -1,0 +1,306 @@
+{
+  "scope": "Design and synthetic cases only. No measurements or signoff.",
+  "design": {
+    "version": "Q1-C / K26-2",
+    "drawing_id": "4445bf959221d15f2722928250a2cd183c2e15749c78b87eef98a9075b88abb4",
+    "job": "DESIGN",
+    "status": "design_only",
+    "line_count": 15,
+    "sections": {
+      "P3x-wall": {
+        "pair": [
+          "C02"
+        ],
+        "margin_mm": 0.415754,
+        "counts": 13
+      },
+      "P3x-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.11543,
+        "counts": 78
+      },
+      "P4-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.415038,
+        "counts": 8
+      },
+      "P4-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.11543,
+        "counts": 28
+      },
+      "P5-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.415038,
+        "counts": 8
+      },
+      "P5-pair": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.11543,
+        "counts": 28
+      },
+      "P6-wall": {
+        "pair": [
+          "AH4"
+        ],
+        "margin_mm": 0.44937,
+        "counts": 8
+      },
+      "P6-pair": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.388731,
+        "counts": 28
+      },
+      "K26Gaps": {
+        "pair": [
+          "SL7",
+          "AH3"
+        ],
+        "margin_mm": 0.113814,
+        "counts": 28
+      },
+      "K26Join": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.338521,
+        "counts": 80
+      },
+      "FanGap": {
+        "pair": [
+          "EM",
+          "SL7"
+        ],
+        "margin_mm": 0.35352,
+        "counts": 45
+      }
+    },
+    "issues": [],
+    "scope": "P3x 至 K26、出夹 10 路的截面与线间距筛查。P3x 的 C02 指 Y21 到 Y22 的 C02-B。只在原线序和原曲线成立时适用。护层计在束外，单线的附加层须计入实测外径。未覆盖实际弯曲寿命、压力、接头、外部障碍、运动载荷及安装误差来源，不能据此上电或放行。"
+  },
+  "synthetic_004_mm": {
+    "P3x-wall": {
+      "pair": [
+        "C02"
+      ],
+      "margin_mm": 0.075754,
+      "counts": 13
+    },
+    "P3x-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": 0.03543,
+      "counts": 78
+    },
+    "P4-wall": {
+      "pair": [
+        "AH4"
+      ],
+      "margin_mm": 0.075038,
+      "counts": 8
+    },
+    "P4-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": 0.03543,
+      "counts": 28
+    },
+    "P5-wall": {
+      "pair": [
+        "AH4"
+      ],
+      "margin_mm": 0.075038,
+      "counts": 8
+    },
+    "P5-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": 0.03543,
+      "counts": 28
+    },
+    "P6-wall": {
+      "pair": [
+        "AH4"
+      ],
+      "margin_mm": 0.10937,
+      "counts": 8
+    },
+    "P6-pair": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.308731,
+      "counts": 28
+    },
+    "K26Gaps": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": 0.033814,
+      "counts": 28
+    },
+    "K26Join": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.258521,
+      "counts": 80
+    },
+    "FanGap": {
+      "pair": [
+        "EM",
+        "SL7"
+      ],
+      "margin_mm": 0.27352,
+      "counts": 45
+    }
+  },
+  "synthetic_006_mm": {
+    "P3x-wall": {
+      "pair": [
+        "C02"
+      ],
+      "margin_mm": 0.075754,
+      "counts": 13
+    },
+    "P3x-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.00457,
+      "counts": 78
+    },
+    "P4-wall": {
+      "pair": [
+        "SL7"
+      ],
+      "margin_mm": 0.055496,
+      "counts": 8
+    },
+    "P4-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.00457,
+      "counts": 28
+    },
+    "P5-wall": {
+      "pair": [
+        "SL7"
+      ],
+      "margin_mm": 0.055496,
+      "counts": 8
+    },
+    "P5-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.00457,
+      "counts": 28
+    },
+    "P6-wall": {
+      "pair": [
+        "SL7"
+      ],
+      "margin_mm": 0.090267,
+      "counts": 8
+    },
+    "P6-pair": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": 0.269014,
+      "counts": 28
+    },
+    "K26Gaps": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": -0.006187,
+      "counts": 28
+    },
+    "K26Join": {
+      "pair": [
+        "AH3",
+        "SL7"
+      ],
+      "margin_mm": 0.218804,
+      "counts": 80
+    },
+    "FanGap": {
+      "pair": [
+        "SL7",
+        "AH3"
+      ],
+      "margin_mm": 0.2338,
+      "counts": 45
+    }
+  },
+  "stopped": [
+    "blank form",
+    "nominal values used as a real job",
+    "job",
+    "version",
+    "drawing_id",
+    "radial_cover_max_mm",
+    "od_max_reading_mm: None",
+    "od_max_reading_mm: 0.0",
+    "od_uncertainty_mm: 0.0",
+    "centre_error_mm: 0.0",
+    "centre_error_mm: inf",
+    "od_max_reading_mm: nan",
+    "od_max_reading_mm: True",
+    "od_uncertainty_mm: 0.01",
+    "missing line",
+    "extra line",
+    "thick wrapping",
+    "OD EM",
+    "OD AHUNLOCK",
+    "OD SL8",
+    "OD C02",
+    "OD AHLOCK",
+    "OD AH5",
+    "OD AX-11",
+    "OD AX-12",
+    "OD SL7",
+    "OD AH3",
+    "OD AH4",
+    "OD AX-09",
+    "OD AX-10",
+    "OD QSL7",
+    "OD QSL8",
+    "placement +/-0.06 mm",
+    "duplicate field"
+  ]
+}

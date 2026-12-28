@@ -22,9 +22,15 @@ B=np.array([[0.,-3.631],[0.,1.919],[5.791,-3.399],[3.772,-6.672],[4.159,.844],[4
             [7.633,.160],[7.267,2.734],[1.298,5.11],[1.298,7.706]])
 C=np.array([[0.,-4.734],[0.,2.055],[5.181,-2.458],[4.262,-6.633],[4.106,1.773],[2.058,5.62],
             [7.633,.160],[7.267,2.734]])
+# At the exit only the eight supplied services remain. Roll them into a
+# wider, symmetric pattern on the last constant-radius arc of P5. P3x and
+# P4 still need the compact core to clear C02 and both 48 V pairs at K16.
+EXIT=np.array([[0.,-4.700],[0.,1.729],[5.292,-2.117],[0.,0.],[5.389,2.521],[2.195,5.531]])
+P5_START=360.
+P5_BLEND=95.
 def profile(k):
     """Each OD is an incoming maximum, not a derived conductor size."""
-    p=[A,A,B,C,C,C,C][k]
+    p=[A,A,B,C,C,C,EXIT][k]
     out={'EM':(*p[0],6.5),'AHUNLOCK':(*p[1],4.)}
     def pair(n,g,d):out[n]=(g[0],g[1],d)
     for sign,x in [(1.,'8'),(-1.,'7')]:
@@ -91,13 +97,14 @@ def checks():
     save('Sections','区段 线号 u_mm v_mm 外径_mm 至外圆_mm 最近线 至邻线_mm 内弯下界_mm 选型目标_mm',rows)
     save('Envelope','区段 外径_mm 组数 面积比_pct 最小边厚_mm 最小间距_mm 中线R_mm 最小半径余量_mm',values)
     sweep=[]
-    for start,end,k,l in [('P2','P3',1,2),('P3','P3x',2,3),('P3x','P4',3,4)]:
+    for start,end,k,l in [('P2','P3',1,2),('P3','P3x',2,3),('P3x','P4',3,4),('P5','P6',5,6)]:
         if k==3:
             assert all(profile(l)[n]==profile(k)[n]for n in profile(l))
             continue
-        r=transition(profile(k),profile(l),95.)
+        span=P5_BLEND if k==5 else 95.
+        r=transition(profile(k),profile(l),span)
         assert r[0]>.1,(start,end,r)
-        sweep.append([start,end,95.,*r])
+        sweep.append([start,end,span,*r])
     save('Transitions','来 去 候选段长_mm 最小间距_mm 甲 乙 插值 最大横移_mm 独立换位R下界_mm',sweep)
     print(values,sweep)
 if __name__=='__main__':checks()

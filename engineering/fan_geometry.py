@@ -89,7 +89,7 @@ def main():
     out,pairs,stations=measure(.035)
     print([(k,round(l,3),round(r,3))for k,_,l,r,*_ in out])
     print('pairs',len(pairs),min(pairs,key=lambda v:v[2]))
-    assert min(t[5]for t in out)>2. and min(t[2]for t in pairs)>.06
+    assert min(t[5]for t in out)>2. and min(t[2]for t in pairs)>.35
     save('FanShape','线名 OD_mm 自由长度_mm R下界_mm 选型目标_mm R余量_mm 起点直段_mm 终点直段_mm',[[k,*np.round(v,4)]for k,*v in out])
     save('FanGap','线1 线2 表面间隙下界_mm 线2近点u 线2近点d 线2近点v',pairs)
     save('FanJig','线名 弧长_mm u_mm d_mm v_mm',stations)

@@ -3,12 +3,12 @@
   "samples": 78702,
   "runs": [
     {
-      "signature": "6546734f0eee15be73cfe2b6e79ad27fa163ccee87a77cd5ed20d13dd2fee670",
+      "signature": "201b48b7f5a955fbf1817517c622fbaef0ca82da13bc524b24046b44df240dc1",
       "case": 0,
       "ticks": 12186,
-      "narrow": 28874,
+      "narrow": 28932,
       "scans": 1256,
-      "comparisons": 14971,
+      "comparisons": 14987,
       "sample_gap_mm": 3.1361,
       "nearest": [
         "AHUNLOCK",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "signature": "6546734f0eee15be73cfe2b6e79ad27fa163ccee87a77cd5ed20d13dd2fee670",
+      "signature": "201b48b7f5a955fbf1817517c622fbaef0ca82da13bc524b24046b44df240dc1",
       "case": 1,
       "ticks": 8698,
-      "narrow": 18788,
+      "narrow": 18853,
       "scans": 902,
-      "comparisons": 9409,
-      "sample_gap_mm": 3.1362,
+      "comparisons": 9413,
+      "sample_gap_mm": 3.1361,
       "nearest": [
         "AHUNLOCK",
         "P5",
@@ -31,12 +31,12 @@
       ]
     },
     {
-      "signature": "6546734f0eee15be73cfe2b6e79ad27fa163ccee87a77cd5ed20d13dd2fee670",
+      "signature": "201b48b7f5a955fbf1817517c622fbaef0ca82da13bc524b24046b44df240dc1",
       "case": 2,
       "ticks": 19850,
-      "narrow": 45713,
+      "narrow": 45836,
       "scans": 2041,
-      "comparisons": 23537,
+      "comparisons": 23547,
       "sample_gap_mm": 3.1361,
       "nearest": [
         "AHUNLOCK",
@@ -45,12 +45,12 @@
       ]
     },
     {
-      "signature": "6546734f0eee15be73cfe2b6e79ad27fa163ccee87a77cd5ed20d13dd2fee670",
+      "signature": "201b48b7f5a955fbf1817517c622fbaef0ca82da13bc524b24046b44df240dc1",
       "case": 3,
       "ticks": 19850,
-      "narrow": 45710,
+      "narrow": 45837,
       "scans": 2041,
-      "comparisons": 23497,
+      "comparisons": 23507,
       "sample_gap_mm": 3.1361,
       "nearest": [
         "AHUNLOCK",
@@ -59,12 +59,12 @@
       ]
     },
     {
-      "signature": "6546734f0eee15be73cfe2b6e79ad27fa163ccee87a77cd5ed20d13dd2fee670",
+      "signature": "201b48b7f5a955fbf1817517c622fbaef0ca82da13bc524b24046b44df240dc1",
       "case": 4,
       "ticks": 10897,
-      "narrow": 23622,
+      "narrow": 23685,
       "scans": 1156,
-      "comparisons": 13097,
+      "comparisons": 13103,
       "sample_gap_mm": 3.1361,
       "nearest": [
         "AHUNLOCK",
@@ -73,12 +73,12 @@
       ]
     },
     {
-      "signature": "6546734f0eee15be73cfe2b6e79ad27fa163ccee87a77cd5ed20d13dd2fee670",
+      "signature": "201b48b7f5a955fbf1817517c622fbaef0ca82da13bc524b24046b44df240dc1",
       "case": 5,
       "ticks": 7221,
-      "narrow": 16317,
+      "narrow": 16361,
       "scans": 755,
-      "comparisons": 8388,
+      "comparisons": 8395,
       "sample_gap_mm": 3.1361,
       "nearest": [
         "AHUNLOCK",
