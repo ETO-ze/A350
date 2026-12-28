@@ -22,6 +22,7 @@ hardware/S2/** -text
 *.tsv -text
 *.ipc -text
 *.csv -text
+fabrication/Drive/*.json text eol=lf
 *.blend binary
 *.dxf -text
 *.py text eol=lf

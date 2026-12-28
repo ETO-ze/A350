@@ -1,0 +1,221 @@
+{
+  "source": "aa49494ce90a5aa14db633b01b4063ebecdaaa09c710226786eb90a2317a516f",
+  "pymupdf": "1.27.2.3",
+  "variants": 11,
+  "roundtrips": 19,
+  "rejects": 24,
+  "cases": {
+    "P11-Make": {
+      "variant": "P11",
+      "drawings": 160,
+      "pages": 180,
+      "attachments": 241,
+      "make_max": 271,
+      "cuts": 40,
+      "holds": 16
+    },
+    "P11-2-Make": {
+      "variant": "P11-2",
+      "drawings": 160,
+      "pages": 180,
+      "attachments": 241,
+      "make_max": 273,
+      "cuts": 40,
+      "holds": 16
+    },
+    "P11-3-Make": {
+      "variant": "P11-3",
+      "drawings": 160,
+      "pages": 180,
+      "attachments": 241,
+      "make_max": 275,
+      "cuts": 40,
+      "holds": 16
+    },
+    "P11-4-Make": {
+      "variant": "P11-4",
+      "drawings": 160,
+      "pages": 180,
+      "attachments": 241,
+      "make_max": 277,
+      "cuts": 40,
+      "holds": 16
+    },
+    "100g-Make": {
+      "variant": "100g",
+      "drawings": 159,
+      "pages": 179,
+      "attachments": 239,
+      "make_max": 271,
+      "cuts": 40,
+      "holds": 16
+    },
+    "200g-Make": {
+      "variant": "200g",
+      "drawings": 159,
+      "pages": 179,
+      "attachments": 239,
+      "make_max": 273,
+      "cuts": 40,
+      "holds": 16
+    },
+    "300g-Make": {
+      "variant": "300g",
+      "drawings": 159,
+      "pages": 179,
+      "attachments": 239,
+      "make_max": 275,
+      "cuts": 40,
+      "holds": 16
+    },
+    "B99-S2-Make": {
+      "variant": "B99-S2",
+      "drawings": 158,
+      "pages": 178,
+      "attachments": 238,
+      "make_max": 268,
+      "cuts": 40,
+      "holds": 16
+    },
+    "B99-FIO-Make": {
+      "variant": "B99-FIO",
+      "drawings": 158,
+      "pages": 178,
+      "attachments": 238,
+      "make_max": 268,
+      "cuts": 40,
+      "holds": 16
+    },
+    "C6-Make": {
+      "variant": "C6",
+      "drawings": 162,
+      "pages": 182,
+      "attachments": 247,
+      "make_max": 280,
+      "cuts": 40,
+      "holds": 16,
+      "package": "A350-C6-Make.zip",
+      "bytes": 8345753,
+      "sha256": "c7e54b7316edeb1263bfd1ddd84c360429272ba62845da3ce421b783c817021d"
+    },
+    "KIT-Make": {
+      "variant": "KIT",
+      "drawings": 170,
+      "pages": 190,
+      "attachments": 256,
+      "make_max": 299,
+      "cuts": 40,
+      "holds": 16,
+      "package": "A350-KIT-Make.zip",
+      "bytes": 8590176,
+      "sha256": "2ba594fefc22e27616c8464378a9fb3cba347c5abb470806b8ffc5d35e915b62"
+    },
+    "C6-Enclosure": {
+      "variant": "C6",
+      "drawings": 19,
+      "pages": 21,
+      "attachments": 38,
+      "make_max": 31,
+      "cuts": 0,
+      "holds": 0,
+      "package": "A350-C6-Enclosure.zip",
+      "bytes": 1957636,
+      "sha256": "8396c93e00972807f931ff3ac241a4deadf77d0f541660d18c172c83ae1a0bd9"
+    },
+    "C6-SLS-Trial": {
+      "variant": "C6",
+      "drawings": 20,
+      "pages": 22,
+      "attachments": 40,
+      "make_max": 30,
+      "cuts": 0,
+      "holds": 0,
+      "package": "A350-C6-SLS-Trial.zip",
+      "bytes": 2418422,
+      "sha256": "2d6187173d3cb7ba916441c203814c2e82eed62a3c57f50d0086e74e0c339abc"
+    },
+    "C6-FDM-Trial": {
+      "variant": "C6",
+      "drawings": 23,
+      "pages": 25,
+      "attachments": 46,
+      "make_max": 45,
+      "cuts": 0,
+      "holds": 0,
+      "package": "A350-C6-FDM-Trial.zip",
+      "bytes": 1464923,
+      "sha256": "058b4bfa9b4611b6d6ad821c92c4198d471d4fbf09f2dab99f583aa80e2bd734"
+    },
+    "C6-ATI": {
+      "variant": "C6",
+      "drawings": 16,
+      "pages": 23,
+      "attachments": 23,
+      "make_max": 27,
+      "cuts": 0,
+      "holds": 16
+    },
+    "Partial": {
+      "variant": "P11-4",
+      "drawings": 6,
+      "pages": 13,
+      "attachments": 8,
+      "make_max": 11,
+      "cuts": 4,
+      "holds": 1
+    },
+    "Back": {
+      "variant": "B99-FIO",
+      "drawings": 1,
+      "pages": 7,
+      "attachments": 2,
+      "make_max": 1,
+      "cuts": 0,
+      "holds": 0
+    },
+    "Carrier": {
+      "variant": "C6",
+      "drawings": 5,
+      "pages": 7,
+      "attachments": 10,
+      "make_max": 13,
+      "cuts": 0,
+      "holds": 0
+    },
+    "Shim": {
+      "variant": "300g",
+      "drawings": 1,
+      "pages": 3,
+      "attachments": 2,
+      "make_max": 2,
+      "cuts": 0,
+      "holds": 0
+    }
+  },
+  "rejected": [
+    "bad variant",
+    "wrong variant",
+    "mixed ids",
+    "old fixture",
+    "two ids",
+    "dup lots",
+    "dup group",
+    "extra lot",
+    "wrong group",
+    "choice mismatch",
+    "empty",
+    "extra group",
+    "digest",
+    "path",
+    "book revision",
+    "bad header",
+    "bad content",
+    "bad archive",
+    "missing",
+    "extra",
+    "duplicate member",
+    "wrong job",
+    "no overwrite",
+    "wrong extension"
+  ]
+}

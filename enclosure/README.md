@@ -9,7 +9,7 @@
 | 先定位、接线 | [开盖状态](A350-Console-Open.step) · [端接及线束](A350-Harness.step) · [线号与端子](../wiring/) |
 | 检查闭盖 | [结构与器件](A350-Console.step) · [纯结构](A350-Console-Structure.step) · [可拆解的 Blender](../blender/A350-Control.blend) |
 | 装在端子托盘上 | [带板、线束、导轨的总成](../wiring/Rack/A350-Patch.step) · [托盘版装配用量](../wiring/Rack/Parts.csv) |
-| 加工 | [单件 STEP](STEP/) · [1:1 轮廓 DXF](DXF/) · [打印 STL](STL/) · [外观标识 SVG](Marking/) |
+| 加工 | [按 E 图号提取 Drive 分册](../fabrication/Drive/) · [单件 STEP](STEP/) · [1:1 轮廓 DXF](DXF/) · [打印 STL](STL/) · [外观标识 SVG](Marking/) |
 | 核对数量与尺寸 | [独立版用量](Parts.csv) · [钻孔](Drilling.csv) · [螺钉逐颗记录](Fasteners.csv) · [位姿](Transforms.csv) |
 
 控制盒、线束和接线托盘采用同一坐标，原点在 E01 铝板下表面中心，向右为 +X，向后为 +Y，向上为 +Z。单位均为 mm。[线束 STEP](A350-Harness.step) 与独立控制盒叠加查看。已选 A350-Patch.step 时无须再叠加任何文件。罩壳内的 PCB 用元件包络表示，光板仅开四个安装孔。PCB 下单要用 [板厂制造文件](../hardware/)。

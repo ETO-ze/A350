@@ -1,0 +1,118 @@
+{
+  "scope": "Nominal CAD and sampled consistency only. T13 is conditional, 0.35 is an illustration. No physical validation.",
+  "diagrams": 170,
+  "profiles": 27,
+  "profile_cuts": 40,
+  "stock_types": 5,
+  "stock_lengths": 8,
+  "drill_axes": 868,
+  "selected_shim_axes": 14,
+  "split_wall_axes": 8,
+  "panel_matches": 50,
+  "drawings": [
+    {
+      "file": "W01E-XY.dxf",
+      "axis_count": 70,
+      "layers": {
+        "TAP_M8_THRU": 4,
+        "TAP_M5_THRU": 8,
+        "TAP_M4_THRU": 24,
+        "TAP_M6_THRU": 16,
+        "THRU": 18,
+        "BACK_CB8P5_D4P4": 4
+      },
+      "volume_from_dxf_mm3": 7646505.12712,
+      "step_mm3": 7646505.12712,
+      "sha256": "07413a385f20707363d52081e1f827193b99858019402c5c8bf73057fbda74b6"
+    },
+    {
+      "file": "W30-F-XY.dxf",
+      "axis_count": 52,
+      "layers": {
+        "THRU": 32,
+        "BACK_M4_BLIND_D8": 20
+      },
+      "volume_from_dxf_mm3": 13760542.9955,
+      "step_mm3": 13760542.9955,
+      "sha256": "aff2a3c889dc502a326c6f2534ab51158f27cf4ddfbe4dae6a338f7b569851bb"
+    }
+  ],
+  "steps": 177,
+  "blind": 120,
+  "tapped": 304,
+  "counterbored": 165,
+  "mesh_count": 49,
+  "mesh_comparisons": 28224,
+  "max_sample_error_mm": 0.0440159,
+  "max_extent_difference_mm": 0.017271,
+  "max_volume_difference_fraction": 0.0033958,
+  "smallest_blind_floor_mm": 1.1,
+  "versions": {
+    "P11": {
+      "item_types": 133,
+      "pieces_up_to": 271,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "P11-2": {
+      "item_types": 133,
+      "pieces_up_to": 273,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "P11-3": {
+      "item_types": 133,
+      "pieces_up_to": 275,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "P11-4": {
+      "item_types": 133,
+      "pieces_up_to": 277,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "100g": {
+      "item_types": 132,
+      "pieces_up_to": 271,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "200g": {
+      "item_types": 132,
+      "pieces_up_to": 273,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "300g": {
+      "item_types": 132,
+      "pieces_up_to": 275,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "B99-S2": {
+      "item_types": 131,
+      "pieces_up_to": 268,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "B99-FIO": {
+      "item_types": 131,
+      "pieces_up_to": 268,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "C6": {
+      "item_types": 135,
+      "pieces_up_to": 280,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    },
+    "KIT": {
+      "item_types": 143,
+      "pieces_up_to": 299,
+      "conditional_shims": 2,
+      "original_mounts_required": 16
+    }
+  }
+}

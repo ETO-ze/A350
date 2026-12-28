@@ -6,12 +6,13 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 ![A350 Drive 整站机械臂带起 C6 六槽盒](docs/images/DriveHero.png)
 
-**新制从这里开始**　[16 页六轴工位册](assembly/Drive/A350-Drive.pdf) · [装配顺序](assembly/Drive/) · [全程 Blender](blender/A350-Drive.blend) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
+**新制从这里开始**　[16 页六轴工位册](assembly/Drive/A350-Drive.pdf) · [装配顺序](assembly/Drive/) · [197 页加工册](fabrication/Drive/A350-Drive-Make.pdf) · [分工艺提取](fabrication/Drive/) · [全程 Blender](blender/A350-Drive.blend) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
 
 **本次整合**　Drive 在原 Q1-C 上加入四处分接与六轴外部引线，把柜端、台架和机械臂放在同一个 2,054 实体的装配中。先查[五个修订线长](assembly/Drive/Change.csv)和[夹座替换](assembly/Drive/Extras.csv)。M01 快换体仍以轴线定位，T13 两侧各 0.35 mm 为样例。带盖六槽盒 C6 装六条 P14 试重件，合盖前须清点、称量和核对重心。
 
 | 沿线查看 | 资料 |
 |---|---|
+| 单台加工 | [170 个图号](fabrication/Drive/Parts.csv) · [868 处孔位](fabrication/Drive/Holes.csv) · [型材锯切](fabrication/Drive/Cut.csv) · `python -m a350 make C6 --lot SLS --group Trial --out build/Nylon.zip` |
 | 第一条 CAN | [底座 Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf) · [肩部 Y12](wiring/Taps/Y12/) · [肘部 M3](wiring/Taps/M3/) · [第一轴装配短片](simulation/#第一轴分接装配) |
 | 第二条 CAN | [第四轴 Y21 护瓦](wiring/Taps/Y21/) · [第五轴固定段和第六轴活动线](wiring/Taps/Y22/) · [五组腕部放样](wiring/Taps/Y22/Jig.csv) |
 | 六轴负载 | [四页载荷与称量册](assembly/Drive/Loads/A350-Drive-Loads.pdf) · [101 个工况](assembly/Drive/Loads/) · [关节对照](assembly/Drive/Loads/Envelope.csv) · `python -m a350 fit-mass --design` |
@@ -64,7 +65,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 | [装配工序与检修](assembly/) · [逐颗紧固件](assembly/arm-tools.csv) | 整站 64 步，控制盒和导轨 9 步。按子装配核对 322 颗螺钉，另查 106 段装入路径 |
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
 | [快换订货与接口确认](mechanical/Purchase-QC11.md) | M01 为含位置反馈的原厂配套件，认可图未到。与分离面关联的零件先核图再投料 |
-| [自制件图册](mechanical/Drawings/A350-Parts.pdf) · [数字图号索引](mechanical/Drawings/) | 108 页 A3，含 100 种零件、525 处独立孔位、81 个断面和 14 份 [1∶1 DXF](mechanical/Profiles/) |
+| [Drive 加工册](fabrication/Drive/A350-Drive-Make.pdf) · [数字图号索引](fabrication/Drive/) | 197 页 A3，含 143 种加工件与 27 种型材截段，868 处独立孔位、151 个剖面页。[原 108 页版](mechanical/Drawings/)保留作对照 |
 | [分级试重](mechanical/Options/) · [三级装配 STEP](mechanical/Options/Carrier-300g.step) | 四档小件盒配平、三档试重。前后各一至三条。三级净试重约 299.842 g，含工装约 402.554 g |
 | [自制件](mechanical/STEP/) · [用料与数量](mechanical/Parts.csv) | 按图号导出 STEP，附孔表、装配变换和螺钉旋入量 |
 | [主控 PCB](hardware/README.md) · [S2 原始工程](hardware/S2/) | 99 × 99 × 1.6 mm 双面装件六层板，包含专业版工程、Gerber、物料、贴片、首检与安装资料 |

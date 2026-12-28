@@ -15,6 +15,7 @@
 | 工序 | 用哪份资料 | 应拿到的结果 |
 |---|---|---|
 | 选托具和备料 | [Drive 工作簿与分批清单](../../procurement/Drive/) | 一台整站选 C6。需三类 T1 托具轮换选 KIT。不要再叠加各分接小套件 |
+| 提取图纸 | [197 页加工图册、柜板和型材](../../fabrication/Drive/) · [分配置数量](../../fabrication/Drive/Parts.csv) | 选定一种配置。只打样尼龙件可运行 `python -m a350 make C6 --lot SLS --group Trial --out build/Nylon.zip` |
 | 机架和机构 | [工序与零件](../) · [Q1-C 装配次序](../Q1C/) · [快换询图](../../mechanical/Interface/RFQ/A350-QC11.pdf) | 保留台架、柜板、E 型相机架与 R1 钩指。受快换接口约束的件先按样件核图 |
 | 制作支座 | [19 行增减明细](Extras.csv) | 替换 K17-2、K19、K16。保留 K17-1、K15 和原安装螺钉。上盖 K17Z 共 3 件 |
 | 领料和做线 | [25 行线材](Stock.csv) · [140 个下料号](Cut.csv) · [32 芯展开](Budget.csv) | 按下料号领一次。动力线红黑各一根，双绞对一对计一次，成品线以外护套长度为准 |

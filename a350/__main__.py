@@ -34,6 +34,8 @@ def parse(argv=None):
     cantrace.command(commands)
     from . import datum
     datum.command(commands)
+    from . import make
+    make.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -102,6 +104,9 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='make':
+        from . import make
+        d=make.run(a)
     elif k=='datum':
         from . import datum
         d=datum.run(a)
