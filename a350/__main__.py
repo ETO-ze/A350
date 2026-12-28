@@ -18,6 +18,10 @@ def parse(argv=None):
     dock_command(commands)
     from .massfit import command as mass_command
     mass_command(commands)
+    from .beamcheck import command as beam_command
+    beam_command(commands)
+    from .beamphoto import command as photo_command
+    photo_command(commands)
     from .quote import command as quote_command
     quote_command(commands)
     from .linebook import command as wire_command
@@ -87,6 +91,16 @@ def main(argv=None):
             write(a.save,d)
         dump(d)
         return 0 if d['status']=='within_screen' else 2
+    elif k in ('beam-photo','beam-cal'):
+        from . import beamphoto
+        d=beamphoto.run(a)
+        dump(d)
+        return 2 if d.get('status')=='hold' else 0
+    elif k=='weigh':
+        from . import beamcheck
+        d=beamcheck.run(a)
+        dump(d)
+        return 2 if d['status']=='hold' else 0
     elif k=='fit-mass':
         from . import massfit
         d=massfit.run(a)

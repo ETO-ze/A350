@@ -1,0 +1,26 @@
+{
+  "scope": "Loose loading on GB9, never on a scale or the arm. Temporary GB8 guides are replaced before the handle is fitted. No torque, slip, tolerance, optical or metrology qualification.",
+  "stages": {
+    "Base": 7,
+    "Guide": 9,
+    "Empty": 10,
+    "Open": 16,
+    "Pair": 25,
+    "One": 26,
+    "Closed": 27,
+    "Finished": 37
+  },
+  "distinct_pairs": 85,
+  "access": {
+    "states": 34,
+    "pairs": 1064,
+    "nearest_mm": 0.03,
+    "at": "lid-up-0.03"
+  },
+  "thread_engagement": 3.3,
+  "c61_radial": 0.2,
+  "c62_radial": 0.15,
+  "top_over_lid": 3.0,
+  "thread_under_pb1": 1.2,
+  "pan_compatible": false
+}

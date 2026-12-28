@@ -1,0 +1,188 @@
+{
+  "scene": "A350-Beam.blend",
+  "sha256": "0c3e07d51f13522173bf2d0d20ca8ac26e27d327f525e15f061778d309e588ec",
+  "frames": 850,
+  "rate": 25,
+  "meshes": 109,
+  "unique": 28,
+  "vertex_count": 35045,
+  "step": [
+    [
+      "Beam-C6.step",
+      49,
+      0.0
+    ],
+    [
+      "Beam-P1.step",
+      34,
+      0.0
+    ],
+    [
+      "Beam-Empty.step",
+      13,
+      0.0
+    ],
+    [
+      "Beam-Open.step",
+      26,
+      0.0
+    ],
+    [
+      "Load-Open.step",
+      16,
+      0.0
+    ],
+    [
+      "Load-Pair.step",
+      25,
+      0.0
+    ],
+    [
+      "Load-Finished.step",
+      37,
+      0.0
+    ]
+  ],
+  "placed_states": [
+    [
+      1,
+      49
+    ],
+    [
+      101,
+      13
+    ],
+    [
+      166,
+      10
+    ],
+    [
+      194,
+      12
+    ],
+    [
+      223,
+      14
+    ],
+    [
+      258,
+      16
+    ],
+    [
+      306,
+      25
+    ],
+    [
+      340,
+      26
+    ],
+    [
+      376,
+      27
+    ],
+    [
+      434,
+      37
+    ],
+    [
+      464,
+      49
+    ],
+    [
+      553,
+      49
+    ],
+    [
+      642,
+      49
+    ],
+    [
+      731,
+      49
+    ],
+    [
+      788,
+      34
+    ]
+  ],
+  "max_indexed_error_mm": 2.0860638007799163e-05,
+  "max_mesh_bbox_error_mm": 0.003949999809265137,
+  "cameras": {
+    "Hero": {
+      "count": 38,
+      "border": 0.063123,
+      "frame": 1
+    },
+    "Support": {
+      "count": 50,
+      "border": 0.029554,
+      "frame": 39
+    },
+    "Bare": {
+      "count": 35,
+      "border": 0.115418,
+      "frame": 89
+    },
+    "Guide": {
+      "count": 34,
+      "border": 0.077225,
+      "frame": 124
+    },
+    "Open": {
+      "count": 104,
+      "border": 0.047325,
+      "frame": 158
+    },
+    "Lid": {
+      "count": 40,
+      "border": 0.116957,
+      "frame": 262
+    },
+    "Pair": {
+      "count": 79,
+      "border": 0.030957,
+      "frame": 302
+    },
+    "Finish": {
+      "count": 42,
+      "border": 0.094546,
+      "frame": 381
+    },
+    "Closed": {
+      "count": 29,
+      "border": 0.071802,
+      "frame": 423
+    },
+    "Weigh": {
+      "count": 318,
+      "border": 0.089988,
+      "frame": 769
+    },
+    "Small": {
+      "count": 40,
+      "border": 0.089988,
+      "frame": 809
+    },
+    "Last": {
+      "count": 41,
+      "border": 0.061244,
+      "frame": 850
+    }
+  },
+  "photos": {
+    "zero": 166,
+    "two": 194,
+    "four": 223,
+    "six": 258,
+    "XP": 464,
+    "XM": 553,
+    "YP": 642,
+    "YM": 731,
+    "P1": 788
+  },
+  "turn_frames": 69,
+  "pilot_min_turn_mm": 3.4,
+  "pitch_samples": 32,
+  "max_pitch_residual_mm": 1.225964715884098e-06,
+  "scope": "Dry assembly. Threads schematic. Reference scale outline cropped on measurement photos. Motion checked at frame instants. No physical contact test, fastener torque, weighing or optical calibration."
+}

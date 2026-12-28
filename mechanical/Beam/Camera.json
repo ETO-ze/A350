@@ -1,0 +1,28 @@
+{
+  "printed_pdf": [
+    {
+      "dpi": 150,
+      "points": 70,
+      "mean_mm": 11.989867,
+      "min_mm": 11.85921,
+      "max_mm": 12.02847
+    },
+    {
+      "dpi": 300,
+      "points": 70,
+      "mean_mm": 11.994743,
+      "min_mm": 11.93997,
+      "max_mm": 12.02373
+    }
+  ],
+  "synthetic": {
+    "views": 20,
+    "rms": 0.081897,
+    "largest_view_rms": 0.144114,
+    "fx_rel": 0.0006204,
+    "fy_rel": 0.0006273,
+    "cx_diff": 0.42947,
+    "cy_diff": -0.3173
+  },
+  "scope": "Synthetic projection and PDF raster checks. No camera parameters for use on hardware."
+}

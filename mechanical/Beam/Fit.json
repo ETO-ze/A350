@@ -1,0 +1,163 @@
+{
+  "scope": "Nominal CAD pairs against the fixture. No internal sample clearances, flex, friction, tolerance stack, repeatability or metrology approval. Right-hand instrument is an envelope only.",
+  "reread": [
+    [
+      "GB1",
+      0.0
+    ],
+    [
+      "GB2",
+      1e-09
+    ],
+    [
+      "GB3",
+      1e-09
+    ],
+    [
+      "GB4",
+      0.0
+    ],
+    [
+      "GB5",
+      1e-09
+    ],
+    [
+      "GB6",
+      0.0
+    ]
+  ],
+  "pads": {
+    "nominal_bottom_trial": 20,
+    "pad_probes": 80,
+    "smallest_insertion_gap_mm": 0.16819,
+    "support_min_mm3": 0.70685835,
+    "seat_lift_cases": 56,
+    "rotation_at_lift_mm": 3.6,
+    "pilot_clear_mm": 1.0
+  },
+  "reactions": {
+    "trials": 124,
+    "pan_incl_puck_max_g": 757.3456158,
+    "min_support_g": 112.3450489
+  },
+  "contacts": {
+    "trials": 56,
+    "pairs": 58536,
+    "direct": 660,
+    "distinct_contacts": [
+      [
+        "GB1",
+        "GB2"
+      ],
+      [
+        "GB1",
+        "GB3"
+      ],
+      [
+        "GB1",
+        "GB7-F1"
+      ],
+      [
+        "GB1",
+        "GB7-F2"
+      ],
+      [
+        "GB2",
+        "GB7-1"
+      ],
+      [
+        "GB2",
+        "GB7-2"
+      ],
+      [
+        "GB2",
+        "GB7-3"
+      ],
+      [
+        "GB2",
+        "GB7-4"
+      ],
+      [
+        "GB2",
+        "Sample-P01"
+      ],
+      [
+        "GB3",
+        "GB7-1"
+      ],
+      [
+        "GB3",
+        "GB7-2"
+      ],
+      [
+        "GB3",
+        "GB7-3"
+      ],
+      [
+        "GB3",
+        "GB7-4"
+      ],
+      [
+        "GB3",
+        "Sample-P01"
+      ],
+      [
+        "GB4-1",
+        "GB1"
+      ],
+      [
+        "GB4-2",
+        "GB1"
+      ],
+      [
+        "GB4-3",
+        "GB1"
+      ],
+      [
+        "GB5",
+        "GB6-1"
+      ],
+      [
+        "GB5",
+        "GB6-2"
+      ],
+      [
+        "GB6-1",
+        "GB4-1"
+      ],
+      [
+        "GB6-2",
+        "GB4-2"
+      ],
+      [
+        "GB6-3",
+        "GB4-3"
+      ],
+      [
+        "PAN",
+        "STEM"
+      ],
+      [
+        "PLATE",
+        "GB6-3"
+      ],
+      [
+        "STEM",
+        "PLATE"
+      ]
+    ],
+    "other_exact_pairs_minimum_among_candidates": {
+      "GB2": [
+        2.6000000000000014,
+        "GB2",
+        "Sample-PN3-1B.01"
+      ],
+      "GB3": [
+        1.6999999999999993,
+        "GB3",
+        "Sample-P01.01"
+      ]
+    },
+    "intersections_over_1e_5_mm3": 0
+  }
+}

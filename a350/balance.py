@@ -17,9 +17,37 @@ def reaction(arm,left,right,e,position_error):
     return {'span_mm':arm*2,'minus_g':left,'plus_g':right,'sum_g':left+right,
             'estimate_mm':arm*(right-left)/(left+right),
             'range_mm':[min(values)-position_error,max(values)+position_error]}
-def calculate(setup,gross,load,x,y,error_g,error_mm):
+def count_load(setup):
     if setup not in NAMES:raise ValueError('未登记该装配')
-    count=2*(TESTS.index(setup)+1) if setup in TESTS else 6 if setup=='C6' else 1
+    return 2*(TESTS.index(setup)+1) if setup in TESTS else 6 if setup=='C6' else 1
+
+def payload(setup,gross,load,error_g):
+    count=count_load(setup)
+    if len(load)!=count:raise ValueError(f'{setup} 需要 {count} 项净重')
+    if any(type(v)not in (int,float)or not math.isfinite(v)or abs(v)>1.e5 for v in (*load,gross,error_g)):
+        raise ValueError('只接受有限的克数')
+    if min(load)<0 or gross<=0 or error_g<=0:raise ValueError('称量值不符')
+    if sum(load)>=gross:raise ValueError('总重须包含整副工装及所有紧固件')
+    reasons=[];notes=[]
+    if setup in TESTS:
+        for i,m in enumerate(load):
+            if m-error_g<49.95-1.e-9 or m+error_g>50.+1.e-9:reasons.append(f'第 {i+1} 条 P14 含误差超出单条质量窗')
+    elif setup=='C6':
+        if max(load)<=error_g:reasons.append('C6 至少一槽须有载荷')
+        for i,m in enumerate(load,1):
+            if m and (m<=error_g or m+error_g>50.+1.e-9):reasons.append(f'第 {i} 槽含误差须在 0 至 50 g 内，空槽填 0')
+        count=sum(v>0 for v in load)
+    elif (setup!='P11'and load[0]<=error_g):
+        reasons.append('该配置不可按空件搬运')
+    if sum(load)+count*error_g>300.+1.e-9:reasons.append('净重含误差超过 300 g')
+    if gross+error_g>409.3+1.e-9:reasons.append('总重含误差超过原校核质量 409.3 g')
+    tare=gross-sum(load)
+    if abs(tare-TARE[setup])>TARE[setup]*.05:
+        notes.append('工装实重偏离 CAD 估重超过 5%，复查配置、称量和额外附件')
+    return tare,reasons,notes
+
+def calculate(setup,gross,load,x,y,error_g,error_mm):
+    count=count_load(setup)
     if len(load)!=count or len(x)!=2 or len(y)!=2:
         raise ValueError(f'{setup} 需要 {count} 项净重及两对读数')
     values=(*x,*y,gross,*load,error_g,error_mm)
@@ -36,21 +64,8 @@ def calculate(setup,gross,load,x,y,error_g,error_mm):
         totals=[max(totals[0],v['sum_g']-2*error_g),min(totals[1],v['sum_g']+2*error_g)]
         if max(map(abs,v['range_mm']))>LIMIT:reasons.append(f'{k} 重心含误差超过 ±{LIMIT:g} mm')
     if totals[0]>totals[1]+1.e-8:reasons.append('两次支承和独立总重不相容，检查去皮、台面、量程和读数')
-    if setup in TESTS:
-        for i,m in enumerate(load):
-            if m-error_g<49.95-1.e-9 or m+error_g>50.+1.e-9:reasons.append(f'第 {i+1} 条 P14 含误差超出单条质量窗')
-    elif setup=='C6':
-        if max(load)<=error_g:reasons.append('C6 至少一槽须有载荷')
-        for i,m in enumerate(load,1):
-            if m and (m<=error_g or m+error_g>50.+1.e-9):reasons.append(f'第 {i} 槽含误差须在 0 至 50 g 内，空槽填 0')
-        count=sum(v>0 for v in load)
-    elif (setup!='P11'and load[0]<=error_g):
-        reasons.append('该配置不可按空件搬运')
-    if sum(load)+count*error_g>300.+1.e-9:reasons.append('净重含误差超过 300 g')
-    if gross+error_g>409.3+1.e-9:reasons.append('总重含误差超过原校核质量 409.3 g')
-    tare=gross-sum(load)
-    if abs(tare-TARE[setup])>TARE[setup]*.05:
-        notes.append('工装实重偏离 CAD 估重超过 5%，复查配置、称量和额外附件')
+    tare,alerts,notes=payload(setup,gross,load,error_g)
+    reasons.extend(alerts)
     status='repeat' if reasons or notes else 'within_screen'
     return dict(mode='offline_measurement',setup=setup,status=status,enable_motion=False,
          gross_g=gross,load_g=list(load),net_g=round(sum(load),6),tare_g=round(tare,6),

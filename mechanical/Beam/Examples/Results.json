@@ -1,0 +1,539 @@
+{
+  "status": "synthetic_only",
+  "enable_motion": false,
+  "camera": "55 mm, 36 mm horizontal, no distortion, Blender only",
+  "angles": {
+    "X+": {
+      "image": "bc40457b0347d8e43b02c2b406d91cf2d2286334234974342e0b3241b430927a",
+      "seat_error_mm": 0.16,
+      "camera_mm": [
+        0.02,
+        -0.01,
+        540.05
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63,
+        68,
+        69
+      ],
+      "ids_4x4": [
+        13,
+        16
+      ],
+      "toward_pan": "X+",
+      "pan_error_mm": 0.1787,
+      "carrier_error_mm": 0.1668,
+      "lid_contrast": [
+        178.0,
+        177.0,
+        171.0,
+        177.0
+      ]
+    },
+    "X-": {
+      "image": "6705293ff97da80c3641066a4ac0716f7fd9d2eb93858ef7003305a131cc910f",
+      "seat_error_mm": 0.1592,
+      "camera_mm": [
+        -0.03,
+        0.0,
+        540.05
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63,
+        68,
+        69
+      ],
+      "ids_4x4": [
+        13,
+        16
+      ],
+      "toward_pan": "X-",
+      "pan_error_mm": 0.1791,
+      "carrier_error_mm": 0.1487,
+      "lid_contrast": [
+        177.0,
+        172.0,
+        176.0,
+        178.0
+      ]
+    },
+    "Y+": {
+      "image": "44581522bfcaa0b51005f93ba7a20b8e09e5d126b937be98a5366e71f2628b6b",
+      "seat_error_mm": 0.1595,
+      "camera_mm": [
+        -0.0,
+        0.05,
+        540.05
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63,
+        68,
+        69
+      ],
+      "ids_4x4": [
+        13,
+        16
+      ],
+      "toward_pan": "Y+",
+      "pan_error_mm": 0.1778,
+      "carrier_error_mm": 0.1574,
+      "lid_contrast": [
+        172.0,
+        179.0,
+        178.0,
+        174.0
+      ]
+    },
+    "Y-": {
+      "image": "df4d88734cb2fab1f7cb79a3291cf7a74b0b11bf93fa3580e8546d33f47dc253",
+      "seat_error_mm": 0.1599,
+      "camera_mm": [
+        0.02,
+        -0.04,
+        540.05
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63,
+        68,
+        69
+      ],
+      "ids_4x4": [
+        13,
+        16
+      ],
+      "toward_pan": "Y-",
+      "pan_error_mm": 0.1786,
+      "carrier_error_mm": 0.1637,
+      "lid_contrast": [
+        173.0,
+        178.0,
+        178.0,
+        172.0
+      ]
+    }
+  },
+  "open": {
+    "zero-tilt": {
+      "image": "b06a7280e99304f2a6adbb176c64bebab2db801f5bbdd05bba4946e6cbe51420",
+      "seat_error_mm": 0.1088,
+      "camera_mm": [
+        23.96,
+        -17.03,
+        371.03
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "ids_4x4": [],
+      "empty_image": "90347dd21bbbaedf909da2aa4ca7935ffa928b89a89b7c5904696829b1061145",
+      "full_image": "c474e2abaf8bcc459a179cff8e0a325aea55226adab351885ed7061aee18f497",
+      "order": "N1 → N6 (-Y → +Y)",
+      "mask": "000000",
+      "count": 0,
+      "slots": [
+        {
+          "slot": 1,
+          "p14": false,
+          "max_sector_delta": 0.0153,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -2.0,
+            0.0,
+            -4.0
+          ]
+        },
+        {
+          "slot": 2,
+          "p14": false,
+          "max_sector_delta": 0.0084,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -1.0,
+            -5.0
+          ]
+        },
+        {
+          "slot": 3,
+          "p14": false,
+          "max_sector_delta": 0.0086,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -1.0,
+            -6.0
+          ]
+        },
+        {
+          "slot": 4,
+          "p14": false,
+          "max_sector_delta": 0.0087,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -2.0,
+            -1.0,
+            -6.0
+          ]
+        },
+        {
+          "slot": 5,
+          "p14": false,
+          "max_sector_delta": 0.009,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -2.56,
+            -6.0
+          ]
+        },
+        {
+          "slot": 6,
+          "p14": false,
+          "max_sector_delta": 0.0093,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -2.56,
+            -8.0
+          ]
+        }
+      ]
+    },
+    "two": {
+      "image": "2a0eb065905092c02df0c9b97e8c16553ca3f233be6a49c6e85221212516ec77",
+      "seat_error_mm": 0.1134,
+      "camera_mm": [
+        -0.01,
+        -0.03,
+        350.03
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "ids_4x4": [],
+      "empty_image": "90347dd21bbbaedf909da2aa4ca7935ffa928b89a89b7c5904696829b1061145",
+      "full_image": "c474e2abaf8bcc459a179cff8e0a325aea55226adab351885ed7061aee18f497",
+      "order": "N1 → N6 (-Y → +Y)",
+      "mask": "001100",
+      "count": 2,
+      "slots": [
+        {
+          "slot": 1,
+          "p14": false,
+          "max_sector_delta": 0.0,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -1.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "slot": 2,
+          "p14": false,
+          "max_sector_delta": 0.008,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -0.56,
+            -5.0
+          ]
+        },
+        {
+          "slot": 3,
+          "p14": true,
+          "max_sector_delta": 0.0,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            183.0,
+            181.0,
+            22.0
+          ]
+        },
+        {
+          "slot": 4,
+          "p14": true,
+          "max_sector_delta": 0.0039,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            184.0,
+            183.0,
+            21.0
+          ]
+        },
+        {
+          "slot": 5,
+          "p14": false,
+          "max_sector_delta": 0.0,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -1.56,
+            -1.0,
+            -7.0
+          ]
+        },
+        {
+          "slot": 6,
+          "p14": false,
+          "max_sector_delta": 0.0,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -2.0,
+            -9.0
+          ]
+        }
+      ]
+    },
+    "four": {
+      "image": "bfa0718dccb038022eda8ef6900435a7d8530b1949419f7195eb37dbac203642",
+      "seat_error_mm": 0.1132,
+      "camera_mm": [
+        -0.01,
+        -0.03,
+        350.03
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "ids_4x4": [],
+      "empty_image": "90347dd21bbbaedf909da2aa4ca7935ffa928b89a89b7c5904696829b1061145",
+      "full_image": "c474e2abaf8bcc459a179cff8e0a325aea55226adab351885ed7061aee18f497",
+      "order": "N1 → N6 (-Y → +Y)",
+      "mask": "011110",
+      "count": 4,
+      "slots": [
+        {
+          "slot": 1,
+          "p14": false,
+          "max_sector_delta": 0.0038,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -1.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "slot": 2,
+          "p14": true,
+          "max_sector_delta": 0.0,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            184.0,
+            182.0,
+            23.0
+          ]
+        },
+        {
+          "slot": 3,
+          "p14": true,
+          "max_sector_delta": 0.0,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            183.0,
+            181.0,
+            22.0
+          ]
+        },
+        {
+          "slot": 4,
+          "p14": true,
+          "max_sector_delta": 0.0039,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            184.0,
+            183.0,
+            21.0
+          ]
+        },
+        {
+          "slot": 5,
+          "p14": true,
+          "max_sector_delta": 0.0071,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            183.0,
+            183.0,
+            21.0
+          ]
+        },
+        {
+          "slot": 6,
+          "p14": false,
+          "max_sector_delta": 0.0074,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            -3.0,
+            -2.0,
+            -9.0
+          ]
+        }
+      ]
+    },
+    "six-tilt": {
+      "image": "b43fea32502d4005b91895e9010ea0f2e3be187e3dcab6311156b5309f1489cf",
+      "seat_error_mm": 0.1112,
+      "camera_mm": [
+        -17.0,
+        22.01,
+        375.03
+      ],
+      "ids_5x5": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "ids_4x4": [],
+      "empty_image": "90347dd21bbbaedf909da2aa4ca7935ffa928b89a89b7c5904696829b1061145",
+      "full_image": "c474e2abaf8bcc459a179cff8e0a325aea55226adab351885ed7061aee18f497",
+      "order": "N1 → N6 (-Y → +Y)",
+      "mask": "111111",
+      "count": 6,
+      "slots": [
+        {
+          "slot": 1,
+          "p14": true,
+          "max_sector_delta": 0.016,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            185.0,
+            178.44,
+            21.0
+          ]
+        },
+        {
+          "slot": 2,
+          "p14": true,
+          "max_sector_delta": 0.0085,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            184.0,
+            180.44,
+            22.0
+          ]
+        },
+        {
+          "slot": 3,
+          "p14": true,
+          "max_sector_delta": 0.0087,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            184.44,
+            181.44,
+            21.0
+          ]
+        },
+        {
+          "slot": 4,
+          "p14": true,
+          "max_sector_delta": 0.0145,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            182.0,
+            181.0,
+            22.0
+          ]
+        },
+        {
+          "slot": 5,
+          "p14": true,
+          "max_sector_delta": 0.0163,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            183.0,
+            183.0,
+            21.0
+          ]
+        },
+        {
+          "slot": 6,
+          "p14": true,
+          "max_sector_delta": 0.0183,
+          "outlier_fraction": 0.0,
+          "through_relief": [
+            183.0,
+            185.0,
+            19.0
+          ]
+        }
+      ]
+    }
+  },
+  "oblique": {
+    "image": "9d18d56d80858af088b08c3573454d76a1c65ad3db1b80bc2908cfd2416d543f",
+    "seat_error_mm": 0.1578,
+    "camera_mm": [
+      -21.91,
+      -36.03,
+      525.08
+    ],
+    "ids_5x5": [
+      60,
+      61,
+      62,
+      63,
+      68,
+      69
+    ],
+    "ids_4x4": [
+      13,
+      16
+    ],
+    "toward_pan": "Y+",
+    "pan_error_mm": 0.165,
+    "carrier_error_mm": 0.1479,
+    "lid_contrast": [
+      174.0,
+      178.0,
+      179.0,
+      175.0
+    ]
+  },
+  "small": {
+    "image": "6f18bd1f81264616bf590399b3f054206b83936834ab0cfec677f99874f57f74",
+    "seat_error_mm": 0.1696,
+    "camera_mm": [
+      0.04,
+      0.03,
+      540.04
+    ],
+    "ids_5x5": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "ids_4x4": [
+      11
+    ],
+    "toward_pan": "X+",
+    "pan_error_mm": 0.1776,
+    "carrier_error_mm": 0.1274
+  },
+  "scope": "仅 Blender 合成样例，未使用实物标定或称量数据。"
+}

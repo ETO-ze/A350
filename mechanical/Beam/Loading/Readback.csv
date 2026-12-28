@@ -1,0 +1,6 @@
+﻿file,items,solids,volume,reread,status
+GB8.step,1,1,106.012,106.012,PASS
+GB9.step,1,1,163132.674,163132.674,PASS
+Load-Open.step,16,16,368881.1,368881.1,PASS
+Load-Pair.step,25,25,377330.068,377330.068,PASS
+Load-Finished.step,37,37,389275.448,389275.448,PASS

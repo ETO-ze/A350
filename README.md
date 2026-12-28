@@ -15,6 +15,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 | 第一条 CAN | [底座 Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf) · [肩部 Y12](wiring/Taps/Y12/) · [肘部 M3](wiring/Taps/M3/) · [第一轴装配短片](simulation/#第一轴分接装配) |
 | 第二条 CAN | [第四轴 Y21 护瓦](wiring/Taps/Y21/) · [第五轴固定段和第六轴活动线](wiring/Taps/Y22/) · [五组腕部放样](wiring/Taps/Y22/Jig.csv) |
 | 六轴负载 | [四页载荷与称量册](assembly/Drive/Loads/A350-Drive-Loads.pdf) · [101 个工况](assembly/Drive/Loads/) · [关节对照](assembly/Drive/Loads/Envelope.csv) · `python -m a350 fit-mass --design` |
+| 托具装料 | [14 页导柱装料与单秤翻向图册](mechanical/Beam/A350-Beam.pdf) · [加工与离机拍照](mechanical/Beam/) · [称量台 Blender](blender/A350-Beam.blend) · `python -m a350 beam-photo --example` |
 | 装配参考 | [主线实测册](wiring/Wrist/A350-Strands.pdf) · [Q1-C 工位册](assembly/Q1C/A350-Q1C.pdf) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) |
 
 <details>
@@ -22,7 +23,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 [小件盒版整机 STEP](mechanical/Options/A350-R1-P11.step.zip) · [电路板托框与整机](mechanical/B99/) · [两档装载 Blender](blender/A350-R1-Station.blend) · [含台架和配气的整站 STEP](support/A350-Workcell.step.zip) · [整站 Blender](blender/A350-Workcell.blend) · [桌面版 Blender](blender/A350-Station-Vision.blend) · [全高清换刀与分拣动画](simulation/A350-studio.mp4) · [三维回放](simulation/A350-cycle.mp4) · [下载离线三维页面](simulation/A350.html) · [桌面版装配 STEP](mechanical/A350-Station.step)
 
-双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。以上视频均由模型生成。早期全站动画保留 462 件安装基准。实际装载用 P11、B99 或 C6 各自图纸，腕部和台架以 Q1-C 为准。
+双击下载的 HTML 即可离线看整机、选择零件、拆解、回放和查看六轴角度。两种工具依次作业，完成一次名义循环需要 108.96 秒。动作和载荷来自计算。Blender 影片用 21 个镜头展示 50.48 秒的剪辑，另有 [中文字幕](simulation/A350-studio.zh.srt)和[镜头时间对照](simulation/data/shots.csv)。三维回放版为 37.30 秒。以上视频均由模型生成。早期全站动画保留 462 件安装基准。实际装载用 P11、B99 或 C6 各自图纸。新制腕部、穿台和整站接线先看 [Drive 变更](assembly/Drive/)，共用工序保留 Q1-C 图号。
 
 </details>
 
@@ -98,7 +99,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 ### 350 mm 与 300 g 的含义
 
-[Q1 腕部改件](mechanical/Interface/) 与 [Q1-C 配线](wiring/Wrist/) 增加独立插头支承、十条末端线管与离线检查。柜装打样取 [Q1-C 裁线](wiring/Wrist/Cut.csv)，替代早期下料表。要在实物上留出外圈试验位，先看 [R350 四页改孔与动作图](mechanical/Reach/A350-R350.pdf)。沿用原台板时只增加四孔，左入料座移到 (−210, 280)。试验轨迹的装配、间隙与线束另算，未开放现场运行。
+[Q1 腕部改件](mechanical/Interface/) 与 [Q1-C 配线](wiring/Wrist/) 增加独立插头支承、十条末端线管与离线检查。新制柜装统一取 [Drive 裁线](assembly/Drive/Cut.csv)，含[五处长度修订](assembly/Drive/Change.csv)。[Q1-C 历史表](wiring/Wrist/Cut.csv)只用于原版复现。要在实物上留出外圈试验位，先看 [R350 四页改孔与动作图](mechanical/Reach/A350-R350.pdf)。沿用原台板时只增加四孔，左入料座移到 (−210, 280)。试验轨迹的装配、间隙与线束另算，未开放现场运行。
 
 
 T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。三级试重件在 [R350 试验](mechanical/Reach/) 中直提 22 mm，再斜向收臂。按 [Drive 随动线束分布](assembly/Drive/Loads/)，C6 六条试重件在外圈刚起提时肩轴峰值约 13.08 N·m，乘 1.4 为 18.31 N·m。若换用总重 409.3 g 的偏心替代体，则为 18.36 N·m。20 N·m 参考值有转速与散热条件，低速保持和失电防坠待实测。早期六点集中质量结果见 [C6](mechanical/C6/Loads/Limits.json) 和 [P1、B99](wiring/Wrist/Loads/)。
@@ -110,7 +111,7 @@ T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平�
 
 ### 无硬件试跑
 
-安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。板框版执行 `python -m a350 demo --fixture B99-S2` 或 `python -m a350 demo --fixture B99-FIO`。六槽盒用 `python -m a350 demo --fixture C6`。默认读取 E 版合成图，`--head baseline` 复看早期分项示例。量出支点反力后用 [balance 命令](mechanical/Grip/#称量命令) 复核重心。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
+安装 Python、NumPy、OpenCV 4.13 后在仓库根运行 `python -m a350 demo`。它用合成画面示教出料位，识别两种工件，重算路线并检查送达图。输出在 build/demo。板框版执行 `python -m a350 demo --fixture B99-S2` 或 `python -m a350 demo --fixture B99-FIO`。六槽盒用 `python -m a350 demo --fixture C6`。默认读取 E 版合成图，`--head baseline` 复看早期分项示例。用[单秤翻向工装](mechanical/Beam/)时运行 `python -m a350 weigh C6 --design`，已有两台等高秤则按 [balance 命令](mechanical/Grip/#称量命令) 复核重心。原始读数不能混用。真实设备使用单独的站点配置。示教限定在固定料槽内，不支持手拖带电关节。
 
 | 任务 | 数据 |
 |---|---|
@@ -125,7 +126,7 @@ T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平�
 
 ### 查看与修改
 
-完整解压仓库。先打开 [Q1-C 整站](assembly/Q1C/)，按零件代号查材料和工艺。在仓库根目录运行以下命令可检查主要装配关系。CAD 环境使用 Python 3.14、NumPy 与 cadquery-ocp-novtk 7.9.3.1.1。
+完整解压仓库。先打开 [Drive 整站](assembly/Drive/)，按零件代号查材料和工艺。在仓库根目录运行以下命令可检查主要装配关系。CAD 环境使用 Python 3.14、NumPy 与 cadquery-ocp-novtk 7.9.3.1.1。
 
 ~~~sh
 python -m engineering.validation

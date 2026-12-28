@@ -97,7 +97,7 @@ def surfaces(ids,xyz,z):
     middle=ids[j[:,None],choose[i]]
     return np.column_stack([tri[ii],middle]),corners,area
 
-def integrate(code,nodes,corners,x,y,r):
+def integrate(code,nodes,corners,x,y,r,*,inner=None):
     # Clip the pressure footprints against actual boundary triangles.
     # A three-point rule integrates quadratic interpolation exactly inside
     # each clipped triangular piece. Curves are polygonal approximations.
@@ -108,8 +108,9 @@ def integrate(code,nodes,corners,x,y,r):
         for delta in (-16.,16.):
             patch=patch.difference(sh.Point(x+delta,y).buffer(1.75,quad_segs=64))
     else:
-        hole=1.8 if code=='PB1'else 1.45
-        patch=centre.buffer(r,quad_segs=96).difference(centre.buffer(hole,quad_segs=96))
+        hole=(1.8 if code=='PB1'else 1.45)if inner is None else inner
+        patch=centre.buffer(r,quad_segs=96)
+        if hole:patch=patch.difference(centre.buffer(hole,quad_segs=96))
     tri=sh.polygons(corners[:,:,:2])
     idx=np.flatnonzero(sh.intersects(tri,patch))
     clipped=sh.intersection(tri[idx],patch)
