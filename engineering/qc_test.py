@@ -86,6 +86,15 @@ def main():
             bad=Report();pairs(bad,label,[Solid.body('fault',sh)],g[key])
             assert bad.overlaps,label
             passed.append(label)
+        intruder=Solid.body('end wall',box(10.,11.,58.235,58.280,-1.,1.))
+        for label in ('T1','T2'):
+            trial=Report()
+            # Clear at 2.20 mm. Hits the unshown .08 mm travel band.
+            pairs(trial,label,[intruder],[x for x in g[label]if 'pilot_M03' in x.name])
+            assert trial.pairs==1 and not trial.overlaps
+            pairs(trial,label,[intruder],[nose_sweep()])
+            assert len(trial.overlaps)==1 and abs(trial.overlaps[0][-1]-.09)<1.e-5
+            passed.append(label+'-pilot-float')
         (path/'Master.step').write_text('invalid specimen',encoding='ascii')
         assert any(x[:2]==['STEP','Master']for x in check(path).issues)
         passed.append('damaged-file')

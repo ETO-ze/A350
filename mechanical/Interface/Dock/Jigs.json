@@ -1,0 +1,43 @@
+{
+  "frame": "Fixtures in M02 local X,Y,Z = u,v,75.30-Y_RFQ. Lift exported upright, spun 180 deg about X.",
+  "scope": "Bench tools only. STEP nominal contacts and dry-fit positions. Excludes OEM hardware, thread form, hand force, burrs and uncertainty.",
+  "tools": 4,
+  "step_files": 7,
+  "reopened_solids": 22,
+  "tapped_shank": "reduced to clear tap drill",
+  "identical_part_sets": [
+    "T1",
+    "T2"
+  ],
+  "configurations": 15,
+  "pairs": 280,
+  "intersection_max_mm3": 0.0,
+  "datum_checks": 12,
+  "probe_diameter_mm": 1.0,
+  "pilot_free_mm": 0.08,
+  "projection_range_mm": [
+    2.2,
+    2.28
+  ],
+  "rod_to_stand_mm": 1.3,
+  "pull_tab_to_ring_mm": 0.2,
+  "stl": {
+    "code": "JG3",
+    "faces": 1672,
+    "volume_mm3": 112820.4589,
+    "watertight": true
+  },
+  "hashes": {
+    "STEP/JG1.step": "7bc2b0b3ba081a8c4fdef4151964d3eb57d26860e71a0d124b5ec14642b5917d",
+    "STEP/JG2.step": "7338e0c3ca9e9c198c36fc9105df6a7c942a68ad001a776b486fed773b2e6ef6",
+    "STEP/JG3.step": "9c28414700c35039dbc370485f90022fe3f04225e06eade027b629338e6d0c70",
+    "STEP/JG4.step": "a3557e61a6a6a81bd54e3fe3c0c58a5fe085b5e0e30f88d5f5d092cf423a0e93",
+    "STEP/Screw.step": "a9a131222010eceedca7b961ba311964eec2a03024f3a3216b22ce6df9989631",
+    "STEP/Pilot.step": "89cc112fb0c325d4e66247ff3f59e0cfbfe82ca08b81dde1fc938cdac838e871",
+    "STEP/Lift.step": "474177bbd59fd0550710a0618d16c739b0ec341dd9ef1b85ba30b7790e77afca",
+    "JG3.stl": "6052f7a8ad7f9f7bcaff9b4441336700d79e630fd9eb14d25ee614e4aa34cb62",
+    "Probe.csv": "bf1c430137ba5b515ae4f279ba394de448ce0ce17c851511282b02fc6f3a1963",
+    "Kit.csv": "bd8bf718dba8cc636bc94c83ecb97433abfaeb404d1f1b989d08ab65f1b21afc",
+    "Pairing.csv": "bd17a23074bba987dc7592c4723d503dcafad1724f6c19e8c7e9db46069c281b"
+  }
+}

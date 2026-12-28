@@ -1,7 +1,7 @@
 """Compare supplier STEP solids in their submitted frame. No best-fit alignment."""
 from dataclasses import dataclass
 import numpy as np
-from .geometry import bbox,sub,valid,move,offset,box,cyl,rx,op,BRepAlgoAPI_Common
+from .geometry import bbox,sub,valid,move,offset,box,cyl,tube,rx,op,BRepAlgoAPI_Common
 from .projection import read_step
 from .export import adaptive_volume
 from .qc_request import NAMES,RF,GROUPS,read
@@ -110,6 +110,13 @@ def pairs(r,tag,aa,bb):
             if v>EPS:
                 r.overlaps.append([tag,x.name,y.name,round(v,6)])
 
+def nose_sweep():
+    # The pilot is modelled flush at the paddle. The OD25/ID19 nose can
+    # move another 14.80 - 14.72 toward the tool cup before the shoulder
+    # seats. Inspect the entire annulus, not only the ring at the end.
+    annulus=tube(12.495,9.5,0.,2.28)
+    return Solid.body('M03/nose-2.28',move(annulus,offset(y=60.5)@rx(90.)))
+
 def fit(files,g,r):
     sip,master=files['SIP'],files['Master']
     robot=g['Robot']+g['Fitting']+g['Umbilical']
@@ -123,6 +130,7 @@ def fit(files,g,r):
         tool=files[tag]
         side=g['T'+n]+g['Rack'+n]+(g['Tail1']if n=='1'else [])
         pairs(r,tag,tool,side+[v for v in g['Gauges']if '/M5-'in v.name])
+        pairs(r,tag+'-float',tool,[nose_sweep()])
         for gap in (0.,.5,2.,5.,10.,16.):
             pose=tag+' +'+str(gap)
             shifted=[x.lift(gap)for x in tool]

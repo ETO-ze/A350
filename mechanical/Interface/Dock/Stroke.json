@@ -1,0 +1,146 @@
+{
+  "scope": "Customer-side envelope only. Excludes OEM parts, elastic motion and release.",
+  "coordinate": "A61, X=u, Y=d-99, Z=v. Robot moves -Y. Tool and rack fixed.",
+  "reopened": 156,
+  "moving": 48,
+  "parked": [
+    48,
+    48
+  ],
+  "excluded": [
+    "NoGo",
+    "Gauges",
+    "SIP",
+    "Master",
+    "Tool1",
+    "Tool2"
+  ],
+  "stroke_mm": [
+    0,
+    16
+  ],
+  "pivot_xyz_mm": [
+    0,
+    39.9,
+    0
+  ],
+  "index_pad_mm": 0.001,
+  "cases": [
+    {
+      "case": "aligned",
+      "xz_mm": 0.0,
+      "cock_deg": 0.0,
+      "twist_deg": 0.0,
+      "extra_mm": 0.0
+    },
+    {
+      "case": "teach",
+      "xz_mm": 0.2,
+      "cock_deg": 0.2,
+      "twist_deg": 0.25,
+      "extra_mm": 0.0
+    },
+    {
+      "case": "trial",
+      "xz_mm": 0.2,
+      "cock_deg": 0.2,
+      "twist_deg": 0.25,
+      "extra_mm": 0.25
+    },
+    {
+      "case": "stress",
+      "xz_mm": 1.0,
+      "cock_deg": 0.8,
+      "twist_deg": 2.0,
+      "extra_mm": 0.0
+    }
+  ],
+  "results": [
+    {
+      "case": "aligned",
+      "tool": "T1",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 3.198,
+      "arm": "Umbilical/M8-cable-main_M8-W",
+      "parked": "T1/T1-M8-tail_M8-W"
+    },
+    {
+      "case": "aligned",
+      "tool": "T2",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 3.198,
+      "arm": "Umbilical/M8-cable-main_M8-W",
+      "parked": "T2/T2-M8-tail_M8-W"
+    },
+    {
+      "case": "teach",
+      "tool": "T1",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 2.8344,
+      "arm": "Umbilical/M8-cable-main_M8-W",
+      "parked": "T1/T1-M8-tail_M8-W"
+    },
+    {
+      "case": "teach",
+      "tool": "T2",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 2.8344,
+      "arm": "Umbilical/M8-cable-main_M8-W",
+      "parked": "T2/T2-M8-tail_M8-W"
+    },
+    {
+      "case": "trial",
+      "tool": "T1",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 2.3344,
+      "arm": "Umbilical/M8-cable-main_M8-W",
+      "parked": "T1/T1-M8-tail_M8-W"
+    },
+    {
+      "case": "trial",
+      "tool": "T2",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 2.3344,
+      "arm": "Umbilical/M8-cable-main_M8-W",
+      "parked": "T2/T2-M8-tail_M8-W"
+    },
+    {
+      "case": "stress",
+      "tool": "T1",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 1.169384,
+      "arm": "Robot/Q61_Q61",
+      "parked": "T1/T1-M8-tail_M8-W"
+    },
+    {
+      "case": "stress",
+      "tool": "T2",
+      "pairs": 2304,
+      "unseparated": 0,
+      "lower_mm": 1.169384,
+      "arm": "Robot/Q61_Q61",
+      "parked": "T2/T2-M8-tail_M8-W"
+    }
+  ],
+  "checks": 18432,
+  "source_sha256": {
+    "Index-C.csv": "b0e6a6bd82c989b62bb9f8cb583ce56ddf602f7f27cc37728766ef72f0ee19a2",
+    "Robot.step": "1907e6e239d82203f71ae7682a33ddd3a36fa8771ab51d81df0fc53c33e684e4",
+    "Fitting.step": "824b5c4c5ff4dc9a177bf1cca11fd3d5c944eca08abc30a792c909039953d9d8",
+    "Umbilical-C.step": "13cdfe89fbbc82edd9ea56eea50d22cc5fb773077447d4d25d80eb09e9592562",
+    "T1.step": "45cb4f70323aa42f3f58a487e118c7ff5c843ce76f2029c7ec95c51c4734eca2",
+    "Tail1.step": "fdfa55a75b6be594459b766c9a9bd6e0ab7ce704f271e37a4da47f1022c05c0e",
+    "Rack1.step": "36a1c879f958cff9155bb3f2786d68ab895862889253faa281242cf24a86c179",
+    "T2.step": "99a0eeaf599f313f20b67aee28f14f30df8f84cccbf57f0ea4afb079ad8c966a",
+    "Rack2.step": "2378dce74e4336d9606cfea06ee83497be907eb8aad390583c114522c1e24e9a"
+  },
+  "order": false,
+  "motion": false
+}

@@ -14,6 +14,8 @@ def parse(argv=None):
     command(commands)
     from .seating import command as seat_command
     seat_command(commands)
+    from .dockfit import command as dock_command
+    dock_command(commands)
     from .quote import command as quote_command
     quote_command(commands)
     from .linebook import command as wire_command
@@ -83,6 +85,11 @@ def main(argv=None):
             write(a.save,d)
         dump(d)
         return 0 if d['status']=='within_screen' else 2
+    elif k=='fit-dock':
+        from . import dockfit
+        d=dockfit.run(a)
+        dump(d)
+        return 2 if d['status']=='hold' else 0
     elif k=='fit-tap':
         from . import yfit
         d=yfit.run(a)

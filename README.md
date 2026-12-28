@@ -46,6 +46,8 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 快换主盘的原厂接口是首件依赖。先看 [六页快换图](mechanical/Interface/RFQ/A350-QC11.pdf) 与 [厂家交流包](mechanical/Interface/A350-Q1C-RFQ.zip)。其中只含本机配套的客户侧几何和空白表。收到订单版安装图后，按 [回件说明](mechanical/Interface/) 核对相关孔位和接头，避免提前加工相连的零件。
 
+两把工具共用一套[台架量检工装](mechanical/Interface/Dock/)。[10 页工位图册](mechanical/Interface/Dock/A350-Dock.pdf)和[Blender 取套演示](blender/A350-Dock.blend)说明如何逐颗测量 M5 螺钉、确认定位套的最远伸出、核对两座预接合高度。用 `python -m a350 fit-dock --design` 可以直接看尺寸链。三维文件里的 2.20 mm 是贴平状态，向前移动至名义止点是 2.28 mm。回图要确认装上防尘盖后的实际净深。
+
 [分批试制](procurement/Drive/)从控制板、气爪与钩指、三类 T1 工装开始。用 [Drive 工作簿](procurement/Drive/A350-Drive.xlsx)按台数、配置、样板和库存计算备料。命令行可运行 `python -m a350 quote B99-S2 --drive --samples S2`。KIT 共 465 个料号，含 14 项现场范围。快换供方未签图，分接件待询价。原 [Q1-C 的估价](procurement/)单独保留。
 
 ### 设计资料

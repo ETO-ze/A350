@@ -1,0 +1,30 @@
+{
+  "scene": "A350-Dock.blend",
+  "sha256": "98b4fd4cdb6bf767c7ba15dc8c09a7798a61758999815481170fe765ba2a33f5",
+  "meshes": 18,
+  "frames": 150,
+  "cameras": {
+    "Bench": {
+      "frames": 25,
+      "edge": 0.081787
+    },
+    "Screw": {
+      "frames": 25,
+      "edge": 0.082004
+    },
+    "Face": {
+      "frames": 25,
+      "edge": 0.03907
+    },
+    "Pilot": {
+      "frames": 25,
+      "edge": 0.107478
+    },
+    "Lift": {
+      "frames": 50,
+      "edge": 0.078288
+    }
+  },
+  "travel_mm": 20.08,
+  "scope": "Dry bench illustration. Unmodified mesh vertices, visibility cuts and rigid pull. No OEM hardware or actuator."
+}
