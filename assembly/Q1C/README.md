@@ -1,4 +1,6 @@
-# A350 Q1-C　新制工位总装
+# A350 Q1-C　工位装配基准
+
+**六轴分接整机见 [Drive](../Drive/)。** 仍可在本册查原端点与工序。夹件、线材长短、工具退让与分接版本按 Drive 目录执行。
 
 [腕部装配与整站线表](A350-Q1C.pdf) · [整站 STEP 压缩包](A350-Q1C.step.zip) · [六轴运动与接线 Blender](../../blender/A350-Q1C.blend) · [采购与分批备料](../../procurement/) · [九组回读](Assembly.json) · [运动工程回读](../../blender/A350-Q1C-Checks.json)
 

@@ -1,0 +1,20 @@
+﻿SKU,使用处,单位,原KIT,差额,新KIT,新C6,说明,依据
+MAKE-K17,Y11,件,2,-1,1,1,K17-2 原座,mechanical/STEP/K17.step
+MAKE-K17Y,Y11,件,0,1,1,1,K17Y 底座下座 · PA12 · SLS,wiring/Taps/Y11/K17Y.step
+MAKE-K19,Y12,件,1,-1,0,0,K19 原座,mechanical/STEP/K19.step
+MAKE-K19Y,Y12,件,0,1,1,1,K19Y 肩部线夹外盖 · PA12 · SLS,wiring/Taps/Y12/K19Y.step
+MAKE-K16,Y22,件,1,-1,0,0,K16 原座,mechanical/STEP/K16.step
+MAKE-K16Y,Y22,件,0,1,1,1,K16Y 前臂外半夹 · PA12 · SLS,wiring/Taps/Y22/K16Y.step
+MAKE-K23A,Y21,件,0,1,1,1,K23A 双槽座 · PA12 · SLS,wiring/Taps/Y21/K23A.step
+MAKE-K23B,Y21,件,0,1,1,1,K23B 上盖 · PA12 · SLS,wiring/Taps/Y21/K23B.step
+MAKE-K23C,Y21,件,0,1,1,1,K23C 护瓦 · PA12 · SLS,wiring/Taps/Y21/K23C.step
+MAKE-K17Z,Y11 Y12 Y22,件,0,3,3,3,K17Z 防反上盖 · PA12 · SLS,wiring/Taps/Y11/K17Z.step
+ISO-SH3-16,Y11 Y12 Y22,件,18,6,24,20,ISO 4762 M3×16,wiring/Taps/Y11/Extras.csv
+Y11-W3,Y11 Y12 Y22,件,0,6,6,6,DIN 125 A，3.2/7 × 0.55，A2,wiring/Taps/Y11/Extras.csv
+Y11-N3,Y11 Y12 Y22,件,0,6,6,6,DIN 985，M3 对边 5.5，高 4，自锁，A2,wiring/Taps/Y11/Extras.csv
+SPL-41975,Y11 Y12 Y21 Y22,压点,0,8,8,8,TE 41975 候选 · 每个三通的两极分别压接，核实线规组合与模具,wiring/Taps/Y11/Extras.csv
+TF-309-10160,Y11 Y12 Y21 Y22,段,0,8,8,8,TF21 入端增厚，剪前实量，不能越过封护边界,wiring/Taps/Y11/Extras.csv
+TA-318-40400,Y11 Y12 Y21 Y22,段,0,8,8,8,TA42 外封，缩后含胶外包络 Ø5.3 × 14 内，试缩确定下料,wiring/Taps/Y11/Extras.csv
+Y11-LINER,Y11 Y12 Y22,套,0,6,6,6,封护软衬，每极上下对合一套，按样件配作,wiring/Taps/Y11/Extras.csv
+Y21-FIT,Y21,套,0,1,1,1,主束软衬及两处封护衬片，按实物配作,wiring/Taps/Y21/Extras.csv
+BAND-118-00137,Y21,条,0,2,2,2,T18LOS-AS 候选 · 装后核带头与带尾,wiring/Taps/Y21/Extras.csv

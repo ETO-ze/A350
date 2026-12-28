@@ -29,8 +29,9 @@ def read(path):
     with Path(path).open(encoding='utf-8-sig',newline='')as f:
         try:return list(csv.reader(f,strict=True))
         except (UnicodeError,csv.Error)as e:raise ValueError('请提供 UTF-8 逗号分隔文件。')from e
-def master():
-    head,*lines=read(BASE/'Variants.csv')
+def master(*,drive=False):
+    folder=BASE/'Drive'if drive else BASE
+    head,*lines=read(folder/'Variants.csv')
     if head!=['SKU','分类','条件','名称或规格','单位',*VARIANTS,*EXTRA]:
         raise ValueError('配置字段有误')
     info={}
@@ -97,11 +98,12 @@ def line_cost(p,unit,need):
         order=(order/multiple).to_integral_value(rounding=ROUND_CEILING)*multiple
     cost=order*decimal(rate,4)+decimal(fee or '0',2)
     return '已计价',s,net,order,D(money(cost))
-def calculate(plan='KIT',cells=1,samples='none',prices=None,*,out=None):
+def calculate(plan='KIT',cells=1,samples='none',prices=None,*,out=None,drive=False):
     if plan not in VARIANTS or samples not in SAMPLES:raise ValueError('未知配置或样板')
     if type(cells)!=int or not 1<=cells<=999:raise ValueError('台数须为 1 至 999 的整数')
-    data=master()
-    terms=price_file(prices or BASE/'RFQ.csv',data)
+    folder=BASE/'Drive'if drive else BASE
+    data=master(drive=drive)
+    terms=price_file(prices or folder/'RFQ.csv',data)
     counts=Counter()
     active=[];total=D(0);unpriced=[];issues=[]
     add=SAMPLES[samples]
@@ -126,6 +128,7 @@ def calculate(plan='KIT',cells=1,samples='none',prices=None,*,out=None):
                 total_CNY=None if unpriced else money(total),
                 status='incomplete'if unpriced else 'priced_only',
                 limits='备料估价。报价覆盖不代表供应商技术认可、采购、制造放行或允许上电。')
+    if drive:report['harness']='Drive'
     if out:
         folder=Path(out)
         folder.mkdir(parents=True,exist_ok=False)
@@ -140,12 +143,13 @@ def command(parent):
     options(p)
 def options(p):
     p.add_argument('plan',choices=VARIANTS)
+    p.add_argument('--drive',action='store_true',help='使用六轴分接清单及其配套报价表。省略时仍按 Q1-C。')
     p.add_argument('--samples',choices=tuple(SAMPLES),default='none',help='每台另备的搬运样板，均不含运行控制板。')
     p.add_argument('--cells',type=int,default=1)
     p.add_argument('--prices',type=Path,help='RFQ 副本或工作簿报价页导出的 UTF-8 CSV。')
     p.add_argument('--out',type=Path,help='新建目录。已有路径不覆盖。')
 def run(a):
-    return calculate(a.plan,a.cells,a.samples,a.prices,out=a.out)
+    return calculate(a.plan,a.cells,a.samples,a.prices,out=a.out,drive=getattr(a,'drive',False))
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     options(p)

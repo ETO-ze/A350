@@ -46,10 +46,20 @@ def join(units,stem,title,prefix,folder,register,expected,*,skip=None,note=''):
         if key in skip:
             remove={labelname(ref(st,l))for l in nodes}&set(skip[key])
             assert remove==set(skip[key])
+            retired=set()
             for l in nodes.copy():
                 if labelname(ref(st,l))in remove:
+                    # A located part may be a one-child assembly. Its shape
+                    # becomes a free root after its last occurrence is removed.
+                    retired.update(ref(st,ch).Tag()for ch in labels(st,l))
                     nodes.remove(l)
-                    assert st.RemoveShape(l,True)
+                    if not st.RemoveShape(l,True):raise ValueError(('remove',key,l.Tag()))
+            # Only direct children of explicitly retired components are
+            # eligible. Shared definitions (for example the second K17)
+            # remain referenced and must never be removed.
+            for l in labels(st):
+                if l.Tag()in retired:
+                    if labels(st,l)or not st.RemoveShape(l,True):raise ValueError(('orphan',key,l.Tag()))
             assert len(nodes)+len(remove)==n
         name=prefix+'-%02d-%s'%(i,key)
         names[name]=signature(st,nodes)

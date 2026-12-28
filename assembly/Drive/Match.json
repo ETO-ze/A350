@@ -1,0 +1,11 @@
+{
+  "parts": 55,
+  "pairs": 1485,
+  "interfaces": 29,
+  "closest": [
+    "Y12-S-H",
+    "Y12-S-L"
+  ],
+  "gap_mm": 0.077698,
+  "scope": "22 arm paths and 33 branches from M2 to M6, with Y12, Y21 and Y22. W01 static setting. Y11 and its P0 transition checked in the base set. No full-motion clearance claim."
+}

@@ -134,10 +134,37 @@ def net(lines,links,hits):
     return found,[(a,b)for a,b in jump if a in seen]
 
 FIELDS='id family a b stock blank_mm form conductor original_mark duct note same_wire'.split()
-def trace(key,*,direct=False,family=None,src=W):
+def drive_records(src=W):
+    """Join mechanically revised cuts to the original electrical topology by ID."""
+    lines,stock,members=records(src)
+    dst=src.parent/'assembly'/'Drive'
+    actual=index(read(dst/'Cut.csv'))
+    live=index(read(dst/'Lines.csv'))
+    require(actual.keys()==stock.keys()and live.keys()==index(lines).keys(),'Drive coverage')
+    for k,row in stock.items():
+        new=actual[k]
+        require(row[:5]==new[:5] and row[7]==new[5] and row[9]==new[7],k)
+        if row[8]!=new[6]:
+            require(new[8]=='Budget'and int(new[6])>int(row[8]),k)
+        row[8]=new[6];row[10]=new[9]
+    for r in lines:
+        k=r[4]
+        if k in stock and r[1]!='PE':r[5]=stock[k][8]
+        require(live[r[0]][:12]==r,'Drive '+r[0])
+    enrol=Counter()
+    for row in read(dst/'Budget.csv'):
+        k=row[0]
+        enrol[k]+=1
+        require(stock[k][8]==row[13] and float(row[11])<=float(row[13]),k+' Drive budget')
+    require(set(enrol)=={k for k,v in actual.items()if v[8]=='Budget'}and set(enrol.values())=={2},'Drive kit')
+    for r in read(dst/'Stock.csv'):
+        require(sum(int(stock[k][8])for k in r[7].split())==int(r[3]),r[0]+' Drive stock')
+    return lines,stock,members
+
+def trace(key,*,direct=False,family=None,src=W,drive=False):
     term=key.strip().upper()
     if not term:raise ValueError('empty identifier')
-    lines,stock,members=records(src)
+    lines,stock,members=drive_records(src)if drive else records(src)
     def match(r):
         if family and family!=r[1]:return False
         return any(x.upper()==term or x.upper().startswith(term+'.') or (
@@ -149,14 +176,16 @@ def trace(key,*,direct=False,family=None,src=W):
     out,links=(hits,[])if direct else net(lines,read(src/'Cabinet'/'Links.csv'),hits)
     unused=limits|{k:note for k,note in cautions if any(k.split(' / ')[0]in row[2:4]for row in out if row[1]!='AIR')}
     items={r[4] for r in out if r[4]in stock}
-    return dict(source='Q1-C',query=key,found=[r[0]for r in hits],links=links,unused=unused,
+    sheet='assembly/Drive/Cut.csv'if drive else 'Wrist/Cut.csv'
+    return dict(source='Drive'if drive else 'Q1-C',query=key,found=[r[0]for r in hits],links=links,unused=unused,
         routes=[dict(zip(FIELDS,r))for r in out],
         cut_references=[dict(id=k,from_end=r[1],to_end=r[2],cores_or_count=r[3],
                            spec=r[4],mm=r[8],form=r[9],note=r[10],members=sorted(members[k]))
                         for k,r in stock.items()if k in items],
-        boundary='仅查表。气路和电气分开，电路到熔断器、设备、快换界面即止。相同下料号只按 Wrist/Cut.csv 领一次。PE 由现场独立核定。')
+        boundary=f'仅查表。气路和电气分开，电路到熔断器、设备、快换界面即止。相同下料号只按 {sheet} 领一次。PE 由现场独立核定。')
 def command(commands):
     p=commands.add_parser('wire',help='离线查 Q1-C 的线号、端点、配气口、芯色和下料引用')
     p.add_argument('key',help='如 SL7、LS7.4、X51.11、C01-B、S2.J14 或 AHLOCK')
+    p.add_argument('--drive',action='store_true',help='采用六轴分接版的毛坯长度，与 assembly/Drive 一致')
     p.add_argument('--direct',action='store_true',help='只列直接命中的记录')
     p.add_argument('--family',choices=('IN','CP','PE','AIR'),help='限定直接查找，消除阀口与同名电气端子歧义')

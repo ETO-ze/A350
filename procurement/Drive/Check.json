@@ -1,0 +1,20 @@
+{
+  "lines_by_setup": {
+    "P11": 446,
+    "P11-2": 446,
+    "P11-3": 446,
+    "P11-4": 447,
+    "100g": 445,
+    "200g": 445,
+    "300g": 445,
+    "B99-S2": 448,
+    "B99-FIO": 448,
+    "C6": 451,
+    "KIT": 465
+  },
+  "extra_rows": 19,
+  "stock_metres_changed": false,
+  "base_folder": "procurement",
+  "assembly": "assembly/Drive",
+  "check": "All quantities reconciled to source allocations and the phased KIT. M01 and field items still require confirmation."
+}

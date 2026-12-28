@@ -1,0 +1,481 @@
+﻿备料分组,SKU,名称或规格,单位,数量,条件,依据
+01 双板单独制样,IC-C110775,RT0805BRD0710KL · C110775,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C113281,SN74LVC541APWR · C113281,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C131334,B4B-PH-K-S(LF)(SN) · C131334,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C131337,B2B-PH-K-S(LF)(SN) · C131337,件,4,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C131339,B3B-PH-K-S(LF)(SN) · C131339,件,10,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C131342,B6B-PH-K-S(LF)(SN) · C131342,件,1,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C141836,TLV62569DBVR · C141836,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C144394,B3B-XH-A(LF)(SN) · C144394,件,8,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C14663,CC0603KRX7R9BB104 · C14663,件,21,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C149504,0805W8F1003T5E · C149504,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C157993,B5B-PH-K-S(LF)(SN) · C157993,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C160389,BM03B-SRSS-TB(LF)(SN) · C160389,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C160390,BM04B-SRSS-TB(LF)(SN) · C160390,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C160391,BM05B-SRSS-TB(LF)(SN) · C160391,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C160392,BM06B-SRSS-TB(LF)(SN) · C160392,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C160403,SM03B-SRSS-TB(LF)(SN) · C160403,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C160404,SM04B-SRSS-TB(LF)(SN) · C160404,件,6,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C1647,CL10C180JB8NNNC · C1647,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C165948,TYPE-C-31-M-12 · C165948,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C1710,CL21B103KBANNNC · C1710,件,8,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C1713,CL21A106KOQNNNE · C1713,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17408,0805W8F1000T5E · C17408,件,28,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17414,0805W8F1002T5E · C17414,件,31,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17506,0805W8F1802T5E · C17506,件,6,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17513,0805W8F1001T5E · C17513,件,29,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17663,0805W8F4021T5E · C17663,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17673,0805W8F4701T5E · C17673,件,52,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17710,0805W8F4700T5E · C17710,件,12,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17713,0805W8F4702T5E · C17713,件,20,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17719,0805W8F4992T5E · C17719,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17772,0805W8F6801T5E · C17772,件,4,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C1790,CL21C101JBANNNC · C1790,件,12,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17909,1206W4F1200T5E · C17909,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C179171,W25Q64JVSSIQ · C179171,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C17948,1206W4F2201T5E · C17948,件,8,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C181881,EL816C-F · C181881,件,12,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C1852061,TCAN1044VDRQ1 · C1852061,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C20917,AO3400A · C20917,件,13,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C22459307,NR6045-2R2MTSX01 · C22459307,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C2296,KT-0805Y · C2296,件,9,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C2297,KT-0805G · C2297,件,11,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C22978,0603WAF3301T5E · C22978,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C243087,FQP30N06L · C243087,件,4,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C25804,0603WAF1002T5E · C25804,件,7,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C26010,0805W8F3301T5E · C26010,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C26030,1206W4F1501T5E · C26030,件,24,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C2671345,THVD1410DR · C2671345,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C2682775,X32258MOB4SI · C2682775,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C27834,0805W8F5101T5E · C27834,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C28233,CL21B104KCFNNNE · C28233,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C284012,SMBJ28A · C284012,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C2848695,SS56-SMC · C2848695,件,1,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C2864745,SN74HCS165DR · C2864745,件,1,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C293966,SM712 · C293966,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C309062,CL32B226KAJNNNE · C309062,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C37593,ADS1115IDGSR · C37593,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C380054,MS1040-150M · C380054,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C380327,TCC0603X7R105K160CT · C380327,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C4153828,"TBD62083AFG(Z,EL) · C4153828",件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C42379244,EL357N(C)(TA)-G · C42379244,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C431632,STM32G474VET6 · C431632,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C4328,0805W8F2002T5E · C4328,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C44750835,LMR51625XDDCR · C44750835,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C473217,50RX3047M8X11.5 · C473217,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C474892,KF350-3.5-2P · C474892,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C474893,KF350-3.5-3P · C474893,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C47546,"BAT54S,215 · C47546",件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C48391380,BSMD2920-150-60V · C48391380,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C49678,CC0805KRX7R9BB104 · C49678,件,24,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C5189844,CS2012X7R475K160NRE · C5189844,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C5449052,TCC1210X7R225K101MT · C5449052,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C55266,TPS2553DBVR · C55266,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C57112,0603B103K500NT · C57112,件,5,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C571378,BZT52C10 · C571378,件,4,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C60580,1N4148WS-7-F · C60580,件,16,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C6197635,FSMD075-60-2920-R · C6197635,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C720477,TS-1088-AR02016 · C720477,件,3,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C728649,RT0805BRD0730KL · C728649,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C728670,RT1206BRD07100RL · C728670,件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C7428237,SS36(SMA) · C7428237,件,6,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C7428603,DSHP-01-R · C7428603,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C75176,"PESD2CAN,215 · C75176",件,2,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C7519,USBLC6-2SC6 · C7519,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C7663,SN74LVC14APWR · C7663,件,4,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C861462,RT0603BRD0752K3L · C861462,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C880382,0805B475K160NT · C880382,件,1,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,IC-C95204,RT0603BRD0710KL · C95204,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-C967633,LSM6DS3TR-C · C967633,件,1,按料号,hardware/S2/Assembly/BOM-All.csv
+01 双板单独制样,IC-EEUFR1H470,EEUFR1H470 · Panasonic,件,1,按料号,hardware/FIO/Assembly/BOM.csv
+01 双板单独制样,LAB-FIO,A350-FIO1 · 钢网、贴装、手插件焊接及首检,套,1,询价,hardware/FIO/Assembly/Placement.csv
+01 双板单独制样,LAB-S2,RoboBridge-G4-S2 · 钢网、贴装、手插件焊接及首检,套,1,询价,hardware/S2/Assembly/Placement.csv
+01 双板单独制样,PCB-FIO,A350-FIO1 · 99×99×1.6 mm · 两层，红油为设计选色,片,1,按图询价,hardware/FIO/Fabrication/A350-FIO1-Gerber.zip
+01 双板单独制样,PCB-S2,RoboBridge-G4-S2 · 99×99×1.6 mm · 六层绿油,片,1,按图询价,hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip
+02 气爪和钩指实配,ISO-SH3-10,ISO 4762 M3×10,件,4,选配,mechanical/Parts.csv
+02 气爪和钩指实配,MAKE-T12,T12 托片捕获指 · 7075-T6 · CNC,件,2,配作,mechanical/STEP/T12.step
+02 气爪和钩指实配,OEM-MH16,SMC MHZ2-16C 常闭平行气爪,件,1,核版,mechanical/Parts.csv
+02 气爪和钩指实配,SHIM-T13,T13 薄垫片 · 按实测厚度选配,件,2,实测选配,mechanical/Grip/T13.dxf
+03 P11 单座试配,ISO-SH3-10,ISO 4762 M3×10,件,4,选配,mechanical/Parts.csv
+03 P11 单座试配,ISO-SH3-18,ISO 4762 M3×18,件,4,选配,mechanical/Parts.csv
+03 P11 单座试配,ISO-SH3-8,ISO 4762 M3×8,件,2,选配,mechanical/Parts.csv
+03 P11 单座试配,MAKE-P01,P01 小件标准托片 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/P01.step
+03 P11 单座试配,MAKE-P02,P02 防滑脱托片提手 · 6061-T6 · CNC,件,1,配作,mechanical/STEP/P02.step
+03 P11 单座试配,MAKE-P11,P11 右侧小件盒 · POM-C · CNC,件,1,按图询价,mechanical/STEP/P11.step
+03 P11 单座试配,MAKE-P12,P12 小件盒盖 · PC · 切割,件,1,按图询价,mechanical/STEP/P12.step
+03 P11 单座试配,MAKE-P16,P16 小件盒平衡片 · SUS304 · CNC,件,2,按图询价,mechanical/Options/STEP/P16.step
+03 P11 单座试配,MAKE-W11,W11 T1 定位底托 · POM-C · CNC,件,1,按图询价,mechanical/STEP/W11.step
+03 P11 单座试配,MARK-ID11,11 号托片哑光贴,枚,1,按图询价,vision/A350-Targets.pdf
+04 B99 单座试配,ISO-SH2.5-10,ISO 4762 M2.5×10,件,4,选配,mechanical/B99/Parts.csv
+04 B99 单座试配,ISO-SH3-6,ISO 4762 M3×6,件,4,选配,mechanical/B99/Parts.csv
+04 B99 单座试配,ISO-SH3-8,ISO 4762 M3×8,件,2,选配,mechanical/Parts.csv
+04 B99 单座试配,MAKE-PB1,PB1 电路板托框 · 6061-T6 · CNC,件,1,按图询价,mechanical/B99/STEP/PB1.step
+04 B99 单座试配,MAKE-PB2,PB2 提手横梁 · 7075-T6 · CNC,件,1,按图询价,mechanical/B99/STEP/PB2.step
+04 B99 单座试配,MAKE-PB3,PB3 低脚提手 · 7075-T6 · CNC,件,1,配作,mechanical/B99/STEP/PB3.step
+04 B99 单座试配,MAKE-WB1,WB1 宽口 T1 定位座 · POM-C · CNC,件,1,按图询价,mechanical/B99/STEP/WB1.step
+04 B99 单座试配,PB4-13,PB4 · 标记 13,枚,1,按图询价,mechanical/B99/Parts.csv
+04 B99 单座试配,PB4-14,PB4 · 标记 14,枚,1,按图询价,mechanical/B99/Parts.csv
+04 B99 单座试配,PB4-15,PB4 · 标记 15,枚,1,按图询价,mechanical/B99/Parts.csv
+04 B99 单座试配,PN3,Ettinger 003.10.030 · ISO 7092 PA66 3.2×6×0.5,件,8,核版,mechanical/B99/Parts.csv
+05 六槽载具和试重,ISO-SH2.5-10,ISO 4762 M2.5×10,件,4,选配,mechanical/B99/Parts.csv
+05 六槽载具和试重,ISO-SH3-12,ISO 4762 M3×12,件,4,选配,mechanical/Parts.csv
+05 六槽载具和试重,ISO-SH3-8,ISO 4762 M3×8,件,2,选配,mechanical/Parts.csv
+05 六槽载具和试重,MAKE-C61,C61 六槽承料盒 · PA12 · MJF,件,1,配作,mechanical/C6/Stock/C61M.step
+05 六槽载具和试重,MAKE-C62,C62 透明限位盖 · PC · 切割,件,1,按图询价,mechanical/C6/STEP/C62.step
+05 六槽载具和试重,MAKE-C63,C63 盖板识别片 · PETG · 切割,件,4,按图询价,mechanical/C6/Parts.csv
+05 六槽载具和试重,MAKE-P14,P14 对称试重条 · SUS304 · CNC,件,6,按图询价,mechanical/Options/STEP/P14.step
+05 六槽载具和试重,MAKE-PB1,PB1 电路板托框 · 6061-T6 · CNC,件,1,按图询价,mechanical/B99/STEP/PB1.step
+05 六槽载具和试重,MAKE-PB2L,PB2L 减重提手横梁 · 7075-T6 · CNC,件,1,配作,mechanical/C6/STEP/PB2L.step
+05 六槽载具和试重,MAKE-PB3,PB3 低脚提手 · 7075-T6 · CNC,件,1,配作,mechanical/B99/STEP/PB3.step
+05 六槽载具和试重,MAKE-WB1,WB1 宽口 T1 定位座 · POM-C · CNC,件,1,按图询价,mechanical/B99/STEP/WB1.step
+05 六槽载具和试重,PB4-13,PB4 · 标记 13,枚,1,按图询价,mechanical/B99/Parts.csv
+05 六槽载具和试重,PB4-16,PB4 · 标记 16,枚,1,按图询价,mechanical/C6/Parts.csv
+05 六槽载具和试重,PN3,Ettinger 003.10.030 · ISO 7092 PA66 3.2×6×0.5,件,4,核版,mechanical/B99/Parts.csv
+06 主从盘接口询价,ATI-CLOSURE,QC-11 闲置气道用原厂配套封口 · M5×0.8,口,12,待认可,mechanical/Purchase-QC11.md
+06 主从盘接口询价,ATI-M5-16,ISO 4762 M5×16 12.9 级 · M02 专用,件,8,配作,mechanical/Purchase-QC11.md
+06 主从盘接口询价,ATI-M8M,ATI 9120-M8M-011,套,1,待认可,mechanical/Purchase-QC11.md
+06 主从盘接口询价,ATI-M8T,ATI 9120-M8T-011,套,2,待认可,mechanical/Purchase-QC11.md
+06 主从盘接口询价,ATI-QC-M,ATI QC-11 主盘 9120-011M-000-000-SQ-yyyy，含 M01、SIP 和双 PNP,套,1,待认可,mechanical/Purchase-QC11.md
+06 主从盘接口询价,ATI-QC-T,ATI 9120-011T-000-000,套,2,待认可,mechanical/Purchase-QC11.md
+06 主从盘接口询价,TAIL-EM,M8 8 芯母头直出 · CF98.PLUS.01.08 配作候选 5 m,套,1,待认可,assembly/Drive/Cut.csv
+06 主从盘接口询价,TAIL-ET,M8 8 芯公头柔性尾线，毛坯至少 195 mm,套,1,待认可,assembly/Drive/Cut.csv
+06 主从盘接口询价,TAIL-ET2,M8 8 芯公头密封编码插头，按 3–4 桥接图配作,套,1,待认可,assembly/Drive/Cut.csv
+06 主从盘接口询价,TAIL-SQ,SQ 含配对端 · CF98.PLUS.01.03 配作候选 5 m,套,2,待认可,assembly/Drive/Cut.csv
+07 其余物料和工序,ACT-RS00,RobStride RS00 · CAN 2.0 完整关节,台,3,核版,mechanical/Parts.csv
+07 其余物料和工序,ACT-RS03,RobStride RS03 · CAN 2.0 完整关节,台,1,核版,mechanical/Parts.csv
+07 其余物料和工序,ACT-RS05,RobStride RS05 · CAN 2.0 完整关节,台,1,核版,mechanical/Parts.csv
+07 其余物料和工序,ACT-RS06,RobStride RS06 · CAN 2.0 完整关节,台,1,核版,mechanical/Parts.csv
+07 其余物料和工序,BAND-118-00137,T18LOS-AS 候选 · 装后核带头与带尾,条,2,样件,wiring/Taps/Y21/Extras.csv
+07 其余物料和工序,BOX-E-FOOT,自粘防滑垫 Φ14 × 7 · 硅胶,件,4,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,BOX-HS10,M3 内内六角隔离柱 L10 对边 5.5 · 黄铜,件,8,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,BOX-HS45,M3 内内六角隔离柱 L45 对边 5.5 · 黄铜,件,8,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,BOX-N03,M3 六角螺母 · 钢,件,10,核版,mechanical/Interface/Changes.csv
+07 其余物料和工序,BOX-N04,M4 六角螺母 · 钢,件,6,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,BOX-W03,M3 平垫 Φ7 厚 0.5 · 钢,件,8,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,CAN-TERM,CAN 远端 120 Ω,只,2,实测选配,wiring/Cell/README.md
+07 其余物料和工序,CP-CA3-L1,CA3 · 15×18×4 · M3,件,11,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-DC12,Mean Well DDR-15G-12,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-DSR,maxon DSR 70/30 · 235811,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-FL3,SMC ZFC53-B,件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-FM0,Eaton Bussmann CHM1DCU,件,12,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-PS24,PULS CP5.241,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-PS48,PULS CP20.481,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-RD,Vishay Dale RH005 2K2 1% 5 W,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-RR4,Vishay PR01000101001FA100,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,CP-RR8,Vishay PR01000101501FA100,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-10773,Festo PEV-1/4-B · 10773,件,3,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-150261,Festo VPEV-1/8 · 150261,件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-153128,Festo QST-4 · 153128,件,4,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-153129,Festo QST-6 · 153129,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-186095,Festo QS-G1/8-4 · 186095,件,11,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-186096,Festo QS-G1/8-6 · 186096,件,9,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-186100,Festo QS-G3/8-8 · 186100,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-193508,Festo VN-07-H-T3-PI4-VI4-RO1 · 193508,件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-2077,Festo FR-8-1/8 · 2077,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-2307,Festo U-1/8 · 2307,件,4,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-3568,Festo B-1/8 · 3568,件,4,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-3577,Festo D-1/8I-1/4A · 3577,件,3,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-539712,Festo MSSD-EB-M12 · 539712,件,3,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-575264,Festo VUVS-L20-M52 · 575264,件,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FES-575274,Festo VUVS-L20-M32 · 575274,件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FIX-FN8,ISO 4032 M8×1.25-6H · 8 级,件,16,核版,support/Parts.csv
+07 其余物料和工序,FIX-FS6,ISO 4762 M6×16 · 8.8 级,件,16,核版,support/Parts.csv
+07 其余物料和工序,FIX-FS8,ISO 4014 M8×65 · 8.8 级,件,16,核版,support/Parts.csv
+07 其余物料和工序,FIX-FW6,ISO 7093-1 6.4×18×1.6 · 200 HV,件,15,核版,support/Parts.csv
+07 其余物料和工序,FIX-FW6N,ISO 7089 6.4×12×1.6 · 200 HV,件,1,核版,support/Parts.csv
+07 其余物料和工序,FIX-FW8,ISO 7093-1 8.4×24×2 · 200 HV,件,32,核版,support/Parts.csv
+07 其余物料和工序,FIX-HS4,ISO 4762 M4×20 · 8.8 级,件,24,核版,wiring/Transfer/Parts.csv
+07 其余物料和工序,FIX-HW4,ISO 7089 4.3×9×0.8 · 200 HV 或以上,件,24,核版,wiring/Transfer/Parts.csv
+07 其余物料和工序,FUSE-KLM-1,Eaton Bussmann KLM-1,件,2,待定型,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FUSE-KLM-1-2,Eaton Bussmann KLM-1/2,件,3,待定型,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FUSE-KLM-12,Eaton Bussmann KLM-12,件,1,待定型,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FUSE-KLM-2,Eaton Bussmann KLM-2,件,1,待定型,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FUSE-KLM-3,Eaton Bussmann KLM-3,件,3,待定型,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,FUSE-KLM-5,Eaton Bussmann KLM-5,件,2,待定型,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH2-6,ISO 4762 M2×6,件,2,选配,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH3-10,ISO 4762 M3×10,件,30,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-12,ISO 4762 M3×12,件,32,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-14,ISO 4762 M3×14,件,6,选配,mechanical/Options/VariantBOM.csv
+07 其余物料和工序,ISO-SH3-16,ISO 4762 M3×16,件,24,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-18,ISO 4762 M3×18,件,4,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-20,ISO 4762 M3×20,件,6,选配,wiring/Rack/Parts.csv
+07 其余物料和工序,ISO-SH3-22,ISO 4762 M3×22,件,10,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-25,ISO 4762 M3×25,件,4,选配,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH3-28,ISO 4762 M3×28,件,4,选配,mechanical/Options/VariantBOM.csv
+07 其余物料和工序,ISO-SH3-30,ISO 4762 M3×30,件,10,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-35,ISO 4762 M3×35,件,4,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH3-5,ISO 4762 M3×5,件,8,选配,wiring/Rack/Parts.csv
+07 其余物料和工序,ISO-SH3-8,ISO 4762 M3×8,件,50,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-10,ISO 4762 M4×10,件,18,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-12,ISO 4762 M4×12,件,22,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-14,ISO 4762 M4×14,件,4,选配,mechanical/C6/Parts.csv
+07 其余物料和工序,ISO-SH4-16,ISO 4762 M4×16,件,7,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-20,ISO 4762 M4×20,件,18,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-22,ISO 4762 M4×22,件,8,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-25,ISO 4762 M4×25,件,18,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-30,ISO 4762 M4×30,件,12,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-32,ISO 4762 M4×32,件,4,选配,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH4-35,ISO 4762 M4×35,件,6,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH4-40,ISO 4762 M4×40,件,10,选配,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH4-6,ISO 4762 M4×6,件,54,选配,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH4-80,ISO 4762 M4×80,件,4,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH5-16,ISO 4762 M5×16,件,12,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH5-20,ISO 4762 M5×20,件,20,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH5-55,ISO 4762 M5×55,件,4,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH6-16,ISO 4762 M6×16,件,8,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH6-20,ISO 4762 M6×20,件,4,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH6-22,ISO 4762 M6×22,件,4,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH6-30,ISO 4762 M6×30,件,2,选配,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,ISO-SH8-25,ISO 4762 M8×25,件,16,选配,mechanical/Parts.csv
+07 其余物料和工序,ISO-SH8-30,ISO 4762 M8×30,件,12,选配,mechanical/Parts.csv
+07 其余物料和工序,JST-GHR-02V-S,GHR-02V-S · GH 1.25 胶壳 2P,件,2,含余量,wiring/Cell/README.md
+07 其余物料和工序,JST-PHR-2,PHR-2 · JST 胶壳,件,6,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-PHR-3,PHR-3 · JST 胶壳,件,8,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-PHR-6,PHR-6 · JST 胶壳,件,3,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-SHR-03V-S,SHR-03V-S · JST 胶壳,件,3,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-SHR-06V-S,SHR-06V-S · JST 胶壳,件,3,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-SPH-002T-P0.5S,SPH-002T-P0.5S · JST 端子,件,32,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-SPH-004T-P0.5S,SPH-004T-P0.5S · JST 端子,件,8,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-SSH-003T-P0.2-H,SSH-003T-P0.2-H · JST 端子,件,11,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-SSHL-002T-P0.2,SSHL-002T-P0.2 · GH 1.25 端子,件,4,含余量,wiring/Cell/README.md
+07 其余物料和工序,JST-SXH-001T-P0.6,SXH-001T-P0.6 · JST 端子,件,29,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,JST-XHP-3,XHP-3 · JST 胶壳,件,10,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LAB-ASSEMBLY,机构、台架及柜板装配、配磨、计量与复测,批,1,询价,assembly/README.md
+07 其余物料和工序,LAB-F,22 件方管下料钻孔、工装装焊、找平、涂装及检验,批,1,按图询价,support/A350-Support.pdf
+07 其余物料和工序,LAB-PATCH,线束成端、打标、转接、穿管、理线及逐芯核对,批,1,询价,wiring/Cabinet/Continuity.csv
+07 其余物料和工序,LABEL-CAL,镜头标定棋盘及尺寸复核,套,1,按图询价,vision/A350-Targets.pdf
+07 其余物料和工序,LEAD-20-11,20 AWG · 红，外径不超过 1.76,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-20-12,20 AWG · 黑，外径不超过 1.76,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-24-13,24 AWG · 棕，外径不超过 1.14,m,2,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-24-14,24 AWG · 白，外径不超过 1.14,m,2,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-24-15,24 AWG · 红，外径不超过 1.14,m,2,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-24-16,24 AWG · 蓝，外径不超过 1.14,m,3,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-24-17,24 AWG · 黄，外径不超过 1.14,m,2,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-24-18,24 AWG · 黑，外径不超过 1.14,m,3,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-28-19,28 AWG · 橙，外径不超过 0.75,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-28-20,28 AWG · 白，外径不超过 0.75,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-28-21,28 AWG · 红，外径不超过 0.75,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-28-22,28 AWG · 蓝，外径不超过 0.75,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-28-23,28 AWG · 黄，外径不超过 0.75,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LEAD-28-24,28 AWG · 黑，外径不超过 0.75,m,1,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,LINE-01,0.34 mm² 棕,m,7,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-02,0.34 mm² 橙,m,3,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-03,0.34 mm² 白,m,2.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-04,0.34 mm² 红,m,16,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-05,0.34 mm² 蓝,m,5.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-06,0.34 mm² 黄,m,3.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-07,0.34 mm² 黑,m,13,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-08,0.5 mm² 红,m,0.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-09,0.5 mm² 黑,m,0.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-10,1.0 mm² 红,m,2.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-11,1.5 mm² 红,m,1,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-12,1.5 mm² 黑,m,3,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-13,18 AWG 红,m,6.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-14,18 AWG 黑,m,6,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-15,2.5 mm² 红,m,4,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-16,2.5 mm² 黑,m,0.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-17,24 AWG 黑,m,1.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-18,26 AWG 信号对 · 对外径 ≤2.10 mm,m,0.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-19,3G0.5 mm² · 1119003,m,5.5,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-20,3G0.75 mm² · 0027591,m,6,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-21,CAN 120 Ω 柔性双绞对 24 AWG · 对外径 ≤2.60 mm,m,8,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-22,PUN-H-4×0.75,m,26,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-23,PUN-H-6×1,m,3,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-24,关节 18 AWG 红 · 动态单芯外径 ≤2.30 mm,m,18,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINE-25,关节 18 AWG 黑 · 动态单芯外径 ≤2.30 mm,m,18,含余量,assembly/Drive/Stock.csv
+07 其余物料和工序,LINK-CAN,CAN 2.0 诊断适配器和关节原厂参数工具,套,1,可复用,firmware/README.md
+07 其余物料和工序,LINK-P04,3.3 V USB 转 UART 及至主机的 USB 连接,套,1,核版,wiring/Conductors.csv
+07 其余物料和工序,LINK-SWD,SWD 探针与 S2 J2 配对试制线,套,1,可复用,hardware/S2/Assembly/Mates.csv
+07 其余物料和工序,MAKE-A11,A11 肩部立座 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A11.step
+07 其余物料和工序,MAKE-A12,A12 肩输出隔套 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/A12.step
+07 其余物料和工序,MAKE-A13,A13 回转线束随动支座 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/A13.step
+07 其余物料和工序,MAKE-A21,A21 上臂双窗梁 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A21.step
+07 其余物料和工序,MAKE-A22,A22 肘输出隔套 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/A22.step
+07 其余物料和工序,MAKE-A31,A31 前臂承力侧板 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A31.step
+07 其余物料和工序,MAKE-A32,A32 滚转电机前座 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A32.step
+07 其余物料和工序,MAKE-A33,A33 滚转外圈配磨隔片 · SUS304 · 车铣,件,1,配作,mechanical/STEP/A33.step
+07 其余物料和工序,MAKE-A34,A34 滚转输入键盘 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/A34.step
+07 其余物料和工序,MAKE-A35,A35 滚转十字浮动滑块 · POM-C · 车铣,件,1,按图询价,mechanical/STEP/A35.step
+07 其余物料和工序,MAKE-A41,A41 滚转内圈输出座 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/A41.step
+07 其余物料和工序,MAKE-A42,A42 腕俯仰背梁 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A42.step
+07 其余物料和工序,MAKE-A51,A51 腕输出避让环 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/A51.step
+07 其余物料和工序,MAKE-A52,A52 腕俯仰输出侧板 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A52.step
+07 其余物料和工序,MAKE-A53,A53 末轴尾座 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A53.step
+07 其余物料和工序,MAKE-A54,A54 末轴定侧引线座 · 7075-T6 · CNC,件,1,按图询价,mechanical/STEP/A54.step
+07 其余物料和工序,MAKE-A61,A61 末轴定位法兰 · 7075-T6 · 车铣,件,1,配作,mechanical/STEP/A61.step
+07 其余物料和工序,MAKE-A62Q,A62Q 末轴动侧引线座 Q1 · 7075-T6 · CNC,件,1,配作,mechanical/Interface/STEP/A62Q.step
+07 其余物料和工序,MAKE-B01,B01 基座底板 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/B01.step
+07 其余物料和工序,MAKE-B02,B02 基座支柱 · 6061-T6 · 车铣,件,4,按图询价,mechanical/STEP/B02.step
+07 其余物料和工序,MAKE-B03,B03 回转支承座 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/B03.step
+07 其余物料和工序,MAKE-B04,B04 下联轴凸榫 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/B04.step
+07 其余物料和工序,MAKE-B05,B05 十字浮动滑盘 · POM-C · 车铣,件,1,按图询价,mechanical/STEP/B05.step
+07 其余物料和工序,MAKE-B06,B06 上回转盘与上榫 · 7075-T6 · 车铣,件,1,按图询价,mechanical/STEP/B06.step
+07 其余物料和工序,MAKE-CA1,CA1 安装垫板 · 6061-T6 · 机加工,件,1,配作,wiring/Cabinet/STEP/CA1.step
+07 其余物料和工序,MAKE-CA2,CA2 安装垫板 · 6061-T6 · 机加工,件,2,配作,wiring/Cabinet/STEP/CA2.step
+07 其余物料和工序,MAKE-CA4,CA4 压力开关正面压条 · 304 · 机加工,件,5,配作,wiring/Cabinet/STEP/CA4.step
+07 其余物料和工序,MAKE-CA5,CA5 三通支座 · 6061-T6 · 机加工,件,2,配作,wiring/Cabinet/STEP/CA5.step
+07 其余物料和工序,MAKE-CA6,CA6 三通支座 · 6061-T6 · 机加工,件,2,配作,wiring/Cabinet/STEP/CA6.step
+07 其余物料和工序,MAKE-CA7,CA7 三通支座 · 6061-T6 · 机加工,件,1,配作,wiring/Cabinet/STEP/CA7.step
+07 其余物料和工序,MAKE-CP01,CP01 直流安装板 · 6061-T6 · 机加工,件,1,配作,wiring/Cabinet/STEP/CP01.step
+07 其余物料和工序,MAKE-CP02,CP02 配气侧板 · 6061-T6 · 机加工,件,1,配作,wiring/Cabinet/STEP/CP02.step
+07 其余物料和工序,MAKE-CR7,CR7 隔套 10 / 4.5 × 11 · 6061-T6 · 机加工,件,4,配作,wiring/Cabinet/STEP/CR7.step
+07 其余物料和工序,MAKE-D01,D01 工具座底板 · 6061-T6 · CNC,件,2,配作,mechanical/STEP/D01.step
+07 其余物料和工序,MAKE-D02,D02 带导入销的支承柱 · SUS304 · 车铣,件,4,配作,mechanical/STEP/D02.step
+07 其余物料和工序,MAKE-D03,D03 接近开关支架 · 6061-T6 · CNC,件,2,配作,mechanical/STEP/D03.step
+07 其余物料和工序,MAKE-D05,D05 厚 0.6 钢靶贴 · 钢 · 切割,件,2,按图询价,mechanical/STEP/D05.step
+07 其余物料和工序,MAKE-E01,E01 双仓仪表底板 · 6061-T6 · CNC,件,1,按图询价,enclosure/STEP/E01.step
+07 其余物料和工序,MAKE-E11,E11 S2 侧可拆上罩 · PA12 · SLS,件,1,按图询价,enclosure/STEP/E11.step
+07 其余物料和工序,MAKE-E12,E12 FIO 侧可拆上罩 · PA12 · SLS,件,1,按图询价,enclosure/STEP/E12.step
+07 其余物料和工序,MAKE-E21,E21 透明观察片 · PC · 切割,件,2,按图询价,enclosure/STEP/E21.step
+07 其余物料和工序,MAKE-E22,E22 香槟金观察窗框 · 6061-T6 · 切割,件,2,按图询价,enclosure/STEP/E22.step
+07 其余物料和工序,MAKE-E31,E31 开口护线套 14 / Φ6.8 · TPU · FDM,件,2,按图询价,enclosure/STEP/E31.step
+07 其余物料和工序,MAKE-E32,E32 开口护线套 21 / Φ10.0 · TPU · FDM,件,1,按图询价,enclosure/STEP/E32.step
+07 其余物料和工序,MAKE-E33,E33 开口护线套 20 / Φ10.0 · TPU · FDM,件,1,按图询价,enclosure/STEP/E33.step
+07 其余物料和工序,MAKE-E34,E34 开口护线套 22.5 / Φ9.0 · TPU · FDM,件,1,按图询价,enclosure/STEP/E34.step
+07 其余物料和工序,MAKE-E35,E35 开口护线套 22 / Φ10.0 · TPU · FDM,件,1,按图询价,enclosure/STEP/E35.step
+07 其余物料和工序,MAKE-E36,E36 开口护线套 33 / Φ11.5 · TPU · FDM,件,1,按图询价,enclosure/STEP/E36.step
+07 其余物料和工序,MAKE-E37,E37 开口护线套 32 / Φ11.5 · TPU · FDM,件,1,按图询价,enclosure/STEP/E37.step
+07 其余物料和工序,MAKE-E38,E38 开口护线套 15 / Φ7.0 · TPU · FDM,件,1,按图询价,enclosure/STEP/E38.step
+07 其余物料和工序,MAKE-E39,E39 开口护线套 28 / Φ13.5 · TPU · FDM,件,3,按图询价,enclosure/STEP/E39.step
+07 其余物料和工序,MAKE-E41,E41 直流束线鞍座 · PETG · FDM,件,3,按图询价,enclosure/STEP/E41.step
+07 其余物料和工序,MAKE-E42,E42 总线束线鞍座 · PETG · FDM,件,2,按图询价,enclosure/STEP/E42.step
+07 其余物料和工序,MAKE-E43,E43 离散束线鞍座 · PETG · FDM,件,2,按图询价,enclosure/STEP/E43.step
+07 其余物料和工序,MAKE-E44,E44 阀组束线鞍座 · PETG · FDM,件,2,按图询价,enclosure/STEP/E44.step
+07 其余物料和工序,MAKE-E45,E45 传感束线鞍座 · PETG · FDM,件,3,按图询价,enclosure/STEP/E45.step
+07 其余物料和工序,MAKE-F10,F10 地脚板 · S355J2+N · 切割,件,4,配作,support/STEP/F10.step
+07 其余物料和工序,MAKE-F11,F11 角撑 · S355J2+N · 切割,件,4,配作,support/STEP/F11.step
+07 其余物料和工序,MAKE-F12,F12 横梁端接板 · S355J2+N · 切割,件,2,配作,support/STEP/F12.step
+07 其余物料和工序,MAKE-F13,F13 端封板 · S355J2+N · 切割,件,3,配作,support/STEP/F13.step
+07 其余物料和工序,MAKE-F14,F14 侧向连接板 · S355J2+N · 切割,件,2,配作,support/STEP/F14.step
+07 其余物料和工序,MAKE-F15,F15 安装板螺纹座 · S355J2+N 可焊圆钢 · 车铣,件,16,配作,support/STEP/F15.step
+07 其余物料和工序,MAKE-F16,F16 台面压套 · S355J2+N 可焊圆钢 · 车铣,件,16,配作,support/STEP/F16.step
+07 其余物料和工序,MAKE-F17,F17 下框连接端板 · S355J2+N · 切割,件,3,配作,support/STEP/F17.step
+07 其余物料和工序,MAKE-F18,F18 入口补强板 · S355J2+N · 切割,件,4,配作,support/STEP/F18.step
+07 其余物料和工序,MAKE-G-D,G-D 开口桌面护套 D · TPU · FDM,件,2,按图询价,wiring/Cell/Bench/G-D.step
+07 其余物料和工序,MAKE-G-P0,G-P0 开口桌面护套 P0 · TPU · FDM,件,1,按图询价,wiring/Cell/Bench/G-P0.step
+07 其余物料和工序,MAKE-G-V,G-V 开口桌面护套 V · TPU · FDM,件,1,按图询价,wiring/Cell/Bench/G-V.step
+07 其余物料和工序,MAKE-H01,H01 对合导向块 P0 · POM-C · CNC,件,2,按图询价,wiring/Transfer/STEP/H01.step
+07 其余物料和工序,MAKE-H02,H02 对合导向块 D · POM-C · CNC,件,4,按图询价,wiring/Transfer/STEP/H02.step
+07 其余物料和工序,MAKE-H03,H03 对合导向块 V · POM-C · CNC,件,2,按图询价,wiring/Transfer/STEP/H03.step
+07 其余物料和工序,MAKE-H04,H04 视觉线吊夹 128 · POM-C · CNC,件,1,按图询价,wiring/Transfer/STEP/H04.step
+07 其余物料和工序,MAKE-H05,H05 视觉线吊夹 76 · POM-C · CNC,件,1,按图询价,wiring/Transfer/STEP/H05.step
+07 其余物料和工序,MAKE-H06,H06 吊夹下盖 · POM-C · CNC,件,2,按图询价,wiring/Transfer/STEP/H06.step
+07 其余物料和工序,MAKE-H11,H11 开口内衬 P0 · TPU · FDM,件,2,按图询价,wiring/Transfer/STEP/H11.step
+07 其余物料和工序,MAKE-H12,H12 开口内衬 D · TPU · FDM,件,4,按图询价,wiring/Transfer/STEP/H12.step
+07 其余物料和工序,MAKE-H13,H13 开口内衬 V · TPU · FDM,件,8,按图询价,wiring/Transfer/STEP/H13.step
+07 其余物料和工序,MAKE-K01,K01 底座出线半罩 · PETG · FDM,件,1,按图询价,mechanical/STEP/K01.step
+07 其余物料和工序,MAKE-K02,K02 底座后半罩 · PETG · FDM,件,1,按图询价,mechanical/STEP/K02.step
+07 其余物料和工序,MAKE-K03,K03 第一轴软线口 · TPU · FDM,件,1,按图询价,mechanical/STEP/K03.step
+07 其余物料和工序,MAKE-K11,K11 上臂护甲金边 · 6061-T6 · 切割,件,1,按图询价,mechanical/STEP/K11.step
+07 其余物料和工序,MAKE-K12,K12 上臂导风护甲 · PA12 · SLS,件,1,按图询价,mechanical/STEP/K12.step
+07 其余物料和工序,MAKE-K13,K13 上臂分体线夹内半 · PA12 · SLS,件,2,按图询价,mechanical/STEP/K13.step
+07 其余物料和工序,MAKE-K14,K14 上臂分体线夹外半 · PA12 · SLS,件,2,按图询价,mechanical/STEP/K14.step
+07 其余物料和工序,MAKE-K15,K15 前臂分体线夹内半 · PA12 · SLS,件,1,按图询价,mechanical/STEP/K15.step
+07 其余物料和工序,MAKE-K16Y,K16Y 前臂外半夹 · PA12 · SLS,件,1,按图询价,wiring/Taps/Y22/K16Y.step
+07 其余物料和工序,MAKE-K17,K17 底座入线架下座 · PA12 · SLS,件,1,按图询价,mechanical/STEP/K17.step
+07 其余物料和工序,MAKE-K17Y,K17Y 底座下座 · PA12 · SLS,件,1,按图询价,wiring/Taps/Y11/K17Y.step
+07 其余物料和工序,MAKE-K17Z,K17Z 防反上盖 · PA12 · SLS,件,3,按图询价,wiring/Taps/Y11/K17Z.step
+07 其余物料和工序,MAKE-K18,K18 底座入线架上盖 · PA12 · SLS,件,2,按图询价,mechanical/STEP/K18.step
+07 其余物料和工序,MAKE-K19Y,K19Y 肩部线夹外盖 · PA12 · SLS,件,1,按图询价,wiring/Taps/Y12/K19Y.step
+07 其余物料和工序,MAKE-K21,K21 回转线束四分之一导槽 · PA12 · SLS,件,2,按图询价,mechanical/STEP/K21.step
+07 其余物料和工序,MAKE-K23A,K23A 双槽座 · PA12 · SLS,件,1,按图询价,wiring/Taps/Y21/K23A.step
+07 其余物料和工序,MAKE-K23B,K23B 上盖 · PA12 · SLS,件,1,按图询价,wiring/Taps/Y21/K23B.step
+07 其余物料和工序,MAKE-K23C,K23C 护瓦 · PA12 · SLS,件,1,按图询价,wiring/Taps/Y21/K23C.step
+07 其余物料和工序,MAKE-K24,K24 末端线束半夹盖 · PA12 · SLS,件,1,按图询价,mechanical/STEP/K24.step
+07 其余物料和工序,MAKE-K26,K26 末端线束半夹盖 · PA12 · SLS,件,1,按图询价,mechanical/STEP/K26.step
+07 其余物料和工序,MAKE-M02,M02 工具盘安装环 · 7075-T6 · 车铣,件,2,配作,mechanical/STEP/M02.step
+07 其余物料和工序,MAKE-M03,M03 可抽定位套 · SUS304 · 车铣,件,2,配作,mechanical/STEP/M03.step
+07 其余物料和工序,MAKE-P03,P03 吸取试片 64×52 · FR4 · 切割,件,1,按图询价,mechanical/STEP/P03.step
+07 其余物料和工序,MAKE-P15,P15 试重压板 · 6061-T6 · CNC,件,2,按图询价,mechanical/Options/STEP/P15.step
+07 其余物料和工序,MAKE-P16,P16 小件盒平衡片 · SUS304 · CNC,件,6,按图询价,mechanical/Options/STEP/P16.step
+07 其余物料和工序,MAKE-Q61,Q61 双尾线随动座 · PA12 · SLS,件,1,配作,mechanical/Interface/STEP/Q61.step
+07 其余物料和工序,MAKE-Q62,Q62 双尾线压盖 · PA12 · SLS,件,1,配作,mechanical/Interface/STEP/Q62.step
+07 其余物料和工序,MAKE-Q63,Q63 M8 对接软衬半环 · TPU · FDM,件,4,配作,mechanical/Interface/STEP/Q63.step
+07 其余物料和工序,MAKE-R01-V,R01-V 柜装接线板 · 6061-T6 · 机加工,件,1,配作,wiring/Cabinet/STEP/R01-V.step
+07 其余物料和工序,MAKE-R04,R04 隔套 Φ7/3.4 × 8 · 6061-T6 · 车铣,件,4,按图询价,wiring/Rack/STEP/R04.step
+07 其余物料和工序,MAKE-T11,T11 工具托板 T1 · 7075-T6 · CNC,件,1,配作,mechanical/STEP/T11.step
+07 其余物料和工序,MAKE-T21,T21 工具托板 T2 · 7075-T6 · CNC,件,1,配作,mechanical/STEP/T21.step
+07 其余物料和工序,MAKE-T22,T22 吸具立柱 · 6061-T6 · 车铣,件,2,按图询价,mechanical/STEP/T22.step
+07 其余物料和工序,MAKE-T23,T23 双吸盘定位桥 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/T23.step
+07 其余物料和工序,MAKE-V01,V01 视觉立柱底座 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/V01.step
+07 其余物料和工序,MAKE-V02E,V02E 加高立柱 · 6061-T6 · CNC,件,1,配作,mechanical/C6/STEP/V02E.step
+07 其余物料和工序,MAKE-V03E,V03E 左偏 22.5 相机悬梁 · 6061-T6 · CNC,件,1,配作,mechanical/C6/STEP/V03E.step
+07 其余物料和工序,MAKE-V04,V04 相机安装板 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/V04.step
+07 其余物料和工序,MAKE-V05,V05 环形光源支架 · 6061-T6 · CNC,件,1,按图询价,mechanical/STEP/V05.step
+07 其余物料和工序,MAKE-V06,V06 照明隔柱 · 6061-T6 · 车铣,件,4,按图询价,mechanical/STEP/V06.step
+07 其余物料和工序,MAKE-V07,V07 立柱双线夹内座 · PA12 · SLS,件,3,按图询价,mechanical/STEP/V07.step
+07 其余物料和工序,MAKE-V08,V08 立柱双线夹压盖 · PA12 · SLS,件,3,按图询价,mechanical/STEP/V08.step
+07 其余物料和工序,MAKE-V09,V09 相机线拱顶承座 · PA12 · SLS,件,1,按图询价,wiring/Light/V09.step
+07 其余物料和工序,MAKE-V10,V10 灯尾承座 · PA12 · SLS,件,1,按图询价,wiring/Light/V10.step
+07 其余物料和工序,MAKE-W01E,W01E 带外圈试位的基准台面 · 6061-T6 · CNC,件,1,配作,mechanical/Reach/W01E.step
+07 其余物料和工序,MAKE-W02,W02 标定贴片 · PETG · 切割,件,4,按图询价,mechanical/STEP/W02.step
+07 其余物料和工序,MAKE-W11,W11 T1 定位底托 · POM-C · CNC,件,1,按图询价,mechanical/STEP/W11.step
+07 其余物料和工序,MAKE-W12,W12 T2 定位底托 · POM-C · CNC,件,2,按图询价,mechanical/STEP/W12.step
+07 其余物料和工序,MAKE-W21,W21 台下等高支柱 · 6061-T6 · 车铣,件,12,按图询价,mechanical/STEP/W21.step
+07 其余物料和工序,MAKE-W22,W22 回转槽支柱 · 6061-T6 · 车铣,件,4,按图询价,mechanical/STEP/W22.step
+07 其余物料和工序,MAKE-W30-F,W30-F 机架版工装台面 · 6061-T6 · CNC,件,1,配作,support/STEP/W30-F.step
+07 其余物料和工序,MARK-ID12,12 号试片哑光贴,枚,1,按图询价,vision/A350-Targets.pdf
+07 其余物料和工序,MARK-W03B,W03 · 宽口座标记 33、23 各一,件,2,按图询价,mechanical/STEP/W03.step
+07 其余物料和工序,MARK-W03T1,W03 · T1 标记 31、21 各一,件,2,按图询价,mechanical/STEP/W03.step
+07 其余物料和工序,MARK-W03T2,W03 · T2 标记 32、22 各一,件,2,按图询价,mechanical/STEP/W03.step
+07 其余物料和工序,OEM-AS,D-M9P PNP 磁性开关,件,2,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-CAM,Basler acA2440-35uc,件,1,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-D04,Omron E2B-S08KS02-WP-B1 2M,件,2,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-LDR,CCS LDR2-120SW2 白光环形灯,件,1,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-MP-XT22,XT30(2+2)-F.G.B 线端带尾套,件,5,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-MP-XT30,XT30UW-F.G.B 线端带尾套,件,1,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-N51,QSM-M5-4 直通气接头,件,7,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-N53,QSML-M3-4 弯头,件,2,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-N55,QSML-M5-4 弯头,件,2,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-OPT,Basler C23-1228-16M 12 mm,件,1,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-QDP,定位圆柱销 Ø3×8,件,2,核版,mechanical/Parts.csv
+07 其余物料和工序,OEM-ZP16,SMC ZPT16UGN-A5 导电平吸盘,件,2,核版,mechanical/Parts.csv
+07 其余物料和工序,OPT-PD4,CCS PD4-6024-2-E 独立控制器,套,1,核版,wiring/Station/README.md
+07 其余物料和工序,PAD-25,PA66 · 2.5 × 100 扎带，锁头高 ≤4.1,根,18,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,PAD-26,承托衬 · EPDM 闭孔自粘软垫，分厚度现场配合,片,16,含余量,wiring/Harness-BOM.csv
+07 其余物料和工序,PHX-0801681,Phoenix Contact NS 35/7.5 UNPERF 2 m · 0801681,根,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-2966171,Phoenix Contact PLC-RSC-24DC/21 2966171,件,5,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3022276,Phoenix Contact CLIPFIX 35-5 3022276,件,28,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,PHX-3036796,Phoenix Contact P-CO 3036796,件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3038590,"Phoenix Contact D-ST 2,5-QUATTRO-MT 3038590",件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3208100,"Phoenix Contact PT 1,5/S 3208100",件,62,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,PHX-3208142,"Phoenix Contact D-PT 1,5/S 3208142",件,7,核版,wiring/Rack/Parts.csv
+07 其余物料和工序,PHX-3210208,"Phoenix Contact PT 2,5-QUATTRO-TG 3210208",件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3240303,Phoenix Contact CD 25×60 BU 2 m · 3240303,根,1,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3240310,Phoenix Contact CD 40×60 BU 2 m · 3240310,根,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3273014,"Phoenix Contact PTFIX 6X2,5-NS35 BK 3273014",件,6,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3273092,"Phoenix Contact PTFIX 6/12X2,5-NS35 RD 3273092",件,3,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,PHX-3273102,"Phoenix Contact PTFIX 6/12X2,5-NS35 BK 3273102",件,2,核版,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,RU42-O,THK RU42UUCC0 整套,套,1,核版,mechanical/Parts.csv
+07 其余物料和工序,RU85-O,THK RU85UUCC0 整套,套,1,核版,mechanical/Parts.csv
+07 其余物料和工序,SHS-600,方管 40×40×3 · S355J2H · 长 600,根,1,按图询价,support/Stock.csv
+07 其余物料和工序,SHS-6000,方管 40×40×3 · S355J2H · 长 6000,根,3,按图询价,support/Stock.csv
+07 其余物料和工序,SPL-41975,TE 41975 候选 · 每个三通的两极分别压接，核实线规组合与模具,压点,8,样件,wiring/Taps/Y11/Extras.csv
+07 其余物料和工序,SPLICE-T1,T1 尾线绝缘压接，两处三芯、两处两芯,处,4,配作,wiring/Cabinet/WireList.csv
+07 其余物料和工序,SPLICE-Y,柔性 CAN 压接分支及独立绝缘 · 分 H 和 L,处,8,配作,wiring/Cell/README.md
+07 其余物料和工序,TA-318-40400,TA42 外封，缩后含胶外包络 Ø5.3 × 14 内，试缩确定下料,段,8,样件,wiring/Taps/Y11/Extras.csv
+07 其余物料和工序,TAG-E,电线双端标记,张,472,按图询价,wiring/Cabinet/TagData.csv
+07 其余物料和工序,TAG-P,气管双端标记,张,58,按图询价,wiring/Cabinet/TagData.csv
+07 其余物料和工序,TAIL-CAM-USB,Basler 2200000621 · 3 m USB 3 Micro B 锁紧至 A，仅固定安装,套,1,核版,assembly/Drive/Cut.csv
+07 其余物料和工序,TAIL-LDR-24,CCS FCB-2 · 2 m 延长线,套,1,核版,assembly/Drive/Cut.csv
+07 其余物料和工序,TF-309-10160,TF21 入端增厚，剪前实量，不能越过封护边界,段,8,样件,wiring/Taps/Y11/Extras.csv
+07 其余物料和工序,TIE-CA3,CA3 扎带，按实际线束与支座相配,根,15,含余量,wiring/Cabinet/Purchase.csv
+07 其余物料和工序,TIE-V,V09 和 V10 可松式束带及 V07、V08 软衬,套,1,配作,wiring/Light/Saddles.csv
+07 其余物料和工序,Y11-LINER,封护软衬，每极上下对合一套，按样件配作,套,6,样件,wiring/Taps/Y11/Extras.csv
+07 其余物料和工序,Y11-N3,DIN 985，M3 对边 5.5，高 4，自锁，A2,件,6,选配,wiring/Taps/Y11/Extras.csv
+07 其余物料和工序,Y11-W3,DIN 125 A，3.2/7 × 0.55，A2,件,6,选配,wiring/Taps/Y11/Extras.csv
+07 其余物料和工序,Y21-FIT,主束软衬及两处封护衬片，按实物配作,套,1,样件,wiring/Taps/Y21/Extras.csv
+08 现场集成,SITE-AC,机柜外壳、隔离、配电保护、散热风道、照明及主机供电,项,1,集成报价,wiring/Cabinet/README.md
+08 现场集成,SITE-AIR,洁净气源、AV0、FR、PG、超压保护、隔离进排气和 AA01–04,项,1,集成报价,wiring/Cabinet/TubeList.csv
+08 现场集成,SITE-ANCHOR,地面承载、锚固与调平,项,1,集成报价,support/Anchors.csv
+08 现场集成,SITE-CONSUME,指定螺纹处理、防松、封护、防腐与辅助消耗,项,1,集成报价,assembly/README.md
+08 现场集成,SITE-GUARD,围护、门锁、夹点隔离、工具和工件承接、防护空间及检修通道,项,1,集成报价,support/README.md
+08 现场集成,SITE-HOLD,重力轴独立保持、受控停止与检修支撑,项,1,集成报价,mechanical/Grip/Loads/README.md
+08 现场集成,SITE-LOGISTICS,周转、防静电包装、运费与运输吊装,项,1,集成报价,support/README.md
+08 现场集成,SITE-PC,工业主机或测试计算机，含 USB 3 相机带宽和串口,项,1,集成报价,vision/README.md
+08 现场集成,SITE-PE,保护导体、端子、软跨接、连接点和实测,项,1,集成报价,wiring/Cabinet/Bonding.csv
+08 现场集成,SITE-PWR,PROT、48 V 预充和受监控切断、回馈与残压处置,项,1,集成报价,wiring/Cabinet/README.md
+08 现场集成,SITE-SHOP,紧固、压接、拔出和配平工装，秤、等高测头及校准，防静电工具,项,1,集成报价,assembly/README.md
+08 现场集成,SITE-STOP,硬件急停、防意外重启、门锁、监控、许可 KQ 与 KOK 状态反馈,项,1,集成报价,wiring/Cabinet/README.md
+08 现场集成,SITE-TEST,保护功能、压力与泄漏、静态承托、热、寿命及精度试验,项,1,集成报价,verification/README.md
+08 现场集成,SITE-WIRE,未单列的封护与应力释放、护套、线号、加工和试制损耗,项,1,集成报价,wiring/Cell/README.md

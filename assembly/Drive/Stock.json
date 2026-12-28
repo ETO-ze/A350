@@ -1,0 +1,24 @@
+{
+  "key_count": 16,
+  "piece_count": 32,
+  "altered": [
+    "C01-S2",
+    "C01-C",
+    "C02-S1",
+    "C02-B",
+    "C02-S2"
+  ],
+  "affected_boards": 0,
+  "tip_trial_mm": 4.2,
+  "opaque_half_mm": 7.0,
+  "changed_stock_metres": {},
+  "reference": "Q1-C | wiring/Wrist/Cut.csv",
+  "scope": "Keep longer previous blanks. Measure terminals, twist, actual stock, strain relief, pigtails and service movement on cold samples. No automatic cutting.",
+  "moving_estimate_g": 636.5851,
+  "lumped_g": 690.0,
+  "remaining_g": 53.414,
+  "cut_identifiers": 140,
+  "lines": 273,
+  "stocks": 25,
+  "basis": "Main kit follows the larger of each Q1-C blank and the recomputed centre paths rounded up to 5 mm. No cut-length credit for shortened paths. Moving mass checks the total allocation, not distribution or torque."
+}

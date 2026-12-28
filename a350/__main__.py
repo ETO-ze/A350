@@ -103,7 +103,7 @@ def main(argv=None):
         return 2 if d['status']=='hold' else 0
     elif k=='wire':
         from .linebook import trace
-        d=trace(a.key,direct=a.direct,family=a.family)
+        d=trace(a.key,direct=a.direct,family=a.family,drive=a.drive)
     elif k=='quote':
         from .quote import run as quote_run
         d=quote_run(a)

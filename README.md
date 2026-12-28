@@ -2,17 +2,19 @@
 
 A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖六槽盒，或一块装在托框内的 99 mm 方板。T2 双吸盘拾取轻薄试片。机械臂在两个固定工位自动换工具。上位机负责视觉和任务规划，RoboBridge G4 S2 用两条 CAN 总线分别连接底座至肘和前臂至末轴。
 
-**工程原型 P1，当前新制版本取 Q1-C 总装、E 光学架、R1 钩指。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
+**工程原型 P1，当前新制版本取 Drive 六轴接线、E 光学架、R1 钩指。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
 ![A350 Q1-C 台上机构](docs/images/Q1Bench.png)
 
-**新制从这里开始**　[装配次序](assembly/Q1C/) · [腕部试装与逐点接线册](assembly/Q1C/A350-Q1C.pdf) · [整站 STEP](assembly/Q1C/A350-Q1C.step.zip) · [主线试配与实测表](wiring/Wrist/A350-Strands.pdf) · [整站 Blender](blender/A350-Q1C.blend) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) · [接线](wiring/Wrist/) · [整站下料](wiring/Wrist/Cut.csv) · [采购工作簿](procurement/A350-Procurement.xlsx)
+**新制从这里开始**　[六轴装配顺序](assembly/Drive/) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
 
-**按线追到第一轴**　[带独立主线和底座分接的整站 STEP](assembly/Routing/A350-Routing.step.zip)已经合入 22 根主线与第一轴新分接座。查看 [Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf)或[带字幕的装配短片](simulation/#第一轴分接装配)，按[增减料单](wiring/Taps/Y11/Extras.csv)做一套断能样件。在仓库根运行 `python -m a350 fit-tap --design` 查分线尺寸和毛坯余量。量表与接线说明在 [Y11](wiring/Taps/Y11/)。
+**本次整合**　Drive 在原 Q1-C 上加入四处分接与六轴外部引线，把柜端、台架和机械臂放在同一个 2,054 实体的装配中。先查[五个修订线长](assembly/Drive/Change.csv)和[夹座替换](assembly/Drive/Extras.csv)。M01 快换体仍以轴线定位，T13 两侧各 0.35 mm 为样例。带盖六槽盒 C6 装六条 P14 试重件，合盖前须清点、称量和核对重心。
 
-**从底座到肘部**　[第一条总线的 16 根接线与备料](wiring/Taps/Bus1/)包含肩部 Y12 的[新夹座与分线](wiring/Taps/Y12/)和第三轴的[终端尾线](wiring/Taps/M3/)。按此版试做，C01-S2 和 C01-C 毛坯分别取 195、585 mm，覆盖 Q1-C 旧尺寸。从第四轴开始看 [Y21 三件式护瓦、放样和装配](wiring/Taps/Y21/)。[腕部 Y22](wiring/Taps/Y22/)包含第五轴固定引线、第六轴活动引线与五组放样坐标。Routing 整站保留初始版本，M2 至 M6 在该文件中均为支线包络。
-
-[整站模型](assembly/Q1C/)将机械臂、相机、两块控制板、机架、配电、气路和穿台分线分成九组，共 1,967 个实体。M01 只标轴向基准，T13 各 0.35 mm 为示例。图中有盖六槽盒 C6 按六条 P14 试重件装配。合盖后相机看不见内容物，必须先清点、称重和核对重心。
+| 沿线查看 | 资料 |
+|---|---|
+| 第一条 CAN | [底座 Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf) · [肩部 Y12](wiring/Taps/Y12/) · [肘部 M3](wiring/Taps/M3/) · [第一轴装配短片](simulation/#第一轴分接装配) |
+| 第二条 CAN | [第四轴 Y21 护瓦](wiring/Taps/Y21/) · [第五轴固定段和第六轴活动线](wiring/Taps/Y22/) · [五组腕部放样](wiring/Taps/Y22/Jig.csv) |
+| 装配参考 | [主线实测册](wiring/Wrist/A350-Strands.pdf) · [Q1-C 工位册](assembly/Q1C/A350-Q1C.pdf) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) |
 
 <details>
 <summary>早期场景、离线观看和通用动作影片</summary>
@@ -23,7 +25,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 </details>
 
-在[工位册](assembly/Q1C/#工位上怎样查图)可查 273 条连接。要追线，可以在仓库根运行 `python -m a350 wire LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire V1.1 --family AIR`。查灯光触发可用 `python -m a350 wire RW4.P2`，从 K4.14 沿 LT-02、LT-06 找到 PD4.T1+，再对照 [CR4 负载与进线](wiring/Cabinet/#cr4-五只继电器的分料)。量好来料后用[样线尺寸命令](wiring/Wrist/#样线尺寸检查)复核前臂和夹口余量。整束试装可运行 `python -m a350 fit-loom --trunk --design` 查看最紧的线对，再按 [27 项表](wiring/Wrist/#从穿台到夹口的整束样线)记录实测外径和偏差。
+在[接线表](assembly/Drive/Lines.csv)可查 273 条连接。要追线，可以在仓库根运行 `python -m a350 wire --drive LS7.4`。输出包括解锁传感器到柜端、经 X51 到压力开关的两段线号、端点、芯色和领料依据。查同名阀口时用 `python -m a350 wire --drive V1.1 --family AIR`。查灯光触发可用 `python -m a350 wire --drive RW4.P2`，从 K4.14 沿 LT-02、LT-06 找到 PD4.T1+，再对照 [CR4 负载与进线](wiring/Cabinet/#cr4-五只继电器的分料)。量好来料后用[样线尺寸命令](wiring/Wrist/#样线尺寸检查)复核前臂和夹口余量。整束试装可运行 `python -m a350 fit-loom --trunk --design` 查看最紧的线对，再按 [27 项表](wiring/Wrist/#从穿台到夹口的整束样线)记录实测外径和偏差。 省略 `--drive` 时查原 Q1-C。
 
 ### 先选要搬的工件
 
@@ -44,7 +46,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 快换主盘的原厂接口是首件依赖。先看 [六页快换图](mechanical/Interface/RFQ/A350-QC11.pdf) 与 [厂家交流包](mechanical/Interface/A350-Q1C-RFQ.zip)。其中只含本机配套的客户侧几何和空白表。收到订单版安装图后，按 [回件说明](mechanical/Interface/) 核对相关孔位和接头，避免提前加工相连的零件。
 
-[分批试制](procurement/)把控制板、气爪和钩指、三类 T1 工装分开。先验证接口和配合，再做受快换尺寸影响的金属件。完整落地站的[报价工作簿](procurement/A350-Procurement.xlsx)可按台数、配置、样板、库存和包装计算。命令行可直接运行 `python -m a350.quote B99-S2 --samples S2`。当前共 452 个采购项。默认 KIT 的 438 项暂估 8.82 万至 24.64 万元，另 14 项现场保护、安装和试验需独立报价。这是工业外购件配首件外协的估算，详见[分项与计价口径](procurement/)。
+[分批试制](procurement/Drive/)从控制板、气爪与钩指、三类 T1 工装开始。用 [Drive 工作簿](procurement/Drive/A350-Drive.xlsx)按台数、配置、样板和库存计算备料。命令行可运行 `python -m a350 quote B99-S2 --drive --samples S2`。KIT 共 465 个料号，含 14 项现场范围。快换供方未签图，分接件待询价。原 [Q1-C 的估价](procurement/)单独保留。
 
 ### 设计资料
 
