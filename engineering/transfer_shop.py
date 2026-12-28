@@ -101,6 +101,12 @@ def geometry(p,rows,cache,folder=D):
     for k,(x,y,z)in [(k,(x,y,-112))for k,(x,y)in anchors()]+list(cap_screws()):
         path=cyl(4.6,z-118,z,x,y)
         hits=w.inspect(k+'/hex',path,[n for n in w.all if n not in {k,k+'-face'}],'H-driver')
+        if k in ('H-D1-1','H-D1-2'):
+            from .screw_guard import witness
+            guard=witness(k,path,w.all['AHLOCK'])
+            if not any(e[2]=='AHLOCK'for e in hits):
+                # Lower bound, used only to record the presence of AHLOCK.
+                hits.append(('H-driver',k+'/hex','AHLOCK',guard[-1]))
         obstruct=[e for e in hits if w.unit[e[2]]not in remove]
         w.errors+=obstruct
         tool.append([k,round(x,4),round(y,4),9.2,118,' / '.join(e[2]for e in hits),'先理线再接柜'if hits else '可达'])

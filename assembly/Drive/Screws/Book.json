@@ -1,0 +1,16 @@
+{
+  "file": "A350-Drive-Screws.pdf",
+  "sha256": "92107016f6c6d64ad1e3cc256cc1db569e6ba2c330123413af1d5269f5b86095",
+  "sheets": 119,
+  "outlines": 119,
+  "links": 754,
+  "fastener_rows": 519,
+  "local_views": 222,
+  "input_step": "7377da23ca008b42eff805fe7ae133ee93c1bcb94dfcdf993556e0017d5b42ea",
+  "locator_bags": 111,
+  "sheet_mm": [
+    420,
+    297
+  ],
+  "caption": "C6 only, nominal access screens, no torque or release authority."
+}

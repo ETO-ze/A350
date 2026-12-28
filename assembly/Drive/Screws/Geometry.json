@@ -1,0 +1,16 @@
+{
+  "step": "7377da23ca008b42eff805fe7ae133ee93c1bcb94dfcdf993556e0017d5b42ea",
+  "static_pose": "T1, C6, +32 mm. Head-side only, geometric probes. Not service or torque approval.",
+  "bodies": 2054,
+  "screws": 519,
+  "probes": 1038,
+  "bbox_pairs": 7829,
+  "contacts": 654,
+  "tool_blocked": 230,
+  "pull_blocked": 143,
+  "blocked_either": 231,
+  "ignore_volume_mm3": 0.0001,
+  "start_above_head_mm": 0.01,
+  "diametral_allowance_mm": 0.1,
+  "external_AF13_socket_OD_mm": 20
+}

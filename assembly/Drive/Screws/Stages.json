@@ -1,0 +1,47 @@
+{
+  "scope": "Static as-built digital pose. Body names and contact volumes refer to the two nominal probes only. Staging guidance does not verify insertion paths, maintenance, threads or safety.",
+  "bins": 61,
+  "locations": 231,
+  "contacts": 654,
+  "per_location_nonexclusive": {
+    "卡装之前": 10,
+    "取下槽盖": 34,
+    "台面离架预装": 4,
+    "挂板前": 4,
+    "控制盒离板预装": 16,
+    "放入托具前": 4,
+    "松线实配": 10,
+    "横梁离机预装": 2,
+    "独立工序": 139,
+    "端接前留位": 22,
+    "背板离架预装": 2
+  },
+  "contacts_by_kind": {
+    "卡装之前": 23,
+    "取下槽盖": 34,
+    "台面离架预装": 4,
+    "挂板前": 4,
+    "控制盒离板预装": 20,
+    "放入托具前": 4,
+    "松线实配": 30,
+    "横梁离机预装": 16,
+    "独立工序": 420,
+    "端接前留位": 95,
+    "背板离架预装": 4
+  },
+  "clear_in_both_probes": 288,
+  "panel_local_comparisons": 218,
+  "hand_fit": 10,
+  "hand_fit_ids": [
+    "K24.02",
+    "K26.02",
+    "H-P0-3",
+    "H-D1-1",
+    "H-D1-2",
+    "H-D1-3",
+    "H-D1-4",
+    "H-D2-3",
+    "H-D2-4",
+    "H-V-3"
+  ]
+}

@@ -36,6 +36,8 @@ def parse(argv=None):
     datum.command(commands)
     from . import make
     make.command(commands)
+    from . import screw
+    screw.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -104,6 +106,9 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='screw':
+        from . import screw
+        d=screw.run(a)
     elif k=='make':
         from . import make
         d=make.run(a)

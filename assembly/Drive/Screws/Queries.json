@@ -1,0 +1,14 @@
+{
+  "locations": 519,
+  "bag_qr": 111,
+  "parts_and_operations": 975,
+  "blocking_queries": 376,
+  "stock_lines": 51,
+  "hardware": 647,
+  "unique_screw_sizes": 37,
+  "png_from_label_pdf": 222,
+  "negative_cases": 906,
+  "cli_processes": 7,
+  "filled_first_article_rows": 0,
+  "scope": "Local index, label rasters and evidence only. No printed tag, actual scan, fastener grade or hardware verified."
+}

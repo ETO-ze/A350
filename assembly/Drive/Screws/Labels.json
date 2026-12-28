@@ -1,0 +1,19 @@
+{
+  "labels": 111,
+  "pages": 8,
+  "rows": 5,
+  "columns": 3,
+  "paper": "A4",
+  "cut_mm": [
+    64.0,
+    51.5
+  ],
+  "module_mm": 0.56,
+  "scanned_dpi": [
+    203,
+    300
+  ],
+  "pdf_decodes": 222,
+  "sha256": "deebb133a2438b0ccaed7d57870e879db81b72672cd40fe8385bf12b8537e98e",
+  "test": "Independent PDF crops, no physical printer or reader."
+}

@@ -1,6 +1,6 @@
 # Q1-C　从台下端子到快换盘
 
-**装六轴分接时** 使用 [Drive 接线册](../../assembly/Drive/A350-Drive.pdf)和 [Drive 新下料表](../../assembly/Drive/Cut.csv)。本页保留九组 Q1-C 的原始长度与截面数据。
+**装六轴分接时** 使用 [Drive 接线册](../../assembly/Drive/A350-Drive.pdf)和 [Drive 新下料表](../../assembly/Drive/Cut.csv)。本页保留九组 Q1-C 的原始长度与截面数据。台下 H-D1-1 和 H-D1-2 均需避让 AHLOCK，见[穿台工具表](Tools.csv)和[独立几何复核](../../assembly/Drive/Screws/Witness.csv)。
 
 [腕部工位册](../../assembly/Q1C/A350-Q1C.pdf) · [逐点查线](../../assembly/Q1C/#离线查线) · [Q1-C 整机 STEP 与装配次序](../../assembly/Q1C/) · [相机与灯 E 版](../Light/) · [逐针与线端](Termination.csv)
 

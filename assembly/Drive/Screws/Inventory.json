@@ -1,0 +1,22 @@
+{
+  "bags": 111,
+  "locations": 519,
+  "screw_skus": 40,
+  "inventory_lines": 51,
+  "pieces": 647,
+  "conditional_attachments": 100,
+  "locations_by_method": {
+    "图孔": 342,
+    "装配矩阵": 155,
+    "螺母座面": 22
+  },
+  "largest_datum_comparison_mm": 5.66e-06,
+  "views": 222,
+  "visible_screw_instances": 1038,
+  "minimum_screw_pixels": 53,
+  "minimum_leader_clearance_on_paper_mm": 1.52754,
+  "cover_pages": 8,
+  "input_step": "7377da23ca008b42eff805fe7ae133ee93c1bcb94dfcdf993556e0017d5b42ea",
+  "label_sha256": "deebb133a2438b0ccaed7d57870e879db81b72672cd40fe8385bf12b8537e98e",
+  "scope": "C6 only. Table quantities include paired hardware. Position and closure checks do not validate torque or purchased threads."
+}

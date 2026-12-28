@@ -1,0 +1,11 @@
+{
+  "pairs": 8036,
+  "mesh_intersections": 690,
+  "narrow_probes": 1038,
+  "guide_probes": 24,
+  "narrow_boolean_hits": 654,
+  "wide_boolean_hits": 31,
+  "additional_solid_witnesses": 2,
+  "cad_positive_distances_below_0p01_mm_in_differences": 3,
+  "scope": "Tessellated boundaries, not analytic volume or tolerance verification. 0.05 mm nominal deflection, 0.0002 mm trim at both ends of wide cylinders to omit seating faces. Only discrepancies receive a separate distance check or a solid witness."
+}
