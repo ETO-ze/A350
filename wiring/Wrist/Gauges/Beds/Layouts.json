@@ -1,0 +1,26 @@
+[
+  {
+    "file": "WG-A-Air.3mf",
+    "number": 3,
+    "gap_mm": 7.986,
+    "edge_mm": 7.986,
+    "readback_error_mm": 0.0,
+    "facets": 190078
+  },
+  {
+    "file": "WG-B-Lock.3mf",
+    "number": 2,
+    "gap_mm": 10.333,
+    "edge_mm": 10.332,
+    "readback_error_mm": 0.0,
+    "facets": 141272
+  },
+  {
+    "file": "WG-C-Leads.3mf",
+    "number": 3,
+    "gap_mm": 20.357,
+    "edge_mm": 20.358,
+    "readback_error_mm": 0.0,
+    "facets": 117108
+  }
+]

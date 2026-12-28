@@ -1,0 +1,17 @@
+A350  /  Flip99    S2 与 FIO1 装配台便携资料
+
+先完整解压。打开 hardware/Flip99/README.md。
+01    看 hardware/Flip99/A350-Flip99.pdf 第 1 至 5 页，加工和空配工装。
+02    打印 hardware/Flip99/A350-Flip99-Scale.pdf 时关闭适应纸张和镜像，横竖标尺均要等于 100 mm。
+03    装件查 hardware/Flip99/A350-Flip99-Populate.pdf，背面逐脚对照装配册第 6、7、10 至 13 页。
+04    查看 simulation/A350-Flip99.mp4。默认中文轨，如播放器不支持可外挂同名 zh.srt。
+05    整套原生工程分别在 hardware/S2 与 hardware/FIO，保留 sch 和 pcb 的相对目录。
+
+有 Python 3.10 或更高版本时，可在解压根目录使用
+python -X utf8 check_files.py
+python -X utf8 pad.py S2 J6 --face back
+python -X utf8 pad.py FIO1 --near 89.79 13 --face back --json
+
+先试等厚样板。断电、移除所有线缆，松件固定后再翻面。热工序前卸下工装。
+两个板的 Gerber 各自独立。制板只使用相应 Fabrication 子目录中的原包。
+装配图坐标用于核对，贴片使用原始 CPL。现场加工、焊接、受力和通电测试尚未完成。

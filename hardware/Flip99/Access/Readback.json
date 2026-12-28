@@ -1,0 +1,59 @@
+{
+  "scale": {
+    "pages": 5,
+    "bars": 10,
+    "max_rule_delta_mm": 1e-05,
+    "frame_and_feet": 8,
+    "sheets": [
+      {
+        "board": "S2",
+        "face": "Top",
+        "mask": 1101,
+        "bore": 85,
+        "via": 623,
+        "metal": 1095,
+        "pin1": 338,
+        "max_vector_delta_mm": 0.0007177
+      },
+      {
+        "board": "S2",
+        "face": "Bottom",
+        "mask": 141,
+        "bore": 85,
+        "via": 623,
+        "metal": 135,
+        "pin1": 50,
+        "max_vector_delta_mm": 0.0007177
+      },
+      {
+        "board": "FIO",
+        "face": "Top",
+        "mask": 348,
+        "bore": 112,
+        "via": 23,
+        "metal": 344,
+        "pin1": 144,
+        "max_vector_delta_mm": 0.0003142
+      },
+      {
+        "board": "FIO",
+        "face": "Bottom",
+        "mask": 112,
+        "bore": 112,
+        "via": 23,
+        "metal": 108,
+        "pin1": 33,
+        "max_vector_delta_mm": 0.0003142
+      }
+    ],
+    "sha256": "262d2e123986fe5f13db517c4f7f03a797668ad776bba34e821a61896fb16656"
+  },
+  "assembly": {
+    "pages": 13,
+    "jumps": 450,
+    "through": 187,
+    "max_map_delta_mm": 7.02e-06,
+    "through_index": "162bccba2419ee57fda3f4cbb09769719574132586a162919bb91e2be6f2fb44",
+    "sha256": "df159a8f0fbd2d158a0f9a13f75f7fb287999487d7c309a49eb76081baf6c756"
+  }
+}

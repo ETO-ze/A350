@@ -1,0 +1,43 @@
+A350   /   C6 · Drive 01   /   离线首件包 F1
+整包解压至新目录。仅作无源试配，不能据此接电、加压、释放制动或吊载。
+所有空表先另存副本。Examples 中均为模拟数字。长度单位 mm，电阻单位 Ω。
+
+01  先看 assembly/Drive/Trial/A350-Drive-FirstFit.pdf
+    FF02–09 领料，FF10–14 核算并填写首件，FF15–25 比对 K26 末段。
+    A3 横向 100% 打印 FF11。关掉按纸张缩放，先用尺核验横竖标尺。
+    依照 assembly/Drive/Trial/README.md 的示例先查 C02-B。
+    七件成品、三条专用尾线及插头内接桥另领。5 m 成品线不裁切。
+
+02  核线时取 assembly/Drive/Trial/A350-Drive-Axes.pdf
+    A4 单面，每页两张。电机座与线端都从插合面看，出线面不可照抄。
+    J 和 X 为 MT4 板标。先对订购件针号，再核实物。M2 独立电源和信号。
+    用 assembly/Drive/Pins/A350-Drive-Pins.pdf 查原线号、连接与下料号。
+    先读 hardware/MT4/A350-MT4.pdf 和 hardware/MT4/Test/README.md。
+    只测已同所有设备、电源、共地端子完全分离的无源样束。
+    先散线后合 Y 点。测完取下工装。程序只核输入表格，无设备控制。
+
+03  腕部试配先看 simulation/A350-Wrist-Guides.mp4
+    字幕可切换。建议先试 WG03。只在独立工作台比形，不在臂上使用托架。
+    wiring/Wrist/Gauges/A350-Wrist-Scale.pdf    A4 100% 比形
+    wiring/Wrist/Gauges/Print                   单件 STEP 和 STL
+    wiring/Wrist/Gauges/Beds                    220 × 220 的三盘 3MF 几何
+    wiring/Wrist/Gauges/Reference               带参考线的 STEP，不送打印
+    assembly/Q1C/Bench/K26-Curved.step          合束样段
+    assembly/Drive/Stages/A350-Drive-Feed.pdf   穿线时的临时位置
+
+04  核对与查询
+    用 Python 3.10 或更新版，在解压根目录打开终端，按需逐行运行。
+    python -B check_files.py
+    python -B -m a350 precut C02-B
+    python -B -m a350 precut M6
+    python -B -m a350 precut --reels assembly/Drive/Trial/Examples/Pair.csv
+    python -B -m a350 precut --fit assembly/Drive/Trial/Examples/Longer.csv
+    python -B -m a350 loom-check loose --design
+    python -B -m a350 loom-check bare --blank MyBare.csv
+
+    Longer 演示图纸不足 4.6 mm，预期返回 2。MyBare.csv 不可覆盖已有文件。
+    只查首件也可用 python -I -S -B precut.py M6。工具无需联网或第三方库。
+    check_files.py 只核对清单中列出的原始文件。请把所有实测和输出单独保存。
+    本包为离线子集。项目的重建脚本、整机资料和其他子命令保留在完整工程。
+
+首件数据不包含实测结论。须复核订购件、余量、夹持、相邻线、运动干涉及寿命。

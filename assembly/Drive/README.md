@@ -10,6 +10,10 @@
 
 [离线工位包与 580 页手册](Bench/)将常用图纸、领料表、原寸打印件和板图分组收录。解压后可直接执行 `python bench.py CP02-7`。仓库里用 `python -m a350 bench CP02-7`。
 
+### 配线先做一段样件
+
+用 `python -m a350 precut C02-B` 核对 Y21 至 Y22 的 24 AWG 双绞段。[试配册第 11 页](Trial/A350-Drive-FirstFit.pdf#page=11)有六条原寸样带，保留两端试配长度，待测量端头和路径后再复核。看 [FF 首件说明](Trial/) 分清毛坯、成品和专用尾线。用 `python -m a350 precut M2` 对照肩轴的独立接口，按[端面卡](Trial/A350-Drive-Axes.pdf)区分两个对插面和 MT4 焊盘号。只测完全脱离设备的无源样束。
+
 ## 先按工位排装配顺序
 
 [44 页装配卡](Stages/A350-Drive-Stages.pdf)从钢架开始，列出 114 道工序和 10 张局部详图。点击蓝色编号可以回查预装工位。选 [S 袋](Stages/Bags.csv)，按 [CS 螺钉图](Screws/A350-Drive-Screws.pdf)核每一孔。台下和腕端用 [H 穿线图](Stages/A350-Drive-Feed.pdf)与 [A4 原寸对照](Stages/A350-Stage-Scale.pdf)。临时让位的直段不增加切长。装配、暂放、检验和 Blender 场景的对应关系见[工位说明](Stages/)。

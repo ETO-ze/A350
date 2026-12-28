@@ -11,7 +11,9 @@ PROFILES={'Drive':(1920,1080,25,2725,'Drive.csv',26,26),
           'cycle':(1600,900,30,1119,None,0,0),
           'studio':(1920,1080,25,1262,'edl.csv',21,21),
           'C6':(1440,1440,25,820,'C6.csv',15,15),
-          'B99':(1800,1440,25,742,'B99.csv',8,12)}
+          'B99':(1800,1440,25,742,'B99.csv',8,12),
+          'Wrist-Guides':(1600,900,25,700,'Wrist-Guides.csv',15,15),
+          'Flip99':(1440,960,25,650,'Flip99.csv',13,13)}
 def wms(s):
     a,b,c,d=map(int,re.split('[,:]',s))
     assert 0<=b<60 and 0<=c<60 and 0<=d<1000
@@ -74,7 +76,7 @@ def verify(k,path=None):
             if before is not None:delta.append(cv.absdiff(thumb,before).mean().item())
             before=thumb
         assert len(std)==n and min(std)>5.0,(len(std),min(std))
-        if k!='Beam':assert np.median(delta)>.025,(k,np.median(delta))
+        if k not in ('Beam','Wrist-Guides','Flip99'):assert np.median(delta)>.025,(k,np.median(delta))
     finally:
         player.release()
     result=dict(name=f.name,resolution=[w,h],fps=fps,decoded=n,seconds=n/fps,
@@ -122,6 +124,18 @@ def verify(k,path=None):
                 assert start<=i*40<end and start<=(src-1)*40<=i*40
                 assert r['camera']==rows[src-1]['camera'] and int(rows[src-1]['pose_frame'])==src
             result.update(rendered_states=len({r['pose_frame']for r in rows}))
+        if k in ('Wrist-Guides','Flip99'):
+            if k=='Wrist-Guides':
+                from .wg_movie import inspect
+            else:
+                from .flip_movie import inspect
+            result.update(inspect(f))
+            moving=np.diff([int(r['image_frame'])for r in rows])>0
+            assert int(moving.sum())+1==result['rendered_states']
+            transition=float(np.median(np.asarray(delta)[moving]))
+            hold=float(np.max(np.asarray(delta)[~moving]))
+            assert transition>.025 and hold<1., (transition,hold)
+            result.update(median_transition_diff=round(transition,4),max_held_frame_diff=round(hold,4))
         if k=='C6':
             timing=sub.read_text(encoding='utf-8-sig').strip().split('\n\n')
             for i,x in enumerate(rows):

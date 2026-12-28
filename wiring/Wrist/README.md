@@ -2,6 +2,8 @@
 
 **装六轴分接时** 使用 [Drive 接线册](../../assembly/Drive/A350-Drive.pdf)和 [Drive 新下料表](../../assembly/Drive/Cut.csv)。本页保留九组 Q1-C 的原始长度与截面数据。台下 H-D1-1 和 H-D1-2 均需避让 AHLOCK，见[穿台工具表](Tools.csv)和[独立几何复核](../../assembly/Drive/Screws/Witness.csv)。
 
+[末段八件试配托架](Gauges/) 配有独立 STEP、STL、3MF 排版和 [8 张 A4 原寸图](Gauges/A350-Wrist-Scale.pdf)。建议先核 WG03 开爪管，分别试过单根，再在 K26 合束样件上查夹口和线间距。[28 秒动画](../../simulation/A350-Wrist-Guides.mp4) 演示放入和取出。
+
 [腕部工位册](../../assembly/Q1C/A350-Q1C.pdf) · [逐点查线](../../assembly/Q1C/#离线查线) · [Q1-C 整机 STEP 与装配次序](../../assembly/Q1C/) · [相机与灯 E 版](../Light/) · [逐针与线端](Termination.csv)
 
 **第一轴实配**　[独立主线与 Y11 整站](../../assembly/Routing/)已将 M1 的原束径包络换成单独引出路径。见 [Y11 压盖、封护与接线](../Taps/Y11/)、[首件图册](../Taps/Y11/A350-Y11.pdf)、[逐芯余量](../Taps/Y11/Budget.csv)。原 C01 在 s 350 拆对，动力线仍从 s 370 分出。另用 `python -m a350 fit-tap --design` 查看该处间距和毛坯余额。

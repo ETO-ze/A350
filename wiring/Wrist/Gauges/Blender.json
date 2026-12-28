@@ -1,0 +1,86 @@
+{
+  "blender": "5.0.1",
+  "sha256": "d77917cb8b3a21eeddc05d24ef6a22872d2dbe97ef2f69d52258dd26dda28b19",
+  "steps": {
+    "assembly/Q1C/Bench/K26-Curved.step": "677543ffacf4231919c530ae986c688877673b2ad636a30b1cdf79efe06c0485",
+    "wiring/Wrist/Gauges/Reference/WG01-AH3-Fit.step": "10bcbcfd953271b3faccc1a19bcea3ecec388b47d94bb36210bf4388cc6ffe8c",
+    "wiring/Wrist/Gauges/Print/WG01-AH3.stl": "27810ba942ee271d8d618cd8ed31d1659cfb958788b04e61319d236848e980b6",
+    "wiring/Wrist/Gauges/Reference/WG02-AH4-Fit.step": "1e0f10d38b75c4332cfe2adb7d0ada2e3a4395be4c0eb4e52d8cdf0f63890dc7",
+    "wiring/Wrist/Gauges/Print/WG02-AH4.stl": "3af968c35943289f38996f6ae34537c66cc2a89147df4551004b86a3413287a8",
+    "wiring/Wrist/Gauges/Reference/WG03-AH5-Fit.step": "6124f026a2e79816680d8b921dcaaed1bb58a33d4fe8e4c92beab7325e336405",
+    "wiring/Wrist/Gauges/Print/WG03-AH5.stl": "dea93d796b667444e7eaaff36a02682d6084cb2b3affe5e6f33fc4f5082cf694",
+    "wiring/Wrist/Gauges/Reference/WG04-AHLOCK-Fit.step": "9c8e76988a74144fa4becbc2a1ce1dc2d62d5bcebb3e754a76710b8a9028f393",
+    "wiring/Wrist/Gauges/Print/WG04-AHLOCK.stl": "a023991d3b920f55d7998cefb7885f8766602abaafde5df77438154ba4f2d0ad",
+    "wiring/Wrist/Gauges/Reference/WG05-AHUNLOCK-Fit.step": "77c9de2bf343ab0f05364cac474b39a5231b69653368804b3d81763e8621a85b",
+    "wiring/Wrist/Gauges/Print/WG05-AHUNLOCK.stl": "d4318f2f663bb8e52e2c27838a6769de8460600edd2c446de03aa9b6a72fbdc5",
+    "wiring/Wrist/Gauges/Reference/WG06-EM-Fit.step": "b315b94eb1d462ca66ee0b6438b66cb9edfad5bd6d6422079e28c07d91db9ef2",
+    "wiring/Wrist/Gauges/Print/WG06-EM.stl": "f24b5a38764bae19b0eb70aa5966309ce30907267df55fd65348a193a26515ae",
+    "wiring/Wrist/Gauges/Reference/WG07-SL7-Fit.step": "b8a87489f33b71cd47b2d3f5901075a25ac1afe0c83b00842cddf981fbe68b45",
+    "wiring/Wrist/Gauges/Print/WG07-SL7.stl": "92d7a1e605b4a238e00d6c2d226bb7b7d8da81f57cb77e8f6ddd26b4ff6b7f25",
+    "wiring/Wrist/Gauges/Reference/WG08-SL8-Fit.step": "a3519ee9a4f4da8bcca099dacddb141b29a7eeabba5a9e0e355e33e9f5278ed8",
+    "wiring/Wrist/Gauges/Print/WG08-SL8.stl": "afb4bcf0a365c385e7cf693adef95351be720b5f3bb8050c6cc7e8ca92488d51"
+  },
+  "meshes": 73,
+  "vertices": 836561,
+  "max_vertex_delta_mm": 9.059906005859375e-06,
+  "max_translation_delta_mm": 1.907519532551305e-05,
+  "full_view_min_frame_clearance_ratio": 0.071789,
+  "frame_checks": 700,
+  "shots": 15,
+  "frames_per_second": 25,
+  "duration_s": 28.0,
+  "distinct_renders": 365,
+  "per_shot": {
+    "Wrist": 41,
+    "Eight": 16,
+    "Open": 1,
+    "Lower": 4,
+    "Seat08": 2,
+    "Withdraw": 4,
+    "Lead": 4,
+    "Long": 2,
+    "Return": 2,
+    "Lock": 2,
+    "Unlock": 2,
+    "Inner": 2,
+    "Outer": 2,
+    "Mouth": 41,
+    "End": 41
+  },
+  "lift_mm": 68,
+  "source_bounds": {
+    "AH3": [
+      4.5e-06,
+      0.406
+    ],
+    "AH4": [
+      7e-07,
+      0.028
+    ],
+    "AH5": [
+      5.2e-06,
+      0.419
+    ],
+    "AHLOCK": [
+      3.7e-06,
+      0.808
+    ],
+    "AHUNLOCK": [
+      6e-06,
+      1.926
+    ],
+    "EM": [
+      2.6e-06,
+      0.046
+    ],
+    "SL7": [
+      4.8e-06,
+      0.448
+    ],
+    "SL8": [
+      1.6e-06,
+      0.139
+    ]
+  },
+  "comments": "41 K26 components plus 8 independent sets of guide, article, entry and exit probe. No elastic or powered simulation."
+}

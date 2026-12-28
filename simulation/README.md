@@ -4,10 +4,16 @@
 |---|---|---|
 | 六轴如何分拣、换工具，线束怎么走 | [Drive · 109 秒](A350-Drive.mp4) · [中文](A350-Drive.zh.srt) | [逐帧动作](data/Drive.csv) · [Blender 工程](../blender/A350-Drive.blend) · [接线与装配册](../assembly/Drive/A350-Drive.pdf) |
 | 六槽盒怎么装，如何称量重心 | [Beam · 34 秒](A350-Beam.mp4) · [中文](A350-Beam.zh.srt) | [逐帧姿态](data/Beam.csv) · [Blender 工程](../blender/A350-Beam.blend) · [上料与称量册](../mechanical/Beam/A350-Beam.pdf) |
+| 看板角和背面脚位，翻板时朝哪边 | [Flip99 · 26 秒](A350-Flip99.mp4) · [中文](A350-Flip99.zh.srt) | [逐帧姿态](data/Flip99.csv) · [Blender 工程](../blender/A350-Flip99.blend) · [定位册与装配册](../hardware/Flip99/) |
+| 八条管线怎样逐根核对腕部形状 | [K26 · 28 秒](A350-Wrist-Guides.mp4) · [中文](A350-Wrist-Guides.zh.srt) | [逐帧照相机和位移](data/Wrist-Guides.csv) · [Blender 工程](../blender/A350-Wrist-Guides.blend) · [试配托架](../wiring/Wrist/Gauges/) |
+
+Flip99 的 13 个章节与中文字幕已封装。**4.00 秒**看 S2 西南角，**5.60 秒**看东北角，**14.08 秒**看四个屏蔽槽，**22.76 秒**看 FIO1 的 Q1，**24.40 秒**看桌面间隙。[650 帧画面对照](../hardware/Flip99/Assembly/Movie.json)将最终片逐帧解码，与同一场景输出的 PNG 比对。
+
+K26 的 15 个章节和中文字幕已封装在 MP4。去 **5.40 秒**看开爪管落位，**8.40 秒**看第 8 托点，**10.40 秒**看取出，**12.76 秒**看电气主线和端部量规，**25.16 秒**看夹口。管线按标称形状移动，材料变形、摩擦、回弹和实际插头需另验。
 
 Drive 全片按 25 fps 保留 2,725 帧，1920 × 1080。第 1 帧对应零秒，末帧从 108.96 秒保持到 109 秒。去 **17.60 秒**看 T1 对接，**32.40 秒**看提盒，**48.40 秒**看归还，**58.20 秒**看腰部线束，**66.80 秒**看 T2 对接，**79.48 秒**看吸盘试提。接合和反馈均为模拟，M01 仅作轴线占位。
 
-Beam 共 850 帧，1440 × 1080。去 **4.92 秒**看底托导柱，**12.04 秒**看对角紧固，**18.04 秒**起依次观察 X+、X−、Y+、Y−。每次翻转前取下托具，换向后重新记录空座。12 个机位覆盖 16 条字幕，停留时画面静止。两部动画均无声，下载 MP4 并在播放器中加载同名的 zh.srt 文件即可。
+Beam 共 850 帧，1440 × 1080。去 **4.92 秒**看底托导柱，**12.04 秒**看对角紧固，**18.04 秒**起依次观察 X+、X−、Y+、Y−。每次翻转前取下托具，换向后重新记录空座。12 个机位覆盖 16 条字幕，停留时画面静止。Drive 和 Beam 均无声，下载 MP4 并在播放器中加载同名的 zh.srt 文件即可。
 
 [六槽托盒装配与搬运](A350-C6.mp4) · [字幕](A350-C6.zh.srt) · [可编辑拆装](../blender/A350-C6.blend) · [新制全站](../blender/A350-Drive.blend)。六槽版为 1440 × 1440、25 fps、820 帧，时长 32.80 秒。整站 Blender 保存 108.96 秒的名义动作，采用 E 版光学与 Q1-C 分线。后面的 HTML 和早期影片以原版几何展示通用动作。
 
@@ -36,7 +42,7 @@ Beam 共 850 帧，1440 × 1080。去 **4.92 秒**看底托导柱，**12.04 秒*
 
 标准动画、离线页面、Workcell 与 B99 影片用于核对机构与动作。实际提手肩缘按 [R1 补图](../mechanical/Grip/A350-Grip.pdf) 局部去角，小件盒实装选用 [可切换的配平版](../blender/A350-R1-Station.blend)。
 
-[影片校验](../verification/Movies.json)记录七部 MP4 共 7,913 帧的逐帧解码、尺寸、时长、文件摘要以及六份字幕的时间检查。[Drive 画面对照](../verification/DriveMovie.json) 和 [Beam 画面对照](../verification/BeamMovie.json) 使用 FFmpeg 解码后逐帧比对 Blender 输出。[带章节影片清单](../verification/FilmDistribution.json) 给出六份带可选中文字幕的 MP4 校验值。[全站关键帧](../verification/Studio.json) 和 [B99 关键帧](../verification/FilmB99.json) 从保存后的 Blender 工程逐轴读取数值，B99 的 388 帧搬运镜头与名义轨迹最大角差约 0.000004°。该差值是动画数据回读误差。现场精度另行测量。
+[影片校验](../verification/Movies.json)记录九部 MP4 共 9,263 帧的逐帧解码、尺寸、时长、文件摘要以及八份字幕的时间检查。[Drive 画面对照](../verification/DriveMovie.json) 和 [Beam 画面对照](../verification/BeamMovie.json) 使用 FFmpeg 解码后逐帧比对 Blender 输出。[带章节影片清单](../verification/FilmDistribution.json) 给出六份带可选中文字幕的 MP4 校验值。[全站关键帧](../verification/Studio.json) 和 [B99 关键帧](../verification/FilmB99.json) 从保存后的 Blender 工程逐轴读取数值，B99 的 388 帧搬运镜头与名义轨迹最大角差约 0.000004°。该差值是动画数据回读误差。现场精度另行测量。
 
 ## 数据
 

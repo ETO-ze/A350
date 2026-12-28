@@ -120,5 +120,53 @@
     "subtitle_sha256": "f81da2d8cd8ecca727c1fcb949b1ff2a9fe60114fe05f8587d22aa394fea2e2f",
     "shots": 8,
     "timeline_sha256": "ee92789816cd107654addbca28c890c9386b8a5940ee30d377fb48c77b78ec87"
+  },
+  {
+    "name": "A350-Wrist-Guides.mp4",
+    "resolution": [
+      1600,
+      900
+    ],
+    "fps": 25,
+    "decoded": 700,
+    "seconds": 28.0,
+    "min_sample_stddev": 29.198,
+    "median_consecutive_diff": 0.0379,
+    "sha256": "37f008a92531d94df2c9395d61d69801f8dffb2efc9b1131ee6075cbd8c6444d",
+    "cues": 15,
+    "subtitle_sha256": "912f0a8f85e53fe87923df5d78ef4ffe9a3878f196d70fb68a3b2a940f6969e0",
+    "shots": 15,
+    "timeline_sha256": "bac48b6dc3c254f1036c045576dfb686b028bc7810a740abf351055198a4d0b0",
+    "blend_sha256": "d77917cb8b3a21eeddc05d24ef6a22872d2dbe97ef2f69d52258dd26dda28b19",
+    "rendered_states": 365,
+    "chapters": 15,
+    "embedded_subtitle": "zho",
+    "bt709": true,
+    "median_transition_diff": 0.4592,
+    "max_held_frame_diff": 0.0047
+  },
+  {
+    "name": "A350-Flip99.mp4",
+    "resolution": [
+      1440,
+      960
+    ],
+    "fps": 25,
+    "decoded": 650,
+    "seconds": 26.0,
+    "min_sample_stddev": 20.152,
+    "median_consecutive_diff": 0.0,
+    "sha256": "8cf41f18c45e6543c9cc43e8614ec49edbe943b89fd62eb20d9b9f315906b42c",
+    "cues": 13,
+    "subtitle_sha256": "d1882416b57573a9a34e772e432faf5a9e74f9879ff380f1ba797dc0cde9056d",
+    "shots": 13,
+    "timeline_sha256": "266148b800a5907fb840765ea2c9d0dc5b2c674e8b21a332710c5d1e174cbc23",
+    "blend_sha256": "368e4407d2e381e7e5ac077205eb6c12af30ff87c53b75d1f8fdaa69bbad3054",
+    "rendered_states": 181,
+    "chapters": 13,
+    "embedded_subtitle": "zho",
+    "bt709": true,
+    "median_transition_diff": 5.934,
+    "max_held_frame_diff": 0.0066
   }
 ]

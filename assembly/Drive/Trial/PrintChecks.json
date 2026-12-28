@@ -1,0 +1,22 @@
+{
+  "books": [
+    {
+      "name": "A350-Drive-FirstFit.pdf",
+      "sha256": "946359ef138817cd7a1ec78c48787f28e744ca4a0ba6033ef435a49f3ec12488"
+    },
+    {
+      "name": "A350-Wrist-Scale.pdf",
+      "sha256": "1a22af781d7f0b27378b0f2dc94ee9e8fc5fe94425cea2ac04c17ce41c4580d9"
+    }
+  ],
+  "pages": 33,
+  "links": 185,
+  "issue_pieces": 135,
+  "wires_checked": 37,
+  "short_bands": 6,
+  "short_lengths_and_centres": 12,
+  "wrist_marks": 188,
+  "max_centre_delta_mm": 3.41e-05,
+  "check_bars": 34,
+  "scope": "Vector PDF data in mm, before printer, paper and material error."
+}

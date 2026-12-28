@@ -1,0 +1,143 @@
+{
+  "boards": {
+    "S2": {
+      "source": {
+        "hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip": "d6ec79ddf93a2bf920d6d48356bd62e87a2420a214234e38e734d5c6272a0332",
+        "hardware/S2/Fabrication/RoboBridge-G4-S2.ipc": "670ba2e7b97a116d912c426b448dfb502af336d759fc109e3bc7d71ed5624e80",
+        "hardware/S2/Assembly/Placement.csv": "8814b25f0d414135c9ca1aeb11b9d0156f56a4b31e1f2aebacca356208a7540b",
+        "hardware/S2/Mechanical/Envelope.csv": "0b6685f84a0a4181ebcb2078d2a95d40f6380eda73a2dc6846271be6cdc55c32",
+        "hardware/S2/Documents/Pads.csv": "31a19285efbf5bec2310d37677cdfe74a4e97a17ee97bf7908f491d51b6c3241",
+        "hardware/S2/pcb/PCB1.epcb2": "105f9e8aea6aab96f9011d3188d044f5869bca26ebaa199190412e9e75dfe506"
+      },
+      "checks": {
+        "components": 366,
+        "solder_pads": 1144,
+        "through_pads": 79,
+        "rear_smd_pads": 56,
+        "vias": 623,
+        "non_plated": 6,
+        "unassigned_openings": 7,
+        "plated_slots": 4,
+        "mask_openings": [
+          1101,
+          141
+        ],
+        "max_pad_cam_ipc_delta_mm": 0.0017539,
+        "max_via_delta_mm": 0.0017678,
+        "max_npth_delta_mm": 0.0011827
+      },
+      "clearance": {
+        "contacts": 1230,
+        "min_frame": 0.1255,
+        "min_washer": 0.52549,
+        "mounted_min_to_corner": 0.95257,
+        "mounted_min_to_table": 19.9,
+        "min_selected_vertical": 0.48647,
+        "two_plate_vertical_blocked": [
+          "C65.1",
+          "J7.5",
+          "@5",
+          "@6"
+        ],
+        "through_vertical_min": 0.48647,
+        "through_access": 79,
+        "min_rim_mm": 0.018,
+        "min_clear_mm": 0.028,
+        "post_length_checked_mm": 10.0,
+        "tilts": {
+          "24": 79
+        }
+      }
+    },
+    "FIO": {
+      "source": {
+        "hardware/FIO/Fabrication/A350-FIO1-Gerber.zip": "c7759c24afd868621ea6fd7847066428161de4aec46d9c2ccebbe2e084c1c652",
+        "hardware/FIO/Fabrication/A350-FIO1.ipc": "92be0a3764d507a751186f418298e20345f690852422b94cb2ae9a58d0feb7fc",
+        "hardware/FIO/Assembly/Placement.csv": "7ce27a6a7ec051bd67db13f1c84ccc16e91a17dcebbc2eba9913fa48f4ddf063",
+        "hardware/FIO/Mechanical/Envelope.csv": "64f46b80b9ded6c5a99bec8fff8222ca65e21a4051cd4d348d602e4f7d1750a7",
+        "hardware/FIO/Documents/Pin-Net.csv": "048c7a32a261e4d4d3edab0c55d0451f93f36e95fb8a6b20aa0d92c435e488d5",
+        "hardware/FIO/pcb/PCB1.epcb2": "f54c3e6818f20a1fc4d78a36b9cf82e437820fd50e01dbbb8479bc1af29bf5c7"
+      },
+      "checks": {
+        "components": 144,
+        "solder_pads": 344,
+        "through_pads": 108,
+        "rear_smd_pads": 0,
+        "vias": 23,
+        "non_plated": 4,
+        "unassigned_openings": 0,
+        "plated_slots": 0,
+        "mask_openings": [
+          348,
+          112
+        ],
+        "max_pad_cam_ipc_delta_mm": 0.0017678,
+        "max_via_delta_mm": 0.0015996,
+        "max_npth_delta_mm": 0.0011597
+      },
+      "clearance": {
+        "contacts": 452,
+        "min_frame": 2.16896,
+        "min_washer": 2.56894,
+        "mounted_min_to_corner": 0.67257,
+        "mounted_min_to_table": 11.4,
+        "min_selected_vertical": 0.80471,
+        "two_plate_vertical_blocked": [],
+        "through_vertical_min": 0.80471,
+        "through_access": 108,
+        "min_rim_mm": 0.042,
+        "min_clear_mm": 0.054,
+        "post_length_checked_mm": 10.0,
+        "tilts": {
+          "24": 108
+        }
+      }
+    }
+  },
+  "frame": "PCB SW bottom, rear view X = 99-X, Y unchanged. mm",
+  "tip_steps_Z0_Z1_horizontal_radius": [
+    [
+      0.0,
+      0.6,
+      0.1
+    ],
+    [
+      0.6,
+      1.4,
+      0.21
+    ],
+    [
+      1.4,
+      3.0,
+      0.45
+    ],
+    [
+      3.0,
+      4.5,
+      0.82
+    ],
+    [
+      4.5,
+      7.5,
+      1.3
+    ],
+    [
+      7.5,
+      12.0,
+      2.5
+    ],
+    [
+      12.0,
+      45.0,
+      4.0
+    ]
+  ],
+  "protrusions_considered": [
+    10.0,
+    5.0,
+    3.0
+  ],
+  "extra_land_height_mm": 0.8,
+  "geometric_allowance_mm": 0.002,
+  "excludes": "Actual tip, tool handle beyond z=45, assembly error, heat, deformation, clamps and tolerances."
+}

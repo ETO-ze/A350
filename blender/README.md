@@ -39,6 +39,58 @@
 
 场景采用公制，1 Blender 单位对应 100 mm。为保证一致性，机械加工按仓库 STEP、孔表和工艺要求，PCB 使用原生工程和独立 Gerber 文件。Blender 中的元件外观、毛坯圆角、端子结构、护套变形和扎带是示意。镜头只显示一段出箱线尾。端子排视图展示的是控制盒一侧，外侧留给装台后接线。
 
+## Flip99 双面装配
+
+[翻板工程](A350-Flip99.blend)把 S2、FIO1 和一套上下同形的支架放在同一时间轴上。第 1 帧看叠装层次，51 帧看单框，101、141 帧看 C65 和 J7，181 帧看 S2 正面。223 至 307 帧翻 S2，353 帧看 J6 屏蔽槽。393 帧换成 FIO1，440 至 524 帧翻面，570 帧看 Q1，611 帧查元件与台面的间隔。
+
+[场景回读](../hardware/Flip99/Assembly/Blender.json)记录 12 张嵌入贴图、510 个器件和 187 个露脚原点。铜面与孔来自各自制板包，机件由 [STEP](../hardware/Flip99/Assembly/) 转网格。指向手柄的试探方向只在[装配册](../hardware/Flip99/A350-Flip99.pdf)里表示。图中的引脚露长、零件外形、脚垫压缩和人手动作需要实物核对。
+
+在仓库根目录用工程 Python 环境和 Blender 5.0 重建。仅查看已保存场景时不必运行命令。重建将覆盖相应派生文件，建议在工程副本执行。
+
+```powershell
+python -m engineering.flip_cam
+python -m engineering.flip_build
+python -m engineering.flip_access
+python -m engineering.flip_index
+python -m engineering.flip_blender
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/flip_scene.py -- make pictures
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/flip_verify.py -- report frames
+python -m engineering.flip_movie encode
+python -m engineering.flip_populate
+python -m engineering.flip_scale
+python -m engineering.flip_book
+python -m engineering.flip_readback
+python -m engineering.flip_test
+python -m engineering.flip_release
+```
+
+`flip_scene.py` 用 `pictures` 生成图册视图，`flip_verify.py` 重开保存的场景并按姿态复用静帧。`flip_movie` 需要 FFmpeg 和 ffprobe。位号索引与 PCB 输入记录的摘要锁定在 `a350/pad.py`。板版次或源表变化时先重新核图，再将确认过的 `Access/Files.json` 的 SHA-256 写进 `LOCK`。`flip_release` 的本地产物在 `build/release/Flip99/`。
+
+## K26 末段试配
+
+[八件托架与 K26](A350-Wrist-Guides.blend)包含 41 个 K26 样件零件、8 个独立托架、8 条参考线和 16 件辅助量规。打开时间轴，从 1 帧看合束，51 帧看全套，136 帧看 AH5 竖直落位，211 帧看第 8 托点，261 帧看取出，320 帧看 EM，630 帧回到 K26 夹口。全片 700 帧，25 fps。运动只演示预设形状的样件沿直线放入与抽出。
+
+[成片](../simulation/A350-Wrist-Guides.mp4) · [原始几何](../wiring/Wrist/Gauges/) · [逐帧照相机与位移](../simulation/data/Wrist-Guides.csv) · [重开场景核对](../wiring/Wrist/Gauges/Blender.json)。`image_frame` 指相机、投影、可见几何和位移均未变化时沿用的源帧。
+
+在工程副本中运行以下重建流程。需要本项目的 CAD、PDF、网格和视觉依赖，Blender 5、FFmpeg、ffprobe。重建将重写对应的图纸、场景与影片，单独查看已有文件无需重建。
+
+~~~sh
+python -m engineering.first_stock
+python -m engineering.wg_check
+python -m engineering.wg_plates
+python -m engineering.wg_blender
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/wg_scene.py -- make pictures
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python blender/wg_verify.py -- report frames
+python -m engineering.wg_movie encode
+python -m engineering.first_book
+python -m engineering.first_readback
+python -m engineering.first_axis
+python -m engineering.first_test
+python -m engineering.first_release
+~~~
+
+[试配册](../assembly/Drive/Trial/)给出每页对应的线号。`first_release` 将离线包写入 `build/release/Trial/`，在临时目录里解压、逐文件回读，并用不加载第三方包的 Python 测试卷料和核线命令。
+
 ## R1 与 B99
 
 [小件盒和试重整机](A350-R1-Station.blend)可在右上角 View Layer 下拉列表中选 `300 g   /   P14` 或 `Parts   /   P11`。两层共用六轴、工具、视角与管线，载具互斥。默认只渲染试重层。要输出另一层时，在 View Layer Properties 中仅为目标层打开 Use for Rendering。每层留 468 个装配件，按 77 个关键位置抽查，详见 [7,888 项变换检查](../mechanical/Options/Blender.json)。小件盒实际装载前按 [称重与配平](../mechanical/Grip/) 选片。
@@ -117,7 +169,7 @@ python -m engineering.buildbook
 
 ## 从关键帧制作分拣影片
 
-[高清影片](../simulation/A350-studio.mp4)使用 Vision 的 462 件工作站。时间轴按正序采样，以 21 个镜头覆盖从第 1 帧到 2725 帧的整个循环。[F 曲线检验](../verification/Studio.json)重新读取六个关节在剪辑表全部 1262 个时刻的角度，对照 10 ms 参考数据插值，最大差 0.000152° 以内。这个差值只反映关键帧和数值换算，无法推断实体精度。[视频核验](../verification/Movies.json)记录七部 MP4 的解码帧数、尺寸和散列。
+[高清影片](../simulation/A350-studio.mp4)使用 Vision 的 462 件工作站。时间轴按正序采样，以 21 个镜头覆盖从第 1 帧到 2725 帧的整个循环。[F 曲线检验](../verification/Studio.json)重新读取六个关节在剪辑表全部 1262 个时刻的角度，对照 10 ms 参考数据插值，最大差 0.000152° 以内。这个差值只反映关键帧和数值换算，无法推断实体精度。[视频核验](../verification/Movies.json)记录九部 MP4 的解码帧数、尺寸和散列。
 
 ~~~powershell
 blender -b --factory-startup --disable-autoexec blender/A350-Station-Vision.blend --python-exit-code 1 -P blender/motion.py -- 0 1262

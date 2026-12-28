@@ -1,0 +1,7 @@
+﻿图号,名称,双框总用量,单框借用量,参考件,规格_mm,装配提示,原厂或供方参考
+F99-01,开窗框板,2,1,按图,138 × 138 × 3，四角 R10,两面同版。外面贴脚垫，内面落在隔离柱端部。,
+F99-02,M3 双内牙通孔隔离柱,4,4,Ettinger 005.03.123,对边 5.5，长 12，M3 通牙,在背面，首件需核两端有效啮合和中央空隙。,https://www.ettinger.de/en/p/standoff-nickel-plated-brass-f-f-af5.5x12-thread-m3-full-length/005.03.123
+F99-03,M3 内外牙隔离柱,4,0,Ettinger 005.13.259,对边 5.5，长 25，外牙 6，内牙 7,在元件面，外牙穿板。不可用长牙柱强拧到底。,https://www.ettinger.de/product-datasheet/73d9a7c39b9c346f71cd3ffc1765f952/create#page=1
+F99-04,PN3 小外径绝缘垫圈,8,8,Ettinger 003.10.030,3.2 × 6 × 0.5，PA66,每孔两侧各一片。仅作机械隔垫。,https://www.ettinger.de/en/product-datasheet/c5dcdb2d0683185c7b28bd866cf66165/create#page=1
+F99-05,M3 × 8 内六角圆头螺钉,8,8,ISO 7380-1，A4,头外径 5.7，高 1.65，内六角 2,单框阶段借用正面四颗，装双框时移到上框。,https://www.westfieldfasteners.co.uk/Bolts-Screws-Metric/Socket-Head-Button-Dome-Screw-M3x8-A4-Stainless.html
+F99-06,半球脚垫,8,4,3M SJ5003,Ø11.2，高 5.1，黑色自粘,只贴在框板朝外的一面。贴前实量，留出螺钉头空间。,https://www.3m.com/3M/en_US/p/dc/v000057346/

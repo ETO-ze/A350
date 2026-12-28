@@ -44,6 +44,10 @@ def parse(argv=None):
     stages.command(commands)
     from . import handbook as bench
     bench.command(commands)
+    from . import precut
+    precut.command(commands)
+    from . import pad
+    pad.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -112,6 +116,12 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='pad':
+        from . import pad
+        return pad.execute(a)
+    elif k=='precut':
+        from . import precut
+        return precut.execute(a)
     elif k=='bench':
         from . import handbook as bench
         d=bench.run(a)

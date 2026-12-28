@@ -13,6 +13,13 @@ hardware/S2/** -text
 *.bin binary
 *.elf binary
 *.stl binary
+*.3mf binary
+assembly/Drive/Trial/00-Start.txt text eol=lf
+wiring/Wrist/Gauges/*.json text eol=lf
+wiring/Wrist/Gauges/Beds/*.json text eol=lf
+hardware/Flip99/Frame/*.dxf whitespace=cr-at-eol
+hardware/Flip99/**/*.json text eol=lf
+hardware/Flip99/00-Start.txt text eol=lf
 *.glb binary
 *.html -diff
 *.eprj3 -text

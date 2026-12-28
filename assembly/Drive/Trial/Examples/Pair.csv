@@ -1,0 +1,3 @@
+﻿版次,LINE,物料,卷号,实测整段_mm,两端废段合计_mm,另留试件等_mm,每件损耗上界_mm
+C6-Drive01-F1,LINE-21,CAN 120 Ω 柔性双绞对 24 AWG,DEMO-A,3400,10,30,1
+C6-Drive01-F1,LINE-21,CAN 120 Ω 柔性双绞对 24 AWG,DEMO-B,4600,10,30,1
