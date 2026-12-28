@@ -1,8 +1,12 @@
 # A350 Drive · 六轴接线与装配
 
-[整站 STEP 压缩包](A350-Drive.step.zip) · [整站动画源工程](../../blender/A350-Drive.blend) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)
+[16 页 A3 接线与试装册](A350-Drive.pdf) · [整站 STEP 压缩包](A350-Drive.step.zip) · [整站动画源工程](../../blender/A350-Drive.blend) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)
 
 在 Q1-C 的装配基准上，Drive 将六个电机的外部引线分别画到插头尾套面。主干从柜端穿过台面，经底座、肩、肘和前臂到达腕部。夹具为有盖六槽盒 C6，T1 在取料点上方 32 mm。**这是断能试配和询价用的数字总装。** M01 只标轴线，T13 两侧各 0.35 为计算示例。快换体、压接内部、动力保护和实际摆动仍要用供方资料及样机验证。
+
+![从肩部到腕部的主束与吊挂分接](../../docs/images/DriveLift.png)
+
+[工位册](A350-Drive.pdf)第 2 页看两路拓扑，第 3 页可逐芯核线，第 4 页查 16 个毛坯和两根柜内参考线。第 5 至 12 页给出改版夹座投影、装配方向和放样位置，第 13 页核 22 条主线的收放，第 14 页看台架与穿台。第 15 和 16 页可单独打印记录首件。所有图形均为设计模型。
 
 ## 一套整机该用哪些资料
 
@@ -27,6 +31,10 @@
 4. [Y22](../../wiring/Taps/Y22/) 换装 K16Y，保留 K15 和两颗 M3×30。两极分槽，固定段沿前臂接 M5，核 RT2。三根活动段从外侧接 M6，按五个 J5 姿态逐根核对。
 5. 从 S2.J14 和 J16 对照两条 CAN 总线。两路分别在 M3 和 M5 核对末端，M6 是支线。核查实际内置终端、插头针脚和分接压点。支线从三通到收发器的项目上限为 300，外部长度见 [Spurs.csv](Spurs.csv)。剩余长度还须容纳尾套、端子和电机内部布线。
 6. 把实际切长、尾量和工装规格写入 [CutRecord.csv 的副本](CutRecord.csv)。在支具上核完每根活动线的两端，检查压点、标记、应力释放、拉脱、通断和隔离。保留现场接线与保护功能的独立测试记录。
+
+| 第四轴插头与肘后夹座 | 腕端八路收放 |
+|---|---|
+| ![肘后分接](../../docs/images/DriveElbow.png) | ![工具端](../../docs/images/DriveTool.png) |
 
 ## 六轴联动回放
 
@@ -81,4 +89,4 @@ python -m a350 quote C6 --drive
 python -m unittest engineering.drive_test
 ```
 
-完整工程环境可运行 `python -m engineering.drive_cell` 重建整站并回读，`python -m engineering.drive_stock` 重算材料，`python -m engineering.drive_procure` 按当前 11 组配置重新汇总。重算前把实测和回价记录保存在单独的副本。
+完整工程环境可运行 `python -m engineering.drive_cell` 重建整站并回读，`python -m engineering.drive_stock` 重算材料，`python -m engineering.drive_procure` 按当前 11 组配置重新汇总。完成插图和下料表后用 `python -m engineering.drive_book` 重建工位册并核对书签、备料号、端点和放样表。重算前把实测和回价记录保存在单独的副本。

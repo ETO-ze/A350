@@ -1,6 +1,10 @@
 # A350 · 计算与验证的范围
 
-## 新制 Q1-C 与光学架 E
+## 六轴分接与动作回放
+
+[Drive 装配](../assembly/Drive/)的 STEP 读回按 17 组核对 2,054 个实体，另查 [55 条线的 1,485 对关系](../assembly/Drive/Pairs.csv)和[参考交接](../assembly/Drive/Joins.csv)。按 `python -m unittest engineering.drive_test` 核对当前版本。Blender 另在 [100 Hz 轨迹](../assembly/Drive/Playback.csv)和[重新打开的 2,725 帧](../assembly/Drive/Blender.json)上检查还原偏差。这些数据不含载荷实测和疲劳寿命。
+
+## 基准 Q1-C 与光学架 E
 
 | 记录 | 核对内容 | 使用边界 |
 |---|---|---|

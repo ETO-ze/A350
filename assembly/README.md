@@ -1,6 +1,6 @@
 # A350 · 首件装配与检修顺序
 
-**新制先读 [Q1-C 总装](Q1C/)。** 下面的 31 页和原版 322 颗记录用于共有结构。W01E、E 光学架、A62Q 支承、T13、T1 三类工装、P0 和末端分线按补充图处理。台上 C6 优先用[逐颗表](Q1C/Fasteners.csv)。
+**新制先读 [Drive 总装](Drive/) 和 [16 页接线与试装册](Drive/A350-Drive.pdf)。** 台面和工装沿用 [Q1-C 工序](Q1C/)，新分接夹件与螺钉另查 [Extras.csv](Drive/Extras.csv)。 下面的 31 页和原版 322 颗记录用于共有结构。W01E、E 光学架、A62Q 支承、T13、T1 三类工装、P0 和末端分线按补充图处理。台上 C6 优先用[逐颗表](Q1C/Fasteners.csv)。
 
 [31 页装配手册](A350-Assembly.pdf) · [分解图原图](Plates/) · [可切换分解与合装的 Blender 工程](../blender/A350-Assembly.blend) · [322 颗螺钉实测记录模板](Fastener-Record.csv)
 

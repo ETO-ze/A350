@@ -1,6 +1,6 @@
 # 随臂线束、气路与工作台
 
-Q1-C 以 [整站 140 行裁线](../Wrist/Cut.csv) 和 [实际分线走向](../Wrist/) 优先。以下长度与三维图对应早期 P1。
+六轴分接版按 [Drive 新下料表](../../assembly/Drive/Cut.csv)和 [接线册](../../assembly/Drive/A350-Drive.pdf)。原 Q1-C 以 [整站 140 行裁线](../Wrist/Cut.csv) 和 [实际分线走向](../Wrist/) 优先。以下长度与三维图对应早期 P1。
 
 选用 F 台架和 CP 双柜板时，台面改用 [W30-F](../../support/)，另做 [H 反面导向与吊夹](../Transfer/)。新制柜装线管全长统一查 [Q1-C 下料表](../Wrist/Cut.csv)。旧 [CP 下料表](../Cabinet/Cut.csv)仅供早期方案复算。本目录的柜侧默认预留适用于自备台面方案。
 

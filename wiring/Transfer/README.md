@@ -1,6 +1,6 @@
 # H · 机械臂下方的穿台接线
 
-新制工位使用 [Q1-C 全站](../../assembly/Q1C/)第 08 和 09 组，替换旧模型的穿台导向和 P0。样线与逐芯核长按 [Wrist](../Wrist/)，长度已经计入台下和柜内。光学线另核 [E 版](../Light/)。
+新制工位用 [Drive 整站](../../assembly/Drive/)的 D-08 穿台导向、D-09 主线和 D-11 的 Y11 入口。样线沿用 [Wrist](../Wrist/) 的参考截面，按 [Drive 下料](../../assembly/Drive/Cut.csv)核长，已计入台下和柜内。光学线另核 [E 版](../Light/)。
 
 [十页 A3 安装图](A350-Transfer.pdf) · [按页查图](Pages.csv) · [95 个实体的 STEP](A350-Transfer.step) · [整站模型](../../support/A350-Workcell.step.zip) · [整站 Blender](../../blender/A350-Workcell.blend)
 

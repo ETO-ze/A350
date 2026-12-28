@@ -4,9 +4,9 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 **工程原型 P1，当前新制版本取 Drive 六轴接线、E 光学架、R1 钩指。** 水平工作半径 350 mm、T1 净工件 300 g、T2 平整试片 60 g 是设计目标。装配模型已按关节接口重建。尚无实物装配、负载、精度和安全试验结论。
 
-![A350 Q1-C 台上机构](docs/images/Q1Bench.png)
+![A350 Drive 整站机械臂带起 C6 六槽盒](docs/images/DriveHero.png)
 
-**新制从这里开始**　[六轴装配顺序](assembly/Drive/) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
+**新制从这里开始**　[16 页六轴工位册](assembly/Drive/A350-Drive.pdf) · [装配顺序](assembly/Drive/) · [全程 Blender](blender/A350-Drive.blend) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)
 
 **本次整合**　Drive 在原 Q1-C 上加入四处分接与六轴外部引线，把柜端、台架和机械臂放在同一个 2,054 实体的装配中。先查[五个修订线长](assembly/Drive/Change.csv)和[夹座替换](assembly/Drive/Extras.csv)。M01 快换体仍以轴线定位，T13 两侧各 0.35 mm 为样例。带盖六槽盒 C6 装六条 P14 试重件，合盖前须清点、称量和核对重心。
 
@@ -52,7 +52,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 | 入口 | 内容 |
 |---|---|
-| [九组总装](assembly/Q1C/) · [台上 290 条紧固记录](assembly/Q1C/Fasteners.csv) | 新制采用 W01E、[E 版视觉安装](wiring/Light/)、[Q1-C 机上分线](wiring/Wrist/) 和 [六槽盒](mechanical/C6/)。下列资料保留共同工序和早期安装参考 |
+| [17 组总装](assembly/Drive/) · [Q1-C 共用工序](assembly/Q1C/) · [台上原紧固记录](assembly/Q1C/Fasteners.csv) | 现版采用 W01E、[E 版视觉安装](wiring/Light/)、[六轴分线](wiring/Taps/)和 [六槽盒](mechanical/C6/)。另按 [增减料表](assembly/Drive/Extras.csv) 配新夹具和紧固件 |
 | [31 页装配手册](assembly/A350-Assembly.pdf) · [分步 Blender](blender/A350-Assembly.blend) · [实测模板](assembly/Fastener-Record.csv) | 24 组分解图，含工序、图号、批头尺寸与 76 组紧固记录。第 1 页目录可点选 |
 | [装配工序与检修](assembly/) · [逐颗紧固件](assembly/arm-tools.csv) | 整站 64 步，控制盒和导轨 9 步。按子装配核对 322 颗螺钉，另查 106 段装入路径 |
 | [机械装配](mechanical/A350-Arm.step) · [零件说明](mechanical/README.md) | 肩高 194 mm，上臂 210 mm，前臂 200 mm。底座与前臂交叉滚子支承，六个 CAN 关节，ATI QC-11 快换 |
@@ -64,12 +64,12 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 | [FIO1 接口板](hardware/FIO/) · [原理图](hardware/FIO/Documents/FieldIO.pdf) · [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) | 独立 24 V 现场支路，8 路状态输入、4 路阀和照明输出，已导出专业版工程、BOM、钢网和贴片数据 |
 | [控制盒](enclosure/) · [接线底板 STEP](wiring/Rack/A350-Patch.step) | 独立开盖、可更换护套。附钣料切割图、尼龙打印件、金色框与透明观察片 |
 | [接线与端接](wiring/) · [逐芯表](wiring/Conductors.csv) | 23 束线、65 根芯线、44 位端子、胶壳料号、下料与断电核对流程 |
-| [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。原版八组，现版九组 |
+| [落地机架选件](support/) · [15 页工艺册](support/A350-Support.pdf) · [加工文件](support/STEP/) | 台面 1200 × 960，机构工作面离地 900 mm。22 根方管逐根下料，面板支座、套管、检修路径及工具次序均有图。早期分八组，Q1-C 分九组，Drive 分十七组 |
 | [穿台与台下走线](wiring/Transfer/) · [10 页安装图](wiring/Transfer/A350-Transfer.pdf) · [反面孔位](wiring/Transfer/Taps.csv) | 20 个反面螺孔，分体导向和相机吊夹。21 段线束走到柜槽或机侧预留点。38 个线号逐芯核长。先装理线件再挂柜板 |
-| [柜装版](wiring/Cabinet/) · [35 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、177 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 Q1-C |
+| [柜装版](wiring/Cabinet/) · [35 页配电与接管册](wiring/Cabinet/A350-Cabinet.pdf) · [柜装线标](wiring/Cabinet/A350-Cabinet-Tags.pdf) | 台下直流与配气两块背板，123 个孔、109 颗新增螺钉、177 条接线、37 条气路与排气要求。沿用柜装线标。新制长度统一取 [Drive](assembly/Drive/Cut.csv) |
 | [现场接线与配气](wiring/Station/) · [26 页接线图册](wiring/Station/A350-Wiring.pdf) · [双端线标](wiring/Station/A350-Tags.pdf) | 从直流配电到关节、快换、喷射器、照明和相机，157 条现场连接、35 项气路、243 对线标 |
 | [随臂布线](wiring/Cell/) · [管线 STEP](wiring/Cell/A350-Dress.step) | 早期 29 段管线供对照。现版已合入整站，无需叠加 |
-| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 现版整站 2,725 帧、31 个机位，控制盒和底板另有 230 帧拆盖动画 |
+| [Blender 工程](blender/) · [控制盒实装模型](blender/A350-Patch.blend) | 整站 2,725 帧，26 个镜头，85 段引线随姿态变形，控制盒和底板另有 230 帧拆盖动画 |
 | [控制固件](firmware/) · [J7 协议](firmware/Protocol.md) · [只读固件](firmware/bin/) | 两路 CAN 六关节、换头反馈和握手流程。可重建。运动版须匹配本机标定与独立保护 |
 | [识别与示教](vision/) · [打印标定板](vision/A350-Targets.pdf) · [CLI](a350/__main__.py) | 12 mm 镜头、P1、B99 或 C6 配置，记录出料目标，逐次识别来料，送达后复查。B99 用双标记和四个板面窗口识别空框 |
 | [运动学](a350/kinematics.py) · [参数化 CAD](engineering/) | 毫米制刚体变换、末端逆解、装配脚本和实体检查 |
@@ -85,7 +85,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 
 ![机座下的配电与气路](docs/images/CabinetPair.png)
 
-按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。仅用 [Q1-C 裁线表](wiring/Wrist/Cut.csv)的 Q1C每根备料_mm 列领料，已计入柜内、穿台、随臂和两路固定光学线。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。F 版台面加工另读 [H 02 的反面盲孔](wiring/Transfer/A350-Transfer.pdf#page=2)。线管先按实际护套和接头试走，核长再裁。
+按本仓库的工作台位置装机时，采用 [CP01 与 CP02](wiring/Cabinet/)。双控制盒留在正面，压力开关、阀组和两条真空管在左侧。可在 [Blender 柜装工程](blender/A350-Cabinet.blend) 查看拆盖和接头方向。按 [Drive 裁线表](assembly/Drive/Cut.csv)的「每根或每对毛坯_mm」列领料，已计入柜内、穿台、随臂和两路固定光学线。使用自备机柜时，按 [功能回路图](wiring/Station/)重测现场线长。F 版台面加工另读 [H 02 的反面盲孔](wiring/Transfer/A350-Transfer.pdf#page=2)。线管先按实际护套和接头试走，核长再裁。
 
 ### 桌面和落地两种安装
 

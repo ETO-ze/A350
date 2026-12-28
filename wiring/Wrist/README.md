@@ -1,10 +1,12 @@
 # Q1-C　从台下端子到快换盘
 
-[腕部工位册](../../assembly/Q1C/A350-Q1C.pdf) · [逐点查线](../../assembly/Q1C/#离线查线) · [现版整机 STEP 与装配次序](../../assembly/Q1C/) · [相机与灯 E 版](../Light/) · [逐针与线端](Termination.csv)
+**装六轴分接时** 使用 [Drive 接线册](../../assembly/Drive/A350-Drive.pdf)和 [Drive 新下料表](../../assembly/Drive/Cut.csv)。本页保留九组 Q1-C 的原始长度与截面数据。
+
+[腕部工位册](../../assembly/Q1C/A350-Q1C.pdf) · [逐点查线](../../assembly/Q1C/#离线查线) · [Q1-C 整机 STEP 与装配次序](../../assembly/Q1C/) · [相机与灯 E 版](../Light/) · [逐针与线端](Termination.csv)
 
 **第一轴实配**　[独立主线与 Y11 整站](../../assembly/Routing/)已将 M1 的原束径包络换成单独引出路径。见 [Y11 压盖、封护与接线](../Taps/Y11/)、[首件图册](../Taps/Y11/A350-Y11.pdf)、[逐芯余量](../Taps/Y11/Budget.csv)。原 C01 在 s 350 拆对，动力线仍从 s 370 分出。另用 `python -m a350 fit-tap --design` 查看该处间距和毛坯余额。
 
-**柜装按这一版备料。** [140 行整站裁线](Cut.csv)覆盖 H、CP 和机上三段，逐行取「Q1C每根备料」。[25 项变化](Compare.csv)中 22 项改长，三根 5 m 成品保留整长。另将两根固定视觉线改按 V02E 的路径检查，保持整根成品。不要叠加 Cell、Transfer、Cabinet 或 Q1-B 的旧长度。线号、端子和控制逻辑沿用 CP 柜装版。
+**仅复现原 Q1-C 时用下列长度。** [140 行整站裁线](Cut.csv)覆盖 H、CP 和机上三段，逐行取「Q1C每根备料」。[25 项变化](Compare.csv)中 22 项改长，三根 5 m 成品保留整长。另将两根固定视觉线改按 V02E 的路径检查，保持整根成品。不要叠加 Cell、Transfer、Cabinet 或 Q1-B 的旧长度。线号、端子和控制逻辑沿用 CP 柜装版。
 
 适用 [Q1 腕部](../../mechanical/Interface/)。继承 [柜侧接线](../Cabinet/) 的端子、联锁和线号。这里的绝对机台坐标与 W01 一致。所有长度单位 mm。冷态布置是假设的可实现形状，使用前必须据实测外径、可用空间、滑移、弯曲要求和拉力调整。
 

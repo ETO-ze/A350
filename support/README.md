@@ -1,6 +1,6 @@
 # A350 P1 · 可选落地台架 F
 
-**新制用 [Q1-C 九组整站 STEP](../assembly/Q1C/A350-Q1C.step.zip) 和 [装配说明](../assembly/Q1C/)。** F 钢架、W30-F 和 H 反面孔位沿用。上层 W01 换 W01E，穿台 P0 单列为 22 条，E 光学线在总包内。该模型静止总高 1,810.15 mm，以下八组为原版。
+**新制用 [Drive 十七组整站 STEP](../assembly/Drive/A350-Drive.step.zip) 和 [装配说明](../assembly/Drive/)。** F 钢架、W30-F 和 H 反面孔位沿用。上层 W01 换 W01E，穿台 P0 的 22 条分列于 D-09 与 D-11，E 光学线在总包内。该模型静止总高 1,810.15 mm，以下八组为原版。
 
 [原整站 STEP 压缩包](A350-Workcell.step.zip) · [可编辑 Blender](../blender/A350-Workcell.blend) · [15 页 A3 工艺册](A350-Support.pdf) · [图页索引](Pages.csv)
 
