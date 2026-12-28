@@ -21,6 +21,8 @@ def parse(argv=None):
     from .wristfit import command as wrist_command
     wrist_command(commands)
     loom.command(commands)
+    from .yfit import command as tap_command
+    tap_command(commands)
     d=commands.add_parser("demo",help="用合成图走完示教、识别和回放，保存到 build/demo")
     d.add_argument("--out",type=Path)
     d.add_argument("--fixture",choices=tuple(LAYOUTS),default="P1")
@@ -81,6 +83,11 @@ def main(argv=None):
             write(a.save,d)
         dump(d)
         return 0 if d['status']=='within_screen' else 2
+    elif k=='fit-tap':
+        from . import yfit
+        d=yfit.run(a)
+        dump(d)
+        return 2 if d['status']=='hold' else 0
     elif k=='fit-loom':
         from . import wristfit
         if a.blank:

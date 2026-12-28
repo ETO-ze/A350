@@ -1,0 +1,32 @@
+{
+  "origin_mm": [
+    -83.0,
+    -117.0,
+    0.0
+  ],
+  "in_place_of": "K17-2",
+  "K17_contained_mm3": 25825.0412,
+  "key_mm": {
+    "x": 34.0,
+    "y": -10.25,
+    "diameter": 2.8,
+    "height": 3.6,
+    "lid_hole": 3.5
+  },
+  "reversed_lid_stop_mm": 3.6,
+  "reversed_nominal_gap_mm": 0.95,
+  "slot_dim_mm": [
+    5.9,
+    8.0
+  ],
+  "slot_pitch_mm": 6.8,
+  "axis_offset_mm": 4.8,
+  "dia_max_mm": 5.3,
+  "fasteners": "M3x16 + 3.2/7 x 0.55 + 5.5 AF x 4 lock nut",
+  "stations": 2,
+  "nominal_protrusion_mm": 1.6,
+  "pairs_against_fixed": 5110,
+  "internal_pairs": 45,
+  "tool_check": "6 mm diameter over 85 mm above each socket head, reference position.",
+  "limits": "Two 5.30 x 14 mm splice envelopes only. No measured crimp, liner or adhesive. Thread and nylon insert omitted."
+}

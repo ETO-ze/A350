@@ -1,0 +1,26 @@
+{
+  "sector_deg": 30,
+  "J1_deg": [
+    -121.0,
+    121.0
+  ],
+  "reversal_min_deg": 34.5,
+  "max_bearing_deg": 182.433913,
+  "core_debit_mm": 4e-05,
+  "pairs": 200,
+  "closest": [
+    "C01-B",
+    "SL7",
+    "",
+    0.368578,
+    28.038586,
+    0.0
+  ],
+  "sectors_mm": [
+    28.6,
+    44.35,
+    30.7,
+    98.99
+  ],
+  "scope": "P1 ideal profiles over J1 only. Sections in order: added hardware to first 30 deg, X separation to 150 deg, Y separation for rest of reversal, Z separation for high arc. The common C01 face uses ideal normal +X with infinitesimal helical tilt neglected."
+}

@@ -1,0 +1,17 @@
+{
+  "variant": "Q1-C + Y11",
+  "basis": "wiring/Wrist/Cut.csv",
+  "circuit_rows": 140,
+  "affected_kits": 4,
+  "changed_cut_lengths": 0,
+  "per_tip_trial_mm": 4.2,
+  "shape_stations": 103,
+  "cut_tolerance_retained_mm": 10,
+  "remaining_by_kit_mm": {
+    "48-1": 11.431,
+    "C01-A": 1.0481,
+    "C01-B": 8.9719,
+    "C01-S1": 13.7
+  },
+  "rule": "Debit positive extra distance separately per core. No second 10 mm allowance for Y12 on C01-B. Form one coupon before cutting a kit. Excludes clocking losses at actual connectors, lay factor and trial scrap."
+}

@@ -1,0 +1,20 @@
+{
+  "revision": "ef4a404719d0e4bbbafcf4f786b9f802c2431d496381ffc61880c8c658c9a282",
+  "low_mm": [
+    -91.01,
+    -141.01,
+    -0.01
+  ],
+  "high_mm": [
+    3.15,
+    -41.7,
+    56.01
+  ],
+  "frames": 78702,
+  "moving_bodies": 305,
+  "other_routes": 27,
+  "rigid_lower_mm": 25.194867,
+  "route_lower_mm": 58.073739,
+  "dt_s": 0.01,
+  "scope": "Per frame new fixed Y11 station box vs Q1-C moving parts (C6 carrier) and drawn cable polylines. P0, P1 and M1 checked separately. No interpolation or physical test."
+}

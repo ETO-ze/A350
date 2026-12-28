@@ -2,6 +2,8 @@
 
 [腕部装配与整站线表](A350-Q1C.pdf) · [整站 STEP 压缩包](A350-Q1C.step.zip) · [六轴运动与接线 Blender](../../blender/A350-Q1C.blend) · [采购与分批备料](../../procurement/) · [九组回读](Assembly.json) · [运动工程回读](../../blender/A350-Q1C-Checks.json)
 
+**查分线时可单独打开 [Routing 整站](../Routing/)。** 它把本版主线细化到 22 根，合入第一轴动力线、CAN 分接和防反装压盖。主表中原 K17-2 按 [Y11 增减项](../../wiring/Taps/Y11/Extras.csv)配作。[接线与加工](../../wiring/Taps/Y11/)给出端子号、尺寸和复测方法。下方九组仍指未替换的 Q1-C 基准。
+
 | 操作侧 | 接线侧 |
 |---|---|
 | ![正面](../../docs/images/Q1Cell.png) | ![背面](../../docs/images/Q1Rear.png) |

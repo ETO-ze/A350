@@ -5,7 +5,8 @@ import numpy as np
 from a350.spec import ROOT
 from a350.vision import write
 SOURCE=ROOT/'simulation'
-PROFILES={'cycle':(1600,900,30,1119,None,0,0),
+PROFILES={'Y11':(1440,960,25,395,'Y11.csv',8,8),
+          'cycle':(1600,900,30,1119,None,0,0),
           'studio':(1920,1080,25,1262,'edl.csv',21,21),
           'C6':(1440,1440,25,820,'C6.csv',15,15),
           'B99':(1800,1440,25,742,'B99.csv',8,12)}
@@ -57,6 +58,18 @@ def verify(k,path=None):
         with table.open(encoding='utf-8-sig')as s:rows=list(csv.DictReader(s))
         assert len(rows)==n and len(set(x['shot']for x in rows))==shots
         result.update(shots=shots,timeline_sha256=digest(table))
+        if k=='Y11':
+            times=[tuple(map(wms,t.splitlines()[1].split(' --> ')))for t in
+                   sub.read_text(encoding='utf-8-sig').strip().split('\n\n')]
+            starts=[0,29,80,130,191,235,303,344,n]
+            assert times==[(a*40,b*40)for a,b in zip(starts,starts[1:])]
+            for i,r in enumerate(rows):
+                assert (int(r['frame']),int(r['blend_frame']),float(r['film_s']))==(i,i+1,i/fps)
+                start,end=times[int(r['shot'])-1]
+                src=int(r['pose_frame'])
+                assert start<=i*40<end and start<=(src-1)*40<=i*40
+                assert r['camera']==rows[src-1]['camera'] and int(rows[src-1]['pose_frame'])==src
+            result.update(rendered_states=len({r['pose_frame']for r in rows}))
         if k=='C6':
             timing=sub.read_text(encoding='utf-8-sig').strip().split('\n\n')
             for i,x in enumerate(rows):

@@ -1,0 +1,13 @@
+{
+  "sha256": "744e809b2852241afee8e6a6891697dc1487d36da8e09e8bce1c4b8992f2353c",
+  "knots": 75,
+  "inserted": 21,
+  "new_leads": 10,
+  "lead_poles": 25232,
+  "pairs": 265,
+  "min_between_mm": 0.08967,
+  "wire_rigid_pairs": 5494,
+  "CAD_queries": 1741,
+  "min_to_rigid_mm": 0.823902,
+  "scope": "Stationary P0, s >= 250, and M1 branch at T1 lift 32. Designed cut planes and installation tool only. Untwist, strip, bundle slip, joint construction, vibration and real insulation must be qualified."
+}

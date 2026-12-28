@@ -1,0 +1,109 @@
+{
+  "file": "A350-Routing.step.zip",
+  "bytes": 17098239,
+  "step_sha256": "0d6a765cead8e431a80c5968f185f0413dc7733483f82ce6c528cb8a9563f86d",
+  "solids": 2002,
+  "name": "A350-Q1C-Routing",
+  "BB_mm": [
+    [
+      -600.0,
+      -330.0,
+      -900.0
+    ],
+    [
+      600.0,
+      638.0,
+      910.15
+    ]
+  ],
+  "checks": {
+    "R-01-Arm": {
+      "count": 511,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0002168
+    },
+    "R-02-Dress": {
+      "count": 23,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-03-Support": {
+      "count": 193,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-04-DC": {
+      "count": 960,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-05-Air": {
+      "count": 126,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-06-Tubes": {
+      "count": 22,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-07-Field": {
+      "count": 8,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-08-Transfer": {
+      "count": 95,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-09-P0": {
+      "count": 21,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-10-Trunk": {
+      "count": 22,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "R-11-Y11": {
+      "count": 21,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    }
+  },
+  "inputs": {
+    "Arm": "0918ea2aa5c928a2d84eab4f4ee98a6f01555f50d05f9ab05a3f6c647cd6798b",
+    "Dress": "c96441c7d8f3fbb43118f039d99cbd098df450cceacc81d1f939886f413da0dd",
+    "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
+    "DC": "b9ac989ab339544e006f43bf520dd2b49ca0da55ed18e53377b0dfc775ea06a2",
+    "Air": "0a8afac62fab3b0db222406f4e662ac5da369b92976a895f80d2ab1c74b8001e",
+    "Tubes": "dabfe8122614ded980161f5c825e8a35e578333fbaeeb73ed1ded9bf03596710",
+    "Field": "69bf60e964c1eb4702fcbf4720385ff64e118052b2a24710784099bf08baf077",
+    "Transfer": "a9050f65074af1103dd5e2c95af0ad66c90ae1ba49f1bf534c516f78de0026fd",
+    "P0": "2fb1c236ba0a87cf4e98841b2f925b1cc57146955191e4571fb6b610a9076947",
+    "Trunk": "5827288ef876e369a16cf089606979eb12efe05187b4c60ab32e7990a2ec44fc",
+    "Y11": "744e809b2852241afee8e6a6891697dc1487d36da8e09e8bce1c4b8992f2353c"
+  },
+  "note": "Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests. T1 +32 mm, C6, J1 breakout with ten leads. Other drive branches are envelopes. M01 is an axis marker.",
+  "excluded": {
+    "Arm": [
+      "K17-2_K17"
+    ],
+    "Dress": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "M1"
+    ],
+    "Support": [
+      "Through-P0"
+    ],
+    "P0": [
+      "C01"
+    ]
+  }
+}

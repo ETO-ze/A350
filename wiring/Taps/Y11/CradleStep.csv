@@ -1,0 +1,4 @@
+﻿name,instances,solids,CAD_mm3,STEP_mm3,status
+K17Y.step,1,1,30898.911,30898.911,PASS
+K17Z.step,1,1,1109.918,1109.918,PASS
+Y11-Cradle.step,10,10,33162.823,33162.823,PASS
