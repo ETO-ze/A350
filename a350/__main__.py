@@ -32,6 +32,8 @@ def parse(argv=None):
     continuity.command(commands)
     from . import cantrace
     cantrace.command(commands)
+    from . import datum
+    datum.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -100,6 +102,11 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='datum':
+        from . import datum
+        d=datum.run(a)
+        dump(d)
+        return 2 if d['status']=='hold' else 0
     elif k=='trace':
         from . import cantrace
         d=cantrace.run(a)

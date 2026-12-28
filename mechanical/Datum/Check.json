@@ -1,0 +1,55 @@
+{
+  "scope": "Static inspection only. A61 with its rotor screws, no changer or leads. Threads are simplified.",
+  "a61_sha256": "3a537cb200a47a8ab95abfb3ead73aee2b874562b3692792d2d4dbe7f04e1996",
+  "plate_sha256": "ed6c5d493573ed3b0b18944dc6bb5df663220fc8f39c1b2dcbfc73a4d651170e",
+  "assy_sha256": "b581786a0abca2b798783a97ae06fc492f2317e7b951bd0192ff932ac1831623",
+  "plate_vol_mm3": 51708.6692,
+  "plate_g": 145.301,
+  "plate_cog_mm": [
+    -1.415571,
+    -3.300661,
+    5.122724
+  ],
+  "nominal_with_screws_g": 153.2434,
+  "blank_span_mm": [
+    143.0,
+    131.0,
+    22.8
+  ],
+  "pairs": 73,
+  "plate_and_flange": 66,
+  "entry_steps": 7,
+  "overlaps": 0,
+  "distances_mm": {
+    "D1-D2": 75.742986,
+    "D1-D3": 117.0,
+    "D1-D4": 78.204859,
+    "D2-D3": 79.511006,
+    "D2-D4": 105.304321,
+    "D3-D4": 81.859636
+  },
+  "min_difference_mm": 1.306146,
+  "marks": 24,
+  "mark_clearance_mm": 1.5,
+  "driver_clearance_mm": [
+    [
+      "S1",
+      4.0
+    ],
+    [
+      "S2",
+      4.0
+    ],
+    [
+      "S3",
+      4.0
+    ],
+    [
+      "S4",
+      4.0
+    ]
+  ],
+  "thread_simulation": false,
+  "contacts_tested": false,
+  "measured_units": 0
+}

@@ -1,0 +1,12 @@
+﻿字段,含义,记录
+unit,本机编号与本次装夹号,
+when,日期、操作者,
+instrument,量具与校准依据,
+frame,独立基准及配准记录号,
+plate,A61、D61 与轴线转移记录号,
+u_plate_mm,标定测点三维误差上界 mm,
+u_measured_mm,整机测点三维误差上界 mm,
+u_setup_mm,坐标转移及装夹等效位置误差上界 mm,
+direction,D2 朝 A61 背面双 M3，确认填 YES,
+fixed,各次独立支承并保持静止，确认填 YES,
+protocol,六轴角度量程均为 ±12.57 rad 且已核对多圈，确认填 YES,

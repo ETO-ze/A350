@@ -1,0 +1,20 @@
+{
+  "blender": "5.0.1",
+  "step_sha256": "b581786a0abca2b798783a97ae06fc492f2317e7b951bd0192ff932ac1831623",
+  "blend_sha256": "e3d0fd6363c5733a1d62d543b963f24e3c48e74349377bc36606670ca1407d1f",
+  "frames": 220,
+  "parts": 12,
+  "rate": 25,
+  "markers": 5,
+  "illustrations": {
+    "Gauge": 1,
+    "Lift": 92,
+    "Keys": 113,
+    "Seat": 138,
+    "Front": 213
+  },
+  "max_mesh_position_difference_mm": 5.688e-06,
+  "max_illustrative_pitch_difference_mm": 3.3e-07,
+  "projected_vertex_margin_except_detail": 0.1133372,
+  "scope": "Reopened animation. Screws shown together for clarity. No torque or material behaviour."
+}

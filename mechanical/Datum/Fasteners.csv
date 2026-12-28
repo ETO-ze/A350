@@ -1,0 +1,5 @@
+﻿id,gauge_hole,A61_hole,from_face_mm,plunge_mm,A61_effective_mm,type
+S1,1,13,8.0,6.0,7.0,M4x14
+S2,2,12,8.0,6.0,7.0,M4x14
+S3,3,11,8.0,6.0,7.0,M4x14
+S4,4,10,8.0,6.0,7.0,M4x14

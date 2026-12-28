@@ -1,0 +1,12 @@
+﻿字段,含义,记录
+unit,本机编号与本次装夹号,SYNTHETIC-D61
+when,日期、操作者,VIRTUAL
+instrument,量具与校准依据,NO PHYSICAL MEASUREMENT
+frame,独立基准及配准记录号,VIRTUAL-WCS
+plate,A61、D61 与轴线转移记录号,SIMULATED-REF
+u_plate_mm,标定测点三维误差上界 mm,.001
+u_measured_mm,整机测点三维误差上界 mm,.001
+u_setup_mm,坐标转移及装夹等效位置误差上界 mm,.001
+direction,D2 朝 A61 背面双 M3，确认填 YES,YES
+fixed,各次独立支承并保持静止，确认填 YES,YES
+protocol,六轴角度量程均为 ±12.57 rad 且已核对多圈，确认填 YES,YES

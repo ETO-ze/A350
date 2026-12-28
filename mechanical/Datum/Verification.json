@@ -1,0 +1,350 @@
+{
+  "scope": "Synthetic. Independent forward geometry. Bounds conditional on stated errors and ideal rigid nominal links.",
+  "synthetic": true,
+  "hardware_tests": 0,
+  "trace_image_sha256": "66b9a5f32f051bd647cfaf629ae79927511adf1f41287290fd73f991bebf0bdc",
+  "compensated_points": 704,
+  "fit_count": 32,
+  "fitted_challenge_mm": 0.05765465987065088,
+  "touch_sha256": "b4e7c3d46849e842578d0a65f6dcbc52714923be3044dd4a255c4c146c0a11b2",
+  "max_contact_residual_mm": 0.00019132180145220445,
+  "input_digests": {
+    "Unit.csv": "43763382d4e21fd34a60929e97e283afe0438de2f98c64c2a462c08477ae1631",
+    "Axes.csv": "d9285cde4ea83b31cfc7156a8bd6bb1f4b2e6b5beb6e4876b38f6d028000be02",
+    "Survey.csv": "695551b97aa89c826fab5b7babc5fa2ec2fd7572d84b092b7ff021b85a6233a1",
+    "A.bin": "3c479535b862681f4e5ab033b5072a2ec473df6098db57998dec9557b19c3ae4",
+    "B.bin": "74d66b2321b495347dd7d9928799edee3559d3bd6fe36b60ead36aff73003e3f",
+    "C.bin": "bbb3a6482883a20fe1b97762b01fded80d1007373e2c7a8c2ee3026816b44cc0",
+    "D.bin": "188d30e8350b70033d8130b29763e5dc4c93468934404931e210fd3d21fe5bc9",
+    "E.bin": "80214f7847e5703744ca4da913b2fd3c3cee740521d2d11e86902c4f880344df",
+    "F.bin": "712de1f01b688afc35721c819e7dc51685aea57819b9b166de0e565b66d0a65b",
+    "R.bin": "b96c65b5cbb6523e3789c70d5527d30c88391a6a8c5f10aa208369396801efd1"
+  },
+  "motor_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "injected_zero_rad": [
+    -0.2413,
+    0.82243,
+    -0.92421,
+    1.453264,
+    0.212412,
+    -1.923
+  ],
+  "axes": [
+    {
+      "axis": 1,
+      "model": "RS00",
+      "sign": 1,
+      "zero_rad": -0.2413030324543145,
+      "conditional_interval_rad": [
+        -0.24142249206268684,
+        -0.2411835728459422
+      ],
+      "conditional_radius_deg": 0.006844531382020236,
+      "span_deg": 52.000141973603945,
+      "verify_max_deg": 0.01066923373522144,
+      "repeat_difference_deg": 0.004039437139372382,
+      "implied_encoder_limits_rad": [
+        -2.3532708869758254,
+        1.8706648220671964
+      ],
+      "serial": "SYNTHETIC-1",
+      "drive_version": "SIM"
+    },
+    {
+      "axis": 2,
+      "model": "RS03",
+      "sign": -1,
+      "zero_rad": 0.8224779549022461,
+      "conditional_interval_rad": [
+        0.8222601379871537,
+        0.8226957718173383
+      ],
+      "conditional_radius_deg": 0.012479989941351022,
+      "span_deg": 22.999688658461622,
+      "verify_max_deg": 0.005320794499262149,
+      "repeat_difference_deg": 0.013904616195375752,
+      "implied_encoder_limits_rad": [
+        -1.7084672774046241,
+        0.9972286970167713
+      ],
+      "serial": "SYNTHETIC-2",
+      "drive_version": "SIM"
+    },
+    {
+      "axis": 3,
+      "model": "RS06",
+      "sign": -1,
+      "zero_rad": -0.9242011830785354,
+      "conditional_interval_rad": [
+        -0.9243322955647815,
+        -0.9240700705922891
+      ],
+      "conditional_radius_deg": 0.007512192103373394,
+      "span_deg": 21.999523532941836,
+      "verify_max_deg": 0.0010554516013741022,
+      "repeat_difference_deg": 0.001954095424615332,
+      "implied_encoder_limits_rad": [
+        -0.5229065676060857,
+        1.5193908821997724
+      ],
+      "serial": "SYNTHETIC-3",
+      "drive_version": "SIM"
+    },
+    {
+      "axis": 4,
+      "model": "RS00",
+      "sign": 1,
+      "zero_rad": 1.4532336102226746,
+      "conditional_interval_rad": [
+        1.4528237275235087,
+        1.4536434929218405
+      ],
+      "conditional_radius_deg": 0.023484548757629398,
+      "span_deg": 26.99997430697268,
+      "verify_max_deg": 0.005183518150360555,
+      "repeat_difference_deg": 0.002094612718025246,
+      "implied_encoder_limits_rad": [
+        0.14382678852776165,
+        2.7626404319175877
+      ],
+      "serial": "SYNTHETIC-4",
+      "drive_version": "SIM"
+    },
+    {
+      "axis": 5,
+      "model": "RS00",
+      "sign": -1,
+      "zero_rad": 0.2123908234133925,
+      "conditional_interval_rad": [
+        0.21192436535904433,
+        0.21285728146774066
+      ],
+      "conditional_radius_deg": 0.026726077834034356,
+      "span_deg": 13.999678521216659,
+      "verify_max_deg": 0.0016651761511798924,
+      "repeat_difference_deg": 0.006062707563621927,
+      "implied_encoder_limits_rad": [
+        -0.398940872838971,
+        2.5690517716600856
+      ],
+      "serial": "SYNTHETIC-5",
+      "drive_version": "SIM"
+    },
+    {
+      "axis": 6,
+      "model": "RS05",
+      "sign": 1,
+      "zero_rad": -1.9229497542039575,
+      "conditional_interval_rad": [
+        -1.9233731784286494,
+        -1.9225263299792656
+      ],
+      "conditional_radius_deg": 0.02426042101844672,
+      "span_deg": 38.99998927808742,
+      "verify_max_deg": 0.006766401321115723,
+      "repeat_difference_deg": 0.002212881530482491,
+      "implied_encoder_limits_rad": [
+        -4.279567668620994,
+        0.43366816021307925
+      ],
+      "serial": "SYNTHETIC-6",
+      "drive_version": "SIM"
+    }
+  ],
+  "independent_forward_max_mm": 0.05727412408723321,
+  "tip_bounds": {
+    "T1": {
+      "contributions_mm": [
+        0.0805157759950757,
+        0.14680860048202607,
+        0.0608361935746542,
+        0.1082090318222846,
+        0.1231449252314906,
+        0.0
+      ],
+      "conservative_sum_mm": 0.5195145271055311,
+      "note": "只计本次零位区间到中心 TCP 的理想刚体传播。未计 TCP 偏置、端部姿态、受力、回差、跟随与装配变化。"
+    },
+    "T2": {
+      "contributions_mm": [
+        0.07752928578754321,
+        0.14136317761548206,
+        0.057558381420847404,
+        0.09796196441487129,
+        0.11148347397850854,
+        0.0
+      ],
+      "conservative_sum_mm": 0.48589628321725253,
+      "note": "只计本次零位区间到中心 TCP 的理想刚体传播。未计 TCP 偏置、端部姿态、受力、回差、跟随与装配变化。"
+    }
+  },
+  "touch_setup_sensitivity": [
+    {
+      "pose": "A",
+      "limit_mm": 0.007519519313136696,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    },
+    {
+      "pose": "B",
+      "limit_mm": 0.00914544560655486,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    },
+    {
+      "pose": "C",
+      "limit_mm": 0.007651771955497681,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    },
+    {
+      "pose": "D",
+      "limit_mm": 0.008419099820384872,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    },
+    {
+      "pose": "E",
+      "limit_mm": 0.007192747551816864,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    },
+    {
+      "pose": "F",
+      "limit_mm": 0.009186840858237703,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    },
+    {
+      "pose": "R",
+      "limit_mm": 0.007909763298521288,
+      "limiting_axes": [
+        4,
+        6
+      ]
+    }
+  ],
+  "synthetic_rejections": 79,
+  "negative_tests": {
+    "demo in production": "演示目录仅用于 --example",
+    "point order 1243": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 1324": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 1342": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 1423": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 1432": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 2134": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 2143": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 2314": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 2341": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 2413": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 2431": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 3124": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 3142": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 3214": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 3241": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 3412": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 3421": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 4123": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 4132": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 4213": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 4231": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 4312": "六段弦长不符，检查点序、比例、刚性与温差",
+    "point order 4321": "六段弦长不符，检查点序、比例、刚性与温差",
+    "left handed": "镜像或点序错误",
+    "mirror label": "六段弦长不符，检查点序、比例、刚性与温差",
+    "flipped gauge": "测量姿态超出反解分支，请检查基准、腕高与朝向",
+    "scaled units": "六段弦长不符，检查点序、比例、刚性与温差",
+    "off branch": "需选能唯一识别腕部的负俯仰姿态",
+    "wrong plate": "量具实测点偏离设计过大",
+    "unit reversed": "核实朝向、支承、量程和多圈状态",
+    "reference uncertainty zero": "测量与基准上界必须为正",
+    "unknown limit": "核实朝向、支承、量程和多圈状态",
+    "incomplete": "Unit.csv 第 6 行 有空白项或超长项",
+    "repeated serial": "轴序列号重复",
+    "drive swapped": "Axes.csv 第 7 行 行序或固定列不符",
+    "unspecified error": "附加角误差上界须为正且满足检查分辨力",
+    "altered order": "Survey.csv 第 5 行 行序或固定列不符",
+    "chord shortened": "量具实测点偏离设计过大",
+    "uncertain": "J1 C 合计半宽 0.069683° 过大。几何 0.056693°，读数 0.012990°。需小于 0.055°",
+    "not a number": "B D3 需十进制实数",
+    "repeat log": "J1 重复引用同一测量记录",
+    "inverted values": "B 角度上下界、波动或量程异常",
+    "unstable input": "A 角度上下界、波动或量程异常",
+    "formula": "A J3 需十进制实数",
+    "renamed unit": "演示目录仅用于 --example",
+    "renamed copy of center table": "Survey.csv 坐标或读数与演示数据完全相同",
+    "renamed copy of probe table": "Touch.csv 坐标或读数与演示数据完全相同",
+    "renamed copy of manual table": "Encoder.csv 坐标或读数与演示数据完全相同",
+    "copied ARM file": "含仓库演示字节，不可作本机标定",
+    "duplicated capture": "重复使用了 Trace 文件",
+    "short capture": "B 需要 25–250 个完整窗口",
+    "truncated frame": "B Trace 记录异常 {'incomplete': 1}",
+    "dropped frame": "B Trace 记录异常 {'clock_gap': 1}",
+    "wrong checksum": "B Trace 记录异常 {'header_or_crc': 1, 'unframed': 1}",
+    "angle excursion": "B J1 原码跳变或接近量程边缘",
+    "motor moving": "B J1 窗末速率过大",
+    "motor non-reset": "B J1 观察到非 Reset 状态",
+    "active flag before sample": "B Trace 记录异常 {'feedback_fault': 1}",
+    "probe depth reversed": "深度或取点方向错误",
+    "discarded sector": "圆度残差或覆盖角不足",
+    "too small bore": "孔径不符，核对是否已补偿球头",
+    "probe centre not compensated": "孔径不符，核对是否已补偿球头",
+    "bore offset": "孔轴线倾角过大",
+    "raised burr": "分层平面残差过大",
+    "end ring too close": "端面采点应分布在测量环内",
+    "deep section debris": "孔径不符，核对是否已补偿球头",
+    "unobservable": "J4 建立值的角度跨度小于 8°",
+    "validation only": "J3 E 独立对照不符合",
+    "fit offset": "J2 零位区间无唯一交集。查反向间隙、多圈跳变、姿态和轴号",
+    "repeat shifted": "J6 R 独立对照不符合",
+    "multi-turn": "J5 零位区间无唯一交集。查反向间隙、多圈跳变、姿态和轴号",
+    "uncertainty A": "J1 A 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°",
+    "uncertainty B": "J1 B 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°",
+    "uncertainty C": "J1 C 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°",
+    "uncertainty D": "J1 D 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°",
+    "uncertainty E": "J1 E 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°",
+    "uncertainty F": "J1 F 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°",
+    "uncertainty R": "J1 R 合计半宽 0.056000° 过大。几何 0.002000°，读数 0.054000°。需小于 0.055°"
+  },
+  "uncertainty_sweep": {
+    "draws": 1200,
+    "seed": 61178,
+    "local_perturbation_mm": 0.001,
+    "world_perturbation_mm": 0.002,
+    "max_observed_abs_deg": [
+      0.0016546142803477437,
+      0.001517491047451358,
+      0.0020243438376041922,
+      0.0030825883805647436,
+      0.0032113704898222295,
+      0.003734479233084398
+    ],
+    "max_fraction_of_stated_bound": [
+      0.3192447948793653,
+      0.21658641518003852,
+      0.2765342280201163,
+      0.1400633474986023,
+      0.17216433837408798,
+      0.16258855421759832
+    ]
+  }
+}
