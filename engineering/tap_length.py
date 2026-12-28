@@ -49,7 +49,7 @@ def integral(tag,keys,v,p,lo=0.,hi=None,n=8):
     w,z=np.polynomial.legendre.leggauss(n)
     a,b,c=clock(tag)
     assert min(L)>blend+duration
-    if hi is not None:assert min(L)>hi>lo
+    if hi is not None:assert min(L)>np.max(hi)>np.max(lo)
     cuts=np.sort(np.hstack([S,np.tile([0.,b,b+c,blend,blend+duration],(len(p),1))]),axis=1)
     cuts=np.clip(cuts,lo,hi)
     mid=(cuts[:,1:]+cuts[:,:-1])*.5
@@ -73,7 +73,7 @@ def integral(tag,keys,v,p,lo=0.,hi=None,n=8):
         val+=np.einsum('...i,...ij->...j',half*weight,velocity)
     return val
 
-def ranges(tag,keys,lo=0.,hi=None):
+def ranges(tag,keys,lo=0.,hi=None,shift=None):
     v,p=blocks(tag)
     ref=refs()[tag];q=carrying()
     setting=np.array([[q[1 if tag=='P2'else 2],q[3],0.]])
@@ -81,9 +81,16 @@ def ranges(tag,keys,lo=0.,hi=None):
     witness=integral(tag,keys,setting,pts,lo,hi,12)[0]
     other=np.array([Leg(ref,k,lo,ref.L if hi is None else hi).nodes(4.)[3].sum()for k in keys])
     assert abs(witness-other).max()<1.e-5,(tag,keys,witness,other)
-    vals=np.vstack([integral(tag,keys,v[j:j+640],p[j:j+640],lo,hi)for j in range(0,len(p),640)])
+    def calc(i,n):
+        x,y=lo,hi
+        if shift is not None:
+            assert len(shift)==len(p) and (hi is None or lo==0.)
+            if hi is None:x=lo+shift[i,None]
+            else:y=hi+shift[i,None]
+        return integral(tag,keys,v[i],p[i],x,y,n)
+    vals=np.vstack([calc(slice(j,j+640),8)for j in range(0,len(p),640)])
     i=np.unique(np.r_[vals.argmin(0),vals.argmax(0),np.arange(0,len(p),211)])
-    tight=integral(tag,keys,v[i],p[i],lo,hi,16)
+    tight=calc(i,16)
     err=abs(tight-vals[i]).max()
     assert err<.00001,(tag,err)
     print(tag,len(p),keys,'refinement',float(err),flush=True)

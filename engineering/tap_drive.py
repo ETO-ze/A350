@@ -40,14 +40,14 @@ def save_part(P,name,selected,build=False):
     save('Readback','线号 曲面控制点 最大差_mm 体积差_ppm 径向偏移_mm 轴向偏移_mm',pts,P)
     return dict(archive=z.name,sha256=hashlib.sha256(z.read_bytes()).hexdigest(),
         items=len(pts),poles=sum(v[1]for v in pts),highest_deviation_mm=max(v[-2]for v in pts))
-def conductor_check(mods,spine,aux,P):
+def conductor_check(mods,spine,aux,P,prefix=''):
     master={**spine,**aux}
     assert len(master)==len(spine)+len(aux)
     seams=[pair for mod in mods for pair in mod.joins()]
     if 'C02-B'in master and not any(k.startswith('Y21-')for k in master):
         seams.append(('C02-A','C02-B'))
     joined=[mating(master[i],master[j])for i,j in seams]
-    save('Joins','入段 出段 面内偏心_mm 端面包容_mm 分界检查参数',joined,P)
+    save(prefix+'Joins','入段 出段 面内偏心_mm 端面包容_mm 分界检查参数',joined,P)
     a={k:Pieces(t,.25 if k in aux else .65)for k,t in master.items()}
     gap=[]
     for i,j in combinations(sorted(a),2):
@@ -55,7 +55,7 @@ def conductor_check(mods,spine,aux,P):
         butt=(i,j)in seams
         gap.append([i,j,'端面相接'if butt else '',*separation(a[i],a[j],.6,7. if butt else 0.)])
     gap.sort(key=lambda x:(x[3],x[0],x[1]))
-    save('Pairs','线1 线2 交接 余量下界截至0.6mm 参数1 参数2',gap,P)
+    save(prefix+'Pairs','线1 线2 交接 余量下界截至0.6mm 参数1 参数2',gap,P)
     assert gap[0][3]>.04,gap[:4]
     return dict(parts=len(master),pairs=len(gap),interfaces=len(joined),closest=gap[0][:2],gap_mm=gap[0][3])
 def first(build=False):

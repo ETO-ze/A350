@@ -1,0 +1,5 @@
+﻿name,instances,solids,CAD_mm3,STEP_mm3,status
+K23A.step,1,1,1948.572,1948.572,PASS
+K23B.step,1,1,964.863,964.863,PASS
+K23C.step,1,1,905.182,905.182,PASS
+Y21-Cradle.step,7,7,5282.112,5282.112,PASS

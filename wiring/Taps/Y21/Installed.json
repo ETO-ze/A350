@@ -1,0 +1,20 @@
+{
+  "sha256": "ad782d6b6778bf5ddbbfad100e42e129fb53e8d10d70bfa3277f7d8b2e4474fc",
+  "frame": "S21",
+  "inserted": 16,
+  "revised_spine": [
+    "AX-07",
+    "AX-08",
+    "C02-A",
+    "C02-B"
+  ],
+  "leads": 9,
+  "knots": 83,
+  "lead_poles": 25656,
+  "pairs": 234,
+  "min_between_mm": 0.091384,
+  "wire_rigid_pairs": 4825,
+  "CAD_queries": 12801,
+  "min_to_rigid_mm": 1.0,
+  "scope": "Carrying pose, isolated patch with revised trunk. Reference envelopes for plug and protected splices. No contact force, real loom slack, flex life, terminal internals or powered test."
+}

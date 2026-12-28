@@ -1,0 +1,22 @@
+{
+  "replacement": [
+    "AX-07",
+    "AX-08",
+    "C02-A",
+    "C02-B"
+  ],
+  "archive": "Y21-Trunk.step.zip",
+  "sha256": "dec9895e5500785de04aa9d42d5b47457dace990b82ded63ecafa226ffe84e36",
+  "items": 4,
+  "poles": 22832,
+  "highest_deviation_mm": 7.84e-06,
+  "parts": 43,
+  "pairs": 903,
+  "interfaces": 19,
+  "closest": [
+    "Y12-S-H",
+    "Y12-S-L"
+  ],
+  "gap_mm": 0.077698,
+  "scope": "W01 with updated bus 1. Four M4 parent runs replaced. No M5 or M6 exits included here."
+}
