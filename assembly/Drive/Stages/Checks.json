@@ -1,0 +1,47 @@
+{
+  "step_sha256": "7377da23ca008b42eff805fe7ae133ee93c1bcb94dfcdf993556e0017d5b42ea",
+  "cards": 34,
+  "details": 10,
+  "operations": 114,
+  "bodies": 2054,
+  "stages_with_supplier_conditions": 22,
+  "held_bags": 27,
+  "held_positions": 100,
+  "bags": 111,
+  "screws": 519,
+  "accessories": 128,
+  "head_and_receiver_bounds": 1038,
+  "max_axis_or_boundary_deviation_allowed_mm": 0.015,
+  "affected_positions": 231,
+  "detailed_contacts": {
+    "UNIT": 102,
+    "LATER": 485,
+    "PARK": 29,
+    "VENDOR": 4,
+    "LID": 34
+  },
+  "free_line_positions": 10,
+  "advisory": "Offline sequence only. Empty record, no fitted hardware, tightening values, load test or energisation.",
+  "inputs": {
+    "Cards.csv": "27900da98656c41adba5d2b12215b18d9b16b7f0151f947ceac428345a11b541",
+    "Details.csv": "4670f5ad5c284a4fec98f2c884bfb2704aec07670a0e78fe0d4f967f61c5c778",
+    "Operations.csv": "3520c122332cd03fe9a990034773ffa39bcf06f37c514d67d4e19d1d7b7c7c46",
+    "Bags.csv": "ba24d22d04f7262a4ae184fe960d3f3b9ee7976fee520f15b901074a92b2e84b",
+    "Fasteners.csv": "261e7511d7f0531bad2292ad91bf9894e62004f7298a19b10c7337f5ab55a982",
+    "Stages.csv": "ff281ff77a42de50e35d41ca52dc5e58dc039c46af2512ede6f17a0a038906ff",
+    "Access.csv": "f3abdc33d59628064b375819569931314a1d7e0d74e90b4c27a7d33c292cf889",
+    "Rests.csv": "d1124cbf6818f2f4f3ff22658f9e8fe3313ea365e8a0451261f107f046b744a6",
+    "Trial.csv": "7e3f2b729aec42f401329ae43d7b746d7fea7f9f0b074ada138205bf13216a65",
+    "Shift.csv": "c0938573b7338de90dab29464db7501aa0eaf7f5ffb90527306cbc63c3fce37c",
+    "Clearance.csv": "b4fe07f9d0229710a814d4b6c47ad152857740de90800037a0574d12cb4ad9e5",
+    "Separation.csv": "d7f4e0b67de7467446dbb1710d8bcacc94f68ad6b23428e5bb8359a11d506a96",
+    "Callouts.csv": "1658ef5cd36837e2c23a3afe63750b9559a7aa75899b10732bfeb276b371c031",
+    "Fixtures.csv": "889599c2011006fdf24d552a3de9fa5c4034fac44add1b3241b923894cccf35c",
+    "RouteEnds.csv": "421a8823b51e91e26a849baa1c3397d1dd970eeb72e90d6caafb609be1cce797"
+  },
+  "sources": {
+    "Screws/Bags.csv": "aabae44e07731e8bf5b87d505bad3407aa7b481c906797ce2893fc4d21b237a7",
+    "Screws/Places.csv": "052d80d4f19052b9b49d52726cbac23a1e16fee298bf824f2e17ee02e1acf2b9",
+    "Screws/Hits.csv": "f4e5a6f0df070f7694f38f978901dba7daa17d69db18052804c11508c8221282"
+  }
+}

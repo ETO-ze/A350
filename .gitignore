@@ -7,6 +7,8 @@ __pycache__/
 node_modules/
 build/
 .cache/
+# Full-size workshop scenes ship as a release asset.
+/blender/A350-Stages.blend
 .DS_Store
 Thumbs.db
 ~$*

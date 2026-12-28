@@ -1,0 +1,4 @@
+﻿文件,项数,实体数,原体积_mm3,回读体积_mm3,判定
+A350-Stage-Wrist.step,26,26,96192.96,96192.96,PASS
+A350-Stage-Base.step,72,72,191793.759,191793.759,PASS
+A350-Stage-Vision.step,20,20,70453.236,70453.236,PASS

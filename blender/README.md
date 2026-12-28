@@ -91,6 +91,12 @@ blender -b --factory-startup --disable-autoexec blender/A350-Patch.blend --pytho
 
 构建脚本在后台创建新场景。只打包可在渲染命令尾部加 `-- pack`，草图渲染用 `-- proof`。正式渲染使用 Cycles，检测到兼容显卡时优先启用，保存时恢复 CPU，以便其他机器打开。修改 Gerber 后需先用 `python -m engineering.mask` 更新贴图。色样见 [finish.py](finish.py)。
 
+## Drive C6 工位图
+
+[下载 A350-Stages.blend](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-Stages.blend) · [工序与装配册](../assembly/Drive/Stages/) · [校验值](../assembly/Drive/Stages/Blender.json)
+
+场景 01–34 为工序，35–37 检查穿台与腕端暂放，38–47 为 O35–44 局部放大。选中网格查看自定义属性 STEP、Work 和 Card。紧固件有 Bag。第 1 帧用于辨认，第 2 帧复位。完整坐标和检修空间以 Drive 的 STEP 为准。
+
 ## 分组装配工程
 
 打开 [A350-Assembly.blend](A350-Assembly.blend)，用顶部场景选择器选 01 至 24。第 1 帧是分解图，第 2 帧是相同视角的合装关系。图号与[装配手册](../assembly/A350-Assembly.pdf)各组标题相同。手册和 [Views.json](../assembly/Views.json) 可以从视图回查实际装配编号。

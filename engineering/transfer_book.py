@@ -9,7 +9,7 @@ D=ROOT/'wiring'/'Transfer'
 FOOT='单位 mm    /    F 台面穿台接线    /    工程样机    /    按实物复核外径、接头、载流和弯曲半径。断能后配作'
 def data(key):return read(D/(key+'.csv'))
 def begin(q,title,sub):
-    q.begin('穿台接线    /    '+str(q.num+1).zfill(2),title,sub,FOOT,'P1-H')
+    q.begin('穿台接线    /    '+str(q.num+1).zfill(2),title,sub,FOOT,getattr(q,'edition','P1-H'))
 def fig(q,name,x,y,w,h):
     path=IM/(name+'.png')
     if not path.exists():raise FileNotFoundError(path)
@@ -153,9 +153,11 @@ def color(t):
       'D1':G,'D2':G,'CAM-USB':BK,'LDR-24':'766644'}.get(t,'354C5B')
 def short(t):
     return {'AH3':'3','AH4':'4','AH5':'5','AHLOCK':'LOCK','AHUNLOCK':'UNLOCK','C01-A':'C01','C02-A':'C02'}.get(t,t.removeprefix('AX-'))
-def pack(q):
+def pack(q,records=None):
     begin(q,'主束 P0    /    出口截面与分线','从台上向下看。截面中心 (−510, −117, −126)。图中上方为世界 +Y，右方为世界 +X。表内给出各自中心相对截面中心的偏移。')
-    records=data('P0')
+    if records is None:records=data('P0')
+    fill=100*sum(float(t[6])**2 for t in records)/23**2
+    neighbour=min(float(t[9])for t in records);outside=min(float(t[7])for t in records)
     x=113;y=147;s=8
     q.band(13,38,201,'俯视 8∶1    /    Ø23 名义束径','22 个截面')
     q.circle(x,y,11.5*s,LG,BK,.42)
@@ -173,10 +175,10 @@ def pack(q):
     q.tbl(222,38,[34,28,29,25,34,35],['线管号','偏移 X','偏移 Y','外径','至外包络','相邻净距'],
        [[k,n(u),n(v),n(d),n(g),n(f)]for k,t,a,b,u,v,d,g,h,f in sorted(records,key=lambda r:(-float(r[5]),float(r[4])))],7.92,9.85,em=(0,))
     q.notice(222,227,185,46,'装配前试束',
-        '圆截面面积占比 46.03%，理论最小邻距 0.15，至外缘最小 0.5。实测含护套、屏蔽与包扎的束径。若不能自由装入，调整衬套和夹具并重查几何，不能压扁管子或解开双绞。',size=10.2)
-def ends(q):
+        f'圆截面面积占比 {fill:.2f}%，理论最小邻距 {neighbour:g}，至外缘最小 {outside:g}。实测含护套、屏蔽与包扎的束径。若不能自由装入，调整衬套和夹具并重查几何，不能压扁管子或解开双绞。',size=10.2)
+def ends(q,a=None):
     begin(q,'21 段走线    /    从 Z = −126 至槽口或现场','从 H 05 的标记点开始辨认。坐标 X、Y、Z 采用世界坐标，U、V、N 采用 CP01 柜板图。R 为图中中心线半径，实体外径和实物允许弯曲半径需另核。')
-    a=data('Leads')
+    if a is None:a=data('Leads')
     q.tbl(13,38,[25,24,18,20,21,21,23,23,21,17,17,17,18,15,22],
        ['轨迹','下料号','起','终','起 X','起 Y','止 X','止 Y','止 Z','U','V','N','外径','R','段长'],
        [[*t[:4],*['—' if t[i]=='—'else n(t[i])for i in (4,5,7,8,9,10,11,12,13,14,15)]]for t in a],9.58,9.8,em=(0,3,14),pad=1.8)
@@ -190,9 +192,9 @@ def ends(q):
         cell(q,x,38+47*i,w,i+1,title,body,46)
     q.notice(x,229,w,44,'与电磁阀区分',
         '这里的 V1、V2 是穿线轨迹。气路阀线编号以 HA- 开头。',size=10.3)
-def entry(q):
+def entry(q,leads=None):
     begin(q,'C81 与 C88    /    进槽落点','从台面向下看。柜板贴合面 N = 0，向前为 +N，向右为 +U。画出进线外包与目标位置。图示槽壁按无齿外包处理，须按实物槽齿配作。')
-    records=[(i[0],i[3],float(i[10]),float(i[12]),float(i[13]))for i in data('Leads')if i[3]!='SITE']
+    records=[(i[0],i[3],float(i[10]),float(i[12]),float(i[13]))for i in (leads if leads is not None else data('Leads'))if i[3]!='SITE']
     d={k:float(od)for k,od,*r in read(ROOT/'wiring/Cabinet/TubeGeometry.csv')}
     end={k:(float(x)+540.,25.-float(y))for k,_,_,_,_,_,_,x,y,z in read(ROOT/'wiring/Cabinet/TubePath.csv')if k.startswith('HA-')}
     records.extend((k,'C81',u,v,d[k])for k,(u,v)in end.items())
@@ -235,7 +237,7 @@ def entry(q):
     q.notice(13,207,132,65,'C81 从侧壁入线',
        '按实物选用相邻开口，去必要的分隔齿，保留槽底和端部支承。修圆、护边，试盖后复核弯曲和线号可读性。不要按图中的小圆逐根钻孔。',size=10.4)
     fig(q,'HPower',150,199,145,76)
-    q.para(305,251,'严禁用槽盖压线定位。实装改位后再核 H 08–09 的长度及分芯空间。',101,10.2,5.8,T,end=274)
+    q.para(305,251,('严禁用槽盖压线定位。实装改位后再核 H 08–09 的长度及分芯空间。'if leads is None else '勿用槽盖压线。改动入槽位置后须复测分芯空间，按 Drive 的备料键重新核长。'),101,10.2,5.8,T,end=274)
 def cores(q,i):
     begin(q,'逐芯核长    /    '+('六轴供电、CAN 与视觉'if i==0 else '限位、末端和工具架'),
        '线号和两端取自柜板版 WireList.csv。台下列从截面到槽口，槽内为转接估值。表中备料为共享下料组原有长度。多芯线、双绞与成品只按组领一次。')
@@ -261,7 +263,7 @@ def cores(q,i):
     else:
         q.notice(13,240,394,32,'接线前复核',
            '合计与分项分别取整，净余为总余减去原预留。同组以需求最长芯为准。三线传感器逐一核对电源、回线和信号。成品线多出的部分在静止区域按弯曲要求固定，避免回贴到活动段。校对结果签在 Cabinet/Continuity.csv。',size=10.3)
-def order(q):
+def order(q,tools=None):
     begin(q,'装入顺序和工具空间','断开、隔离并确认无残余危险能量。先独立支撑各重物和机械臂，确认气源隔离、残压释放和工具承托。由有资质人员制定现场操作方法。')
     w=179
     for i,(t,a)in enumerate([
@@ -274,7 +276,7 @@ def order(q):
         cell(q,13,38+i*38.8,w,i+1,t,a,38)
     x=200
     fig(q,'HGuide',x,37,102,77);fig(q,'FSlot',306,37,101,77)
-    hits=[r for r in data('Tools')if r[-2]]
+    hits=[r for r in (tools if tools is not None else data('Tools'))if r[-2]]
     assert len(hits)==9
     q.band(x,120,207,'已接线后有遮挡的 9 个位置','外径 9.2   /   深 118')
     q.tbl(x,132,[31,160,16],['螺钉','模型中的遮挡物','验'],[[r[0],r[-2],'']for r in hits],8.7,9.45,box=True,em=(0,))

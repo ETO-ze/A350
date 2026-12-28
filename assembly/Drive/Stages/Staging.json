@@ -1,0 +1,12 @@
+{
+  "source": "7377da23ca008b42eff805fe7ae133ee93c1bcb94dfcdf993556e0017d5b42ea",
+  "lines": 34,
+  "independent_fasteners": 20,
+  "probes": 60,
+  "active_BRep_pairs": 488,
+  "line_probe_distances": 1344,
+  "interference": 0,
+  "minimum_tail_to_tool_mm": 11.577756,
+  "min_tail_separation_mm": 0.15,
+  "limits": "Nominal straight temporary segments only. No allowance for fastening actual tools, line deformation, unmodeled slack, gravity, hands, cut length, tolerance or supplier fittings."
+}

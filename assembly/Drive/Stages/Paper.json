@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "A350-Drive-Stages.pdf": "1dfbd7dfec6fe853aefa17824d7be21460910d85e26931a2ba871094116e1b56",
+    "A350-Drive-Feed.pdf": "abde7c52dfd64f227202ae101fce2f8782a18327325b35409ef8597eea7cd870",
+    "A350-Stage-Scale.pdf": "d00520ba33bad31fc272a7883e12723e81b4dbfad24756f989a3abddc7d9be92",
+    "Leaders.csv": "50906a3096438af892d125597cbfa167a25faffc4ba4ae1476921b80d97c0e7f",
+    "Nav.csv": "a6fb0a72d27ab75f7f8e48edffeae2a5589e8a2ae4bfa36ddc6faddcf0721461"
+  },
+  "stage_pages": 34,
+  "details": 10,
+  "feed_pages": 10,
+  "a4": 2,
+  "operations": 114,
+  "render_width": 2000,
+  "render_height": 1600,
+  "leaders": 295,
+  "targets": {
+    "CS": 111,
+    "O": 106,
+    "REF": 132
+  },
+  "note": "O links in the card book. CS and REF targets in the merged Bench edition only."
+}
