@@ -1,6 +1,6 @@
 # Drive 单台加工图与备料分册
 
-[197 页 A3 加工册](A350-Drive-Make.pdf) · [选配置和查图号](Parts.csv) · [孔位](Holes.csv) · [型材定尺](Cut.csv) · [三维与轮廓原件索引](Files.csv) · [整站装配](../../assembly/Drive/) · [采购](../../procurement/Drive/)
+[直接下载五个分包](https://github.com/ETO-ze/A350/releases/tag/drive-make-01) · [197 页 A3 加工册](A350-Drive-Make.pdf) · [选配置和查图号](Parts.csv) · [孔位](Holes.csv) · [型材定尺](Cut.csv) · [三维与轮廓原件索引](Files.csv) · [整站装配](../../assembly/Drive/) · [采购](../../procurement/Drive/)
 
 新制采用 Drive 六轴接线、E 版相机架和 R1 钩指。图册覆盖整站采购表中需要加工的零件和需要截取的母料。外购件、紧固件、电子料、板厂文件、线束和选装量具另查对应清单。**每台设备只选一个配置**，先定要搬什么，再分工艺。桌上已有承台时不能直接套用落地台架的尺寸和裁线长度。
 

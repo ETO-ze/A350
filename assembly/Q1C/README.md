@@ -45,7 +45,7 @@
 | 3 | 组钢架和两层台面 | [F 工艺册](../../support/A350-Support.pdf)的 W30-F 厚 12，外加 [H 反面 20 孔](../../wiring/Transfer/Taps.csv)。上层 [W01E](../../mechanical/Reach/W01E.step)厚 16，共 70 个特征。67–70 是试验位，正常取放无需迁座 |
 | 4 | 台下先装导向件，再挂两块背板 | [H 安装图](../../wiring/Transfer/A350-Transfer.pdf)和 [CP 册](../../wiring/Cabinet/A350-Cabinet.pdf)给出工具、接线与管口。H 旧导向和柜内线号可查，移动束及长度以 [Q1-C](../../wiring/Wrist/)为准 |
 | 5 | 从基座逐节试合至 J6，分段固定与检查 | [基础 31 页](../A350-Assembly.pdf)只沿用共同工序。末端按 [A62Q 与 Q61–63](../../mechanical/Interface/)，M01 未确认前停在端面，禁止改制承压件 |
-| 6 | 配管、压线、验针 | 全站只取 [140 行 Cut](../../wiring/Wrist/Cut.csv) 一次，按列 Q1C每根备料_mm。参照 [14 芯](../../wiring/Wrist/Termination.csv)、[柜端](../../wiring/Cabinet/WireList.csv)和[管号](../../wiring/Cabinet/TubeList.csv)，实际压接前逐一对照 |
+| 6 | 配管、压线、验针 | 新制用 [Drive 裁线表](../Drive/Cut.csv)。复现 Q1-C 才用 [140 行原表](../../wiring/Wrist/Cut.csv) 的 Q1C每根备料_mm。参照 [14 芯](../../wiring/Wrist/Termination.csv)、[柜端](../../wiring/Cabinet/WireList.csv)和[管号](../../wiring/Cabinet/TubeList.csv)，实际压接前逐一对照 |
 | 7 | 固定光学和工装 | [V02E、V03E、三组夹线与两只线托](../../wiring/Light/)。装好检验插头和线身余量。每次改变相机、灯、工装、标签或载板后重做[标定和独立检查](../../vision/) |
 | 8 | 检查后移交 | [逐点记录](../../wiring/Cabinet/Continuity.csv)之外另查快换保持、供气、泄漏、独立防护和实际运动余量。现场调试须使用本机标定、限速和外部承托。仓库固件默认只读 |
 
@@ -64,7 +64,7 @@
 | 腕端离机试合 | 02–05 | [合装](Bench/Q1-Fit.step) · [分解](Bench/Q1-Exploded.step) · [装入方向](Bench/Approach.csv) · [工具](Bench/Access.csv) |
 | 台下穿线、分支与成形 | 06–08 | [穿台](../../wiring/Wrist/P0.csv) · [截面](../../wiring/Wrist/Sections.csv) · [退让](../../wiring/Wrist/Travel.csv) · [27 路测量](../../wiring/Wrist/#从穿台到夹口的整束样线) |
 | K26 夹口分线 | 09–14 | [209 处三维标位](../../wiring/Wrist/FanJig.csv) · [曲率与长度](../../wiring/Wrist/FanShape.csv) · [两两净距](../../wiring/Wrist/FanGap.csv) |
-| 六关节、腕端 14 芯和两种工具 | 15–18 | [唯一领料表](../../wiring/Wrist/Cut.csv) · [140 行领料记录](CutRecord.csv) · [针号和芯色](../../wiring/Wrist/Termination.csv) |
+| 六关节、腕端 14 芯和两种工具 | 15–18 | [Q1-C 领料表](../../wiring/Wrist/Cut.csv) · [Q1-C 记录](CutRecord.csv) · [新制领料与记录](../Drive/) · [针号和芯色](../../wiring/Wrist/Termination.csv) |
 | 按编号追线 | 19–32 | [273 行逐点表](Lines.csv) · [留底表](PointCheck.csv) · [柜装双端标](../../wiring/Cabinet/A350-Cabinet-Tags.pdf) · [数据检查](Lines.json) |
 | 八路弯入和离机试衬 | 33–34 | [弯形试合模型](Bench/K26-Curved.step) · [试衬半件](Bench/L26-Trial.step) · [56 处标位](../../wiring/Wrist/K26Marks.csv) · [样线检查](../../wiring/Wrist/#样线尺寸检查) |
 | CR4 触点与接线 | 35–37 | [工具与灯控回路](../../wiring/Cabinet/#cr4-五只继电器的分料) · [23 根线的 26 个入口](../../wiring/Cabinet/CR4-Entry.json) · [空白试验表](../../wiring/Cabinet/CR4-Witness.csv) |
