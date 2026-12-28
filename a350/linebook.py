@@ -67,6 +67,7 @@ def records(src=W):
     ids=index(lines)
     for row in read(cp/'X51.csv'):
         k,_,c,cf,f,jacket,_,ff,g=row
+        require(all(lead in ids for lead in (c,f,g)),k+' unknown wire in '+c+' '+f+' '+g)
         require({k+'I',cf}==set(ids[c][2:4])and{k+'F',ff}==set(ids[f][2:4]),k)
         require(ids[g][1]=='PE' and ids[g][4]==ids[f][4]==jacket,k+' PE')
     for k,(_,label,a,net,color,awg,_,route,b,desc,_,length,note)in local.items():

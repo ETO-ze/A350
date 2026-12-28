@@ -26,6 +26,8 @@ def parse(argv=None):
     quote_command(commands)
     from .linebook import command as wire_command
     wire_command(commands)
+    from . import plug
+    plug.command(commands)
     from .wristfit import command as wrist_command
     wrist_command(commands)
     from . import continuity
@@ -160,6 +162,9 @@ def main(argv=None):
         d=wristfit.screen(data,trunk=a.trunk)
         dump(d)
         return 2 if d['status']=='hold' else 0
+    elif k=='pin':
+        from .plug import run as pin_run
+        d=pin_run(a)
     elif k=='wire':
         from .linebook import trace
         d=trace(a.key,direct=a.direct,family=a.family,drive=a.drive)

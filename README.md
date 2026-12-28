@@ -15,6 +15,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 | 沿线查看 | 资料 |
 |---|---|
 | 单台加工 | [170 个图号](fabrication/Drive/Parts.csv) · [868 处孔位](fabrication/Drive/Holes.csv) · [型材锯切](fabrication/Drive/Cut.csv) · `python -m a350 make C6 --lot SLS --group Trial --out build/Nylon.zip` |
+| 开盖与逐芯接线 | [41 页接线卡和备料](assembly/Drive/Pins/A350-Drive-Pins.pdf) · [A4 原寸两板图](assembly/Drive/Pins/A350-Tray.pdf) · [端子与线标互查](assembly/Drive/Pins/) · `python -m a350 pin X41.01` |
 | 第一条 CAN | [底座 Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf) · [肩部 Y12](wiring/Taps/Y12/) · [肘部 M3](wiring/Taps/M3/) · [第一轴装配短片](simulation/#第一轴分接装配) |
 | 第二条 CAN | [第四轴 Y21 护瓦](wiring/Taps/Y21/) · [第五轴固定段和第六轴活动线](wiring/Taps/Y22/) · [五组腕部放样](wiring/Taps/Y22/Jig.csv) |
 | 紧固件分袋 | [119 页按孔定位](assembly/Drive/Screws/A350-Drive-Screws.pdf) · [A4 袋签](assembly/Drive/Screws/A350-Drive-Bags.pdf) · [配套、装配先后和遮挡](assembly/Drive/Screws/) · `python -m a350 screw CP01-7` |

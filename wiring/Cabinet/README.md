@@ -2,6 +2,8 @@
 
 新制工位用 [Drive 下料](../../assembly/Drive/Cut.csv)及 [34 条电机接线](../../assembly/Drive/A350-Drive.pdf#page=3)。仅复现原 **Q1-C 双尾线腕部** 时，改用 [全站 140 行裁线](../Wrist/Cut.csv)、[散料](../Wrist/Stock.csv)和 [14 芯末端定义](../Wrist/Termination.csv)。本目录保留系统电路、柜端位号和接线号。下文表长及 PDF 中的裁切数值仅供旧 P1 复算。
 
+[按端标找图页](../../assembly/Drive/Pins/) · [柜端 I 与 F 两侧](../../assembly/Drive/Pins/A350-Drive-Pins.pdf#page=18) · [盒内线记录](../../assembly/Drive/Pins/Bench.csv)。第 19 至 33 页逐行标出本柜版线标的页、行、列，新的长度取第 34 至 40 页。
+
 [H 穿台接线册](../Transfer/A350-Transfer.pdf)给出从台面下方到 C81 和 C88 的路径、吊夹、逐芯复算与装入次序。先装 24 颗理线件螺钉再挂柜板。[出口核长](../Transfer/Reserve.csv)与这里的下料长度属于同一批线。
 
 ![两块安装板的位置和柜间管线](../../docs/images/CabinetPair.png)

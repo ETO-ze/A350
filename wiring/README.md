@@ -2,6 +2,8 @@
 
 **新制工位先读 [Drive 总装](../assembly/Drive/) 与 [16 页接线图](../assembly/Drive/A350-Drive.pdf)。** 上层 W01E、下层 W30-F，机上按 [Drive 六轴分线](Taps/) 和 [Q1-C 腕端](Wrist/)，光学线用 [V02E](Light/)。
 
+**装盒查针号**　[开盖接线卡](../assembly/Drive/Pins/)按照装进 R01-V 后的朝向标注两块板，提供 [1∶1 纸样](../assembly/Drive/Pins/A350-Tray.pdf) 和 [41 页图册](../assembly/Drive/Pins/A350-Drive-Pins.pdf)。托盘端子表中的外侧落点表示功能去向。柜装时八个位置先转接 X51，直接看[逐段去向](../assembly/Drive/Pins/Through.csv)。
+
 **台下装柜**　请先读 [柜装手册](Cabinet/)。柜装版用 R01-V 和四只隔套替换 R01，增加 X51 作为 8 条气动电缆的交接排。控制盒内压接不变，盒外按 [Drive 整站下料表](../assembly/Drive/Cut.csv) 和 [柜装线标](Cabinet/A350-Cabinet-Tags.pdf) 备料。
 
 ![端子托盘](../docs/images/Patch.png)

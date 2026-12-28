@@ -1,0 +1,37 @@
+{
+  "pages": 41,
+  "links": 1562,
+  "min_type_pt": 8.902,
+  "boards": 2,
+  "headers": 26,
+  "pins": 77,
+  "crimp_contacts": 65,
+  "internal_leads": 59,
+  "uses_X51_after_tray": [
+    "X21.04",
+    "X21.06",
+    "X31.01",
+    "X41.01",
+    "X41.02",
+    "X41.05",
+    "X41.16",
+    "X41.17"
+  ],
+  "tray_rails": 44,
+  "x51": 16,
+  "wire_rows": 273,
+  "blank_ids": 140,
+  "label_regions_read": 530,
+  "queries": 1285,
+  "scope": "Cold assembly reference. No physical keying, crimp, continuity or safety result.",
+  "sha256": {
+    "A350-Drive-Pins.pdf": "6f5e37f430839be796cb4d82081eeb12dfbbee030baae1a65998ed3f1865e51d",
+    "A350-Tray.pdf": "6da824b74eef1f77cb8f18cd5db79c3eeb5e4602eae4f2b1c30b27c55210f0e9",
+    "A350-Cabinet-Tags.pdf": "f73cef3309f361e5772242fb46b61f3e91f939eeed7ef5a34594f3e3b1c517fd",
+    "Bench.csv": "2d2e65785647704d96d60daf16ff166369111350aa50f9ddd2c4ef1b7a9c9260",
+    "Cut.csv": "c225fba9621d43a295f1a43d207143a99b9f1de42e74ff96de0fe57801c64061",
+    "Index.csv": "846a55bca0a82c5deaa710fe6e565649977d49d7ae09745140fca2561ab30e03",
+    "Pins.csv": "40adbfa6f6c9fcc2cbff7df9d2e8f4ddc84cdb85eb44e039088a86eb7a61d37d",
+    "Through.csv": "56b341caa4dcde7c76d640b4fd66af7a747d47ffd5649ed05533a29d42c53392"
+  }
+}
