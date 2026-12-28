@@ -93,6 +93,8 @@ def verify(a,w,t,changes):
         pages=[p.get_text()for p in d]
         assert len(d.get_toc())==len(d)==35
         assert all('DRIVE'in t for t in pages[:32])
+        assert all('CP02-5' in pages[k-1]for k in (6,7,10))
+        assert all(s in pages[9]for s in ('CP02-7','AE1、AE3、AE4','HA-V3','挂板后接入'))
         assert not any(s in ''.join(pages)for s in ('Wrist/Cut.csv','仅旧腕','4370。','Q1-C 取本册','原腕 P1'))
         words={p.number+1:p.get_text('words')for p in d}
         def line(p,k,x,left,right):

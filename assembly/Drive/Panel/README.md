@@ -4,6 +4,8 @@
 
 本册配合 [P 册](../Pins/) 和 [整站试装](../)。CP01 仍在台前，CP02 在左侧。沿用 [CP01 与 CP02 的机械文件、端子、气路和继电器方案](../../../wiring/Cabinet/)。不同版本的裁切和检查用表不可混用。按每页下方的 **Drive 柜装与配气** 识别本册。
 
+**左侧挂板顺序**　离架时从背面锁好 CA7 的 2、4 孔。支承 CP02，先锁 CP02-5，才从正面 1、3 孔装大三通 TE，并接 AE1、AE3、AE4。另将 HA-V3 留到 CP02-7 紧固后再接。见[第 10 页](A350-Drive-Panel.pdf#page=10)和[台架第 14 页](../../../support/A350-Support.pdf#page=14)。
+
 | 要做的工序 | 用本册哪一页 | 另查 |
 |---|---|---|
 | 备板、定尺、按顺序装背面件和器件 | [3 至 11](A350-Drive-Panel.pdf#page=3) | [孔表](../../../wiring/Cabinet/Panel-Holes.csv) · [背板螺钉](../../../wiring/Cabinet/Panel-Screws.csv) · [袋号与工具](../Screws/) |
