@@ -14,6 +14,7 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 |---|---|
 | 第一条 CAN | [底座 Y11 配装册](wiring/Taps/Y11/A350-Y11.pdf) · [肩部 Y12](wiring/Taps/Y12/) · [肘部 M3](wiring/Taps/M3/) · [第一轴装配短片](simulation/#第一轴分接装配) |
 | 第二条 CAN | [第四轴 Y21 护瓦](wiring/Taps/Y21/) · [第五轴固定段和第六轴活动线](wiring/Taps/Y22/) · [五组腕部放样](wiring/Taps/Y22/Jig.csv) |
+| 六轴负载 | [四页载荷与称量册](assembly/Drive/Loads/A350-Drive-Loads.pdf) · [101 个工况](assembly/Drive/Loads/) · [关节对照](assembly/Drive/Loads/Envelope.csv) · `python -m a350 fit-mass --design` |
 | 装配参考 | [主线实测册](wiring/Wrist/A350-Strands.pdf) · [Q1-C 工位册](assembly/Q1C/A350-Q1C.pdf) · [六槽盒图册](mechanical/C6/A350-C6.pdf) · [装盒影片](simulation/A350-C6.mp4) |
 
 <details>
@@ -100,7 +101,7 @@ P11 与 B99、C6 之间切换须同时更换 T1 载具、两座和空位码。�
 [Q1 腕部改件](mechanical/Interface/) 与 [Q1-C 配线](wiring/Wrist/) 增加独立插头支承、十条末端线管与离线检查。柜装打样取 [Q1-C 裁线](wiring/Wrist/Cut.csv)，替代早期下料表。要在实物上留出外圈试验位，先看 [R350 四页改孔与动作图](mechanical/Reach/A350-R350.pdf)。沿用原台板时只增加四孔，左入料座移到 (−210, 280)。试验轨迹的装配、间隙与线束另算，未开放现场运行。
 
 
-T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。三级试重件在 [R350 试验](mechanical/Reach/) 中直提 22 mm，再斜向收臂。使用 C6、409.3 g 总重上界和偏心假设时，[55 个工况](mechanical/C6/Loads/Limits.json)中肩轴最紧，试提峰值估算为 13.51 N·m，乘 1.4 后为 18.91 N·m，距 20 N·m 选型参考仅 1.09 N·m。另见 [Q1 内圈 36 组关节计算及静载比较](wiring/Wrist/Loads/)。
+T1 拿带提手的专用托片，300 g 指托片以外的工件。T2 用于平整、可密封的轻片，不用吸盘吊运 300 g。350 mm 是特定腕高下的水平可达目标，在这个边界不能沿用循环中的 438 mm 高位通道。装配站将接合位、取件位、放件位都设在更靠内的位置。三级试重件在 [R350 试验](mechanical/Reach/) 中直提 22 mm，再斜向收臂。按 [Drive 随动线束分布](assembly/Drive/Loads/)，C6 六条试重件在外圈刚起提时肩轴峰值约 13.08 N·m，乘 1.4 为 18.31 N·m。若换用总重 409.3 g 的偏心替代体，则为 18.36 N·m。20 N·m 参考值有转速与散热条件，低速保持和失电防坠待实测。早期六点集中质量结果见 [C6](mechanical/C6/Loads/Limits.json) 和 [P1、B99](wiring/Wrist/Loads/)。
 
 | 夹取托片 | 吸取薄片 |
 |---|---|

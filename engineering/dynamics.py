@@ -26,7 +26,7 @@ EXTRA=[("1",.135,[0,-112,132],"回转活动段和肩轴分支"),
 def rotate(R,v):return (R@v[...,None])[...,0]
 def shift(r,m):
     return m*(np.eye(3)*(r@r)-np.outer(r,r))
-def body_data(A,load_offset=24.,t1=.300):
+def body_data(A,load_offset=24.,t1=.300,*,arm_wiring=True):
     rows={g:[] for g in ("1","2","3","4","5","6","T1","T2","loadT1","loadT2")}
     cache={}
     for i in A.items.values():
@@ -41,7 +41,11 @@ def body_data(A,load_offset=24.,t1=.300):
         R=i.T[:3,:3]
         centre=(R@c+i.T[:3,3])*1e-3
         rows[k].append((m,centre,R@cache[p.code]@R.T))
-    for k,m,r,_ in EXTRA:rows[k].append((m,np.array(r)*1e-3,np.zeros((3,3))))
+    for k,m,r,_ in EXTRA:
+        # The two tool allowances remain in the bodies when Drive
+        # accounts for the six upstream harness groups separately.
+        if arm_wiring or not k.isdigit():
+            rows[k].append((m,np.array(r)*1e-3,np.zeros((3,3))))
     # Carrier mass comes from P01, P02, P11, P12 and bolts. The workpiece is additional.
     rows["loadT1"].append((t1,np.array([load_offset,0,-10])*1e-3,np.eye(3)*t1*.025**2))
     rows["loadT2"].append((s.PAYLOAD_KG["T2"],np.array([5,0,-1])*1e-3,np.eye(3)*.06*.016**2))
@@ -59,7 +63,7 @@ def crossvec(A):
     return .5*np.column_stack((A[:,2,1]-A[:,1,2],A[:,0,2]-A[:,2,0],A[:,1,0]-A[:,0,1]))
 def norm(X):return np.linalg.norm(X,axis=-1)
 def dot(X,Y):return np.sum(X*Y,axis=-1)
-def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None,stride=10):
+def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None,stride=10,trace=None):
     if bodies is None:bodies=body_data(A)
     writecsv(output/'HarnessMass.csv','frame kg X_mm Y_mm Z_mm allowance'.split(),
              [[g,m,*p,what]for g,m,p,what in EXTRA])
@@ -136,6 +140,9 @@ def dynamics(A,j,*,bodies=None,output=OUT,fs=None,work=None,stride=10):
     writecsv(output/"Mass.csv","frame kg Cx_mm Cy_mm Cz_mm Ixx_kgm2 Iyy_kgm2 Izz_kgm2".split(),
        [[k,round(m,5),*np.round(c*1000,3),*np.round(I.diagonal(),9)]for k,(m,c,I) in bodies.items()])
     q=np.radians(np.array([f.q for f in j.frames]))
+    if trace is not None:
+        trace.update(torque=np.stack(all_tau,axis=1),kinetic=energy,
+                     gravity=np.stack([dot(TG[i],axes[i])for i in range(6)],axis=1))
     P=np.array(all_tau).T*grad(q)
     if work is not None:
         drawn=P.clip(min=0).sum(axis=1);released=-P.clip(max=0).sum(axis=1)

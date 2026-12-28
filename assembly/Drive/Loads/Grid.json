@@ -1,0 +1,347 @@
+{
+  "survey": {
+    "pitch": 18.0,
+    "degree": 0.5,
+    "virtual_step_deg": 0.03,
+    "points": 2136,
+    "pieces": 151,
+    "g": 636.5851,
+    "charts": [
+      {
+        "route": "P1",
+        "axis": 1,
+        "samples": 443,
+        "tested": 442,
+        "mid_mm": 0.011549891
+      },
+      {
+        "route": "P2",
+        "axis": 2,
+        "samples": 93,
+        "tested": 92,
+        "mid_mm": 0.027750227
+      },
+      {
+        "route": "P2-W01E",
+        "axis": 2,
+        "samples": 93,
+        "tested": 92,
+        "mid_mm": 0.006495144
+      },
+      {
+        "route": "P3",
+        "axis": 3,
+        "samples": 118,
+        "tested": 117,
+        "mid_mm": 0.006304724
+      },
+      {
+        "route": "P3",
+        "axis": 4,
+        "samples": 65,
+        "tested": 64,
+        "mid_mm": 0.010036946
+      },
+      {
+        "route": "P4",
+        "axis": 5,
+        "samples": 107,
+        "tested": 106,
+        "mid_mm": 0.012615462
+      },
+      {
+        "route": "P5",
+        "axis": 6,
+        "samples": 443,
+        "tested": 442,
+        "mid_mm": 0.011902711
+      }
+    ],
+    "jobs": {
+      "T1": {
+        "samples": 12186,
+        "energy_error_J": -3.52e-08,
+        "max_power_error_W": 1.15e-06,
+        "J1_lift_Nm": [
+          0.02098281,
+          0.02121904
+        ]
+      },
+      "T2": {
+        "samples": 8698,
+        "energy_error_J": -3.77e-08,
+        "max_power_error_W": 1.718e-06,
+        "J1_lift_Nm": [
+          0.02098272,
+          0.02120663
+        ]
+      },
+      "pair": {
+        "samples": 19850,
+        "energy_error_J": -8.07e-08,
+        "max_power_error_W": 1.718e-06,
+        "J1_lift_Nm": [
+          0.02098272,
+          0.02121904
+        ]
+      },
+      "corrected": {
+        "samples": 19850,
+        "energy_error_J": -7.65e-08,
+        "max_power_error_W": 1.718e-06,
+        "J1_lift_Nm": [
+          0.02098276,
+          0.02121904
+        ]
+      },
+      "studio": {
+        "samples": 10897,
+        "energy_error_J": -2.914e-07,
+        "max_power_error_W": 1.3391e-05,
+        "J1_lift_Nm": [
+          0.02098282,
+          0.02121904
+        ]
+      },
+      "R350": {
+        "samples": 7221,
+        "energy_error_J": -1.869e-07,
+        "max_power_error_W": 8.37e-06,
+        "J1_lift_Nm": [
+          0.0209829,
+          0.02121904
+        ]
+      }
+    }
+  },
+  "fine": {
+    "pitch": 9.0,
+    "degree": 0.25,
+    "virtual_step_deg": 0.015,
+    "points": 4128,
+    "pieces": 151,
+    "g": 636.5851,
+    "charts": [
+      {
+        "route": "P1",
+        "axis": 1,
+        "samples": 885,
+        "tested": 884,
+        "mid_mm": 0.006071116
+      },
+      {
+        "route": "P2",
+        "axis": 2,
+        "samples": 185,
+        "tested": 184,
+        "mid_mm": 0.010183252
+      },
+      {
+        "route": "P2-W01E",
+        "axis": 2,
+        "samples": 185,
+        "tested": 184,
+        "mid_mm": 0.006679349
+      },
+      {
+        "route": "P3",
+        "axis": 3,
+        "samples": 234,
+        "tested": 233,
+        "mid_mm": 0.004788581
+      },
+      {
+        "route": "P3",
+        "axis": 4,
+        "samples": 129,
+        "tested": 128,
+        "mid_mm": 0.01066815
+      },
+      {
+        "route": "P4",
+        "axis": 5,
+        "samples": 213,
+        "tested": 212,
+        "mid_mm": 0.003176388
+      },
+      {
+        "route": "P5",
+        "axis": 6,
+        "samples": 885,
+        "tested": 884,
+        "mid_mm": 0.006384387
+      }
+    ],
+    "jobs": {
+      "T1": {
+        "samples": 12186,
+        "energy_error_J": -2.3e-08,
+        "max_power_error_W": 9.114e-06,
+        "J1_lift_Nm": [
+          0.02108034,
+          0.02115003
+        ]
+      },
+      "T2": {
+        "samples": 8698,
+        "energy_error_J": -1.06e-08,
+        "max_power_error_W": 9.135e-06,
+        "J1_lift_Nm": [
+          0.0210804,
+          0.02113638
+        ]
+      },
+      "pair": {
+        "samples": 19850,
+        "energy_error_J": -4.31e-08,
+        "max_power_error_W": 9.135e-06,
+        "J1_lift_Nm": [
+          0.0210804,
+          0.02115003
+        ]
+      },
+      "corrected": {
+        "samples": 19850,
+        "energy_error_J": -5.65e-08,
+        "max_power_error_W": 9.114e-06,
+        "J1_lift_Nm": [
+          0.02108036,
+          0.02115003
+        ]
+      },
+      "studio": {
+        "samples": 10897,
+        "energy_error_J": -3.774e-07,
+        "max_power_error_W": 4.0666e-05,
+        "J1_lift_Nm": [
+          0.0210804,
+          0.02115002
+        ]
+      },
+      "R350": {
+        "samples": 7221,
+        "energy_error_J": -2.037e-07,
+        "max_power_error_W": 3.7442e-05,
+        "J1_lift_Nm": [
+          0.02108047,
+          0.02115002
+        ]
+      }
+    }
+  },
+  "tight": {
+    "pitch": 4.5,
+    "degree": 0.125,
+    "virtual_step_deg": 0.0075,
+    "points": 8164,
+    "pieces": 151,
+    "g": 636.5851,
+    "charts": [
+      {
+        "route": "P1",
+        "axis": 1,
+        "samples": 1769,
+        "tested": 1768,
+        "mid_mm": 0.00311135
+      },
+      {
+        "route": "P2",
+        "axis": 2,
+        "samples": 369,
+        "tested": 368,
+        "mid_mm": 0.007928128
+      },
+      {
+        "route": "P2-W01E",
+        "axis": 2,
+        "samples": 369,
+        "tested": 368,
+        "mid_mm": 0.002978267
+      },
+      {
+        "route": "P3",
+        "axis": 3,
+        "samples": 466,
+        "tested": 465,
+        "mid_mm": 0.004983606
+      },
+      {
+        "route": "P3",
+        "axis": 4,
+        "samples": 257,
+        "tested": 256,
+        "mid_mm": 0.00995658
+      },
+      {
+        "route": "P4",
+        "axis": 5,
+        "samples": 425,
+        "tested": 424,
+        "mid_mm": 0.001812719
+      },
+      {
+        "route": "P5",
+        "axis": 6,
+        "samples": 1769,
+        "tested": 1768,
+        "mid_mm": 0.003261875
+      }
+    ],
+    "jobs": {
+      "T1": {
+        "samples": 12186,
+        "energy_error_J": -8.72e-08,
+        "max_power_error_W": 3.5943e-05,
+        "J1_lift_Nm": [
+          0.0210887,
+          0.02114078
+        ]
+      },
+      "T2": {
+        "samples": 8698,
+        "energy_error_J": -1.079e-07,
+        "max_power_error_W": 4.194e-05,
+        "J1_lift_Nm": [
+          0.02108869,
+          0.02113006
+        ]
+      },
+      "pair": {
+        "samples": 19850,
+        "energy_error_J": -2.019e-07,
+        "max_power_error_W": 4.194e-05,
+        "J1_lift_Nm": [
+          0.02108869,
+          0.02114078
+        ]
+      },
+      "corrected": {
+        "samples": 19850,
+        "energy_error_J": -1.351e-07,
+        "max_power_error_W": 4.1775e-05,
+        "J1_lift_Nm": [
+          0.02108868,
+          0.02114078
+        ]
+      },
+      "studio": {
+        "samples": 10897,
+        "energy_error_J": 4.115e-06,
+        "max_power_error_W": 0.000120105,
+        "J1_lift_Nm": [
+          0.02108869,
+          0.02114078
+        ]
+      },
+      "R350": {
+        "samples": 7221,
+        "energy_error_J": 1.5941e-06,
+        "max_power_error_W": 9.4268e-05,
+        "J1_lift_Nm": [
+          0.02108878,
+          0.02114078
+        ]
+      }
+    }
+  }
+}

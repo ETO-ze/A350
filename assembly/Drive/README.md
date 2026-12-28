@@ -36,6 +36,10 @@
 |---|---|
 | ![肘后分接](../../docs/images/DriveElbow.png) | ![工具端](../../docs/images/DriveTool.png) |
 
+## 先称量，再看各轴负担
+
+[四页载荷与称量册](Loads/A350-Drive-Loads.pdf)将整站分拣和 W01E 外圈试验分别绘图。按 636.6 g 分布质量，带六条 P14 的 C6 在 350 mm 处试提时，肩轴峰值约 13.08 N·m。日常工位中相对选型参考最接近上限的是肘轴。首件用 `python -m a350 fit-mass --blank build/lot01.csv` 建表，按[九组线材和十五组散件](Loads/)填写。每米重、增重和合并误差分别记录。电机散热、保持和线束牵引待实测。
+
 ## 六轴联动回放
 
 在 [Blender 工程](../../blender/)中选择 Full cycle，相机贯穿取 T1、搬运六槽盒、归还 T1、取 T2、转移薄片和回位。每个整数帧对应 `simulation/data/cycle.csv` 的第 `4 × (帧号 − 1)` 个 tick，从 0 计数。最后一帧的动作时刻为 108.96 s。

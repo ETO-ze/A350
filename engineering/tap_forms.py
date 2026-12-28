@@ -119,6 +119,9 @@ class Fourth:
             arr[moving]=self.charts['b'][k](v[moving,1])
             assert np.isfinite(arr).all()
             return arr
+        return self.project(f,calc)
+    def project(self,f,calc):
+        # Endpoint and constant-length constraints shared with the virtual-work test.
         d=calc('slide')
         out={}
         for k,m in self.flex.items():
