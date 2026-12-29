@@ -1,0 +1,103 @@
+{
+ "outline_mm": [
+  99.0,
+  99.0
+ ],
+ "plated": {
+  "0.95": 94,
+  "0.8": 14,
+  "1.1": 2
+ },
+ "NPTH": 4,
+ "duplicate_via_drill_subset": 0,
+ "layers": {
+  "GTL": {
+   "regions": 119,
+   "min_ring_mm": 0.3,
+   "exposed_mm2": 565.232,
+   "min_gap_mm": 0.26971,
+   "mount_clearance_mm": 4.009
+  },
+  "GBL": {
+   "regions": 91,
+   "min_ring_mm": 0.3,
+   "exposed_mm2": 208.904,
+   "min_gap_mm": 0.45,
+   "mount_clearance_mm": 4.009
+  }
+ },
+ "mask_and_paste": {
+  "GTS": {
+   "count": 292,
+   "min_gap_mm": 0.5238,
+   "silk_clearance_mm": 0.2519,
+   "silk_under_0.12_mm": []
+  },
+  "GBS": {
+   "count": 114,
+   "min_gap_mm": 0.5238,
+   "silk_clearance_mm": 2.01244,
+   "silk_under_0.12_mm": []
+  },
+  "GTP": {
+   "count": 178,
+   "min_gap_mm": 0.6
+  }
+ },
+ "nets": 76,
+ "opens": [],
+ "shorts": [],
+ "islands": [],
+ "native_version": "4.1.128",
+ "symbols": 121,
+ "components": 121,
+ "smt": 89,
+ "tht": 32,
+ "normalized_lint": 100,
+ "pins": 288,
+ "ipc_pins": 288,
+ "via_count": 0,
+ "paths": 102,
+ "copper_segments": 331,
+ "layers_signal": 2,
+ "saved_and_reopened": true,
+ "erc_issues": 0,
+ "drc_issues": 0,
+ "unconnected": 0,
+ "fab_zip_sha256": "f6995e073a2bcf59f1b30482787ca2b1da7c1d84e6d8aefa87b011732fb394aa",
+ "sources_sha256": {
+  "A350-IO12.eprj3": "d86b02cc17c9b654f34e6773cca75408a1c38a4b21940bcc1ac28766076951db",
+  "pcb/PCB1.epcb2": "d631316a4dfc6d77f70cef6fa2211f17962d85e55cfd33883632dd74d2d84ff3",
+  "sch/IO12/IO12.ecfg": "6e4fc2ff828b41ffb88b9d457d0c7a5afc3a5368a339f9eba432bac2b128fcd7",
+  "sch/IO12/IO12.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sch/IO12/Loopback.esch2": "14b9c1f0123c63a2912bd3005eefbe9e8800b35cdd63d0e75ca0ccd01bab5819"
+ },
+ "exposed_copper_mm2": 774.136,
+ "nominal_walls_mm2": 516.227,
+ "one_face_equivalent_percent": 13.166,
+ "board_mm": [
+  99.0,
+  99.0,
+  1.6
+ ],
+ "copper_um": [
+  35,
+  35
+ ],
+ "budget_estimate_CNY": 114.99,
+ "issued_sha256": {
+  "Assembly/BOM.csv": "a99321bf0a13b37a2fdb1524b204fba11b4d703b3cf1e03e27df16ccee57e733",
+  "Assembly/CPL-SMT.csv": "abb04a68da8a4de9b184753acb17d696b0d694dd93c56026d41b1dd481639004",
+  "Assembly/JLC-BOM-SMT.csv": "c8bbc562be873f9a891f3bc8ae71174a13291e78b0efbfc7b830b5f9cd974085",
+  "Assembly/Parts.csv": "564c3a5637fde103e24d569b031bc7612f083012b5f68d3350f7112e47861d6f",
+  "Assembly/Placement.csv": "9f9249d43066fa5419ee2470f71c12040b68cfbc1785eeb2f9ef09455dd607a3",
+  "Documents/Bottom.png": "ab07b61663e14cf41cbc6024e50be75bb5b7d6cdfc275b1d105272ddfd5c37c2",
+  "Documents/Circuit.pdf": "ad95d52f75d09dee986bd1c8a9fd2947f89d3c609505c0b812f91632f5beb04c",
+  "Documents/Circuit.svg": "59481a920e1d9eb39543e9fef4a113af39f9b6aedcde544bc89288007048473a",
+  "Documents/Networks.csv": "ada7460e909a27c3f8cd9ec6845c5c1ee30cecbff6f5be4d9c0c45e763bcaea2",
+  "Documents/Pads.csv": "bf7c3fc31d07e5730f6a0ca97cfe6b145f1e96d3eff25fb2af95088cf366bba3",
+  "Documents/Top.png": "47c4377db708e00d3f3a1bbc2c73dce0b1fecbc91b59bee140fdba6f29144563",
+  "Fabrication/A350-IO12-Gerber.zip": "f6995e073a2bcf59f1b30482787ca2b1da7c1d84e6d8aefa87b011732fb394aa",
+  "Fabrication/A350-IO12.ipc": "993a9539333202931da798fb70075d01c87d234dcdfcb37ac5a68161007aeeb5"
+ }
+}

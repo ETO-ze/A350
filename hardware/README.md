@@ -1,5 +1,9 @@
 # A350 电控
 
+## 焊后互连测试
+
+[IO12](IO12/) 将 S2 和 FIO1 接成独立台架。前板 8 个键模拟现场输入，另 4 个键直接触发先导并经模拟负载回到 S2 的 DI。先看[按键板与台架图](IO12/A350-IO12.pdf)、[离板核线表](IO12/Wiring/Meter-blank.csv)与[连接动画](../simulation/A350-IO12.mp4)。用 `python -m a350 io12 --wire K09` 核对两个回路。测试时 J20 至 J22 空置，移除真实负载与关节，结束后全部拆除。测试工装另列预算。
+
 ## FIO1 现场板
 
 [A350-FIO1](FIO/) 与 S2 并排安装。增加八路 24 V 状态输入和四路低侧负载输出。详见 [四页图纸](FIO/Documents/FieldIO.pdf)、[引脚表](FIO/Documents/Connector-Pinout.csv) 与 [Gerber](FIO/Fabrication/A350-FIO1-Gerber.zip)。两板都是 99 × 99 × 1.6 mm，开孔相同。FIO1 两层，元件在顶面。

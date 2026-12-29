@@ -1,0 +1,26 @@
+﻿Category,Part,Exact,Spare,Trial_buy,Unit
+Housing,PHR-2,8,1,9,pcs
+Housing,PHR-3,6,1,7,pcs
+Housing,PHR-6,1,1,2,pcs
+Housing,SHR-03V-S,1,1,2,pcs
+Housing,SHR-06V-S,1,1,2,pcs
+Housing,XHP-3,16,1,17,pcs
+Housing,XHP-6,1,1,2,pcs
+Contact,SPH-002T-P0.5S,34,6,40,pcs
+Contact,SPH-004T-P0.5S,6,4,10,pcs
+Contact,SSH-003T-P0.2-H,8,4,12,pcs
+Contact,SXH-001T-P0.6,54,9,63,pcs
+Wire,AWG20 红,1360,240,1600,mm
+Wire,AWG20 黑,1360,240,1600,mm
+Wire,AWG24 棕,1320,280,1600,mm
+Wire,AWG24 白,1035,265,1300,mm
+Wire,AWG24 红,1725,275,2000,mm
+Wire,AWG24 蓝,1890,310,2200,mm
+Wire,AWG24 黄,1035,265,1300,mm
+Wire,AWG24 黑,2580,420,3000,mm
+Wire,AWG28 橙,145,155,300,mm
+Wire,AWG28 白,145,155,300,mm
+Wire,AWG28 红,145,155,300,mm
+Wire,AWG28 蓝,145,155,300,mm
+Wire,AWG28 黄,585,215,800,mm
+Wire,AWG28 黑,585,215,800,mm

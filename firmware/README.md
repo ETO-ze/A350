@@ -2,6 +2,8 @@
 
 配套 [接线图册](../wiring/Station/A350-Wiring.pdf) 和 [上位机视觉流程](../vision/)。本目录有原只读版、独立监听版和单台控制版三种配置。首次装机先使用 [原 S2 板级自检](../hardware/S2/BringUp/) 测电源、传感器和无源通信。原自检监听 500 kbit/s，本应用针对两路 1 Mbit/s 经典 CAN。
 
+在[IO12 按键台](../hardware/IO12/)上仅用 ReadOnly。S2 J7.2 单向发送每帧 72 字节的状态，J7.1 接地，J7.3 留空。`python -m a350 io12 --example` 重读[375 帧虚拟数据](../hardware/IO12/Documents/Virtual.j7)，`python -m firmware.tests.io12` 在指令模型上重新运行 BIN 和 12 个按键序列。该试验没有给实物驱动发送指令。[图册第 22 至 28 页](../hardware/IO12/A350-IO12.pdf#page=22)说明独立供电、输出断开和接收线。
+
 | 文件或入口 | 用途 |
 |---|---|
 | [A350-ReadOnly.bin](bin/A350-ReadOnly.bin) · [ELF](bin/A350-ReadOnly.elf) · [校验值](bin/A350-ReadOnly.json) | STM32G474VET6，基址 0x08000000。J7 发状态，J9 驱动移位寄存器，D5 指示。PD14、PD15 保持高，DO 为低，两个 CAN 的 TX 引脚不切到复用。该版本不发送驱动帧 |

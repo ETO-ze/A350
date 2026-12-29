@@ -12,6 +12,8 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 **先装 S2 和 FIO1**　[翻板支架与备料](hardware/Flip99/) · [加工图与逐脚图](hardware/Flip99/A350-Flip99.pdf) · [510 件定位册](hardware/Flip99/A350-Flip99-Populate.pdf) · [A4 原大核对纸](hardware/Flip99/A350-Flip99-Scale.pdf) · [翻面动画](simulation/A350-Flip99.mp4) · 查背面焊脚用 `python -m a350 pad S2 J6 --face back`。
 
+**在台架上核对输入和先导**　[IO12 三板诊断台](hardware/IO12/) · [28 页加工接线册](hardware/IO12/A350-IO12.pdf) · [嘉立创工程](hardware/IO12/A350-IO12.eprj3) · [装配 STEP](hardware/IO12/Bench/STEP/IO12-Bench.step) · [56 秒接线与逐键动画](simulation/A350-IO12.mp4) · 输入 `python -m a350 io12 --key S11` 查真空先导的回读路径。仅接模拟负载，实机运行前移走全部临时线束。
+
 **装上臂与腕部**　[四点定位架](assembly/Drive/Jig45/) · [23 页加工与装拆册](assembly/Drive/Jig45/A350-J45.pdf) · [296 件试装 STEP](assembly/Drive/Jig45/STEP/J45-F4.step) · [49 秒撤架示范](simulation/A350-J45.mp4) · 输入 `python -m a350 jig45 N5` 查腕托的板边距离。工装用在 H1 至 F4 之间，断能并另行承托各轴，完成后拆净。
 
 **做第一套线束**　[25 页首件配线册](assembly/Drive/Trial/A350-Drive-FirstFit.pdf) · [六轴端面与 MT4 测孔卡](assembly/Drive/Trial/A350-Drive-Axes.pdf) · [按卷排料、查线和实测复算](assembly/Drive/Trial/) · [八件腕部托架](wiring/Wrist/Gauges/) · [28 秒试配动画](simulation/A350-Wrist-Guides.mp4)

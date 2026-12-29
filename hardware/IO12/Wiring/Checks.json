@@ -1,0 +1,24 @@
+{
+  "scope": "Offline net partitions and synthetic data only. No measured electrical values.",
+  "wiring": {
+    "paths": 12,
+    "board_net_pairs": 50,
+    "changes": 48,
+    "single_open_hidden_in_mated_netlist": [
+      "K09A-3",
+      "K09B-3"
+    ],
+    "disconnected_cores": 58,
+    "intra_cable_pairs": 68
+  },
+  "meter": {
+    "negative_cases": 1055,
+    "finite_boundary": true,
+    "all_overrange": true
+  },
+  "lookup": {
+    "unique_tokens": 229,
+    "cable_legs": 21,
+    "rx_pin3_empty": true
+  }
+}

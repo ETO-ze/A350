@@ -1,0 +1,167 @@
+{
+  "sha256": "fe96a5908f9567f1d7dc941092723799478ce73dc0407b8d2a7c7c73db30908b",
+  "sources": {
+    "hardware/IO12/Bench/Parts.csv": "2f028e73dbb0e3074b58b9127b9db6fd991a612da184698dd7ca7c3f88aee63f",
+    "hardware/IO12/Bench/STEP/IO12-Bench.step": "788f35c002d07a3a5a638a5190a84e4d78027d4513a90e34aee234c4b0e52559",
+    "hardware/IO12/Bench/Ingress.json": "1a8b69a75a64b9c09e3dbffb904cb51f810215334cb0c92fd8b4ba0dd55798e6",
+    "hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip": "d6ec79ddf93a2bf920d6d48356bd62e87a2420a214234e38e734d5c6272a0332",
+    "hardware/S2/Fabrication/RoboBridge-G4-S2.ipc": "670ba2e7b97a116d912c426b448dfb502af336d759fc109e3bc7d71ed5624e80",
+    "hardware/S2/Assembly/Placement.csv": "8814b25f0d414135c9ca1aeb11b9d0156f56a4b31e1f2aebacca356208a7540b",
+    "hardware/S2/Mechanical/Envelope.csv": "0b6685f84a0a4181ebcb2078d2a95d40f6380eda73a2dc6846271be6cdc55c32",
+    "hardware/S2/Documents/Pads.csv": "31a19285efbf5bec2310d37677cdfe74a4e97a17ee97bf7908f491d51b6c3241",
+    "hardware/S2/pcb/PCB1.epcb2": "105f9e8aea6aab96f9011d3188d044f5869bca26ebaa199190412e9e75dfe506",
+    "hardware/FIO/Fabrication/A350-FIO1-Gerber.zip": "c7759c24afd868621ea6fd7847066428161de4aec46d9c2ccebbe2e084c1c652",
+    "hardware/FIO/Fabrication/A350-FIO1.ipc": "92be0a3764d507a751186f418298e20345f690852422b94cb2ae9a58d0feb7fc",
+    "hardware/FIO/Assembly/Placement.csv": "7ce27a6a7ec051bd67db13f1c84ccc16e91a17dcebbc2eba9913fa48f4ddf063",
+    "hardware/FIO/Mechanical/Envelope.csv": "64f46b80b9ded6c5a99bec8fff8222ca65e21a4051cd4d348d602e4f7d1750a7",
+    "hardware/FIO/Documents/Pin-Net.csv": "048c7a32a261e4d4d3edab0c55d0451f93f36e95fb8a6b20aa0d92c435e488d5",
+    "hardware/FIO/pcb/PCB1.epcb2": "f54c3e6818f20a1fc4d78a36b9cf82e437820fd50e01dbbb8479bc1af29bf5c7",
+    "hardware/IO12/Fabrication/A350-IO12-Gerber.zip": "f6995e073a2bcf59f1b30482787ca2b1da7c1d84e6d8aefa87b011732fb394aa",
+    "hardware/IO12/Assembly/BOM.csv": "a99321bf0a13b37a2fdb1524b204fba11b4d703b3cf1e03e27df16ccee57e733",
+    "hardware/IO12/Assembly/Parts.csv": "564c3a5637fde103e24d569b031bc7612f083012b5f68d3350f7112e47861d6f",
+    "hardware/IO12/Documents/Pads.csv": "bf7c3fc31d07e5730f6a0ca97cfe6b145f1e96d3eff25fb2af95088cf366bba3",
+    "hardware/IO12/Assembly/Placement.csv": "9f9249d43066fa5419ee2470f71c12040b68cfbc1785eeb2f9ef09455dd607a3",
+    "hardware/IO12/Bench/L01-A4.pdf": "4bb51b96960796b7c99498fb633b8576061749dfab0a2f1a0c59f0dce21a6fc2",
+    "hardware/IO12/Documents/Virtual.j7": "26001827412d1d7f467f7f3b554c3380a783f19cb1411b97fd6951d7e9c59618"
+  },
+  "frames": 1400,
+  "shots": 22,
+  "fps": 25,
+  "seconds": 56.0,
+  "distinct_renders": 150,
+  "physical_objects": 1127,
+  "boards": 3,
+  "packages": 631,
+  "tail_pins": 297,
+  "leds": 28,
+  "keys": 12,
+  "rx_samples": 375,
+  "textures": 19,
+  "per_frame_visibility_checks": 1577800,
+  "per_frame_lamps": 39200,
+  "placement_error_mm": 1.0346679687245341e-05,
+  "rotation_element_error": 7.549790120281098e-08,
+  "optical_rays": {
+    "IO12-S1-cap": [
+      918,
+      557,
+      668
+    ],
+    "FIO-D9": [
+      918,
+      599,
+      161
+    ],
+    "IO12-S2-cap": [
+      948,
+      604,
+      672
+    ],
+    "FIO-D10": [
+      948,
+      647,
+      164
+    ],
+    "IO12-S3-cap": [
+      978,
+      650,
+      676
+    ],
+    "FIO-D11": [
+      978,
+      694,
+      167
+    ],
+    "IO12-S4-cap": [
+      1008,
+      697,
+      679
+    ],
+    "FIO-D12": [
+      1008,
+      741,
+      171
+    ],
+    "IO12-S5-cap": [
+      1038,
+      744,
+      683
+    ],
+    "FIO-D13": [
+      1038,
+      788,
+      174
+    ],
+    "IO12-S6-cap": [
+      1068,
+      791,
+      687
+    ],
+    "FIO-D14": [
+      1068,
+      836,
+      178
+    ],
+    "IO12-S7-cap": [
+      1098,
+      838,
+      691
+    ],
+    "FIO-D15": [
+      1098,
+      883,
+      181
+    ],
+    "IO12-S8-cap": [
+      1128,
+      885,
+      694
+    ],
+    "FIO-D16": [
+      1128,
+      931,
+      185
+    ],
+    "IO12-S9-cap": [
+      1158,
+      493,
+      415
+    ],
+    "IO12-D17": [
+      1158,
+      451,
+      629
+    ],
+    "IO12-S10-cap": [
+      1188,
+      632,
+      434
+    ],
+    "IO12-D18": [
+      1188,
+      593,
+      649
+    ],
+    "IO12-S11-cap": [
+      1218,
+      772,
+      454
+    ],
+    "IO12-D19": [
+      1218,
+      737,
+      670
+    ],
+    "IO12-S12-cap": [
+      1248,
+      913,
+      474
+    ],
+    "IO12-D20": [
+      1248,
+      881,
+      691
+    ]
+  },
+  "note": "Camera ray picks, frame/FIO/DI overlay and lamps use the virtual read-only UART capture."
+}

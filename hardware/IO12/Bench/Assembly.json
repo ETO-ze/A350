@@ -1,0 +1,40 @@
+{
+  "views": 8,
+  "centres": 32,
+  "total_drilled": 40,
+  "nominal": {
+    "bodies": 822,
+    "pairs": 337431,
+    "exact": 345,
+    "bounds": [
+      [
+        -168.0,
+        -30.0,
+        -8.0
+      ],
+      [
+        165.0,
+        225.0,
+        187.04
+      ]
+    ],
+    "intersections": []
+  },
+  "tool_checks": 100,
+  "wire_pairs": 210,
+  "pair_lower_mm": 4.02,
+  "rigid_lower_mm": 0.52,
+  "sampling_bound_mm": 0.14,
+  "minimum_inner_bend_to_OD": 10.1989,
+  "scope": "Nominal boards with component and plug envelopes. Circular bundle solids. No field tails, loose wire shapes or hand simulation.",
+  "models": {
+    "B01.step": "9787b2ee46fb018b4d9e3e87922a3cdda04dd8ef94ee0dd3b08c1102c1b25c26",
+    "B02.step": "3b0b4179b4feca3aaa1866e2e11e921ad22b78b219962b8beed985b30017eb51",
+    "B03.step": "41891012ece261c5b768c19bbc7d43f21f2dbcbc8580997159ff94000506c169",
+    "B04.step": "b097c1242a287ec7462a122a56b2e4be0cfd9e26dea5f63ae30525992d3214be",
+    "B05.step": "2175cb1e5357721a57a4baeda21b397949ee468cb1033047b450d90a592181fc",
+    "IO12-Bench.step": "788f35c002d07a3a5a638a5190a84e4d78027d4513a90e34aee234c4b0e52559",
+    "IO12-PCBA.step": "f4994b840f4f66f9ed4f1cd05e108f21bf13f4029d3b30851b3d241ee1bc550d",
+    "IO12-Stand.step": "a03caa4c355a90f0eb814a1f07d8c1b5b61da5878677acfed09d2994bc9126f1"
+  }
+}

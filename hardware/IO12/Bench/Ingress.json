@@ -1,0 +1,174 @@
+{
+  "phase": "06 / 07, four loose PHR-2 on tabletop before loop-up",
+  "park": [
+    {
+      "key": "K12",
+      "seated": 286.69620638779463,
+      "free": 286.69620638779463,
+      "bend": 13.499999999999998,
+      "outlet": [
+        16.5,
+        -109.63585750254992,
+        -5.75
+      ],
+      "bounds": [
+        [
+          13.55,
+          -113.6359,
+          -8.0
+        ],
+        [
+          19.45,
+          -109.6359,
+          -3.5
+        ]
+      ]
+    },
+    {
+      "key": "K13",
+      "seated": 287.50530469766926,
+      "free": 287.50530469766926,
+      "bend": 13.499999999999998,
+      "outlet": [
+        38.5,
+        -109.63585750254992,
+        -5.75
+      ],
+      "bounds": [
+        [
+          35.55,
+          -113.6359,
+          -8.0
+        ],
+        [
+          41.45,
+          -109.6359,
+          -3.5
+        ]
+      ]
+    },
+    {
+      "key": "K14",
+      "seated": 288.7000239241637,
+      "free": 288.7000239241637,
+      "bend": 13.499999999999998,
+      "outlet": [
+        60.5,
+        -109.63585750254992,
+        -5.75
+      ],
+      "bounds": [
+        [
+          57.55,
+          -113.6359,
+          -8.0
+        ],
+        [
+          63.45,
+          -109.6359,
+          -3.5
+        ]
+      ]
+    },
+    {
+      "key": "K15",
+      "seated": 290.22910111910676,
+      "free": 290.22910111910676,
+      "bend": 13.499999999999998,
+      "outlet": [
+        82.5,
+        -109.63585750254992,
+        -5.75
+      ],
+      "bounds": [
+        [
+          79.55,
+          -113.6359,
+          -8.0
+        ],
+        [
+          85.45,
+          -109.6359,
+          -3.5
+        ]
+      ]
+    }
+  ],
+  "static": {
+    "bodies": 782,
+    "pairs": 305371,
+    "exact": 286,
+    "bounds": [
+      [
+        -168.0,
+        -113.63586,
+        -8.0
+      ],
+      [
+        165.0,
+        196.0,
+        170.0
+      ]
+    ],
+    "intersections": []
+  },
+  "wire_to_wire": [
+    14.68358,
+    "K14",
+    "K15",
+    [
+      53.597,
+      101.886,
+      17.026
+    ],
+    [
+      69.623,
+      108.773,
+      19.678
+    ]
+  ],
+  "wire_to_body": [
+    0.52,
+    "K12",
+    "B05-2"
+  ],
+  "ingress": [
+    {
+      "board": "S2",
+      "axis": "-Y",
+      "approach_mm": 270,
+      "tail_mm": 2.0,
+      "pin_count": 79,
+      "solid_boxes": 367,
+      "rigid": 79,
+      "bundles": 0,
+      "pairs": 35234,
+      "min_wire_clearance_mm": null
+    },
+    {
+      "board": "FIO",
+      "axis": "-Y",
+      "approach_mm": 270,
+      "tail_mm": 2.0,
+      "pin_count": 108,
+      "solid_boxes": 145,
+      "rigid": 454,
+      "bundles": 1,
+      "pairs": 115115,
+      "min_wire_clearance_mm": 113.91
+    },
+    {
+      "board": "IO12",
+      "axis": "+Z",
+      "approach_mm": 270,
+      "tail_mm": 2.0,
+      "pin_count": 110,
+      "solid_boxes": 134,
+      "rigid": 633,
+      "bundles": 6,
+      "pairs": 155916,
+      "min_wire_clearance_mm": 13.02
+    }
+  ],
+  "scope": "Bounding boxes with solder tails, sampled curves minus radius and 0.14 mm. No flex or hand access proof."
+}

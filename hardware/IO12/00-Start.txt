@@ -1,0 +1,43 @@
+A350   /   IO12 P1.1    三板诊断台
+===================================
+
+独立压缩包先全部解压，进入根目录。存放实测数据另开目录。
+用 Python 3.10 或更新版本，命令中的文件名区分大小写。
+
+    python check_files.py
+    python a350/io12.py --example
+    python a350/io12.py --key S11
+    python a350/io12.py --wire K09
+
+完整工程也可用 python -m a350 io12 作为查询前缀。
+随包 Virtual.j7 是软件仿真。不会因文件改名而成为实测。
+
+一   先看 hardware/IO12/README.md 和 hardware/IO12/A350-IO12.pdf
+     第 2 至 9 页领料、焊接与机加。各块板的制板包分开。
+     各 eprj3 旁必须保留同名工程的 pcb 与 sch 目录。
+     三维总装在 hardware/IO12/Bench/STEP/IO12-Bench.step。
+     Blender 源场景在 blender/A350-IO12.blend。
+     装配演示在 simulation/A350-IO12.mp4，含中文字幕与章节。
+
+二   第 10 至 14 页下料、压接、贴签和离板核线。
+     打印 A350-IO12-Scale.pdf 与 A350-IO12-Wire.pdf，实际尺寸打印。
+     复制 hardware/IO12/Wiring/Meter-blank.csv 到工作目录为 run01.csv。
+     各端断开、无电，测 58 芯和 68 对，只在 Measured 栏记录结果。
+     python a350/io12.py --meter run01.csv
+
+三   第 15 至 21 页立架布线。图册第 22 页右侧是合装后的步骤。
+     预先完成该页左侧的单板检查，分开电源和回路，断电验电后换线。
+     移走驱动、两路 CAN、气源、真实负载和工具。下排键直接触发先导。
+     确保 S2 J20 至 J22 空置，FIO1 J12 至 J15 只接本板模拟负载。
+     不可借助此台模拟实际联锁来启动机器。
+
+四   第 22 至 28 页核电、回读与撤线。
+     本台只使用 firmware/bin/A350-ReadOnly.bin 和同目录匹配摘要。
+     S2/BringUp 为单板上电诊断，串口格式不同。
+     S2 J7.1 接地，J7.2 送 3.3 V 兼容适配器 RX，J7.3 空。
+     拔除适配器 TX 与 VCC。采集另需 pyserial，使用实际端口和新文件名。
+     python a350/io12.py --rx COM7 --save run01.j7
+     python a350/io12.py --log run01.j7 --json
+
+关断电源并确认无残余能量，收回全部二十套线，重新按工作站图接线。
+本包只含工程资料和仿真。没有实物装配、反复插拔、带载或保护试验结论。

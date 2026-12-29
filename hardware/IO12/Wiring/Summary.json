@@ -1,0 +1,20 @@
+{
+  "bench": "A350-IO12",
+  "signal_paths": 12,
+  "harnesses": 20,
+  "curves": 21,
+  "cores": 58,
+  "housings": 34,
+  "crimps": 102,
+  "cut_mm": 14055,
+  "meter_rows": 126,
+  "excludes": "external DC protection, wire-end treatment, serial adaptor, consumables and field supply installation",
+  "tables": {
+    "Buy.csv": "ab8b708e63fb8609ca6dc3ac50f4cb21f74efdee51312798b672101c9c419461",
+    "Cores.csv": "7152a79728bf146cca989749ad6b7083d9054e35b4708d641ff2387c68c18810",
+    "Functions.csv": "35a5469e3accb9487a84d0ad87e7023bcce6268ca2cfa5e7126349c062126f0a",
+    "Lengths.csv": "7e2cf9f5887513c01301cb8db1c0d8e68eae1b24a812a0c943ff6c09f8e9a561",
+    "Meter-blank.csv": "279fc46eeae4eff9ac8d80e0556d46169394104e70a8a982de45178a855752b0",
+    "Plugs.csv": "08474bfe4d0df75465ec1fa4dca7f2ac2c35349dce39e9374ea4006efcb771f7"
+  }
+}

@@ -5,6 +5,7 @@
 | 六轴如何分拣、换工具，线束怎么走 | [Drive · 109 秒](A350-Drive.mp4) · [中文](A350-Drive.zh.srt) | [逐帧动作](data/Drive.csv) · [Blender 工程](../blender/A350-Drive.blend) · [接线与装配册](../assembly/Drive/A350-Drive.pdf) |
 | 六槽盒怎么装，如何称量重心 | [Beam · 34 秒](A350-Beam.mp4) · [中文](A350-Beam.zh.srt) | [逐帧姿态](data/Beam.csv) · [Blender 工程](../blender/A350-Beam.blend) · [上料与称量册](../mechanical/Beam/A350-Beam.pdf) |
 | 从肩到腕如何合装，定位架怎样退出 | [J45 · 49 秒](A350-J45.mp4) · [中文](A350-J45.zh.srt) | [逐帧位移](data/J45.csv) · [Blender](../blender/A350-J45.blend) · [四点架](../assembly/Drive/Jig45/) |
+| 焊好三块板后怎样离板核线和回读输入 | [IO12 · 56 秒](A350-IO12.mp4) · [中文](A350-IO12.zh.srt) | [按键与状态](data/IO12.csv) · [Blender](../blender/A350-IO12.blend) · [接线与测试册](../hardware/IO12/A350-IO12.pdf) |
 | 看板角和背面脚位，翻板时朝哪边 | [Flip99 · 26 秒](A350-Flip99.mp4) · [中文](A350-Flip99.zh.srt) | [逐帧姿态](data/Flip99.csv) · [Blender 工程](../blender/A350-Flip99.blend) · [定位册与装配册](../hardware/Flip99/) |
 | 八条管线怎样逐根核对腕部形状 | [K26 · 28 秒](A350-Wrist-Guides.mp4) · [中文](A350-Wrist-Guides.zh.srt) | [逐帧照相机和位移](data/Wrist-Guides.csv) · [Blender 工程](../blender/A350-Wrist-Guides.blend) · [试配托架](../wiring/Wrist/Gauges/) |
 

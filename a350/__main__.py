@@ -8,7 +8,7 @@ from .recipe import NAMES
 from .fixtures import LAYOUTS
 def dump(d):print(json.dumps(d,indent=2,ensure_ascii=False,allow_nan=False))
 def parse(argv=None):
-    p=argparse.ArgumentParser(prog="python -m a350",description="A350 / 所有命令默认离线，capture、watch、run 及 trace --port 访问指定设备。")
+    p=argparse.ArgumentParser(prog="python -m a350",description="A350 / 所有命令默认离线，capture、watch、run、io12 --rx 及 trace --port 访问指定设备。")
     commands=p.add_subparsers(dest="action",required=True)
     from .balance import command
     command(commands)
@@ -50,6 +50,8 @@ def parse(argv=None):
     pad.command(commands)
     from . import jig45
     jig45.command(commands)
+    from . import io12
+    io12.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -118,6 +120,9 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='io12':
+        from . import io12
+        return io12.execute(a)
     elif k=='jig45':
         from . import jig45
         return jig45.execute(a)

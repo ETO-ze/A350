@@ -1,0 +1,52 @@
+{
+  "scope": "Cortex-M4 binary with mock MMIO and GPIO states. No physical wiring or actuator test.",
+  "virtual": {
+    "case": "io12",
+    "packets": 375,
+    "feed_count": 1501,
+    "frame_tx": [
+      0,
+      0
+    ],
+    "fifo_acked": 0,
+    "do_values": [
+      0
+    ],
+    "shift_reads": 1500,
+    "injected_commands": 0
+  },
+  "decoder": {
+    "frames": 375,
+    "elapsed_between_samples_ms": 14960,
+    "step_count": 12,
+    "ticks_per_packet": 4,
+    "steady_packets": 15,
+    "all_wrong_pairs": 66,
+    "semantic_or_frame_rejections": 471,
+    "causes": {
+      "BUS": 3,
+      "DI": 1,
+      "ECHO": 1,
+      "EXTRA": 1,
+      "FLAGS": 2,
+      "FRAME": 73,
+      "GAP": 2,
+      "INCOMPLETE": 2,
+      "INITIAL": 1,
+      "MODE": 2,
+      "MULTI": 132,
+      "ORDER": 198,
+      "OUTPUT": 1,
+      "POWER": 1,
+      "SHORT": 36,
+      "STATE": 13,
+      "STOP": 1,
+      "TICK": 1
+    },
+    "alignment_offsets": 72,
+    "tick_wraps_checked": 1,
+    "timeout_checked": true,
+    "firmware_sha256": "a29694d2baac422958e5ec70c6f412cbaa9a6ecf7a6eaff60d20a5911594cb64",
+    "sample_sha256": "26001827412d1d7f467f7f3b554c3380a783f19cb1411b97fd6951d7e9c59618"
+  }
+}

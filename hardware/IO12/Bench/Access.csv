@@ -1,0 +1,101 @@
+﻿Envelope,Item,Stage,Narrow_phase,Obstructions
+hex shaft d4.6x72,S2-M1-PS,03,0,0
+hex shaft d4.6x72,S2-M1-TS,04,0,0
+hex shaft d4.6x72,S2-M2-PS,03,0,0
+hex shaft d4.6x72,S2-M2-TS,04,0,0
+hex shaft d4.6x72,S2-M3-PS,03,0,0
+hex shaft d4.6x72,S2-M3-TS,04,0,0
+hex shaft d4.6x72,S2-M4-PS,03,0,0
+hex shaft d4.6x72,S2-M4-TS,04,0,0
+hex shaft d4.6x72,FIO-M1-PS,03,0,0
+hex shaft d4.6x72,FIO-M1-TS,05,0,0
+hex shaft d4.6x72,FIO-M2-PS,03,0,0
+hex shaft d4.6x72,FIO-M2-TS,05,0,0
+hex shaft d4.6x72,FIO-M3-PS,03,0,0
+hex shaft d4.6x72,FIO-M3-TS,05,0,0
+hex shaft d4.6x72,FIO-M4-PS,03,0,0
+hex shaft d4.6x72,FIO-M4-TS,05,0,0
+hex shaft d4.6x72,IO12-M1-PS,03,0,0
+hex shaft d4.6x72,IO12-M1-TS,07,0,0
+hex shaft d4.6x72,IO12-M2-PS,03,0,0
+hex shaft d4.6x72,IO12-M2-TS,07,0,0
+hex shaft d4.6x72,IO12-M3-PS,03,0,0
+hex shaft d4.6x72,IO12-M3-TS,07,0,0
+hex shaft d4.6x72,IO12-M4-PS,03,0,0
+hex shaft d4.6x72,IO12-M4-TS,07,0,0
+hex shaft d5.6x72,A1Z-S,02,0,0
+nut socket d12x42,A1Z-N,02,1,0
+hex shaft d5.6x72,A2Z-S,02,0,0
+nut socket d12x42,A2Z-N,02,1,0
+hex shaft d5.6x72,A3Z-S,02,0,0
+nut socket d12x42,A3Z-N,02,1,0
+hex shaft d5.6x72,A4Z-S,02,0,0
+nut socket d12x42,A4Z-N,02,1,0
+hex shaft d5.6x72,A1Y-S,02,0,0
+nut socket d12x42,A1Y-N,02,1,0
+hex shaft d5.6x72,A2Y-S,02,0,0
+nut socket d12x42,A2Y-N,02,1,0
+hex shaft d5.6x72,A3Y-S,02,0,0
+nut socket d12x42,A3Y-N,02,1,0
+hex shaft d5.6x72,A4Y-S,02,0,0
+nut socket d12x42,A4Y-N,02,1,0
+hex shaft d4.6x72,G1-S,06,1,0
+nut socket d10x42,G1-N,06,0,0
+hex shaft d4.6x72,G2-S,06,1,0
+nut socket d10x42,G2-N,06,0,0
+hex shaft d4.6x72,G3-S,06,0,0
+nut socket d10x42,G3-N,06,0,0
+hex shaft d4.6x72,G4-S,06,0,0
+nut socket d10x42,G4-N,06,0,0
+mate +14,IO12.J1,11,2,0
+mate +14,IO12.J2,11,1,0
+mate +14,IO12.J3,11,1,0
+mate +14,IO12.J4,11,2,0
+mate +14,IO12.J5,11,2,0
+mate +14,IO12.J6,11,3,0
+mate +14,IO12.J7,11,2,0
+mate +14,IO12.J8,11,2,0
+mate +14,FIO.J1,11,0,0
+mate +14,FIO.J2,11,0,0
+mate +14,FIO.J3,11,0,0
+mate +14,FIO.J4,11,0,0
+mate +14,FIO.J5,11,0,0
+mate +14,FIO.J6,11,0,0
+mate +14,FIO.J7,11,0,0
+mate +14,FIO.J8,11,0,0
+mate +14,IO12.J10,10,2,0
+mate +14,IO12.J11,10,0,0
+mate +14,FIO.J10,10,0,0
+mate +14,FIO.J11,10,0,0
+mate +14,IO12.J12,07,0,0
+mate +14,IO12.J13,07,0,0
+mate +14,IO12.J14,07,0,0
+mate +14,IO12.J15,07,0,0
+mate +14,FIO.J12,06,0,0
+mate +14,FIO.J13,06,0,0
+mate +14,FIO.J14,06,0,0
+mate +14,FIO.J15,06,0,0
+mate +14,IO12.J9,08,0,0
+mate +14,FIO.J9,09,2,0
+mate +14,S2.J9,09,2,0
+mate +14,S2.J7,12,2,0
+mate +14,S2.J25,08,0,0
+mate +14,S2.J26,08,1,0
+key d12,IO12.S1,13,4,0
+key d12,IO12.S2,13,3,0
+key d12,IO12.S3,13,1,0
+key d12,IO12.S4,13,2,0
+key d12,IO12.S5,13,2,0
+key d12,IO12.S6,13,3,0
+key d12,IO12.S7,13,2,0
+key d12,IO12.S8,13,2,0
+key d12,IO12.S9,13,2,0
+key d12,IO12.S10,13,1,0
+key d12,IO12.S11,13,3,0
+key d12,IO12.S12,13,2,0
+terminal d4.6x70,S2.J1.1,04,0,0
+terminal d4.6x70,S2.J1.2,04,0,0
+terminal d4.6x70,FIO.J16.1,05,0,0
+terminal d4.6x70,FIO.J16.2,05,0,0
+terminal d4.6x70,IO12.J16.1,07,0,0
+terminal d4.6x70,IO12.J16.2,07,0,0

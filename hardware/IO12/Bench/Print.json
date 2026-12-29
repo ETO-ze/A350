@@ -1,0 +1,28 @@
+{
+  "dimensions": {
+    "A3": [
+      420,
+      297
+    ],
+    "A4": [
+      210,
+      297
+    ]
+  },
+  "calibration_mm": [
+    100,
+    50
+  ],
+  "scale_sheets": 3,
+  "wire": {
+    "sheets": 11,
+    "core_tags": 116,
+    "harness_flags": 41,
+    "measurement_rows": 126
+  },
+  "files": {
+    "A350-IO12-Scale.pdf": "23c9c16d0a94b466127360dbd74a134bccc24a7cc725581357db9b3e7ac0b8dd",
+    "A350-IO12-Wire.pdf": "56e5b199115688c334c363ffa357b47cf0be5d8ebf11d3f076d38d5c38659bd2",
+    "Bench/L01-A4.pdf": "4bb51b96960796b7c99498fb633b8576061749dfab0a2f1a0c59f0dce21a6fc2"
+  }
+}

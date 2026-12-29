@@ -1,0 +1,178 @@
+{
+  "scope": "Analytical DC envelopes for short bench key holds, nominal room temperature. No load or temperature data. No protection rating.",
+  "source": {
+    "hardware/FIO/Assembly/BOM.csv": "ccb32a7c926482c9dcc5f2d48ffdc970f47e8d4936a759904dd060892be61c66",
+    "hardware/S2/Assembly/BOM-Board.csv": "cf6771065d5327a72a944d40a7ae8f879a0d76721baf75c9d980e9c466747638",
+    "hardware/IO12/Assembly/Parts.csv": "564c3a5637fde103e24d569b031bc7612f083012b5f68d3350f7112e47861d6f",
+    "hardware/IO12/Wiring/Cores.csv": "7152a79728bf146cca989749ad6b7083d9054e35b4708d641ff2387c68c18810",
+    "hardware/FIO/Documents/Pin-Net.csv": "048c7a32a261e4d4d3edab0c55d0451f93f36e95fb8a6b20aa0d92c435e488d5",
+    "hardware/S2/Documents/Pads.csv": "31a19285efbf5bec2310d37677cdfe74a4e97a17ee97bf7908f491d51b6c3241",
+    "hardware/IO12/Documents/Pads.csv": "bf7c3fc31d07e5730f6a0ca97cfe6b145f1e96d3eff25fb2af95088cf366bba3"
+  },
+  "sources": {
+    "silver_key": "https://www.ckswitches.com/media/1456/ksa_ksl_mk2.pdf",
+    "return_opto": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/EL817-G.pdf",
+    "S2_opto": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/EL357N-G.pdf",
+    "CTR_note": "https://en.everlight.com/wp-content/uploads/2021/07/General-Purpose-Photo-Coupler-CTR-Measurement-and-Calculation-Ver1.0EN.pdf",
+    "load_resistor": "https://www.lcsc.com/product-detail/C2785667.html",
+    "PS06": "https://www.uni-royal.cn/images/upload/UniroyalCatalog2024.06.07.pdf#page=23",
+    "gate": "https://www.onsemi.com/download/data-sheet/pdf/fqp30n06l-d.pdf",
+    "FIO_input": "https://www.ti.com/lit/ds/symlink/sn74hcs165.pdf",
+    "S2_input": "https://www.st.com/resource/en/datasheet/stm32g474ve.pdf"
+  },
+  "assumptions": {
+    "external_V": [
+      22.8,
+      25.2
+    ],
+    "field_V": [
+      21.9,
+      25.2
+    ],
+    "test_V": [
+      21.849999999999998,
+      25.2
+    ],
+    "logic_V": [
+      3.135,
+      3.465
+    ],
+    "D33_drop_max_V": 0.8,
+    "D25_drop_max_V": 0.85,
+    "wiring_drop_allowance_V": 0.1,
+    "R_fraction": 0.01,
+    "indicator_V": [
+      1.6,
+      2.6
+    ],
+    "opto_V": [
+      0.9,
+      1.5
+    ],
+    "opto_on_Vce": [
+      0.1,
+      0.5
+    ],
+    "gate_steady_V": [
+      8,
+      12
+    ],
+    "fet_on_Vds": [
+      0,
+      0.25
+    ]
+  },
+  "endpoints_checked": 640,
+  "ranges": {
+    "upper_key_mA": [
+      4.926346,
+      5.986696
+    ],
+    "upper_opto_mA": [
+      4.603974,
+      5.797103
+    ],
+    "pilot_key_mA": [
+      4.914272,
+      5.986696
+    ],
+    "pilot_opto_mA": [
+      4.591899,
+      5.797103
+    ],
+    "load_voltage_V": [
+      21.65,
+      25.2
+    ],
+    "EL817_IF_mA": [
+      5.265527,
+      6.948271
+    ],
+    "shunt_mA": [
+      6.49565,
+      7.713499
+    ],
+    "IO12_load_mA": [
+      11.761176,
+      14.661769
+    ],
+    "S2_DI_IF_mA": [
+      3.248507,
+      4.040404
+    ],
+    "FIO_upper_sink_mA": [
+      0,
+      2.628519
+    ],
+    "S2_DI_sink_mA": [
+      0,
+      0.35
+    ],
+    "gate_feed_mA": [
+      1.368666,
+      2.540107
+    ],
+    "field_lamp_mA": [
+      1.061606,
+      1.324355
+    ],
+    "test_lamp_mA": [
+      1.058856,
+      1.324355
+    ]
+  },
+  "shunt": {
+    "MPN": "PS06W2F3301T5E",
+    "LCSC": "C2785667",
+    "rating_mW": 500,
+    "peak_fraction": 0.38876,
+    "positions": [
+      "R39",
+      "R46",
+      "R53",
+      "R60"
+    ]
+  },
+  "rail_upper_mA": {
+    "field_idle": 11.919192,
+    "field_upper": 17.905888,
+    "field_lower": 30.445423,
+    "test_idle": 1.324355,
+    "test_upper": 1.324355,
+    "test_lower": 11.351455,
+    "field_all_keys": 133.917685,
+    "test_all_keys": 41.432756
+  },
+  "per_part_upper_mW": {
+    "IO12_key_3k3": 13.541084,
+    "IO12_key_single_short_3k3": 194.380165,
+    "IO12_load_shunt_3k3": 194.380165,
+    "IO12_load_series_3k3": 157.725742,
+    "IO12_return_3k3": 13.877495,
+    "IO12_ready_18k": 31.25477,
+    "S2_DI_2k2": 36.27385,
+    "FIO_input_1k5": 54.298406,
+    "FIO_LED_shunt_4k7": 0.483559,
+    "FIO_gate_6k8_steady": 43.435829,
+    "FIO_gate_6k8_bound": 94.331551,
+    "FIO_gate_clamp_bound": 30.481283,
+    "EL817_CE_steady": 2.020202,
+    "EL817_CE_emitter_short": 97.190083,
+    "EL817_input": 10.422406
+  },
+  "effective_ctr_demand_pct": {
+    "FIO_upper": 57.092404,
+    "FIO_pilot": 55.317132,
+    "FIO_pilot_charge": 81.519983,
+    "IO12_return": 76.733143,
+    "S2_DI": 10.774181
+  },
+  "key_bank_full_rail_mA": 23.140496,
+  "switched_bound_VA": 0.58314,
+  "scope_limits": [
+    "Positive tolerance extremes are analytic estimates. Field and test totals exclude leakage and inrush.",
+    "FIO gate feed is conditional on a conducting opto, 8..12 V gate and clamp behaviour. Confirm Vgs and Vds.",
+    "200..400 percent rating for C bins on EL817-G and EL357N-G applies at 5 mA, VCE 5 V, 25 C. Measure transfer here.",
+    "No insulation proof, bench limits only. Do not intentionally short anything."
+  ]
+}

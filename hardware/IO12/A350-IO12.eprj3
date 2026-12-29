@@ -1,0 +1,72 @@
+{
+  "name": "A350-IO12",
+  "owner_uuid": "d58faeec778b43d38d7af997f43e9b5b",
+  "creator_uuid": "d58faeec778b43d38d7af997f43e9b5b",
+  "created_at": "2026-12-30 00:41:35",
+  "updated_at": "2026-12-30 00:41:36",
+  "modifier_uuid": "d58faeec778b43d38d7af997f43e9b5b",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "0d40df79f15c500a": {
+        "uuid": "0d40df79f15c500a",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "f727a164b7e4336b": {
+        "uuid": "f727a164b7e4336b",
+        "name": "IO12",
+        "board": "0d40df79f15c500a",
+        "source": "",
+        "version": "1798562495832",
+        "updateTime": 1798562495832
+      }
+    },
+    "sheets": {
+      "626a0018d9bc84f9": {
+        "uuid": "626a0018d9bc84f9",
+        "title": "Loopback",
+        "schematic_uuid": "f727a164b7e4336b",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798562495832",
+        "updateTime": 1798562495832
+      }
+    },
+    "pcbs": {
+      "1bf5cf030ccef287": {
+        "uuid": "1bf5cf030ccef287",
+        "title": "PCB1",
+        "board": "0d40df79f15c500a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798562532696",
+        "updateTime": 1798562532696
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "d58faeec778b43d38d7af997f43e9b5b"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

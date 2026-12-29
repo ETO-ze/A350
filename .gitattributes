@@ -20,6 +20,12 @@ wiring/Wrist/Gauges/Beds/*.json text eol=lf
 hardware/Flip99/Frame/*.dxf whitespace=cr-at-eol
 hardware/Flip99/**/*.json text eol=lf
 hardware/Flip99/00-Start.txt text eol=lf
+hardware/IO12/**/*.json text eol=lf
+hardware/IO12/Documents/Checks.json -text !eol
+hardware/IO12/Fabrication/*.ipc -diff
+hardware/IO12/Bench/DXF/*.dxf whitespace=cr-at-eol
+hardware/IO12/00-Start.txt text eol=lf
+*.j7 binary
 *.glb binary
 *.html -diff
 *.eprj3 -text

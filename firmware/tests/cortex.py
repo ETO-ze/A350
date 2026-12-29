@@ -20,10 +20,14 @@ CAN=[0x40006400,0x40006800];RAMCAN=0x4000a400
 GP=[0x48000000+i*1024 for i in range(6)]
 A,B,C,D,E,F=GP
 
-def run(image,tag,case,*,trace=None):
+def run(image,tag,case,*,trace=None,io12=None):
     active=bool(tag)
     logger=trace is not None
     assert not(active and logger)
+    if io12 is not None:
+        # Passive jig, one set of dry contact states per 40 ms status period.
+        assert not active and not logger and case=='io12' and 3<=len(io12)<=512
+        assert all(0<=i<=255 and 0<=j<=15 for i,j in io12)
     blob=image.read_bytes()
     sp,reset,trap=struct.unpack_from("<3I",blob)
     assert sp==RAM+65536 and reset&1 and trap&1
@@ -63,6 +67,16 @@ def run(image,tag,case,*,trace=None):
     shift=0;echoes=[];phase=0;ng=0;stops=0;can_frames=0
     lead=0;seq=0;cookie=350001;outputs=set();last=0;ack_count=0
     nodes=[Motor(a)for a in range(6)]
+    observed=bytearray()
+    def stimulus():
+        nonlocal actual
+        actual,returns=io12[len(reports)]
+        # Active-low EL357N outputs are independent inputs at PC13,PC14,PC15 and PD4.
+        for k,(port,pin)in enumerate(((C,13),(C,14),(C,15),(D,4))):
+            mask=1<<pin
+            inmap[port]=(inmap[port]&~mask)|(0 if returns>>k&1 else mask)
+            wr(port+16,inmap[port]|gpio[port])
+    if io12 is not None:stimulus()
     def feed(b):
         # Interrupt reception itself is checked separately below. Each binary
         # request is deposited into the real ring at a packet boundary.
@@ -76,6 +90,13 @@ def run(image,tag,case,*,trace=None):
         assert r.tag==tag and r.tick>last,(r,last)
         last=r.tick
         reports.append(r)
+        if io12 is not None:
+            assert (r.fio,r.di)==io12[len(reports)-1]
+            assert r.mode==Mode.BENCH and r.flags==3 and not r.outputs and not r.error
+            observed.extend(tx)
+            if len(reports)==len(io12):m.emu_stop()
+            else:stimulus()
+            return
         if not active:
             if len(reports)==1:
                 feed(request(Op.PHOTO,350,0,3))
@@ -174,12 +195,15 @@ def run(image,tag,case,*,trace=None):
     for a,z in [(TIM,0x4000b400),(A,F+1023)]:
         m.hook_add(UC_HOOK_MEM_WRITE,write,begin=a,end=z)
         m.hook_add(UC_HOOK_MEM_READ,read,begin=a,end=z)
-    m.emu_start(reset,0,count=18000000,timeout=60000000)
+    m.emu_start(reset,0,count=300000000 if io12 is not None else 18000000,
+                timeout=240000000 if io12 is not None else 60000000)
     if len(reports)<3:raise AssertionError((case,len(reports),hex(m.reg_read(UC_ARM_REG_PC)),now,tx[:12]))
     r=reports[-1]
     if logger:
         assert outputs=={0}and not can_frames and rd(UART)==9
         assert not rd(0xe000e104)&(1<<6)
+    elif io12 is not None:
+        assert len(reports)==len(io12) and outputs=={0} and not can_frames and not table[CAN[0]] and not table[CAN[1]]
     elif not active:
         if case=="hse":assert r.fault=="CLOCK",r
         else:
@@ -198,6 +222,12 @@ def run(image,tag,case,*,trace=None):
     assert echoes[:3]==[165,90,165],echoes[:4]
     assert countdog>=10
     assert rd(UART+12)==139
+    if io12 is not None:
+        assert len(observed)==len(io12)*72 and len(echoes)==len(io12)*4
+        assert all(q==[165,90][i%2] for i,q in enumerate(echoes))
+        return dict(case=case,packets=len(reports),feed_count=countdog,frame_tx=[allmsgs[b]for b in CAN],
+            fifo_acked=ack_count,do_values=sorted(outputs),shift_reads=len(echoes),
+            injected_commands=0),bytes(observed)
     if logger:
         return dict(case=case,packets=len(reports),feed_count=countdog,frame_tx=[allmsgs[b]for b in CAN],
             fifo_acked=ack_count,do_values=sorted(outputs),uart_rx=False,actuation_symbols=False),b"".join(reports)

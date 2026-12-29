@@ -1,5 +1,7 @@
 # Blender 工程
 
+[IO12 三板台架](A350-IO12.blend) · [56 秒动画](../simulation/A350-IO12.mp4) · [装配与信号](../hardware/IO12/) · [生成](io12_scene.py) · [逐帧检查](io12_verify.py)。第 901 至 1275 帧对应随包的 375 条虚拟串口记录。选中元件可查看 MPN、1 脚网络和装配提示。`SIM` 显示按键、FIO 与 DI。场景用简化包络，实际尺寸查[加工件 STEP](../hardware/IO12/Bench/STEP/)。
+
 [Drive 整站分拣](../simulation/A350-Drive.mp4) · [Beam 离机装料与称量](../simulation/A350-Beam.mp4) · [字幕与逐帧数据](../simulation/)
 
 **腕部装配与定位架**　[A350-J45.blend](A350-J45.blend) 有 21 个镜头和 1,225 帧。第 436 帧开始送入末轴，第 721 帧抽金色垫片，第 776 帧开始降柱，第 886 帧的 N4 从另一侧退出。模型按 [J45 合装册](../assembly/Drive/Jig45/) 的名义尺寸，图中省略独立支承。对应 [49 秒影片](../simulation/A350-J45.mp4)。
