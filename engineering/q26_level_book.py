@@ -23,7 +23,7 @@ CAT='https://www.ia.omron.com/data_pdf/cat/e2b_d116-e1_1_6_csm1012652.pdf?id=320
 
 def page(q,n,title,desc):
     q.begin('Q26    /    '+SEC[n-1],title,desc,
-        '单位 mm    /    试制参考    /    装拆量具前隔离能源，独立支承    /    不用于带压或带载操作','N.1')
+        '单位 mm    /    试制参考    /    装拆量具前隔离能源，独立支承    /    不用于带压或带载操作','Z.1')
     assert q.num==n
     for j,label in enumerate(SEC,1):
         x=13+49.25*(j-1)
@@ -46,8 +46,8 @@ def name(q,x,y,s,c=BK,w=100):
 
 
 def desk(q):
-    page(q,1,'Q26N    两座共用的检测头调高桥','选配工位件，做一件。从两支 D02 的座肩量到 D04 端面，工具、腕部和工件均移开。零件外形与孔位由 STEP 投影。')
-    m=View(q,'Q26N','T',147,122,2.,True,catalog).ext(True,True,12,10)
+    page(q,1,'Q26Z    两座共用的检测头调高桥','选配工位件，做一件。从两支 D02 的座肩量到 D04 端面，工具、腕部和工件均移开。零件外形与孔位由 STEP 投影。')
+    m=View(q,'Q26Z','T',147,122,2.,True,catalog).ext(True,True,12,10)
     assert max(abs(m.dims-[114.,68.]))<.001
     for u in (-46.,46.):
         x,y=m.xy((u,0.))
@@ -64,10 +64,10 @@ def desk(q):
     name(q,70,137,'B    左圆孔    Ø5.50',V,76)
     name(q,171,137,'C    右长孔    7.50 × 5.50',V,86)
     q.text(147,185,'俯视    2∶1      +Y 朝测孔一侧     原点位于 B、C 中间',9.65,T,'Cn','C',154)
-    View(q,'Q26N','F',147,219.,2.,True,catalog).ext(None,True,12.,fy='10.00 ±0.02')
+    View(q,'Q26Z','F',147,219.,2.,True,catalog).ext(None,True,12.,fy='10.00 ±0.02')
     q.line(30,229,261,229,V,.68)
     q.text(30,238,'基准 A    /    贴两支 D02 的底面。上、下端面研平，标记仅做在侧面。',10.4,V,'Bold')
-    q.text(30,250,'加工采用 Q26N.step 及本页。DXF 以 mm 给出五条闭合轮廓，禁止按图面放大倍数加工。',9.9,T)
+    q.text(30,250,'加工采用 Q26Z.step 及本页。DXF 以 mm 给出五条闭合轮廓，禁止按图面放大倍数加工。',9.9,T)
     q.tbl(277,39,[19,21,19,71],['特征','X','Y','成品通孔'],[
         ('L','−46','24','Ø5.00  +0.10 / 0'),
         ('R','+46','24','Ø5.00  +0.10 / 0'),
@@ -126,7 +126,7 @@ def bridge_section(q):
     def b(a,j,d,t,c,label=''):block(q,x(a),z(j+t),d*s,t*s,c,label)
     # Local broken plate on both edges.
     b(-9.5,0,6.75,10.,PALE)
-    b(2.75,0,18.75,10.,PALE,'Q26N')
+    b(2.75,0,18.75,10.,PALE,'Q26Z')
     b(26.5,0,7.5,10.,PALE)
     b(-9.5,-22.,19.5,22.,STEEL,'D02')
     q.lines([(x(-2.5),y0),(x(-2.5),z(3.5)),(x(-1.15),z(6.5)),(x(1.15),z(6.5)),(x(2.5),z(3.5)),(x(2.5),y0)],BK,.2,True,STEEL)
@@ -332,7 +332,7 @@ def faults(q):
     q.tbl(13,39,[20,52,39,111,172],['步骤','动作','故障','注入情况','静止后的排查方向'],
        [(lookup[k]['step'],lookup[k]['action'],lookup[k]['fault'],msg,fix)for k,msg,fix in cases],h=11.75,size=10.4,em=(2,))
     note(q,13,187,128,71,'01    文件坐标',
-       '零件、试装与调高记录在 Level 目录。只加工 Q26N、Q26R7 和 Q26R9，装配 STEP 中的量杆和齿垫只作空间校验。N 与 R 系列仅用于这套调高方案，单独备料一次，不并入整机。',V,SEA)
+       '零件、试装与调高记录在 Level 目录。只加工 Q26Z、Q26R7 和 Q26R9，装配 STEP 中的量杆和齿垫只作空间校验。Z 与 R 系列仅用于这套调高方案，单独备料一次，不并入整机。',V,SEA)
     note(q,146,187,128,71,'02    离线回放',
        'Control/ModelEdges.csv 为模型边沿，Injected.csv 为异常和控制器响应。Tests.json 记录主机与合成图像测试。真实波形和试验记录应另存。模型用 10 ms 采样，不能替代实物测量。')
     note(q,279,187,128,71,'03    数据来源    /    点击查看',
@@ -352,7 +352,7 @@ def main():
         for p in doc:
             assert len({a['page']for a in p.get_links()if 'page'in a})==8
         text=' '.join(p.get_text()for p in doc)
-        assert all(key in text for key in ('Q26N','Q26R7','Q26R9','1.60','51','10.00','HT','K8','KX'))
+        assert all(key in text for key in ('Q26Z','Q26R7','Q26R9','1.60','51','10.00','HT','K8','KX'))
     all_files=[PDF,*OUT.glob('*.step'),*OUT.glob('*.dxf'),OUT/'Tests.json',OUT/'Fit.json',OUT/'Record.csv',
                C/'ModelEdges.csv',C/'Tests.json',C/'Injected.csv']
     report=dict(book=PDF.name,pages=8,links=66,sha256={p.relative_to(PATH).as_posix():sha(p)for p in all_files})

@@ -26,7 +26,7 @@ NOSE=-46.
 THK=10.
 PIN=2.75
 UPPER=1.30
-COLORS={'Q26N':'B1C2CE','Q26R7':'138496','Q26R9':'E39135'}
+COLORS={'Q26Z':'B1C2CE','Q26R7':'138496','Q26R9':'E39135'}
 
 
 def bridge():
@@ -96,7 +96,7 @@ def audit_coarse(k,parts,window,probe,thin):
 def run():
     silent()
     OUT.mkdir(exist_ok=True,parents=True)
-    raw={'Q26N':bridge(),'Q26R7':strip(.70),'Q26R9':strip(.90)}
+    raw={'Q26Z':bridge(),'Q26R7':strip(.70),'Q26R9':strip(.90)}
     parts=[];cad=[];cuts=[];checks=[];fit=[];screens=[]
     cards=[
         ('检测头调高桥','7075-T6','CNC + 精磨',2.81,
@@ -110,7 +110,7 @@ def run():
         cad.append(export_step([(code,s,COLORS[code])],OUT/(code+'.step'),adaptive=True))
         sh=shapes[code]=read_step(OUT/(code+'.step'))
         assert abs(common(s,sh)-v)<.0001
-        cuts.append(profile(code,sh,h,5 if code=='Q26N'else 2))
+        cuts.append(profile(code,sh,h,5 if code=='Q26Z'else 2))
         parts.append([code,label,1,stock,process,*np.ptp(bbox(s),axis=0).round(5),round(v*rho/1000.,4),note])
     for k,sg in [('T1',-1.),('T2',1.)]:
         load=model(k)
@@ -119,7 +119,7 @@ def run():
         assert abs(datum-FACE)<1.e-5
         sx=x+sg*46.
         cx=y-10.
-        foot=move(shapes['Q26N'],offset(x,cx,datum))
+        foot=move(shapes['Q26Z'],offset(x,cx,datum))
         actual={n:s for n,(g,code,s)in load.items()}
         seat_only={n:s for n,(g,code,s)in load.items()if g=='rack'}
         assert len(seat_only)==15
@@ -160,7 +160,7 @@ def run():
         probe_clear=pair('probe','guide',foot,'probe',m)
         assert probe_clear>.99
         for n,s in seat_only.items():
-            g=pair('bridge','Q26N',foot,n,s)
+            g=pair('bridge','Q26Z',foot,n,s)
             pr=pair('probe','probe',m,n,s)
             if n==sense:assert abs(g-1.3)<1.e-6 and pr<1.e-6
             elif n.startswith(k+'-pin'):assert g<1.e-6
@@ -170,7 +170,7 @@ def run():
         screens+=audit_coarse(k,set(load),window,bbox(m),np.array([[sx-10.5,NOSE-5.5,120.49],[sx+10.5,NOSE+149.,121.21]]))
         cmap={'D01':'424F5E','D02':'B6BDC6','D03':'8C9CAC','D04':'2D4651','D04N':'BB9561'}
         viz=[(name,s,cmap.get(load[name][1],'A4A4AB')if name in load else'CA8040')for name,s in seat_only.items()]
-        viz.extend([('Q26N',foot,COLORS['Q26N']),('Probe-limit',m,'B32634')])
+        viz.extend([('Q26Z',foot,COLORS['Q26Z']),('Probe-limit',m,'B32634')])
         cad.append(export_step(viz,OUT/(k+'-Height.step'),adaptive=True))
         # Envelop the whole insertion of the thin strip from +Y (local +v).
         # Includes 0.5 mm lateral shift and +0.02 mm thickness error at

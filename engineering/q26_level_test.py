@@ -1,4 +1,4 @@
-"""Transient Q26N cases. No filled report kept."""
+"""Transient Q26Z cases. No filled report kept."""
 import csv,json
 from copy import deepcopy
 from pathlib import Path
@@ -25,7 +25,7 @@ def raw():
 def run():
     sample=raw();idx={r[0]:i for i,r in enumerate(sample)}
     assert len(idx)==34
-    with TemporaryDirectory(prefix='cold-Q26N')as dir:
+    with TemporaryDirectory(prefix='cold-Q26Z')as dir:
         p=Path(dir)/'record.csv'
         to=Path(dir)/'gap.csv'
         n.save(p,sample)

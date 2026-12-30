@@ -222,7 +222,7 @@ def run():
     OUT.mkdir(exist_ok=True,parents=True)
     c=Stock().make()
     for name,rows in [('Variants',c.live),('Delta',c.changes),('Bags',c.bags),('Places',c.places)]:out(OUT/(name+'.csv'),rows)
-    report=dict(revision='Q26.1',scope='C6 carrier only. Hardware boards S2 + FIO1 + YT1. Excludes diagnostic boards and the optional Q26N/Q26R height tools.',
+    report=dict(revision='Q26.1',scope='C6 carrier only. Hardware boards S2 + FIO1 + YT1. Excludes diagnostic boards and the optional Q26Z/Q26R height tools.',
                 active={m:sum(bool(r[m])for r in c.live)for m in SELECTIONS},
                 bags={m:sum(bool(r[m])for r in c.bags)for m in SELECTIONS},
                 pieces={m:sum(r[m]for r in c.bags)for m in SELECTIONS},

@@ -48,7 +48,28 @@ def tracked():
     return set(paths)
 
 
+def check_designations():
+    from a350 import level26
+    families={}
+    for part_list in ('Installation','Gauge/Parts','Level/Parts','Low/Parts'):
+        for r in read(Q+part_list+'.csv'):
+            k=r.get('part',r.get('code'))
+            if not k.startswith('Q26'):continue
+            signature=(r['description'],r.get('material',r.get('stock')),part_list)
+            require(families.setdefault(k,signature)==signature,'duplicate item',k)
+    expected={'Q26'+k for k in 'A B C D E F G H J K L M N P R7 R9 S U V Z'.split()}
+    require(set(families)==expected and 'M2' in families['Q26N'][0]and
+            families['Q26Z'][2]=='Level/Parts','bridge, nut, or part count')
+    with (R/Q/'Level/Record.csv').open(encoding='utf-8-sig',newline='')as f:
+        require(list(csv.reader(f))==[list(level26.HEAD),*(list(k)for k in level26.form())],
+                'Level/Record.csv is from a different revision or includes measurements')
+    require(level26.tag()==json.loads((R/Q/'Level/Tests.json').read_bytes())['template'],'test form')
+    for n in ('step','dxf'):
+        require(not(R/Q/'Level'/('Q26N.'+n)).exists(),'retired drawing '+n)
+
+
 def check_inputs(paths):
+    check_designations()
     d=read('procurement/Q26/Variants.csv')
     refs={r['依据']for r in d}
     require(len(d)==len(set(r['SKU']for r in d))==495 and refs<=paths,'BOM',refs-paths)
@@ -89,7 +110,7 @@ def pick(kind,allpaths,refs):
     field={'a350/'+s+'.py'for s in MODULES}
     field.update(Q+s for s in ('Offline.md','A350-Q26.pdf','A350-Q26-Scale.pdf','Low/Layout/A350-Q26-P0.pdf',
         'Low/Layout/Marks.csv','Low/Layout/Planes.csv','Low/Layout/Radius.csv','Gauge/Probe.csv','Gauge/Record.csv',
-        'Gauge/Q26J.step','Gauge/Q26V.step','Level/A350-Q26-Level.pdf','Level/Q26N.step',
+        'Gauge/Q26J.step','Gauge/Q26V.step','Level/A350-Q26-Level.pdf','Level/Q26Z.step',
         'Level/Q26R7.step','Level/Q26R9.step','RFQ/Stations.csv','RFQ/Return.csv','RFQ/Stroke.csv',
         'RFQ/A350-Q26-RFQ.pdf'))
     field.update(Q+'STEP/Q26'+n+'.step'for n in 'ABCDE')
@@ -151,7 +172,7 @@ def start(kind,refs):
 | 电路 | [S2](hardware/S2/RoboBridge-G4-S2.eprj3) · [FIO1](hardware/FIO/A350-FIO1.eprj3) · [YT1](hardware/YT1/A350-YT1.eprj3) |
 | 软件 | [控制器](firmware/README.md) · [视觉和示教](vision/README.md) · [回放]({Q}Control/README.md) |
 
-装配按 36 页图册为准。选择一款肩部。当前配套 495 个物料键的 {len(refs)} 个不同依据文件均在包内。Shop 包需再解压，按 Parts、Holes 与单件图取料。Picking 文件按工位和共享工装区分。Q26N 是独立选件。
+装配按 36 页图册为准。选择一款肩部。当前配套 495 个物料键的 {len(refs)} 个不同依据文件均在包内。Shop 包需再解压，按 Parts、Holes 与单件图取料。Picking 文件按工位和共享工装区分。Q26Z 是独立选件。
 原版基础图保留机架、柜体、关节和电气拓扑，旧版 Q1-C、工具盘环套、端标、换具、左座螺钉和 P0 路线一律按现行 Q26 图更换。
 """
         if kind==WB:

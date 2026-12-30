@@ -1,6 +1,6 @@
 {
   "revision": "Q26.1",
-  "scope": "C6 carrier only. Hardware boards S2 + FIO1 + YT1. Excludes diagnostic boards and the optional Q26N/Q26R height tools.",
+  "scope": "C6 carrier only. Hardware boards S2 + FIO1 + YT1. Excludes diagnostic boards and the optional Q26Z/Q26R height tools.",
   "active": {
     "Drive": 471,
     "S48": 485,

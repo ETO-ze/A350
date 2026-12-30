@@ -1,4 +1,4 @@
-"""Blank forms and paired height measurements for the Q26N bridge.
+"""Blank forms and paired height measurements for the Q26Z bridge.
 Cold fixture only. Does not open any serial, camera, CAN or network path.
 """
 from __future__ import annotations
@@ -8,14 +8,14 @@ from pathlib import Path
 from . import fit26
 
 BASE=fit26.BASE/'Level'
-FORMAT='Q26N-1'
+FORMAT='Q26Z-1'
 SCOPE='只核静态调高和试配尺寸。接合后还要核抬升、实际感应和断电顺序。工具锁定、带载和上机另验。'
 HEAD=fit26.HEAD
 
 
 def tag():
     h=hashlib.sha256((FORMAT+' '+fit26.identity()).encode('ascii'))
-    for p in [BASE/'Q26N.step',BASE/'Q26R7.step',BASE/'Q26R9.step',fit26.BASE/'STEP/Q26E.step']:
+    for p in [BASE/'Q26Z.step',BASE/'Q26R7.step',BASE/'Q26R9.step',fit26.BASE/'STEP/Q26E.step']:
         h.update(p.read_bytes().replace(b'\r\n',b'\n').split(b'\nDATA;\n',1)[-1])
     return h.hexdigest()[:18]
 
@@ -27,9 +27,9 @@ def form():
     yield row('REF','量具和标定记录编号','校准有效','文本')
     for k,side in [('T1','左'),('T2','右')]:
         def r(name,text,x='',unit='mm'):return row(k+'.'+name,side+'座  '+text,x,unit)
-        yield r('H','N 在测孔处的标定厚度','10.00')
+        yield r('H','Z 在测孔处的标定厚度','10.00')
         for j in (1,2,3):
-            yield r('D'+str(j),'N 顶到检测头，独立落座 '+str(j),'11.30')
+            yield r('D'+str(j),'Z 顶到检测头，独立落座 '+str(j),'11.30')
             yield r('P'+str(j),'钢靶相对接触面的向下突出，复测 '+str(j),'0.40')
         yield r('U','对 D−H−P 合并绝对误差的保守上界，含就位、倾斜等','>0')
         yield r('A','靶中心到横向最近遮挡或边缘的最小距离','5.10')
@@ -123,16 +123,16 @@ def copy_gaps(d,dest):
     for r in rows:
         if r[0]in bounds:
             r[4]=bounds[r[0]]
-            r[5]='Q26N '+d['record_id']+'  复核配对号'
+            r[5]='Q26Z '+d['record_id']+'  复核配对号'
     assert sum(bool(row[4])for row in rows)==4
     save(dest,rows)
 
 
 def command(cmd):
-    p=cmd.add_parser('level-q26',help='用 Q26N 离线核算左右两只 D04 的静距和钢靶余量')
+    p=cmd.add_parser('level-q26',help='用 Q26Z 离线核算左右两只 D04 的静距和钢靶余量')
     g=p.add_mutually_exclusive_group()
     g.add_argument('--blank',type=Path,help='生成新调高记录')
-    g.add_argument('--read',type=Path,help='读取已填的 Q26N CSV')
+    g.add_argument('--read',type=Path,help='读取已填的 Q26Z CSV')
     p.add_argument('--to-fit',type=Path,help='仅将 4 个静距边界写入一份新的 fit-q26 空表')
     p.add_argument('--json',action='store_true')
 
@@ -153,7 +153,7 @@ def run(a):
         print(str(e));return 2
     if a.json:print(json.dumps(fit26.numbers(d),indent=2,ensure_ascii=False,allow_nan=False))
     else:
-        print('Q26N',d['status'],d['template'])
+        print('Q26Z',d['status'],d['template'])
         if 'record_id'in d:print('记录摘要',d['record_id'])
         for key,v in d.get('tools',{}).items():
             print(key,'静距上下界 mm',*[format(q,'f')for q in v['gap_mm']],
