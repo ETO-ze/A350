@@ -72,6 +72,7 @@ python -m a350 demo --fixture C6
 | --- | --- |
 | [总装回读](Station/Drive.json) · [S48](Station/S48.json) | 两个 STEP 都按子件读回名称、实体数、体积和包络。[Drive](Station/Drive-Fit.json) 和 [S48](Station/S48-Fit.json) 的静态检查限所示姿态及 Q26 相关几何 |
 | [运动包络](Motion.json) · [线束](Station/WireMotion.json) · [助力件](Station/ShoulderMotion.json) | 六条计算轨迹共 78,702 个姿态。刚性件最近样点约 4.39 mm。另核约 1,700 万组线束关系。离散姿态、曲线包络与理想装配不能覆盖柔性回弹、磨损、所有公差或现场障碍 |
+| [底座净空图](Station/Clearance/A350-Q26-Clearance.pdf) · [整段边界](Station/Clearance/) | C6 竖直姿态，按 96 个带工具程序段核 124 个工具件与 32 个固定底座件。含视觉修正的理想几何下界约 3.54 mm。未计实机跟随、变形或制动，限本表所列机座组合 |
 | [载荷估算](Loads.json) · [106 个工况](Shoulder.csv) | T1 模型约 601.3 g，T2 约 472.7 g。R350 满盒计算中肩轴峰值约 13.18 N·m。S48 假设工作时约 7.72 N·m，失去两侧助力时约 13.22 N·m。不能靠气弹簧实现安全制动 |
 | [夹持](Grip300.csv) · [快换载荷](QC300.csv) | 为规定 C6 装料组合和轨迹的估算，真实钩口捕获、重心偏移、重复定位、气源损失和热稳态都待测 |
 | [散件检查](Gauge/Tests.json) · [控制回放](Control/Tests.json) | 仅对合成数据、离线几何和虚拟输入作判断。没有真实载荷或零件通过验收 |

@@ -108,7 +108,7 @@ def check_inputs(paths):
 def pick(kind,allpaths,refs):
     if kind==PROJECT:return allpaths
     field={'a350/'+s+'.py'for s in MODULES}
-    field.update(Q+s for s in ('Offline.md','A350-Q26.pdf','A350-Q26-Scale.pdf','Low/Layout/A350-Q26-P0.pdf',
+    field.update(Q+s for s in ('Offline.md','A350-Q26.pdf','A350-Q26-Scale.pdf','Low/Layout/A350-Q26-P0.pdf','Station/Clearance/A350-Q26-Clearance.pdf',
         'Low/Layout/Marks.csv','Low/Layout/Planes.csv','Low/Layout/Radius.csv','Gauge/Probe.csv','Gauge/Record.csv',
         'Gauge/Q26J.step','Gauge/Q26V.step','Level/A350-Q26-Level.pdf','Level/Q26Z.step',
         'Level/Q26R7.step','Level/Q26R9.step','RFQ/Stations.csv','RFQ/Return.csv','RFQ/Stroke.csv',
@@ -158,7 +158,7 @@ def start(kind,refs):
 | --- | --- |
 | 配线 | [34 页配线册]({Q}Build/A350-Q26-Wires.pdf) · [双端标识]({Q}Build/A350-Q26-Tags.pdf) · [工具端](hardware/YT1/Wiring/A350-YT1.pdf) |
 | 采购 | [备料表](procurement/Q26/A350-Q26.xlsx) · [供方回件]({Q}RFQ/Return.csv) · [5 页配合图]({Q}RFQ/A350-Q26-RFQ.pdf) |
-| 首件 | [纸样]({Q}A350-Q26-Scale.pdf) · [低位走线]({Q}Low/Layout/A350-Q26-P0.pdf) · [调高图]({Q}Level/A350-Q26-Level.pdf) · [测量底表]({Q}Gauge/Record.csv) |
+| 首件 | [纸样]({Q}A350-Q26-Scale.pdf) · [低位走线]({Q}Low/Layout/A350-Q26-P0.pdf) · [底座净空]({Q}Station/Clearance/A350-Q26-Clearance.pdf) · [调高图]({Q}Level/A350-Q26-Level.pdf) · [测量底表]({Q}Gauge/Record.csv) |
 """
     if kind==FIELD:
         intro+="""

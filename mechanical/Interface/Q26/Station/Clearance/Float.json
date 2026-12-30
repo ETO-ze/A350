@@ -1,0 +1,32 @@
+{
+  "scope": "C host math only, 13 phases per stage including both sides of 0.5. No time model, servo quantization, flex, actual joint, tool presence, STEP tolerance or machine authorization.",
+  "frame": "J5",
+  "cases": 327,
+  "recipes": 3,
+  "samples": 198380,
+  "wrist": 136032,
+  "phases": [
+    0.0,
+    0.0125,
+    0.085,
+    0.2,
+    0.375,
+    0.499999,
+    0.5,
+    0.500001,
+    0.625,
+    0.8,
+    0.915,
+    0.9875,
+    1.0
+  ],
+  "rho_bound_mm": 301,
+  "translation_max_mm": 0.00013613884467604369,
+  "angle_sum_max_deg": 1.5240112304687498e-05,
+  "indicator_worst_mm": 0.00019325358979055168,
+  "attached_worst_mm": 0.00019325358979055168,
+  "screen_debit_mm": 0.005,
+  "binary_source_sha256": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734",
+  "files_sent": 0,
+  "motion": false
+}

@@ -1,0 +1,49 @@
+{
+  "reference": "Q26.1 / C6 vertical attitude, J5 wrist centre",
+  "tool_instances": 124,
+  "fixed_instances": 32,
+  "directed_separations": 15872,
+  "segments": 96,
+  "programs": 3,
+  "studio_attached_ticks": {
+    "T1-DOCK": 881,
+    "T1-HIGH": 869,
+    "T1-PICK": 753,
+    "T1-DROP": 684,
+    "T2-DOCK": 881,
+    "T2-HIGH": 888,
+    "T2-PICK": 844,
+    "T2-DROP": 727
+  },
+  "code_limits": {
+    "pick_xy_mm": 0.75,
+    "yaw_deg": 0.8,
+    "drop_xy_mm": 0.4
+  },
+  "screen_lower_mm": 3.54352,
+  "closest": [
+    "T1",
+    "PICK",
+    "Q26H",
+    "B03",
+    "(9Y+Z)/sqrt82"
+  ],
+  "numerical_debit_mm": 0.005,
+  "scope": "Ideal vertical path. Includes closed-to-open finger offsets and the independent outer XY and yaw limits. Base items only. No carried work, flexible routing outside the indexed parts, arm, station environment, timing errors, manufacturing tolerances, tracking errors, R350, load or safety verification. Optional tilt values debit 2*r*sin(angle/2) about J5 for comparison only.",
+  "file_sha256": {
+    "firmware/Recipe.csv": "ad3617bdb3a921f04eba3db04efb13bef9875212c7829af8e65442d6658360f1",
+    "firmware/robot.c": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734",
+    "a350/recipe.py": "993ce4ac86b9003c71e8235cd8705b9d1a52156666b2dbc50722171848449348",
+    "a350/spec.py": "002a36ba38b0fd2dd553bbc3748a3cb682dbcbd6c0a705ab876344d99e85a0c9",
+    "a350/job.py": "ed4e162b29652d87ee5f1db89970f53a42bff1d954b88ba4db73cc5b2f080221",
+    "engineering/q26_tail.py": "b9e8f1f6db268393edefded2a4ebd1dd90cff4095547c9a90eed80e8b9f856ee",
+    "engineering/q26_clearance.py": "377b9cdab0a6f359c5eec93d0244bdb90bf7be1521be6864b7b3d19061534dc4",
+    "mechanical/Interface/Q26/Motion.json": "7ca820a5ae96d927f9441df88a254ea4ac24b28b7ee103746c3265cb906e1b81",
+    "mechanical/Interface/Q26/Station/Drive-Index.csv": "9a6dcf0112648f3063514091b29d2cd8e28c3c0aac13ffddcf6e999bda00ace2",
+    "mechanical/Interface/Q26/Station/S48-Index.csv": "0a000cc5211b76d58255ca283f0018e0eeadf759b1795a5ed4d240b358b5e80e",
+    "mechanical/Interface/Q26/Fit/Index.csv": "43fe1d78908bec9a9a0f1bd3f375042bdda10bb58bd780ecfb5aeb96968a4c71",
+    "mechanical/Interface/Q26/Fit/T1-seated.step": "772e669639058695e0be527e4320704a038a4ecdfbd8ba12909ee2ae352a4d86",
+    "mechanical/Interface/Q26/Fit/T2-seated.step": "4c9eaa487f2f2b6cd2a0c27a0c89c47bae52fe30b35e90c3d7bb6e4d6f93daa9",
+    "simulation/data/cycle.csv": "23d2b1fd4e9eb6dfcf69c8fbb312fdd331721ceb876d2a840692810d083b82f7"
+  }
+}

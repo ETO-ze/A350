@@ -12,7 +12,7 @@ A350 在一张工作台上完成两种搬运。相机从上方定位工件，机
 
 | 设计目标 | 适用条件 |
 | --- | --- |
-| 工作半径 350 mm | 腕部竖直，在可达高度和给定姿态下的水平距离。具体工位见[运动计算](mechanical/Interface/Q26/Motion.json) |
+| 工作半径 350 mm | 腕部竖直，在可达高度和给定姿态下的水平距离。具体工位见[运动计算](mechanical/Interface/Q26/Motion.json)和[底座净空图](mechanical/Interface/Q26/Station/Clearance/A350-Q26-Clearance.pdf) |
 | T1 夹取净载 300 g | 六槽盒按规定装料，连盒约 402.3 g。另计工具和腕部质量。[载荷计算](mechanical/Interface/Q26/Loads.json) |
 | T2 双吸取 60 g | 目标是轻薄平整试片。漏气、表面粗糙度、误吸和断气保持待实测 |
 | 台面 1200 × 960 mm | 整站模型最大约 1200 × 968 × 1810 mm。另留护栏、管路和维修空间 |
