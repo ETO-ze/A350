@@ -208,14 +208,14 @@ def main(argv=None):
     elif k=='fit-loom':
         from . import wristfit
         if a.blank:
-            content=json.dumps(wristfit.form(trunk=a.trunk),indent=2,ensure_ascii=False)+'\n'
+            content=json.dumps(wristfit.form(trunk=a.trunk,q26=a.q26),indent=2,ensure_ascii=False)+'\n'
             a.blank.parent.mkdir(parents=True,exist_ok=True)
             with a.blank.open('x',encoding='utf8',newline='\n')as f:f.write(content)
             dump(dict(created=str(a.blank),status='blank'))
             return 0
         data=wristfit.load(a.batch) if a.batch else None
         if a.batch and data is None:raise ValueError('缺少样件数据')
-        d=wristfit.screen(data,trunk=a.trunk)
+        d=wristfit.screen(data,trunk=a.trunk,q26=a.q26)
         dump(d)
         return 2 if d['status']=='hold' else 0
     elif k=='pin':

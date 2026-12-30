@@ -4,7 +4,7 @@
 
 ## 先选要看的图纸
 
-[装配顺序与尺寸](A350-Q26.pdf)　·　[实尺纸样](A350-Q26-Scale.pdf)　·　[快换询价图](RFQ/A350-Q26-RFQ.pdf)　·　[检测头调高](Level/A350-Q26-Level.pdf)
+[装配顺序与尺寸](A350-Q26.pdf)　·　[实尺纸样](A350-Q26-Scale.pdf)　·　[低位主束打点](Low/Layout/A350-Q26-P0.pdf)　·　[快换询价图](RFQ/A350-Q26-RFQ.pdf)　·　[检测头调高](Level/A350-Q26-Level.pdf)
 
 [带跳转的配线册](Build/A350-Q26-Wires.pdf)　·　[双端线标](Build/A350-Q26-Tags.pdf)　·　[夹爪端接](../../../hardware/YT1/Wiring/A350-YT1.pdf)　·　[备料工作簿](../../../procurement/Q26/A350-Q26.xlsx)
 

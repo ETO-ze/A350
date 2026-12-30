@@ -40,7 +40,7 @@ A350 在一张工作台上完成两种搬运。相机从上方定位工件，机
 | FIO1 现场输入与输出 | [FIO1](hardware/FIO/A350-FIO1.eprj3) | [电气图](hardware/FIO/Documents/FieldIO.pdf) | [Gerber](hardware/FIO/Fabrication/A350-FIO1-Gerber.zip) |
 | YT1 夹爪开关和工具编码 | [YT1](hardware/YT1/A350-YT1.eprj3) | [原理图](hardware/YT1/Documents/Circuit.pdf) | [Gerber](hardware/YT1/Fabrication/A350-YT1-Gerber.zip) |
 
-[控制盒与外壳](enclosure/) · [翻板焊接夹具](hardware/Flip99/) · [无执行器诊断台](hardware/IO12/) · [YT1 逐针接线](hardware/YT1/Wiring/A350-YT1.pdf) · [276 条线路](mechanical/Interface/Q26/Build/) · [打印双端标识](mechanical/Interface/Q26/Build/A350-Q26-Tags.pdf)
+[控制盒与外壳](enclosure/) · [翻板焊接夹具](hardware/Flip99/) · [无执行器诊断台](hardware/IO12/) · [YT1 逐针接线](hardware/YT1/Wiring/A350-YT1.pdf) · [276 条线路](mechanical/Interface/Q26/Build/) · [低位线束原大样板](mechanical/Interface/Q26/Low/Layout/A350-Q26-P0.pdf) · [打印双端标识](mechanical/Interface/Q26/Build/A350-Q26-Tags.pdf)
 
 T1 用八芯主线与两根原装开关线，按实物弯曲半径和插拔空间定长。T2 用密封编码插头。设计要求断电插拔。先核针 1、通断、短路和未用芯隔离，再按控制盒分支逐段核线。
 

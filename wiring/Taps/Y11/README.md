@@ -1,5 +1,7 @@
 # Y11 · 在固定底座分出第一轴的线
 
+> [Q26.1 低位实配](../../../mechanical/Interface/Q26/Low/Layout/)　局部几何沿用。新制下料看 Q26 的 Build/Budget.csv，核算首件使用 `python -m a350 fit-tap --q26 --design`。
+
 [7 页配装与记录表](A350-Y11.pdf) · [Drive 整站](../../../assembly/Drive/) · [仅改第一轴](../../../assembly/Routing/) · [局部装配 STEP](Y11-Installed.step) · [增减料单](Extras.csv) · [Blender](../../../blender/A350-Y11.blend) · [15.8 秒装配动画](../../../simulation/A350-Y11.mp4) · [字幕](../../../simulation/A350-Y11.zh.srt)
 
 Y11 位于穿台后、回转导槽前。H 和 L 各做独立三线分接。A 是 S2 的来线，B 沿主臂去 Y12，S1 接第一轴 M1。两个分接点固定在 K17Y 上，避免把压接件留在回转弯里。动力线由各自支路供电。当前为冷态首件图纸，未做实物验证。

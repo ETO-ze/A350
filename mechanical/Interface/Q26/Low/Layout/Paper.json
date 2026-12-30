@@ -1,0 +1,12 @@
+{
+  "pages": 8,
+  "navigation": 64,
+  "reference_lines_verified": 4,
+  "mm": [
+    297.0,
+    210.0
+  ],
+  "sha256": "d1ad0c96aecb9067d4f26ed5c1f1e1ab1cab35884275dc14acd2360e9bd09825",
+  "overlay_mm": 89,
+  "real_paper_measured": false
+}

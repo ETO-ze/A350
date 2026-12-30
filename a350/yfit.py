@@ -3,6 +3,7 @@ import csv,hashlib,json,math
 from pathlib import Path
 from .spec import ROOT
 from .wristfit import load
+from . import pzero26
 
 P=ROOT/'wiring'/'Taps'/'Y11'
 VERSION='Q1-C / Y11-1'
@@ -23,13 +24,15 @@ def scan(x,name):
     return float(x)
 def command(commands):
     p=commands.add_parser('fit-tap',help='Q1-C Y11 首件冷态几何、封护及预裁余量')
+    p.add_argument('--q26',action='store_true',help='采用 Q26.1 低位走线和预裁表')
     group=p.add_mutually_exclusive_group(required=True)
     group.add_argument('--design',action='store_true',help='读取名义尺寸和数模间距')
     group.add_argument('--batch',type=Path,metavar='JSON',help='代入实测上、下界')
     group.add_argument('--blank',type=Path,metavar='JSON',help='新建空白测量表')
-def form():
+def form(q26=False):
     def fields(s):return dict.fromkeys(s.split())
-    return dict(version=VERSION,drawing_id=tag(),job='',
+    return dict(version=pzero26.YCODE if q26 else VERSION,
+        drawing_id=pzero26.tag(tag(),pzero26.YCODE)if q26 else tag(),job='',
         bounds=fields('uncertainty_mm path_error_mm fixed_error_mm crimp_axial_error_mm slot_axis_error_mm'),
         carrier=fields('slot_min slot_max pitch_min pin_min pin_max key_hole_min key_offset_max pin_height_min '
                        'pin_height_max lid_min screw_clearance_min screw_overhang_min screw_overhang_max'),
@@ -39,27 +42,29 @@ def form():
             'metal_tip_max')for p in 'HL'},
         extra_take_up_max_mm=fields('48-1 C01-A C01-B C01-S1'))
 def run(a):
+    q26=getattr(a,'q26',False)
     if a.blank:
         a.blank.parent.mkdir(parents=True,exist_ok=True)
         with a.blank.open('x',encoding='utf-8',newline='\n')as f:
-            json.dump(form(),f,ensure_ascii=False,indent=2);f.write('\n')
+            json.dump(form(q26),f,ensure_ascii=False,indent=2);f.write('\n')
         return dict(status='blank',file=str(a.blank))
     if a.batch:
         data=load(a.batch)
         require(type(data)is dict,'JSON')
-        return screen(data)
-    return design()
-def design():
+        return screen(data,q26)
+    return design(q26)
+def design(q26=False):
     closest={}
     for name,col in [('Pairs',3),('Entry',3),('Shell',5)]:
         a=min(rows(name),key=lambda t:float(t[col]))
         closest[name]=dict(parts=a[:2],lower_mm=float(a[col]))
-    return dict(status='nominal_only',version=VERSION,drawing_id=tag(),
+    info=form(q26)
+    return dict(status='nominal_only',version=info['version'],drawing_id=info['drawing_id'],
         closest=closest,cradle=json.loads((P/'Cradle.json').read_text('utf-8')),
-        free_mm={k:min(float(t[11])for t in rows('Budget')if t[0]==k)for k in form()['extra_take_up_max_mm']},
+        free_mm=pzero26.remaining()if q26 else {k:min(float(t[11])for t in rows('Budget')if t[0]==k)for k in form()['extra_take_up_max_mm']},
         scope='数据来自已归档的模型。实物尺寸、压接、极性、绝缘、拉脱、支路总长及动态仍需实测。')
-def screen(a):
-    original=form()
+def screen(a,q26=False):
+    original=form(q26)
     def validate(x,t,label):
         if type(t)is dict:
             require(type(x)is dict and x.keys()==t.keys(),label)
@@ -113,7 +118,7 @@ def screen(a):
             (c['slot_max']+2*e-u['wrapped_min'])*.5-u['liner_each_min']+e+b['slot_axis_error_mm'],5))
     # Do not credit smaller OD. The measured displacement bound covers
     # both sides of a joint and the surrounding lines in P0 and P1.
-    geo=design();distances={};free={}
+    geo=design(q26);distances={};free={}
     for k,m in geo['closest'].items():
         debit=(f+r if k=='Shell'else 2*r)
         gap=m['lower_mm']-debit
@@ -122,7 +127,7 @@ def screen(a):
     for k,h in a['extra_take_up_max_mm'].items():
         free[k]=round(geo['free_mm'][k]-h-e-.001,5)
         expect(free[k]>=0,k+' 预裁不足')
-    return dict(status='hold'if findings else'within_dimensional_screen',version=VERSION,
+    return dict(status='hold'if findings else'within_dimensional_screen',version=original['version'],
         drawing_id=a['drawing_id'],job=a['job'],slot=margins,stub_max_mm=round(stub,5),
         after_error_mm=distances,cut_free_mm=free,findings=findings,
         limits='仅几何及材料窗口。独立验证分叉端面、止移、压接截面和高度、拉脱、绝缘、极性、终端、设备协议及动态。无通电或投产许可。')

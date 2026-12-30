@@ -1,0 +1,135 @@
+﻿reader,case,result
+L,OD AH3,hold
+L,missing AH3,invalid
+L,OD AH4,hold
+L,missing AH4,invalid
+L,OD AH5,hold
+L,missing AH5,invalid
+L,OD AHLOCK,hold
+L,missing AHLOCK,invalid
+L,OD AHUNLOCK,hold
+L,missing AHUNLOCK,invalid
+L,OD AX-01,hold
+L,missing AX-01,invalid
+L,OD AX-02,hold
+L,missing AX-02,invalid
+L,OD AX-03,hold
+L,missing AX-03,invalid
+L,OD AX-04,hold
+L,missing AX-04,invalid
+L,OD AX-05,hold
+L,missing AX-05,invalid
+L,OD AX-06,hold
+L,missing AX-06,invalid
+L,OD AX-07,hold
+L,missing AX-07,invalid
+L,OD AX-08,hold
+L,missing AX-08,invalid
+L,OD AX-09,hold
+L,missing AX-09,invalid
+L,OD AX-10,hold
+L,missing AX-10,invalid
+L,OD AX-11,hold
+L,missing AX-11,invalid
+L,OD AX-12,hold
+L,missing AX-12,invalid
+L,OD C01-A,hold
+L,missing C01-A,invalid
+L,OD C01-B,hold
+L,missing C01-B,invalid
+L,OD C01-C,hold
+L,missing C01-C,invalid
+L,OD C02-A,hold
+L,missing C02-A,invalid
+L,OD C02-B,hold
+L,missing C02-B,invalid
+L,OD EM,hold
+L,missing EM,invalid
+L,OD QSL7,hold
+L,missing QSL7,invalid
+L,OD QSL8,hold
+L,missing QSL8,invalid
+L,OD SL7,hold
+L,missing SL7,invalid
+L,OD SL8,hold
+L,missing SL8,invalid
+L,bend AH5,hold
+L,omit radius AH5,invalid
+L,zero loss AH5,invalid
+L,bend AHLOCK,hold
+L,omit radius AHLOCK,invalid
+L,zero loss AHLOCK,invalid
+L,bend AHUNLOCK,hold
+L,omit radius AHUNLOCK,invalid
+L,zero loss AHUNLOCK,invalid
+L,bend AH3,hold
+L,omit radius AH3,invalid
+L,zero loss AH3,invalid
+L,bend AH4,hold
+L,omit radius AH4,invalid
+L,zero loss AH4,invalid
+L,bend AX-01,hold
+L,omit radius AX-01,invalid
+L,zero loss AX-01,invalid
+L,bend AX-02,hold
+L,omit radius AX-02,invalid
+L,zero loss AX-02,invalid
+L,bend AX-03,hold
+L,omit radius AX-03,invalid
+L,zero loss AX-03,invalid
+L,bend AX-04,hold
+L,omit radius AX-04,invalid
+L,zero loss AX-04,invalid
+L,bend AX-05,hold
+L,omit radius AX-05,invalid
+L,zero loss AX-05,invalid
+L,bend AX-06,hold
+L,omit radius AX-06,invalid
+L,zero loss AX-06,invalid
+L,bend AX-07,hold
+L,omit radius AX-07,invalid
+L,zero loss AX-07,invalid
+L,bend AX-08,hold
+L,omit radius AX-08,invalid
+L,zero loss AX-08,invalid
+L,bend AX-09,hold
+L,omit radius AX-09,invalid
+L,zero loss AX-09,invalid
+L,bend AX-10,hold
+L,omit radius AX-10,invalid
+L,zero loss AX-10,invalid
+L,bend AX-11,hold
+L,omit radius AX-11,invalid
+L,zero loss AX-11,invalid
+L,bend AX-12,hold
+L,omit radius AX-12,invalid
+L,zero loss AX-12,invalid
+L,bend SL7,hold
+L,omit radius SL7,invalid
+L,zero loss SL7,invalid
+L,bend SL8,hold
+L,omit radius SL8,invalid
+L,zero loss SL8,invalid
+L,bend EM,hold
+L,omit radius EM,invalid
+L,zero loss EM,invalid
+L,bend C01-A,hold
+L,omit radius C01-A,invalid
+L,zero loss C01-A,invalid
+L,bend C02-A,hold
+L,omit radius C02-A,invalid
+L,zero loss C02-A,invalid
+L,no axial error,invalid
+L,no bore,invalid
+L,through,hold
+L,axis,hold
+L,shift,hold
+L,cover,hold
+L,P0 first axis,hold
+L,legacy harness,invalid
+Y,legacy splice,invalid
+Y,wrong stock,invalid
+Y,stock 48-1,hold
+Y,stock C01-A,hold
+Y,stock C01-B,hold
+Y,stock C01-S1,hold

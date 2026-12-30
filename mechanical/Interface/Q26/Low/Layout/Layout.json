@@ -1,0 +1,31 @@
+{
+  "origin": "s=0, plane X=-424.0, Y0=-117.0, Z0=56.0. Direction +X.",
+  "parameters": {
+    "O": 0.0,
+    "A": 12.0,
+    "B": 62.0,
+    "C": 112.0,
+    "L": 115.0,
+    "D": 130.0,
+    "R": 145.0,
+    "E": 173.0,
+    "F": 217.5,
+    "G": 262.0,
+    "H": 350.0,
+    "I": 370.0,
+    "J": 424.0
+  },
+  "curves": 22,
+  "station_rows": 282,
+  "total_bounds": 17233,
+  "debit_mm": 2e-05,
+  "hull_epsilon_mm": 2e-06,
+  "minimum_radial_mm": 0.288102,
+  "limiting_line": "C02-A",
+  "saddle_bore_additional_mm": 1.0,
+  "check_samples": 2200022,
+  "note": "R11.5 design section, not physical wall. Curves from Low/Comb.csv. Static only. Axial marks are arclengths on each separate path. No CAD or stock length changed.",
+  "Radius": "db9fc172581e9d06140e3448f8c0cd7c6fec258ff8a2b12978a7aad4b90f962b",
+  "Planes": "eb14156885250fab91aab25f21cc523a9206723588476bf8a9abafbbad8a0a1f",
+  "Marks": "e6b1d14d4b1ba03b6575cdbf9bc5cbdfa2a93502604999088c67627a5f49a6cc"
+}

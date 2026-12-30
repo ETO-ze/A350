@@ -87,7 +87,8 @@ def check_inputs(paths):
 def pick(kind,allpaths,refs):
     if kind==PROJECT:return allpaths
     field={'a350/'+s+'.py'for s in MODULES}
-    field.update(Q+s for s in ('Offline.md','A350-Q26.pdf','A350-Q26-Scale.pdf','Gauge/Probe.csv','Gauge/Record.csv',
+    field.update(Q+s for s in ('Offline.md','A350-Q26.pdf','A350-Q26-Scale.pdf','Low/Layout/A350-Q26-P0.pdf',
+        'Low/Layout/Marks.csv','Low/Layout/Planes.csv','Low/Layout/Radius.csv','Gauge/Probe.csv','Gauge/Record.csv',
         'Gauge/Q26J.step','Gauge/Q26V.step','Level/A350-Q26-Level.pdf','Level/Q26N.step',
         'Level/Q26R7.step','Level/Q26R9.step','RFQ/Stations.csv','RFQ/Return.csv','RFQ/Stroke.csv',
         'RFQ/A350-Q26-RFQ.pdf'))
@@ -119,7 +120,8 @@ def pick(kind,allpaths,refs):
                 paths.add(s)
         if s in ('mechanical/Purchase-QC11.md','vision/A350-Targets.pdf','vision/Holdout.template.csv',
                 'assembly/Drive/README.md','wiring/Station/README.md','wiring/Wrist/README.md',
-                'mechanical/Reach/A350-R350.pdf','docs/images/Q26Hero.png'):
+                'mechanical/Reach/A350-R350.pdf','docs/images/Q26Hero.png','wiring/Taps/Y11/K17Y.step',
+                'wiring/Taps/Y11/K17Z.step','wiring/Taps/Y11/README.md'):
             paths.add(s)
     return paths
 
@@ -135,7 +137,7 @@ def start(kind,refs):
 | --- | --- |
 | 配线 | [34 页配线册]({Q}Build/A350-Q26-Wires.pdf) · [双端标识]({Q}Build/A350-Q26-Tags.pdf) · [工具端](hardware/YT1/Wiring/A350-YT1.pdf) |
 | 采购 | [备料表](procurement/Q26/A350-Q26.xlsx) · [供方回件]({Q}RFQ/Return.csv) · [5 页配合图]({Q}RFQ/A350-Q26-RFQ.pdf) |
-| 首件 | [纸样]({Q}A350-Q26-Scale.pdf) · [调高图]({Q}Level/A350-Q26-Level.pdf) · [测量底表]({Q}Gauge/Record.csv) |
+| 首件 | [纸样]({Q}A350-Q26-Scale.pdf) · [低位走线]({Q}Low/Layout/A350-Q26-P0.pdf) · [调高图]({Q}Level/A350-Q26-Level.pdf) · [测量底表]({Q}Gauge/Record.csv) |
 """
     if kind==FIELD:
         intro+="""
@@ -249,7 +251,7 @@ def offline(root,rich):
         src=call(root,['-c','import a350;print(a350.__file__)'],rich=True).strip()
         require(Path(src).resolve()==(root/'a350/__init__.py').resolve(),'import path',src)
         for line in ('wire --q26 YT1.J2.2','q26 joined --demo','demo --fixture C6','fit-q26','level-q26',
-                'supply-q26 Drive --rests 1 --gauges 1'):
+                'supply-q26 Drive --rests 1 --gauges 1','fit-loom --q26 --design','fit-tap --q26 --design'):
             call(root,['-m','a350',*line.split()],rich=True);n+=1
     return n
 
