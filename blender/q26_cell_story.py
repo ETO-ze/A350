@@ -10,7 +10,9 @@ D=ROOT/'mechanical/Interface/Q26/Station'
 CACHE=ROOT/'build/blender/Q26/cell'
 FILE=ROOT/'blender/A350-Q26-Cell.blend'
 PRIMARY=FILE.parent/'A350-S48.blend'
-RIG=json.loads((CACHE/'ref.json').read_bytes())
+# The released night film includes exact actor transforms for clean checkouts.
+RIG=(json.loads((CACHE/'ref.json').read_bytes()) if (CACHE/'ref.json').is_file()
+     else json.loads((ROOT/'simulation/data/LabRig.json').read_bytes())['rig'])
 HUB='Q26   /   Programme'
 FRAME_COUNT=2725
 WIDTH,HEIGHT=1600,900
