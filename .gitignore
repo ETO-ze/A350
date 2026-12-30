@@ -6,6 +6,7 @@ __pycache__/
 !hardware/S2/BringUp/simulated.log
 node_modules/
 build/
+!mechanical/Interface/Q26/Build/
 .cache/
 # Full-size workshop scenes ship as a release asset.
 /blender/A350-Stages.blend

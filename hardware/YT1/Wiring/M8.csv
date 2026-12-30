@@ -1,0 +1,9 @@
+﻿pin,color,zh,line,handoff,inside,source,purpose,T1_board,T1_net,T1_also,T2_only
+1,WH,白,VL-14,BT.2,VL-13,KX.12,T1 编码供电,J1.1,ID1,J1.2,单独隔离
+2,BN,棕,TX-26,X41.08,I03-2,FIO.J3.2,T1 在位码 / IN3,J1.2,ID1,J1.1,单独隔离
+3,GN,绿,VL-15,BT.3,VL-13,KX.12,T2 编码供电，T1 此针有电时仍须隔离,J1.3,NC,单独隔离,MT2.4
+4,YE,黄,TX-27,X41.11,I04-2,FIO.J4.2,T2 在位码 / IN4，T1 悬空,J1.4,NC,单独隔离,MT2.3
+5,GY,灰,VL-16,BT.4,VL-13,KX.12,开关电源，经过许可回路,J1.5,TS24,J2.3 J3.3,单独隔离
+6,PK,粉,TX-28,X41.14,I05-2,FIO.J5.2,闭爪 / IN5,J1.6,CLOSE,J2.2,单独隔离
+7,BU,蓝,TX-32,X41.20,I07-2,FIO.J7.2,张爪 / IN7,J1.7,OPEN,J3.2,单独隔离
+8,RD,红,TX-29,X41.15,I05-3,FIO.J5.3,开关公共回线 / 0VF,J1.8,TS0,J2.1 J3.1,单独隔离

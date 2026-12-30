@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # C6 整站紧固定位册
 
 [119 页 A3 定位册](A350-Drive-Screws.pdf) · [8 页 A4 袋签](A350-Drive-Bags.pdf) · [按料号领用](Picking.csv) · [按袋号分拣](Bags.csv) · [519 个安装位置](Places.csv) · [现场记录空表](Record.csv)

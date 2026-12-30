@@ -1,0 +1,144 @@
+{
+  "blender": "5.0.1",
+  "sha256": "f3a4c1e6c8253e0891694dab05cabaf03e0eecc90b94d67d1e695b6e191cfe54",
+  "filename": "A350-Q26.blend",
+  "autoexec": false,
+  "fps": 25,
+  "frames": 1325,
+  "actors": 180,
+  "placements": 92321,
+  "shots": 19,
+  "rendered": 1002,
+  "max_mm": 4.484861224950941e-05,
+  "max_matrix": 2.764005511690648e-07,
+  "sight": [
+    [
+      180,
+      "YT1",
+      [
+        [
+          0.5,
+          0.49638,
+          1.7431
+        ]
+      ]
+    ],
+    [
+      251,
+      "S08B",
+      [
+        [
+          0.56588,
+          0.61184,
+          2.01878
+        ]
+      ]
+    ],
+    [
+      332,
+      "Q26G",
+      [
+        [
+          0.53229,
+          0.49978,
+          3.36067
+        ]
+      ]
+    ],
+    [
+      425,
+      "ET-P",
+      [
+        [
+          0.58826,
+          0.21965,
+          9.0789
+        ]
+      ]
+    ],
+    [
+      601,
+      "Q26D",
+      [
+        [
+          0.33989,
+          0.54528,
+          3.02973
+        ],
+        [
+          0.66185,
+          0.4703,
+          2.93961
+        ]
+      ]
+    ],
+    [
+      700,
+      "MH16",
+      [
+        [
+          0.69618,
+          0.52229,
+          11.24981
+        ]
+      ]
+    ],
+    [
+      880,
+      "Q26B",
+      [
+        [
+          0.5638,
+          0.7085,
+          10.1658
+        ]
+      ]
+    ],
+    [
+      931,
+      "Q26A",
+      [
+        [
+          0.5,
+          0.50189,
+          3.98967
+        ]
+      ]
+    ],
+    [
+      990,
+      "T23",
+      [
+        [
+          0.48901,
+          0.60462,
+          6.13058
+        ]
+      ]
+    ],
+    [
+      1240,
+      "Q26C",
+      [
+        [
+          0.46123,
+          0.7264,
+          9.17295
+        ]
+      ]
+    ]
+  ],
+  "texture_maps": 6,
+  "source": {
+    "mechanical/Interface/Q26/Fit/T1-seated.step": "772e669639058695e0be527e4320704a038a4ecdfbd8ba12909ee2ae352a4d86",
+    "mechanical/Interface/Q26/Fit/T1-parked.step": "5e607f6566709fc28550bd4fb140056d21a1c97f5f03efa7b8da44c73804a33d",
+    "mechanical/Interface/Q26/Fit/T1-bare.step": "2a1bfc66b40c99373e04a628e99dba0fcc712d48dc37f61f35efe91a9781000d",
+    "mechanical/Interface/Q26/Fit/T2-seated.step": "4c9eaa487f2f2b6cd2a0c27a0c89c47bae52fe30b35e90c3d7bb6e4d6f93daa9",
+    "mechanical/Interface/Q26/Fit/T2-parked.step": "014a98d0152355b73454f829197f68cd4e6a7278451d8a2d1b8f616e5b48dda6",
+    "mechanical/Interface/Q26/Fit/T2-bare.step": "90a4bbb063a456bbfcd93a3672720819a80b917bb71ccedf09c2fa2fe0a8a76e",
+    "hardware/YT1/Documents/Checks.json": "50d2f0aee066b2545cb66860f09509588b9ffaa32e8a5840e4bafd6805d51b16",
+    "mechanical/Interface/Q26/Cold.json": "5943b6c4b4a6e124ec36579d1f4c31e3be3d26915591f73db5a1717e383f4d1e",
+    "mechanical/Interface/Q26/Parts.csv": "e63419b3327b6861ce46dd204e7085289c6ee10de52942c55742fc6d58ac4a61"
+  },
+  "scope": "Q26 cold bench cutaways. Two alternate placements of the same portable four-post fixture. External supports and tool use omitted. Cut at changes of orientation or disconnection. JST and M8 visual proxies."
+}

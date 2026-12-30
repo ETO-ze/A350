@@ -1,0 +1,28 @@
+﻿feature,side,X_u,Y,Z_v,d,entry,situation
+AR,A61,-26.0,0.0,0.0,99.0,D3 H7 x 4,round
+AD,A61,26.0,0.0,0.0,99.0,D3 H7 x 4,diamond
+AM1,A61,20.15254,0.0,20.15254,99.0,M4 x 0.7,6.4 target / 7 max
+AM2,A61,-20.15254,0.0,20.15254,99.0,M4 x 0.7,6.4 target / 7 max
+AM3,A61,-20.15254,0.0,-20.15254,99.0,M4 x 0.7,6.4 target / 7 max
+AM4,A61,20.15254,0.0,-20.15254,99.0,M4 x 0.7,6.4 target / 7 max
+TM1,Q26A,14.14214,60.5,14.14214,159.5,D5.5 / CB9.6 x 6.55,M5 x 16 / 7.50-8.00 engagement
+TM2,Q26A,-14.14214,60.5,14.14214,159.5,D5.5 / CB9.6 x 6.55,M5 x 16 / 7.50-8.00 engagement
+TM3,Q26A,-14.14214,60.5,-14.14214,159.5,D5.5 / CB9.6 x 6.55,M5 x 16 / 7.50-8.00 engagement
+TM4,Q26A,14.14214,60.5,-14.14214,159.5,D5.5 / CB9.6 x 6.55,M5 x 16 / 7.50-8.00 engagement
+OP,Q26A,0,60.5,0,159.5,D50.10 x 1.5 socket,customer concept only / verify tool OD
+TH,Q26A,0,60.5,0,159.5,D26.60 through,D25.40 access with cartridge off / confirm
+TD,Q26A,0.0,60.5,-20.0,159.5,D3 g6,3.0 pin
+MC-LOCK,MC,10.56546,34.9,22.65769,133.9,M5 x 0.8,+25 deg / confirm offset
+MC-UNLOCK,MC,-10.56546,34.9,22.65769,133.9,M5 x 0.8,-25 deg / confirm offset
+MC-3,MC,-22.65769,29.4,10.56546,128.4,M5 x 0.8,-65 deg / confirm offset
+TC-3,T2,-22.65769,49.9,10.56546,148.9,M5 x 0.8,-65 deg / confirm offset
+MC-4,MC,22.65769,29.4,10.56546,128.4,M5 x 0.8,+65 deg / confirm offset
+TC-4,T2,22.65769,49.9,10.56546,148.9,M5 x 0.8,+65 deg / confirm offset
+MC-5,MC,25.0,29.4,0.0,128.4,M5 x 0.8,+90 deg / confirm offset
+TC-5,T1,25.0,49.9,0.0,148.9,M5 x 0.8,+90 deg / confirm offset
+LS7,SQ,34.1,14.55,0.0,113.55,lead,request / verify order
+SL7,SQ,95.0,9.7,-30.0,108.7,D12 x 48,incl. backshell / toward -Z
+LS8,SQ,34.1,20.35,0.0,119.35,lead,request / verify order
+SL8,SQ,95.0,25.2,-30.0,124.2,D12 x 48,incl. backshell / toward -Z
+EM,M8,0.0,31.3,-69.9,130.3,D14 x 34,nominal axis / confirm
+ET,M8,0.0,48.5,-69.9,147.5,D14 x 34,actual T1 connector per STEP / T2 coding plug

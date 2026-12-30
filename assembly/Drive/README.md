@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # A350 Drive · 六轴接线与装配
 
 [16 页 A3 接线与试装册](A350-Drive.pdf) · [整站 STEP 压缩包](A350-Drive.step.zip) · [整站影片](../../simulation/A350-Drive.mp4) · [中文字幕](../../simulation/A350-Drive.zh.srt) · [整站动画源工程](../../blender/A350-Drive.blend) · [本版采购工作簿](../../procurement/Drive/A350-Drive.xlsx) · [逐点接线](Lines.csv) · [下料表](Cut.csv) · [现场记录空表](CutRecord.csv)

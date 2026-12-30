@@ -91,14 +91,14 @@ def lines(k):
 
 
 class View:
-    def __init__(self,q,k,d,x,y,s,hidden=True):
+    def __init__(self,q,k,d,x,y,s,hidden=True,catalog=lines):
         self.q,self.k,self.d,self.scale=q,k,d,s
         if d=='SIDE':
-            base=lines(k)['R']
+            base=catalog(k)['R']
             v={s:[(np.array(t)[:,::-1]*[-1,1]).tolist()for t in base[s]]for s in ('h','g','s')}
             v['bounds']=np.array(base['bounds'])[:,::-1]*[-1,1]
             v['bounds'][:,0]=v['bounds'][::-1,0].copy()
-        else:v=lines(k)[d]
+        else:v=catalog(k)[d]
         self.view=v
         a,b=np.array(v['bounds'])
         self.org=np.array([x-.5*s*(a[0]+b[0]),y+.5*s*(a[1]+b[1])])

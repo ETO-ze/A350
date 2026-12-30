@@ -1,0 +1,31 @@
+{
+  "scope": "Isolated loose stand. No real instrument or live sensor.",
+  "steel_plane": 121.3,
+  "detector_plane": 120.4,
+  "shoulder_height": 121.7,
+  "detector_depth": 11.3,
+  "nominal_gap": 0.9,
+  "proposed_gap": 0.8,
+  "bridge_cg_mm": [
+    -0.06617,
+    -0.12326,
+    5.0
+  ],
+  "washers": "reference envelope OD 16 max 1.30 below bracket only",
+  "checked_shape_pairs": 508,
+  "overlap_max_mm3": 0.0,
+  "thin_path_lower_mm": 0.09,
+  "interferences": 0,
+  "areas_mm2": [
+    290.401,
+    279.401,
+    290.401,
+    279.401
+  ],
+  "sample_parts": 0,
+  "inputs": {
+    "T1-seated.step": "772e669639058695e0be527e4320704a038a4ecdfbd8ba12909ee2ae352a4d86",
+    "T2-seated.step": "4c9eaa487f2f2b6cd2a0c27a0c89c47bae52fe30b35e90c3d7bb6e4d6f93daa9",
+    "Index.csv": "43fe1d78908bec9a9a0f1bd3f375042bdda10bb58bd780ecfb5aeb96968a4c71"
+  }
+}

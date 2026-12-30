@@ -1,0 +1,35 @@
+{
+  "revision": "Q26.1",
+  "scope": "C6 carrier only. Hardware boards S2 + FIO1 + YT1. Excludes diagnostic boards and the optional Q26N/Q26R height tools.",
+  "active": {
+    "Drive": 471,
+    "S48": 485,
+    "托架": 5,
+    "量具": 3
+  },
+  "bags": {
+    "Drive": 113,
+    "S48": 118,
+    "托架": 2,
+    "量具": 0
+  },
+  "pieces": {
+    "Drive": 538,
+    "S48": 559,
+    "托架": 8,
+    "量具": 0
+  },
+  "sku": 495,
+  "places": 567,
+  "removed": [
+    "MAKE-M02",
+    "MAKE-M03",
+    "MAKE-T11",
+    "MAKE-T21",
+    "MAKE-D05",
+    "OEM-AS",
+    "TAIL-ET",
+    "SPLICE-T1"
+  ],
+  "rows": 118
+}

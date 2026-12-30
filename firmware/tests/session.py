@@ -7,7 +7,7 @@ from a350.transport import Receiver
 from a350.teaching import learn,frames,check_live
 from a350.vision import inspect,read,write
 
-def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False,head=False):
+def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False,head=False,plant_factory=Plant):
     assert not head or (src.name=='C6' and empty_pick!=empty_drop)
     reason='screw head mismatch' if head else 'presence or texture mismatch'
     bad_in,bad_out=('InBolt1.png','OutBolt4.png') if head else ('OpenInput.png','OpenOutput.png')
@@ -16,7 +16,7 @@ def exercise(src,lib,tag,*,empty_pick=False,empty_drop=False,head=False):
     try:check_live(cal,rec,{"emulated":True})
     except ValueError:pass
     else:raise AssertionError("synthetic camera admitted")
-    p=Plant(lib,tag);base=Session(tag,cookie=350)
+    p=plant_factory(lib,tag);base=Session(tag,cookie=350)
     rx=Receiver();states=[];packets=0;phases=[]
     for _ in range(22200):
         r=p.advance(refresh=False,lag=7)

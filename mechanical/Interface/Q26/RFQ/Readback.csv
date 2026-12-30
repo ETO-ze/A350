@@ -1,0 +1,5 @@
+﻿file,items,bodies,volume_mm3,reread_mm3,check
+T1.step,84,84,144775.528,144775.528,PASS
+T2.step,36,36,95627.791,95627.791,PASS
+Rack1.step,21,21,241082.285,241082.285,PASS
+Rack2.step,15,15,200940.72,200940.72,PASS

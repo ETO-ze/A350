@@ -1,3 +1,5 @@
+> [Q26.1 首件](../mechanical/Interface/Q26/)　控制回放与只读固件的现行验证见 Q26 的 Control 目录。
+
 # A350 P1 · S2 六轴控制器
 
 配套 [接线图册](../wiring/Station/A350-Wiring.pdf) 和 [上位机视觉流程](../vision/)。本目录有原只读版、独立监听版和单台控制版三种配置。首次装机先使用 [原 S2 板级自检](../hardware/S2/BringUp/) 测电源、传感器和无源通信。原自检监听 500 kbit/s，本应用针对两路 1 Mbit/s 经典 CAN。

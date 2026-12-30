@@ -1,0 +1,13 @@
+{
+  "fixture": "Q26J + Q26V + existing JG4. Loose parts only. No machine.",
+  "probe_readings": 8,
+  "pairs": 124,
+  "parts": 2,
+  "installed": false,
+  "samples": 0,
+  "push_sha256": "a3557e61a6a6a81bd54e3fe3c0c58a5fe085b5e0e30f88d5f5d092cf423a0e93",
+  "stl_triangles": 2192,
+  "stl_mm3": 61704.3721067449,
+  "stl_closed": true,
+  "nominal_only": true
+}

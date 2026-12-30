@@ -1,0 +1,20 @@
+{
+  "service": [
+    "T1",
+    "recovery",
+    "T1",
+    "D25.4 virtual keep-clear",
+    "Saddle/Q26L_Q26L",
+    1.8
+  ],
+  "service_pairs": 49164,
+  "fit": [
+    "T1-seated",
+    "Q26F",
+    "P0-50",
+    7.528244
+  ],
+  "fit_pairs": 19788,
+  "coordinate": "W01 world mm",
+  "scope": "Conservative box bounds with close checks against STEP clamp solids. Not measured. Cold envelopes vs 8 saddle bodies and the archived P0 surface-pole slab boxes. No actuator, arm, or operator in the service study."
+}

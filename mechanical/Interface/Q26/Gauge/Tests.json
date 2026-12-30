@@ -1,0 +1,10 @@
+{
+  "rows": 153,
+  "negative_cases": 112,
+  "positive_cases": 6,
+  "template": "d8a86be347074f8523",
+  "real_readings": 0,
+  "synthetic": true,
+  "motion": false,
+  "order": false
+}

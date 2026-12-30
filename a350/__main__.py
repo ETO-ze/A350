@@ -54,6 +54,14 @@ def parse(argv=None):
     io12.command(commands)
     from . import assist
     assist.command(commands)
+    from . import q26
+    q26.command(commands)
+    from . import fit26
+    fit26.command(commands)
+    from . import level26
+    level26.command(commands)
+    from . import supply26
+    supply26.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -122,6 +130,9 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='q26':
+        from . import q26
+        return q26.execute(a)
     elif k=='assist':
         from . import assist
         return assist.execute(a)
@@ -175,6 +186,15 @@ def main(argv=None):
         d=massfit.run(a)
         dump(d)
         return 2 if d['status']=='hold' else 0
+    elif k=='supply-q26':
+        from . import supply26
+        return supply26.run(a)
+    elif k=='level-q26':
+        from . import level26
+        return level26.run(a)
+    elif k=='fit-q26':
+        from . import fit26
+        return fit26.run(a)
     elif k=='fit-dock':
         from . import dockfit
         d=dockfit.run(a)
@@ -202,8 +222,12 @@ def main(argv=None):
         from .plug import run as pin_run
         d=pin_run(a)
     elif k=='wire':
-        from .linebook import trace
-        d=trace(a.key,direct=a.direct,family=a.family,drive=a.drive)
+        if a.q26:
+            from .loom26 import query
+            d=query(a.key,direct=a.direct,family=a.family)
+        else:
+            from .linebook import trace
+            d=trace(a.key,direct=a.direct,family=a.family,drive=a.drive)
     elif k=='quote':
         from .quote import run as quote_run
         d=quote_run(a)

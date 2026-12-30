@@ -1,0 +1,36 @@
+﻿tool,stage,part,envelope,obstacle,gap_mm,method
+T1,button,J1,release space only,YJ1,0.05,BRep
+T1,union,ET,D20 collar,T1-M8,0.1,BRep
+T1,drive,Q26G.01,AF1.5 long shaft,Q26G,0.7,BRep
+T1,drive,Q26G.01,D10 handle,,3.0,lower
+T1,drive,Q26G.02,AF1.5 long shaft,Q26G,0.7,BRep
+T1,drive,Q26G.02,D10 handle,,3.0,lower
+T1,cap out,Q26G,,,4.0,lower
+T1,key,T11.01,AF2.5,T11,3.000417,BRep
+T1,lever,T11.01,out -v,T1-pin0,2.244999,BRep
+T1,key,T11.02,AF2.5,T11,3.000417,BRep
+T1,lever,T11.02,out -v,T1-pin1,2.244999,BRep
+T1,key,T1-clamp1,AF2.5,T1-bush1,3.0,BRep
+T1,lever,T1-clamp1,out +v,T1-eye,23.5,lower
+T1,key,T1-clamp2,AF2.5,T1-bush2,3.0,BRep
+T1,lever,T1-clamp2,out +v,,4.0,lower
+T1,pull handle,T1-bush1,M4 gripper D7,MH16,5.691801,lower
+T1,pull handle,T1-bush2,M4 gripper D7,T1-A,3.239499,BRep
+T1,recovery,T1,D25.4 virtual keep-clear,T1-S,0.6,BRep
+T2,key,T21.01,AF2.5,T23,2.836833,BRep
+T2,lever,T21.01,out -v,T2-pin0,2.244999,BRep
+T2,key,T21.02,AF2.5,T23,2.836833,BRep
+T2,lever,T21.02,out -v,T2-pin1,2.244999,BRep
+T2,key,T2-clamp1,AF2.5,T23,2.836833,BRep
+T2,lever,T2-clamp1,out +v,,4.0,lower
+T2,key,T2-clamp2,AF2.5,T23,2.836833,BRep
+T2,lever,T2-clamp2,out +v,T2-eye,23.5,lower
+T2,pull handle,T2-bush1,M4 gripper D7,T23,0.986833,BRep
+T2,pull handle,T2-bush2,M4 gripper D7,T23,0.986833,BRep
+T2,recovery,T2,D25.4 virtual keep-clear,T2-S,0.6,BRep
+T2,rest,T23,full insertion,rest-1,0.886833,BRep
+T2,rest,T23,full insertion,rest-2,0.886833,BRep
+T2,rest,T23,full insertion,rest-3,0.886833,BRep
+T2,rest,T23,full insertion,rest-4,0.886833,BRep
+T2,rest,T2-B3,full insertion,rest-3,1.188528,BRep
+T2,rest,T2-B4,full insertion,rest-4,1.188528,BRep

@@ -48,3 +48,11 @@ fabrication/Drive/*.json text eol=lf
 *.h text eol=lf
 concept/** -text
 hardware/S2/** -text
+hardware/YT1/**/*.json text eol=lf
+hardware/YT1/Documents/Checks.json -text !eol whitespace=cr-at-eol
+fabrication/Q26/**/*.json text eol=lf
+procurement/Q26/*.json text eol=lf
+hardware/YT1/Fabrication/*.ipc -diff
+mechanical/Interface/Q26/**/*.json text eol=lf
+mechanical/Interface/Q26/**/*.dxf whitespace=cr-at-eol
+mechanical/Interface/Q26/00-Start.txt text eol=lf

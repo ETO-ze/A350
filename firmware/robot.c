@@ -13,7 +13,7 @@ const Motion *motion(const Control *c){
 }
 void plan_begin(Control *c){
     for(unsigned i=0;i<6;i++){c->q[i]=park_deg[i]; c->prev_dq[i]=0;}
-    c->subtick=c->wait=c->stage=c->stable=c->settled=0;
+    c->subtick=c->wait=c->stage=c->stable=c->settled=c->stand_changed=0;
 }
 bool parked(const Control *c){
     for(unsigned i=0;i<6;i++){
@@ -102,9 +102,23 @@ void plan_check(Control *c){
     const Motion *m=motion(c);
     if(!m){fail(c,E_MATH,0);return;}
     uint8_t f=c->in.fio;
+    /* IN2 combines unlock pressure with LS7. At this point lock
+       pressure, LS8, tool code and tool signals must all be absent.
+       On seating, the K8 relay feeding the tool is driven from LS8.
+       An input arriving ahead of that proof needs a wiring check.
+       These are sampled interlocks, not measurements of contact power. */
     if(((f&S_ID1)&&(f&S_ID2))||((f&S_OPEN)&&(f&S_CLOSED))||
-        ((f&S_OUT)&&(f&S_BALL))){fail(c,E_INPUT,0);return;}
+        ((f&S_OUT)&&f!=S_OUT)||
+        (m->action==A_seat&&!(f&S_BALL)&&(f&(S_ID1|S_ID2|S_OPEN|S_CLOSED)))){
+        fail(c,E_INPUT,0);return;
+    }
     if(!seats(m,c->in.di,false)){fail(c,E_STAND,0);return;}
+    /* Departing or approaching one rack is monotonic. Never accept a
+       reversed detector edge just because a later endpoint looks OK. */
+    if(m->action==A_proof_lift||m->action==A_lower_stand){
+        if(seats(m,c->in.di,true))c->stand_changed=1;
+        else if(c->stand_changed){fail(c,E_STAND,0);return;}
+    }
     if(!c->subtick){
         if(c->stage==0?!neutral(&c->in):
             (!agrees(m-1,f)||!seats(m-1,c->in.di,true))){
@@ -166,7 +180,7 @@ void plan_advance(Control *c){
        an existing dwell or settles a stopped segment. No clock catch-up. */
     if(slow_and_near(c)&&c->settled&&seats(m,c->in.di,true)){
         if(++c->quiet>=4){
-            c->stage++; c->subtick=c->quiet=c->wait=c->stable=c->settled=0;
+            c->stage++; c->subtick=c->quiet=c->wait=c->stable=c->settled=c->stand_changed=0;
             for(unsigned i=0;i<6;i++)c->prev_dq[i]=0;
             if(c->stage==count(c)){
                 if(!neutral(&c->in)||!parked(c)||c->outputs){fail(c,E_POSITION,0);return;}

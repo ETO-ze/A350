@@ -46,7 +46,7 @@
     "alignment_offsets": 72,
     "tick_wraps_checked": 1,
     "timeout_checked": true,
-    "firmware_sha256": "a29694d2baac422958e5ec70c6f412cbaa9a6ecf7a6eaff60d20a5911594cb64",
+    "firmware_sha256": "9fb5995b32903abf1eeff25712e8caa9547aa002190012359ab64c1491ef5a33",
     "sample_sha256": "26001827412d1d7f467f7f3b554c3380a783f19cb1411b97fd6951d7e9c59618"
   }
 }

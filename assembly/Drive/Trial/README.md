@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # A350 Drive · 首件配线
 
 [25 页 A3 首件册](A350-Drive-FirstFit.pdf) · [六轴 A4 端面卡](A350-Drive-Axes.pdf) · [八张 A4 托架图](../../../wiring/Wrist/Gauges/A350-Wrist-Scale.pdf) · [28 秒试配动画](../../../simulation/A350-Wrist-Guides.mp4)

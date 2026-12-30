@@ -153,7 +153,7 @@
     }
   ],
   "startup_inhibit_cases": 6,
-  "fault_count": 54,
+  "fault_count": 55,
   "faults": {
     "IO echo break": {
       "fault": "FIO",
@@ -439,6 +439,13 @@
       "fault": "TIMEOUT",
       "axis": 0,
       "tick": 1387,
+      "previous": "EXECUTE",
+      "stage": 5
+    },
+    "id precedes lock ball": {
+      "fault": "INPUT",
+      "axis": 0,
+      "tick": 1193,
       "previous": "EXECUTE",
       "stage": 5
     },

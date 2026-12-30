@@ -1,0 +1,34 @@
+{
+  "pages": 34,
+  "links": 710,
+  "labels": 536,
+  "wires": 276,
+  "cuts": 140,
+  "nav": {
+    "IN": 2,
+    "CP": 6,
+    "TOOL": 16,
+    "PE": 17,
+    "AIR": 18,
+    "CUT": 21,
+    "PARK": 31,
+    "LINK": 33
+  },
+  "sha256": {
+    "A350-Q26-Wires.pdf": "81bb687733798fb39b246b3c8874aba9055f57021089ecd91a7a4c04bf84b14d",
+    "PageIndex.csv": "18e9d4c0b0197796e6a16ffd1de95c2275de346f67114e14ad49e27f1987822f",
+    "TagIndex.csv": "3bf144b11ea5ef19dd4144155273a35efcc97161bc8731cf969e41788328fa49",
+    "A350-Q26-Tags.pdf": "b86ccd569b29d356f6673a65b46bfa4588f8f4396763a3e78bd4b0cfe9bb465d",
+    "Lookup.json": "ada2a27c47e90fea1c4d829b1e321687a8112dbb67015ba4f98910db1d10de47"
+  },
+  "sha256_lf": {
+    "mechanical/Interface/Q26/Build/Lines.csv": "6652da678fa79b9656b563aa6d958932b0d7ada1b884628dfbff019c4d49a70a",
+    "mechanical/Interface/Q26/Build/Cut.csv": "6b0553cde4ebfe7141199259e318dbf8369a850ce232b48ff9707337ecd63bb2",
+    "mechanical/Interface/Q26/Build/Links.csv": "a6d56cad18e35fc1b4ccd2bf9c32c8755f33a3939c34a99c63b5eb1d549d86be",
+    "mechanical/Interface/Q26/Build/Unused.csv": "67a47a68ac10eefef352aadceeda96169735f39e9cdb47802c0f509e180c70d2",
+    "mechanical/Interface/Q26/Build/TagData.csv": "13952af733f99eddd297521a542bed914a6e57410add2342efd4bda1aa21f8f9",
+    "hardware/YT1/Wiring/M8.csv": "b6ff76d7175a2ab5eee0888e7c92496e239cf14b2086fa0bc40bc59d3df742cc",
+    "hardware/YT1/Wiring/Conductors.csv": "897cf165c72f8e0909736715853e53ec9b8c18da00837933283260d13800f9b5",
+    "hardware/YT1/Wiring/Jackets.csv": "369fa86a64c111bf6f68aa67af28fb1c65f829ee3ae7d0539762961bc211490e"
+  }
+}

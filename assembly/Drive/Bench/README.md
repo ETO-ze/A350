@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # A350 C6 · 离线工位册
 
 [下载离线包](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-C6-Bench.zip) · [只下载 580 页 PDF](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-C6-Bench.pdf) · [47 场景 Blender 原工程](https://github.com/ETO-ze/A350/releases/download/drive-assembly-01/A350-Stages.blend) · [带字幕和章节的六段影片](https://github.com/ETO-ze/A350/releases/tag/drive-assembly-01)

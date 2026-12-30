@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # A350 P1 · 柜装版
 
 **新制请打开 [Drive 柜装册](../../assembly/Drive/Panel/A350-Drive-Panel.pdf) 和 [随册线表](../../assembly/Drive/Panel/)。** 本目录初代 CP 方案有 22 个下料号的长度与 Drive 不同，保留给旧机查阅。两版共用端子号、双端线标及安装板。

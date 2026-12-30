@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "source": "Numerical surrogate only. No vendor reply, no review or release.",
+  "table_tests": 23,
+  "fit_cases": 1,
+  "land_tests": 8,
+  "received": 9,
+  "customer": 238,
+  "generated_groups": 10,
+  "narrow": 88,
+  "possible": 7258,
+  "nominal_intersections": 0,
+  "order": false,
+  "motion": false
+}

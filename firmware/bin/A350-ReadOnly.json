@@ -3,9 +3,9 @@
   "profile": "lab",
   "recipe_tag": "00000000",
   "flash_base": "0x08000000",
-  "image_bytes": 12828,
+  "image_bytes": 12904,
   "sha256": {
-    "A350-ReadOnly.elf": "25d23457d5fb9fc31e952ce2336048ac0466cde1eb331bb969eace129f781d15",
-    "A350-ReadOnly.bin": "a29694d2baac422958e5ec70c6f412cbaa9a6ecf7a6eaff60d20a5911594cb64"
+    "A350-ReadOnly.elf": "5b277c8b7baadb4f6bcc8393f1705f7f68325e74a4f9c2d4f73eaa545d01f0b4",
+    "A350-ReadOnly.bin": "9fb5995b32903abf1eeff25712e8caa9547aa002190012359ab64c1491ef5a33"
   }
 }

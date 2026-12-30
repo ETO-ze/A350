@@ -1,0 +1,42 @@
+{
+  "scope": "Geometry and synthetic tests only. No hardware measured. No release of cutting or crimp dimensions.",
+  "inputs": {
+    "assembly/Drive/Lines.csv": "a339807444001218cef562a2d62bf1baa6d0238c1d804bc89cc1525e1475eeee",
+    "mechanical/Interface/Q26/Installation.csv": "850c9804fc67851f815828f2e6debe455df7fc91d1d74c869b6a179e47dd3cd6",
+    "hardware/YT1/Documents/Pads.csv": "0ce96d831f2d268931e4ba599df353565ca1be3cd9bcc5b476733d3fcd5725d8",
+    "hardware/YT1/Fabrication/A350-YT1.ipc": "5a60f5b097440407f90b40fe69ccc889c5e60229d4b9c1a156e26b5ba55cbdeb"
+  },
+  "fixtures": {
+    "board": {
+      "pairs": 105,
+      "closed": 9,
+      "open": 96
+    },
+    "cable": {
+      "pairs": 120,
+      "closed": 8,
+      "open": 112
+    },
+    "joined": {
+      "pairs": 105,
+      "closed": 9,
+      "open": 96
+    },
+    "t2": {
+      "pairs": 28,
+      "closed": 1,
+      "open": 27
+    }
+  },
+  "tests": {
+    "pairs": 358,
+    "within": 8,
+    "mutations": 358,
+    "invalid": 165,
+    "swaps": 28
+  },
+  "jackets": 3,
+  "conductors": 14,
+  "segments": 71,
+  "authorization": false
+}

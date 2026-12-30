@@ -1,0 +1,36 @@
+{
+  "name": "A350-Q26-Cell.blend",
+  "sha256": "cc6f5382db12d5d6a441eb05bff7e688c765d8bae1fa854deb0d2831c27abfbd",
+  "station_sha256": "0c373430753adecb27baba7780ac82dc1b1ae98ef758c7aad08df5273087c443",
+  "blender": "5.0.1",
+  "loaded_alone": true,
+  "library_links": 0,
+  "packed_images": 18,
+  "autoexec": false,
+  "actors": 2932,
+  "fps": 25,
+  "frames": 2725,
+  "cuts": 29,
+  "body_ticks": 10897,
+  "body_count": 189,
+  "placements": 2059533,
+  "error_mm": 6.563357520781869e-05,
+  "matrix_error": 3.642864169206561e-07,
+  "axis_error_mm": 3.151456985506229e-05,
+  "cam_mm": 0.0003649419730517806,
+  "cam_aim_mm": 0.0018310546875,
+  "P0": {
+    "rings": 20404,
+    "centre_mm": 9.417221319111399e-05,
+    "radius_mm": 2.3972879910960643e-05
+  },
+  "Drive": {
+    "ticks": 2725,
+    "rings": 59290550,
+    "paths": 118,
+    "keys": 85,
+    "centre_mm": 0.00010809514514791848,
+    "radius_mm": 1.7408354735515275e-05
+  },
+  "scope": "Isolated readback. 114 Q26 head parts + 10 jaw pieces + 8 low parts + 57 S48 bodies, at 100 Hz. 118 moving and fixed Drive lines checked on each 25 Hz picture. 22 new P0 paths at rest. Placement correspondence only. JST and M8 detail is illustrative. No control, force or collision inference from film."
+}

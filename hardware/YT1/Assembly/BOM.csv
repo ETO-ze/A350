@@ -1,0 +1,4 @@
+﻿Ref,MPN,Manufacturer,LCSC,Mount,Qty,Unit_CNY,Price_basis,Note,Drawing
+J1,S08B-PASK-2(LF)(SN),JST,,THT,1,5.0,估算,PA 2 mm 卧式直插，8 回路，带防反插锁扣,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf
+J2,S03B-PASK-2(LF)(SN),JST,,THT,1,3.0,估算,PA 2 mm 卧式直插，3 回路，带防反插锁扣,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf
+J3,S04B-PASK-2(LF)(SN),JST,,THT,1,3.0,估算,PA 2 mm 卧式直插，4 回路，带防反插锁扣,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf

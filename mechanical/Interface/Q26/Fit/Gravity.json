@@ -1,0 +1,10 @@
+{
+  "reference": "W01E. u/v are horizontal X/Y relative to tool or portable stand centre. Height from shoulder.",
+  "points": 32,
+  "cases": 10,
+  "smallest_static_margin_mm": 4.636382,
+  "gravity": "Unreserved explicit masses, uniform solids at BRep centroids. Open additionally removes both retaining screws on the portable table.",
+  "budget": "Mass.csv with full 43 or 28 g allowance, only for complete tool.",
+  "margin": "Inner rectangle through witnesses, gravity only. F_100 is moment divided by 100 mm, a sensitivity scale. No slip or load rating.",
+  "scope": "Nominal coplanar faces only. No preload, taper forces, tilt, hose pull, dimensional error, disturbance, strain or motion. Support independently during service."
+}

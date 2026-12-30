@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # Drive 配电、配气与柜装
 
 [35 页柜装册](A350-Drive-Panel.pdf) · [柜端 177 条连接](WireList.csv) · [37 项管路与排气记录](TubeList.csv) · [页码表](Pages.csv) · [柜版双端线标](../../../wiring/Cabinet/A350-Cabinet-Tags.pdf)

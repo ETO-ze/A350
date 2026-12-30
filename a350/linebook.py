@@ -185,8 +185,10 @@ def trace(key,*,direct=False,family=None,src=W,drive=False):
                         for k,r in stock.items()if k in items],
         boundary=f'仅查表。气路和电气分开，电路到熔断器、设备、快换界面即止。相同下料号只按 {sheet} 领一次。PE 由现场独立核定。')
 def command(commands):
-    p=commands.add_parser('wire',help='离线查 Q1-C 的线号、端点、配气口、芯色和下料引用')
+    p=commands.add_parser('wire',help='离线查线号、端点、配气口、芯色和下料引用，新制加 --q26')
     p.add_argument('key',help='如 SL7、LS7.4、X51.11、C01-B、S2.J14 或 AHLOCK')
-    p.add_argument('--drive',action='store_true',help='采用六轴分接版的毛坯长度，与 assembly/Drive 一致')
+    g=p.add_mutually_exclusive_group()
+    g.add_argument('--drive',action='store_true',help='按 assembly/Drive 旧版下料')
+    g.add_argument('--q26',action='store_true',help='Q26 当前版，含低位线束、YT1 板端和工具侧编号')
     p.add_argument('--direct',action='store_true',help='只列直接命中的记录')
     p.add_argument('--family',choices=('IN','CP','PE','AIR'),help='限定直接查找，消除阀口与同名电气端子歧义')

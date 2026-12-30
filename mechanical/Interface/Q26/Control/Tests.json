@@ -1,0 +1,412 @@
+{
+  "scope": "Offline host simulation. All timing and sensor response assumptions require bench data.",
+  "synthetic": true,
+  "hardware": false,
+  "motion_permission": false,
+  "physical_trials": 0,
+  "period_ms": 10,
+  "nominal_runs": [
+    {
+      "stages": 38,
+      "exchanges": 73830,
+      "ticks": 12350,
+      "end": "HOLD",
+      "outputs_used": 3,
+      "recipe": 1,
+      "settings": {},
+      "detector_edges": [
+        [
+          3140,
+          1,
+          0,
+          1.8238
+        ],
+        [
+          9087,
+          1,
+          1,
+          1.6298
+        ]
+      ],
+      "model_ticks_make": 3,
+      "model_ticks_break": 4,
+      "model_gap_at_seat_mm": [
+        1.4,
+        0.0
+      ]
+    },
+    {
+      "stages": 34,
+      "exchanges": 52806,
+      "ticks": 8846,
+      "end": "HOLD",
+      "outputs_used": 5,
+      "recipe": 2,
+      "settings": {},
+      "detector_edges": [
+        [
+          1320,
+          2,
+          0,
+          1.8238
+        ],
+        [
+          7601,
+          2,
+          1,
+          1.6298
+        ]
+      ],
+      "model_ticks_make": 3,
+      "model_ticks_break": 4,
+      "model_gap_at_seat_mm": [
+        0.0,
+        1.4
+      ]
+    },
+    {
+      "stages": 68,
+      "exchanges": 120534,
+      "ticks": 20134,
+      "end": "HOLD",
+      "outputs_used": 7,
+      "recipe": 3,
+      "settings": {},
+      "detector_edges": [
+        [
+          3140,
+          1,
+          0,
+          1.8238
+        ],
+        [
+          9087,
+          1,
+          1,
+          1.6298
+        ],
+        [
+          12608,
+          2,
+          0,
+          1.8238
+        ],
+        [
+          18889,
+          2,
+          1,
+          1.6298
+        ]
+      ],
+      "model_ticks_make": 3,
+      "model_ticks_break": 4,
+      "model_gap_at_seat_mm": [
+        1.4,
+        1.4
+      ]
+    },
+    {
+      "stages": 68,
+      "exchanges": 120534,
+      "ticks": 20134,
+      "end": "HOLD",
+      "outputs_used": 7,
+      "recipe": 3,
+      "settings": {
+        "gaps": [
+          0.75,
+          0.8
+        ],
+        "factor": 2,
+        "empty_ball": true
+      },
+      "detector_edges": [
+        [
+          3145,
+          1,
+          0,
+          1.8306
+        ],
+        [
+          9081,
+          1,
+          1,
+          1.6352
+        ],
+        [
+          12611,
+          2,
+          0,
+          1.8145
+        ],
+        [
+          18885,
+          2,
+          1,
+          1.6314
+        ]
+      ],
+      "model_ticks_make": 6,
+      "model_ticks_break": 8,
+      "model_gap_at_seat_mm": [
+        1.25,
+        1.3
+      ]
+    },
+    {
+      "stages": 68,
+      "exchanges": 120594,
+      "ticks": 20144,
+      "end": "HOLD",
+      "outputs_used": 7,
+      "recipe": 3,
+      "settings": {
+        "gaps": [
+          0.8,
+          0.85
+        ],
+        "hysteresis": [
+          1.95,
+          2.08
+        ],
+        "factor": 3
+      },
+      "detector_edges": [
+        [
+          3151,
+          1,
+          0,
+          2.108
+        ],
+        [
+          9083,
+          1,
+          1,
+          1.9193
+        ],
+        [
+          12628,
+          2,
+          0,
+          2.1171
+        ],
+        [
+          18886,
+          2,
+          1,
+          1.9383
+        ]
+      ],
+      "model_ticks_make": 9,
+      "model_ticks_break": 12,
+      "model_gap_at_seat_mm": [
+        1.3,
+        1.35
+      ]
+    }
+  ],
+  "stage_rows": 131,
+  "trips": 51,
+  "session": [
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "delivered",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": false,
+      "empty_drop": false,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -16,
+        -3,
+        3,
+        0,
+        -13,
+        -13,
+        -18,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO"
+      ],
+      "commands": 13,
+      "reports": 22,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture"
+      ],
+      "actuator_responses": 288,
+      "outcome": "rejected before enable",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": true,
+      "empty_drop": false,
+      "motor_enables": 0,
+      "recipe": null
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "failed",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": false,
+      "empty_drop": true,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -16,
+        -3,
+        3,
+        0,
+        -13,
+        -13,
+        -18,
+        17,
+        -11
+      ]
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO"
+      ],
+      "commands": 13,
+      "reports": 22,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture"
+      ],
+      "actuator_responses": 288,
+      "outcome": "rejected before enable",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": true,
+      "empty_drop": false,
+      "motor_enables": 0,
+      "recipe": null,
+      "absent_screw_image": "InBolt1.png"
+    },
+    {
+      "test": "synthetic camera images, host serial protocol and simulated drives",
+      "states": [
+        "IDLE",
+        "PHOTO",
+        "CONFIGURE",
+        "EXECUTE",
+        "HOLD"
+      ],
+      "commands": 5035,
+      "reports": 5044,
+      "host_phases": [
+        "idle",
+        "prepare",
+        "capture",
+        "started",
+        "busy",
+        "light",
+        "verify",
+        "supported"
+      ],
+      "actuator_responses": 120846,
+      "outcome": "failed",
+      "motor_control": "STOP",
+      "synthetic_live_profile_rejected": true,
+      "fixture": "C6",
+      "empty_pick": false,
+      "empty_drop": true,
+      "motor_enables": 6,
+      "recipe": [
+        -1,
+        -16,
+        -3,
+        3,
+        0,
+        -13,
+        -13,
+        -18,
+        17,
+        -11
+      ],
+      "absent_screw_image": "OutBolt4.png"
+    }
+  ],
+  "sha256_lf": {
+    "firmware/Recipe.csv": "ad3617bdb3a921f04eba3db04efb13bef9875212c7829af8e65442d6658360f1",
+    "firmware/robot.c": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "firmware/drive.c": "4317f18fd8c074f2c55da90da499ecc49a84f5766657b094fe1d8d19a465a65a",
+    "firmware/a350.h": "403954e39af89bf5dd5f6337c9294893c4eafe4dd391058e8f71169bdabf34e5",
+    "firmware/build.py": "bc5ffbe0bf7fd09027b092a116b36a10f554cfff17a3fc2db5cdf588662782c9",
+    "firmware/tests/plant.py": "8df3a80193781e0d3f3a2dfea23147ee8321f9f8ff29d3151ec06ba1986bfe3c",
+    "firmware/tests/q26.py": "c1a9361671f7c29a867623de177015abacd80f54a621a9ba0574974f5e659a50",
+    "firmware/tests/session.py": "9c874886c0e0cb35c171a5ec032c80fbce0d611e43179d45107c4fe47bee770d",
+    "firmware/tests/bridge.c": "ff67ae852081019b62fe6b5873d53725663188e20ccadde0344acb14f9b1028e",
+    "a350/spec.py": "002a36ba38b0fd2dd553bbc3748a3cb682dbcbd6c0a705ab876344d99e85a0c9",
+    "a350/teaching.py": "9173493bf2f2adf957b2d8cb3e003325bb7523de2aeb9852961f6b69bc0d6af9",
+    "a350/vision.py": "3847d0b78e384aca2487c336decda791f76d6a2ebc68da0f3b013689eaa89697",
+    "a350/live.py": "854c6bb2a9bed76a900d2f7db2fa45e4652e9e621cd839c2884c5e9f29a7b5db",
+    "a350/transport.py": "9a0b996ee5cf01ccadd15206e06e172183f686306644aa4e09e2aa291545f0ae",
+    "mechanical/Interface/Q26/Control/ModelEdges.csv": "78cb79155839365748efd78dc0b61f808358c090fea6995ab498f042bc28396a",
+    "mechanical/Interface/Q26/Control/Injected.csv": "37b21026612fb3d15817a4eef0b523fdfb9e59a67afb7eaf8abf8c5708578a8f"
+  },
+  "unable_to_measure": [
+    "residual M8 contact energy",
+    "welded K8 or KX contact without a code",
+    "independent vacuum pressure after one switch opens",
+    "load retention",
+    "braking and gravity descent"
+  ]
+}

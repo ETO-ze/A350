@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # Drive 单台加工图与备料分册
 
 [直接下载五个分包](https://github.com/ETO-ze/A350/releases/tag/drive-make-01) · [197 页 A3 加工册](A350-Drive-Make.pdf) · [选配置和查图号](Parts.csv) · [孔位](Holes.csv) · [型材定尺](Cut.csv) · [三维与轮廓原件索引](Files.csv) · [整站装配](../../assembly/Drive/) · [采购](../../procurement/Drive/)

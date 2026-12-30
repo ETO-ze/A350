@@ -1,0 +1,8 @@
+﻿图号,工法,用途,路径,字节,SHA256
+Q26P,CNC,成品模型,mechanical/Interface/Q26/STEP/Q26P.step,96921,94a58b009b1980c4ba203dbc9c7b4a90718302d8bf93dc90d8fbe69833de1afc
+Q26S,Turn,成品模型,mechanical/Interface/Q26/STEP/Q26S.step,19568,54feaaabb4a809f2b1dbb9ed86a037bfcb3e5421c83c3b52f174e1ee42e6cf62
+Q26U,Turn,成品模型,mechanical/Interface/Q26/STEP/Q26U.step,21564,47fabd76a1d2a5ca33048a4d3354dca1bb7d5e686b9774b8261f78f526bd1428
+Q26J,Turn,成品模型,mechanical/Interface/Q26/Gauge/Q26J.step,48811,b73a70d700d3b96d191c1ff53eae2a176ba8c89749ca08401aea1e96ef99facf
+Q26V,SLS,成品模型,mechanical/Interface/Q26/Gauge/Q26V.step,230811,c7c618e813bfce82903bf49033c8fa4a1274b4f151e93c9bc04f7a9afd1995d0
+Q26V,SLS,打印网格,mechanical/Interface/Q26/Gauge/Q26V.stl,109684,00d10d9598c98e0cc72c7642fd29a02d7ad191f696f7a046df3839f0f7829fed
+JG4,Turn,成品模型,mechanical/Interface/Dock/STEP/JG4.step,10039,a3557e61a6a6a81bd54e3fe3c0c58a5fe085b5e0e30f88d5f5d092cf423a0e93

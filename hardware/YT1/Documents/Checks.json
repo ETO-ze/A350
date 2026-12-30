@@ -1,0 +1,95 @@
+{
+ "outline_mm": [
+  34.0,
+  30.0
+ ],
+ "plated": {
+  "0.75": 15
+ },
+ "NPTH": 10,
+ "duplicate_via_drill_subset": 0,
+ "layers": {
+  "GTL": {
+   "regions": 10,
+   "min_ring_mm": 0.325,
+   "exposed_mm2": 17.885,
+   "min_gap_mm": 0.6,
+   "mount_clearance_mm": 1.0375
+  },
+  "GBL": {
+   "regions": 13,
+   "min_ring_mm": 0.325,
+   "exposed_mm2": 17.789,
+   "min_gap_mm": 0.6,
+   "mount_clearance_mm": 1.0375
+  }
+ },
+ "mask_and_paste": {
+  "GTS": {
+   "count": 25,
+   "min_gap_mm": 0.5238,
+   "silk_clearance_mm": 0.87208,
+   "silk_under_0.12_mm": []
+  },
+  "GBS": {
+   "count": 25,
+   "min_gap_mm": 0.5238,
+   "silk_clearance_mm": 0.7983,
+   "silk_under_0.12_mm": []
+  }
+ },
+ "nets": 5,
+ "opens": [],
+ "shorts": [],
+ "islands": [],
+ "native_version": "4.1.128",
+ "symbols": 3,
+ "components": 3,
+ "smt": 0,
+ "tht": 3,
+ "normalized_lint": 100,
+ "pins": 15,
+ "ipc_pins": 15,
+ "via_count": 0,
+ "paths": 7,
+ "copper_segments": 20,
+ "layers_signal": 2,
+ "saved_and_reopened": true,
+ "erc_issues": 0,
+ "drc_issues": 0,
+ "unconnected": 0,
+ "fab_zip_sha256": "6d4fdbbf9ae2fc34dae9b676364ae1c711bd432bf7901ea32846df4518ad22cd",
+ "sources_sha256": {
+  "A350-YT1.eprj3": "13b1c000715fc153c569c42d5821aa015f9c08793e662224c2ecb55be00c2adb",
+  "pcb/PCB1.epcb2": "1c77f5c907f7577c2cbcade3466284cf92869aac12c9ba1b91ac6411cac86466",
+  "sch/YT1/Jaw.esch2": "cb2d3c473f83f859d1d2f72c766033b107dfa55b554a9c7d7cf40029551675b0",
+  "sch/YT1/YT1.ecfg": "13269f36206b8b017eee9ac86b43a6b7c99a7f8687f0d0f7ced54fcc2a8ef331",
+  "sch/YT1/YT1.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "exposed_copper_mm2": 35.674,
+ "nominal_walls_mm2": 56.549,
+ "one_face_equivalent_percent": 9.041,
+ "board_mm": [
+  34.0,
+  30.0,
+  1.6
+ ],
+ "copper_um": [
+  35,
+  35
+ ],
+ "budget_estimate_CNY": 11.0,
+ "issued_sha256": {
+  "Assembly/BOM.csv": "e897d347f21954d1834539e4ffe15ca649cff3dbfccf88516ac1dc6bbc7713a2",
+  "Assembly/Parts.csv": "60aa288f2a18ef3baa0220eec6088ba8add861e5a66c893c32f080f14a7ee3a8",
+  "Assembly/Placement.csv": "686f3baeb4704c4a9e673f1b5368a306632e4e68c0cb0d0df4f4a4e9c4553c30",
+  "Documents/Bottom.png": "9e7b9d9cb116780f6113bc73d787f4a9e8a67405bd1c0c7a624469e72f2dbee6",
+  "Documents/Circuit.pdf": "e1582be2e80e6aa0be971243fb3bfb9d7010ee332bdc8bfadb8d527b5807979e",
+  "Documents/Circuit.svg": "82099b05dcf192352d506771ba88007427cd03fa951be14594a2533cdaf7a2f1",
+  "Documents/Networks.csv": "df87ea2ec5fb7770b5fee993326340ce4c33364b267b7d25aa7d7edb84c9fbbf",
+  "Documents/Pads.csv": "0ce96d831f2d268931e4ba599df353565ca1be3cd9bcc5b476733d3fcd5725d8",
+  "Documents/Top.png": "a7fe36550cecec2c14be5a04ed0857a090645872000effc8ca81fcd038fdbc33",
+  "Fabrication/A350-YT1-Gerber.zip": "6d4fdbbf9ae2fc34dae9b676364ae1c711bd432bf7901ea32846df4518ad22cd",
+  "Fabrication/A350-YT1.ipc": "5a60f5b097440407f90b40fe69ccc889c5e60229d4b9c1a156e26b5ba55cbdeb"
+ }
+}

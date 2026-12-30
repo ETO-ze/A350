@@ -1,0 +1,79 @@
+{
+  "poses": 78702,
+  "checks": 16999632,
+  "candidate_cells": 964314,
+  "paired_records": 1296,
+  "max_report_mm": 2.0,
+  "worst_by_group_mm": {
+    "bridge": 2.0,
+    "station": 2.0,
+    "wrist": 2.0,
+    "P0": 2.0,
+    "Y11": 2.0,
+    "Y12": 2.0,
+    "M3": 2.0,
+    "Y21": 2.0,
+    "Y22": 2.0,
+    "P1": 2.0,
+    "P2": 2.0,
+    "P3": 2.0,
+    "P4": 2.0,
+    "P5": 2.0,
+    "split21": 2.0,
+    "split22": 2.0
+  },
+  "unresolved": 0,
+  "neutral": {
+    "P1": {
+      "distinct": 14286
+    },
+    "P2": {
+      "distinct": 31537,
+      "max_sag_mm": 0.13318556678890622,
+      "min_fillet_mm": 34.99999999999993
+    },
+    "P3": {
+      "distinct": 27641,
+      "max_sag_mm": 0.18519312019817644,
+      "min_fillet_mm": 36.99999999999986
+    },
+    "P4": {
+      "distinct": 27130,
+      "max_sag_mm": 0.13066189323995314,
+      "min_fillet_mm": 26.267633827714974
+    },
+    "P5": {
+      "distinct": 14286
+    }
+  },
+  "section_max_and_cover_mm": [
+    [
+      "P1",
+      9.491559,
+      11.0
+    ],
+    [
+      "P2",
+      9.491559,
+      10.2
+    ],
+    [
+      "P3",
+      9.216654,
+      9.6
+    ],
+    [
+      "P4",
+      8.025367,
+      8.4
+    ],
+    [
+      "P5",
+      8.025367,
+      8.4
+    ]
+  ],
+  "step_reference": "eb10b1fbfdb63a36bb81bc1fa8f920276c84440338f6193ed209c0c19b6af16e",
+  "pole_covers": "ea410f1eefaba4e3f5931782aad2148f3e28022c8334eadde1e4c070d1f6ea27",
+  "scope": "100 Hz at 78702 C6 samples. Two Q26 head assemblies vs static and moving wire envelopes, including low P0 and bridge. The original ten-sample fillet solve is enclosed by chord sag. G6 ten-way fan, fixed conductors, hardware and D/V come from imported STEP. Both spline branches use groups of four control poles. Every test is a conservative projection lower bound, capped at 2 mm, not measured clearance. Excludes unmodelled slack, sag, field routing, tolerances and interpolation between poses."
+}

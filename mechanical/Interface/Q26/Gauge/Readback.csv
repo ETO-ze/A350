@@ -1,0 +1,4 @@
+﻿file,items,bodies,volume_mm3,readback_mm3,check
+Q26J.step,1,1,11832.73,11832.73,PASS
+Q26V.step,1,1,61706.823,61706.823,PASS
+Q26-Setup.step,7,7,119132.647,119132.647,PASS

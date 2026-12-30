@@ -1,0 +1,496 @@
+﻿SKU,分类,名称或规格,单位,Drive,S48,托架,量具,条件,依据,配套说明
+ACT-RS00,关节,RobStride RS00 · CAN 2.0 完整关节,台,3,3,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+ACT-RS03,关节,RobStride RS03 · CAN 2.0 完整关节,台,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+ACT-RS05,关节,RobStride RS05 · CAN 2.0 完整关节,台,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+ACT-RS06,关节,RobStride RS06 · CAN 2.0 完整关节,台,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+MAKE-A11,加工件,A11 肩部立座 · 7075-T6 · CNC,件,1,0,0,0,按图询价,mechanical/STEP/A11.step,替换肩部组件，旧图位置名称以 S48 专册和本版件号为准
+MAKE-A11B,加工件,A11B 肩部立座 · S48 · 7075-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/A11B.step,替换 A11。保留 B06、A13、RS03 的孔群，新增上下限位与支座。
+MAKE-A12,加工件,A12 肩输出隔套 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/A12.step,沿用 C6 基线
+MAKE-A13,加工件,A13 回转线束随动支座 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A13.step,沿用 C6 基线
+MAKE-A21,加工件,A21 上臂双窗梁 · 7075-T6 · CNC,件,1,0,0,0,按图询价,mechanical/STEP/A21.step,替换肩部组件，旧图位置名称以 S48 专册和本版件号为准
+MAKE-A21B,加工件,A21B 上臂双窗梁 · S48 · 7075-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/A21B.step,替换 A21。窗间 12 宽腹板上新增两牙一销，保留双端孔群。
+MAKE-A22,加工件,A22 肘输出隔套 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/A22.step,沿用 C6 基线
+MAKE-A31,加工件,A31 前臂承力侧板 · 7075-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A31.step,沿用 C6 基线
+MAKE-A32,加工件,A32 滚转电机前座 · 7075-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A32.step,沿用 C6 基线
+MAKE-A33,加工件,A33 滚转外圈配磨隔片 · SUS304 · 车铣,件,1,1,0,0,配作,mechanical/STEP/A33.step,沿用 C6 基线
+MAKE-A34,加工件,A34 滚转输入键盘 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/A34.step,沿用 C6 基线
+MAKE-A35,加工件,A35 滚转十字浮动滑块 · POM-C · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/A35.step,沿用 C6 基线
+MAKE-A41,加工件,A41 滚转内圈输出座 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/A41.step,沿用 C6 基线
+MAKE-A42,加工件,A42 腕俯仰背梁 · 7075-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A42.step,沿用 C6 基线
+MAKE-A51,加工件,A51 腕输出避让环 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/A51.step,沿用 C6 基线
+MAKE-A52,加工件,A52 腕俯仰输出侧板 · 7075-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A52.step,沿用 C6 基线
+MAKE-A53,加工件,A53 末轴尾座 · 7075-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A53.step,沿用 C6 基线
+MAKE-A54,加工件,A54 末轴定侧引线座 · 7075-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/A54.step,沿用 C6 基线
+MAKE-A61,加工件,A61 末轴定位法兰 · 7075-T6 · 车铣,件,1,1,0,0,配作,mechanical/STEP/A61.step,沿用 C6 基线
+MAKE-A62Q,加工件,A62Q 末轴动侧引线座 Q1 · 7075-T6 · CNC,件,1,1,0,0,配作,mechanical/Interface/STEP/A62Q.step,沿用 C6 基线
+MAKE-B01,加工件,B01 基座底板 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/B01.step,沿用 C6 基线
+MAKE-B02,加工件,B02 基座支柱 · 6061-T6 · 车铣,件,4,4,0,0,按图询价,mechanical/STEP/B02.step,沿用 C6 基线
+MAKE-B03,加工件,B03 回转支承座 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/B03.step,沿用 C6 基线
+MAKE-B04,加工件,B04 下联轴凸榫 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/B04.step,沿用 C6 基线
+MAKE-B05,加工件,B05 十字浮动滑盘 · POM-C · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/B05.step,沿用 C6 基线
+MAKE-B06,加工件,B06 上回转盘与上榫 · 7075-T6 · 车铣,件,1,1,0,0,按图询价,mechanical/STEP/B06.step,沿用 C6 基线
+MAKE-C61,加工件,C61 六槽承料盒 · PA12 · MJF,件,1,1,0,0,配作,mechanical/C6/Stock/C61M.step,沿用 C6 基线
+MAKE-C62,加工件,C62 透明限位盖 · PC · 切割,件,1,1,0,0,按图询价,mechanical/C6/STEP/C62.step,沿用 C6 基线
+MAKE-C63,加工件,C63 盖板识别片 · PETG · 切割,件,4,4,0,0,按图询价,mechanical/C6/Parts.csv,沿用 C6 基线
+MAKE-CA1,加工件,CA1 安装垫板 · 6061-T6 · 机加工,件,1,1,0,0,配作,wiring/Cabinet/STEP/CA1.step,沿用 C6 基线
+MAKE-CA2,加工件,CA2 安装垫板 · 6061-T6 · 机加工,件,2,2,0,0,配作,wiring/Cabinet/STEP/CA2.step,沿用 C6 基线
+MAKE-CA4,加工件,CA4 压力开关正面压条 · 304 · 机加工,件,5,5,0,0,配作,wiring/Cabinet/STEP/CA4.step,沿用 C6 基线
+MAKE-CA5,加工件,CA5 三通支座 · 6061-T6 · 机加工,件,2,2,0,0,配作,wiring/Cabinet/STEP/CA5.step,沿用 C6 基线
+MAKE-CA6,加工件,CA6 三通支座 · 6061-T6 · 机加工,件,2,2,0,0,配作,wiring/Cabinet/STEP/CA6.step,沿用 C6 基线
+MAKE-CA7,加工件,CA7 三通支座 · 6061-T6 · 机加工,件,1,1,0,0,配作,wiring/Cabinet/STEP/CA7.step,沿用 C6 基线
+MAKE-CP01,加工件,CP01 直流安装板 · 6061-T6 · 机加工,件,1,1,0,0,配作,wiring/Cabinet/STEP/CP01.step,沿用 C6 基线
+MAKE-CP02,加工件,CP02 配气侧板 · 6061-T6 · 机加工,件,1,1,0,0,配作,wiring/Cabinet/STEP/CP02.step,沿用 C6 基线
+MAKE-CR7,加工件,CR7 隔套 10 / 4.5 × 11 · 6061-T6 · 机加工,件,4,4,0,0,配作,wiring/Cabinet/STEP/CR7.step,沿用 C6 基线
+MAKE-D01,加工件,D01 工具座底板 · 6061-T6 · CNC,件,2,2,0,0,配作,mechanical/STEP/D01.step,沿用 C6 基线
+MAKE-D02,加工件,D02 带导入销的支承柱 · SUS304 · 车铣,件,4,4,0,0,配作,mechanical/STEP/D02.step,沿用 C6 基线
+MAKE-D03,加工件,D03 接近开关支架 · 6061-T6 · CNC,件,2,2,0,0,配作,mechanical/STEP/D03.step,沿用 C6 基线
+MAKE-E01,加工件,E01 双仓仪表底板 · 6061-T6 · CNC,件,1,1,0,0,按图询价,enclosure/STEP/E01.step,沿用 C6 基线
+MAKE-E11,加工件,E11 S2 侧可拆上罩 · PA12 · SLS,件,1,1,0,0,按图询价,enclosure/STEP/E11.step,沿用 C6 基线
+MAKE-E12,加工件,E12 FIO 侧可拆上罩 · PA12 · SLS,件,1,1,0,0,按图询价,enclosure/STEP/E12.step,沿用 C6 基线
+MAKE-E21,加工件,E21 透明观察片 · PC · 切割,件,2,2,0,0,按图询价,enclosure/STEP/E21.step,沿用 C6 基线
+MAKE-E22,加工件,E22 香槟金观察窗框 · 6061-T6 · 切割,件,2,2,0,0,按图询价,enclosure/STEP/E22.step,沿用 C6 基线
+MAKE-E31,加工件,E31 开口护线套 14 / Φ6.8 · TPU · FDM,件,2,2,0,0,按图询价,enclosure/STEP/E31.step,沿用 C6 基线
+MAKE-E32,加工件,E32 开口护线套 21 / Φ10.0 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E32.step,沿用 C6 基线
+MAKE-E33,加工件,E33 开口护线套 20 / Φ10.0 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E33.step,沿用 C6 基线
+MAKE-E34,加工件,E34 开口护线套 22.5 / Φ9.0 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E34.step,沿用 C6 基线
+MAKE-E35,加工件,E35 开口护线套 22 / Φ10.0 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E35.step,沿用 C6 基线
+MAKE-E36,加工件,E36 开口护线套 33 / Φ11.5 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E36.step,沿用 C6 基线
+MAKE-E37,加工件,E37 开口护线套 32 / Φ11.5 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E37.step,沿用 C6 基线
+MAKE-E38,加工件,E38 开口护线套 15 / Φ7.0 · TPU · FDM,件,1,1,0,0,按图询价,enclosure/STEP/E38.step,沿用 C6 基线
+MAKE-E39,加工件,E39 开口护线套 28 / Φ13.5 · TPU · FDM,件,3,3,0,0,按图询价,enclosure/STEP/E39.step,沿用 C6 基线
+MAKE-E41,加工件,E41 直流束线鞍座 · PETG · FDM,件,3,3,0,0,按图询价,enclosure/STEP/E41.step,沿用 C6 基线
+MAKE-E42,加工件,E42 总线束线鞍座 · PETG · FDM,件,2,2,0,0,按图询价,enclosure/STEP/E42.step,沿用 C6 基线
+MAKE-E43,加工件,E43 离散束线鞍座 · PETG · FDM,件,2,2,0,0,按图询价,enclosure/STEP/E43.step,沿用 C6 基线
+MAKE-E44,加工件,E44 阀组束线鞍座 · PETG · FDM,件,2,2,0,0,按图询价,enclosure/STEP/E44.step,沿用 C6 基线
+MAKE-E45,加工件,E45 传感束线鞍座 · PETG · FDM,件,3,3,0,0,按图询价,enclosure/STEP/E45.step,沿用 C6 基线
+MAKE-F10,加工件,F10 地脚板 · S355J2+N · 切割,件,4,4,0,0,配作,support/STEP/F10.step,沿用 C6 基线
+MAKE-F11,加工件,F11 角撑 · S355J2+N · 切割,件,4,4,0,0,配作,support/STEP/F11.step,沿用 C6 基线
+MAKE-F12,加工件,F12 横梁端接板 · S355J2+N · 切割,件,2,2,0,0,配作,support/STEP/F12.step,沿用 C6 基线
+MAKE-F13,加工件,F13 端封板 · S355J2+N · 切割,件,3,3,0,0,配作,support/STEP/F13.step,沿用 C6 基线
+MAKE-F14,加工件,F14 侧向连接板 · S355J2+N · 切割,件,2,2,0,0,配作,support/STEP/F14.step,沿用 C6 基线
+MAKE-F15,加工件,F15 安装板螺纹座 · S355J2+N 可焊圆钢 · 车铣,件,16,16,0,0,配作,support/STEP/F15.step,沿用 C6 基线
+MAKE-F16,加工件,F16 台面压套 · S355J2+N 可焊圆钢 · 车铣,件,16,16,0,0,配作,support/STEP/F16.step,沿用 C6 基线
+MAKE-F17,加工件,F17 下框连接端板 · S355J2+N · 切割,件,3,3,0,0,配作,support/STEP/F17.step,沿用 C6 基线
+MAKE-F18,加工件,F18 入口补强板 · S355J2+N · 切割,件,4,4,0,0,配作,support/STEP/F18.step,沿用 C6 基线
+MAKE-G-D,加工件,G-D 开口桌面护套 D · TPU · FDM,件,2,2,0,0,按图询价,wiring/Cell/Bench/G-D.step,沿用 C6 基线
+MAKE-G-P0,加工件,G-P0 开口桌面护套 P0 · TPU · FDM,件,1,1,0,0,按图询价,wiring/Cell/Bench/G-P0.step,沿用 C6 基线
+MAKE-G-V,加工件,G-V 开口桌面护套 V · TPU · FDM,件,1,1,0,0,按图询价,wiring/Cell/Bench/G-V.step,沿用 C6 基线
+MAKE-H01,加工件,H01 对合导向块 P0 · POM-C · CNC,件,2,2,0,0,按图询价,wiring/Transfer/STEP/H01.step,沿用 C6 基线
+MAKE-H02,加工件,H02 对合导向块 D · POM-C · CNC,件,4,4,0,0,按图询价,wiring/Transfer/STEP/H02.step,沿用 C6 基线
+MAKE-H03,加工件,H03 对合导向块 V · POM-C · CNC,件,2,2,0,0,按图询价,wiring/Transfer/STEP/H03.step,沿用 C6 基线
+MAKE-H04,加工件,H04 视觉线吊夹 128 · POM-C · CNC,件,1,1,0,0,按图询价,wiring/Transfer/STEP/H04.step,沿用 C6 基线
+MAKE-H05,加工件,H05 视觉线吊夹 76 · POM-C · CNC,件,1,1,0,0,按图询价,wiring/Transfer/STEP/H05.step,沿用 C6 基线
+MAKE-H06,加工件,H06 吊夹下盖 · POM-C · CNC,件,2,2,0,0,按图询价,wiring/Transfer/STEP/H06.step,沿用 C6 基线
+MAKE-H11,加工件,H11 开口内衬 P0 · TPU · FDM,件,2,2,0,0,按图询价,wiring/Transfer/STEP/H11.step,沿用 C6 基线
+MAKE-H12,加工件,H12 开口内衬 D · TPU · FDM,件,4,4,0,0,按图询价,wiring/Transfer/STEP/H12.step,沿用 C6 基线
+MAKE-H13,加工件,H13 开口内衬 V · TPU · FDM,件,8,8,0,0,按图询价,wiring/Transfer/STEP/H13.step,沿用 C6 基线
+MAKE-K01,加工件,K01 底座出线半罩 · PETG · FDM,件,1,1,0,0,按图询价,mechanical/STEP/K01.step,沿用 C6 基线
+MAKE-K02,加工件,K02 底座后半罩 · PETG · FDM,件,1,1,0,0,按图询价,mechanical/STEP/K02.step,沿用 C6 基线
+MAKE-K03,加工件,K03 第一轴软线口 · TPU · FDM,件,1,1,0,0,按图询价,mechanical/STEP/K03.step,沿用 C6 基线
+MAKE-K11,加工件,K11 上臂护甲金边 · 6061-T6 · 切割,件,1,0,0,0,按图询价,mechanical/STEP/K11.step,替换肩部组件，旧图位置名称以 S48 专册和本版件号为准
+MAKE-K11B,加工件,K11B 上臂护甲金边 · S48 · 6061-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/K11B.step,替换 K11。凹口朝向 J45 的 N2 托块。
+MAKE-K12,加工件,K12 上臂导风护甲 · PA12 · SLS,件,1,0,0,0,按图询价,mechanical/STEP/K12.step,替换肩部组件，旧图位置名称以 S48 专册和本版件号为准
+MAKE-K12B,加工件,K12B 上臂导风护甲 · S48 · PA12,件,0,1,0,0,需实测,mechanical/Assist/STEP/K12B.step,替换 K12。双罩之间的空窗留给上座。
+MAKE-K13,加工件,K13 上臂分体线夹内半 · PA12 · SLS,件,2,2,0,0,按图询价,mechanical/STEP/K13.step,沿用 C6 基线
+MAKE-K14,加工件,K14 上臂分体线夹外半 · PA12 · SLS,件,2,2,0,0,按图询价,mechanical/STEP/K14.step,沿用 C6 基线
+MAKE-K15,加工件,K15 前臂分体线夹内半 · PA12 · SLS,件,1,1,0,0,按图询价,mechanical/STEP/K15.step,沿用 C6 基线
+MAKE-K16Y,加工件,K16Y 前臂外半夹 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Taps/Y22/K16Y.step,沿用 C6 基线
+MAKE-K17,加工件,K17 底座入线架下座 · PA12 · SLS,件,1,1,0,0,按图询价,mechanical/STEP/K17.step,沿用 C6 基线
+MAKE-K17Y,加工件,K17Y 底座下座 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Taps/Y11/K17Y.step,沿用 C6 基线
+MAKE-K17Z,加工件,K17Z 防反上盖 · PA12 · SLS,件,3,3,0,0,按图询价,wiring/Taps/Y11/K17Z.step,沿用 C6 基线
+MAKE-K18,加工件,K18 底座入线架上盖 · PA12 · SLS,件,2,2,0,0,按图询价,mechanical/STEP/K18.step,沿用 C6 基线
+MAKE-K19Y,加工件,K19Y 肩部线夹外盖 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Taps/Y12/K19Y.step,沿用 C6 基线
+MAKE-K21,加工件,K21 回转线束四分之一导槽 · PA12 · SLS,件,2,2,0,0,按图询价,mechanical/STEP/K21.step,沿用 C6 基线
+MAKE-K23A,加工件,K23A 双槽座 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Taps/Y21/K23A.step,沿用 C6 基线
+MAKE-K23B,加工件,K23B 上盖 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Taps/Y21/K23B.step,沿用 C6 基线
+MAKE-K23C,加工件,K23C 护瓦 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Taps/Y21/K23C.step,沿用 C6 基线
+MAKE-K24,加工件,K24 末端线束半夹盖 · PA12 · SLS,件,1,1,0,0,按图询价,mechanical/STEP/K24.step,沿用 C6 基线
+MAKE-K26,加工件,K26 末端线束半夹盖 · PA12 · SLS,件,1,1,0,0,按图询价,mechanical/STEP/K26.step,沿用 C6 基线
+MAKE-P03,加工件,P03 吸取试片 64×52 · FR4 · 切割,件,1,1,0,0,按图询价,mechanical/STEP/P03.step,沿用 C6 基线
+MAKE-P14,加工件,P14 对称试重条 · SUS304 · CNC,件,6,6,0,0,按图询价,mechanical/Options/STEP/P14.step,沿用 C6 基线
+MAKE-PB1,加工件,PB1 电路板托框 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/B99/STEP/PB1.step,沿用 C6 基线
+MAKE-PB2L,加工件,PB2L 减重提手横梁 · 7075-T6 · CNC,件,1,1,0,0,配作,mechanical/C6/STEP/PB2L.step,沿用 C6 基线
+MAKE-PB3,加工件,PB3 低脚提手 · 7075-T6 · CNC,件,1,1,0,0,配作,mechanical/B99/STEP/PB3.step,沿用 C6 基线
+MAKE-Q26A,加工件,Q26A 外缘定心停靠桥 · 7075-T6 · CNC,件,2,2,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26A.step,试配图。外缘止口需原厂认可。D02 两座面配磨等高。无 M03，勿车内孔凸台。
+MAKE-Q26B,加工件,Q26B 左靶夹爪滑板 · 7075-T6 · CNC,件,1,1,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26B.step,左圆右槽，上排装两只 Q26D。靶沉位深 0.60。侧抽方向为 +v。
+MAKE-Q26C,加工件,Q26C 右靶真空滑板 · 7075-T6 · CNC,件,1,1,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26C.step,左圆右槽，上排装两只 Q26D。靶沉位深 0.60。侧抽方向为 +v。
+MAKE-Q26D,加工件,Q26D 可抽法兰定位衬套 · SUS304 · 车铣,件,4,4,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26D.step,精磨外圆，端面不得夹毛刺。内螺纹只供抽取自由滑套。
+MAKE-Q26E,加工件,Q26E 双螺钉检测靶 · 钢 · 切割,件,2,2,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26E.step,成品低碳钢 1.00，平整去毛刺并防锈。禁用铝或非磁性钢替代。
+MAKE-Q26F,加工件,Q26F YT1 传感器线座 · PA12 · SLS,件,1,1,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26F.step,清粉，四脚齐平。六处对边 4.22 六角口，装对边 4 的 M2 螺母。两根后梁留开口。
+MAKE-Q26G,加工件,Q26G ET 护套压盖 · PA12 · SLS,件,1,1,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26G.step,与 Q26F 合拢后名义槽高 6。按实测护套选软衬，核对夹持与应变。
+MAKE-Q26H,加工件,Q26H 线弯定形正半壳 · PA12 · SLS,件,1,1,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26H.step,沿 u 合拢。三耳贴合，分型面去粉整平。槽内磨光，外缘清毛刺，端口倒 R0.3。
+MAKE-Q26K,加工件,Q26K 线弯定形负半壳 · PA12 · SLS,件,1,1,0,0,按图试制,mechanical/Interface/Q26/STEP/Q26K.step,沿 u 合拢。三耳贴合，分型面去粉整平。槽内磨光，外缘清毛刺，端口倒 R0.3。
+MAKE-Q26L,加工件,Q26L P0 低位线托 · 6061-T6 · CNC,件,1,1,0,0,按图试制,mechanical/Interface/Q26/Low/Q26L.step,D01 上方搭耳厚 6。槽口与端部倒圆去毛刺，合盖不得挤压管线。耳座底面磨平。
+MAKE-Q26M,加工件,Q26M P0 低位线盖 · 6061-T6 · CNC,件,1,1,0,0,按图试制,mechanical/Interface/Q26/Low/Q26M.step,配下托合镗 Ø25。两端 R0.5，槽壁抛光，分缝处去毛刺。
+MAKE-Q26P,加工件,Q26P 检修托架底板 · 6061-T6 · CNC,件,0,0,1,0,按图试制,mechanical/Interface/Q26/STEP/Q26P.step,一套换边使用。四脚先从背面固定，再从正面锁 W01。
+MAKE-Q26S,加工件,Q26S 带牙托柱 · SUS304 · 车铣,件,0,0,2,0,按图试制,mechanical/Interface/Q26/STEP/Q26S.step,配组磨齐。端部、螺纹去毛刺，支承面不涂漆。
+MAKE-Q26U,加工件,Q26U 带销托柱 · SUS304 · 车铣,件,0,0,2,0,按图试制,mechanical/Interface/Q26/STEP/Q26U.step,配组磨齐。端部、螺纹去毛刺，支承面不涂漆。
+MAKE-Q61,加工件,Q61 双尾线随动座 · PA12 · SLS,件,1,1,0,0,配作,mechanical/Interface/STEP/Q61.step,沿用 C6 基线
+MAKE-Q62,加工件,Q62 双尾线压盖 · PA12 · SLS,件,1,1,0,0,配作,mechanical/Interface/STEP/Q62.step,沿用 C6 基线
+MAKE-Q63,加工件,Q63 M8 对接软衬半环 · TPU · FDM,件,4,4,0,0,配作,mechanical/Interface/STEP/Q63.step,沿用 C6 基线
+MAKE-R01-V,加工件,R01-V 柜装接线板 · 6061-T6 · 机加工,件,1,1,0,0,配作,wiring/Cabinet/STEP/R01-V.step,沿用 C6 基线
+MAKE-R04,加工件,R04 隔套 Φ7/3.4 × 8 · 6061-T6 · 车铣,件,4,4,0,0,按图询价,wiring/Rack/STEP/R04.step,沿用 C6 基线
+MAKE-S48-F,加工件,S48-F 观察窗承框 · 6061-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/S48-F.step,酒红色观察框。三处沉孔配隔柱，十处通牙配金边。
+MAKE-S48-G,加工件,S48-G 香槟金压圈 · 6061-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/S48-G.step,薄压圈，前面香槟金。去尖边，校平后与窗口核对。
+MAKE-S48-L,加工件,S48-L 下球销支座 · 7075-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/S48-L.step,固定端，侧铣 R2 肋根，球销从外侧穿入。
+MAKE-S48-P,加工件,S48-P 肩轴限位柱 · C45,件,0,2,0,0,需实测,mechanical/Assist/STEP/S48-P.step,低、高位各一。Ø16 圆柱直接接触梁边，Ø10 定位段传递侧力。
+MAKE-S48-S,加工件,S48-S 压圈限高套 · SUS304,件,0,10,0,0,需实测,mechanical/Assist/STEP/S48-S.step,车制限高套，十件配磨，套长比实测透片厚 0.10 至 0.25。
+MAKE-S48-T,加工件,S48-T 六方隔柱 10×56 · 7075-T6,件,0,3,0,0,需实测,mechanical/Assist/STEP/S48-T.step,六方柱对边 10，柱长 56，背端另留 M4×8 外牙。
+MAKE-S48-U,加工件,S48-U 上球销支座 · 7075-T6,件,0,1,0,0,需实测,mechanical/Assist/STEP/S48-U.step,上臂动端，螺钉穿过两个开口槽，球销从外侧穿入。
+MAKE-S48-V,加工件,S48-V 透明观察片 · PC,件,0,1,0,0,需实测,mechanical/Assist/STEP/S48-V.step,透明 PC，禁脆性替代。孔内留伸缩量。
+MAKE-T12,加工件,T12 托片捕获指 · 7075-T6 · CNC,件,2,2,0,0,配作,mechanical/STEP/T12.step,沿用 C6 基线
+MAKE-T22,加工件,T22 吸具立柱 · 6061-T6 · 车铣,件,2,2,0,0,按图询价,mechanical/STEP/T22.step,沿用 C6 基线
+MAKE-T23,加工件,T23 双吸盘定位桥 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/T23.step,沿用 C6 基线
+MAKE-V01,加工件,V01 视觉立柱底座 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/V01.step,沿用 C6 基线
+MAKE-V02E,加工件,V02E 加高立柱 · 6061-T6 · CNC,件,1,1,0,0,配作,mechanical/C6/STEP/V02E.step,沿用 C6 基线
+MAKE-V03E,加工件,V03E 左偏 22.5 相机悬梁 · 6061-T6 · CNC,件,1,1,0,0,配作,mechanical/C6/STEP/V03E.step,沿用 C6 基线
+MAKE-V04,加工件,V04 相机安装板 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/V04.step,沿用 C6 基线
+MAKE-V05,加工件,V05 环形光源支架 · 6061-T6 · CNC,件,1,1,0,0,按图询价,mechanical/STEP/V05.step,沿用 C6 基线
+MAKE-V06,加工件,V06 照明隔柱 · 6061-T6 · 车铣,件,4,4,0,0,按图询价,mechanical/STEP/V06.step,沿用 C6 基线
+MAKE-V07,加工件,V07 立柱双线夹内座 · PA12 · SLS,件,3,3,0,0,按图询价,mechanical/STEP/V07.step,沿用 C6 基线
+MAKE-V08,加工件,V08 立柱双线夹压盖 · PA12 · SLS,件,3,3,0,0,按图询价,mechanical/STEP/V08.step,沿用 C6 基线
+MAKE-V09,加工件,V09 相机线拱顶承座 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Light/V09.step,沿用 C6 基线
+MAKE-V10,加工件,V10 灯尾承座 · PA12 · SLS,件,1,1,0,0,按图询价,wiring/Light/V10.step,沿用 C6 基线
+MAKE-W01E,加工件,W01E 带外圈试位的基准台面 · 6061-T6 · CNC,件,1,1,0,0,配作,mechanical/Reach/W01E.step,沿用 C6 基线
+MAKE-W02,加工件,W02 标定贴片 · PETG · 切割,件,4,4,0,0,按图询价,mechanical/STEP/W02.step,沿用 C6 基线
+MAKE-W12,加工件,W12 T2 定位底托 · POM-C · CNC,件,2,2,0,0,按图询价,mechanical/STEP/W12.step,沿用 C6 基线
+MAKE-W21,加工件,W21 台下等高支柱 · 6061-T6 · 车铣,件,12,12,0,0,按图询价,mechanical/STEP/W21.step,沿用 C6 基线
+MAKE-W22,加工件,W22 回转槽支柱 · 6061-T6 · 车铣,件,4,4,0,0,按图询价,mechanical/STEP/W22.step,沿用 C6 基线
+MAKE-W30-F,加工件,W30-F 机架版工装台面 · 6061-T6 · CNC,件,1,1,0,0,配作,support/STEP/W30-F.step,沿用 C6 基线
+MAKE-WB1,加工件,WB1 宽口 T1 定位座 · POM-C · CNC,件,2,2,0,0,按图询价,mechanical/B99/STEP/WB1.step,沿用 C6 基线
+SHIM-T13,加工件,T13 薄垫片 · 按实测厚度选配,件,2,2,0,0,实测选配,mechanical/Interface/Q26/Station/Drive-Index.csv,暂按 0.35 每侧一片，确认钩指余量后才确定厚度。
+GS-B,助力,GS-B 整支助力弹簧（两球头） · 成品,件,0,1,0,0,需实测,mechanical/Assist/BOM.csv,GS-12-50 基型，询配 C3.5 ×2，目标 F1 85 N，实测筛选。不可把基型当作完整订货号。
+S48-D,助力,S48-D 定位圆柱销 Ø3×8 · 钢,件,0,2,0,0,需实测,mechanical/Assist/BOM.csv,公称 Ø3×8，h6 圆柱销。双盲孔轴向限位。装配前核对销长、端部倒角、销窝清洁及实际突出量。
+S48-N4,助力,S48-N4 M4 球销六角螺母 · 钢,件,0,2,0,0,需实测,mechanical/Assist/BOM.csv,每个 C3.5 配一枚，对边 7，实测外形须匹配工具。确认随件数量后补缺。
+S48-N6,助力,S48-N6 M6 防松螺母 · 钢,件,0,2,0,0,需实测,mechanical/Assist/BOM.csv,全金属防松螺母，对边 10，厚度包络 6，实际件按拧入有效长度及厂家文件选配。
+S48-W6,助力,S48-W6 平垫 Ø6.4×12×1.6 · 钢,件,0,2,0,0,需实测,mechanical/Assist/BOM.csv,平垫内径 6.4，外径 12，厚 1.6。位于 A11B 后面。
+PHX-0801681,型材,Phoenix Contact NS 35/7.5 UNPERF 2 m · 0801681,根,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3240303,型材,Phoenix Contact CD 25×60 BU 2 m · 3240303,根,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3240310,型材,Phoenix Contact CD 40×60 BU 2 m · 3240310,根,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+SHS-600,型材,方管 40×40×3 · S355J2H · 长 600,根,1,1,0,0,按图询价,support/Stock.csv,沿用 C6 基线
+SHS-6000,型材,方管 40×40×3 · S355J2H · 长 6000,根,3,3,0,0,按图询价,support/Stock.csv,沿用 C6 基线
+LAB-ASSEMBLY,工序,机构、台架及柜板装配、配磨、计量与复测,批,1,1,0,0,询价,assembly/README.md,沿用 C6 基线
+LAB-F,工序,22 件方管下料钻孔、工装装焊、找平、涂装及检验,批,1,1,0,0,按图询价,support/A350-Support.pdf,沿用 C6 基线
+LAB-FIO,工序,A350-FIO1 · 钢网、贴装、手插件焊接及首检,套,1,1,0,0,询价,hardware/FIO/Assembly/Placement.csv,沿用 C6 基线
+LAB-PATCH,工序,线束成端、打标、转接、穿管、理线及逐芯核对,批,1,1,0,0,询价,wiring/Cabinet/Continuity.csv,沿用 C6 基线
+LAB-S2,工序,RoboBridge-G4-S2 · 钢网、贴装、手插件焊接及首检,套,1,1,0,0,询价,hardware/S2/Assembly/Placement.csv,沿用 C6 基线
+LAB-YT1,工序,YT1 手工焊接与 4 组无源测试,项,1,1,0,0,首件,hardware/YT1/Wiring/A350-YT1.pdf,
+ATI-CLOSURE,快换,QC-11 闲置气道用原厂配套封口 · M5×0.8,口,12,12,0,0,待认可,mechanical/Interface/Q26/RFQ/Return.csv,客户侧试配条件。Q26 外缘方案与订货号待供方回签。
+ATI-M5-16,快换,ISO 4762 M5×16 12.9 级 · Q26A 专用,件,8,8,0,0,配作,mechanical/Interface/Q26/RFQ/Return.csv,8 颗与每孔配对。按原厂等级、有效啮合、余深及扭矩复核
+ATI-M8M,快换,ATI 9120-M8M-011,套,1,1,0,0,待认可,mechanical/Interface/Q26/RFQ/Return.csv,客户侧试配条件。Q26 外缘方案与订货号待供方回签。
+ATI-M8T,快换,ATI 9120-M8T-011,套,2,2,0,0,待认可,mechanical/Interface/Q26/RFQ/Return.csv,客户侧试配条件。Q26 外缘方案与订货号待供方回签。
+ATI-QC-M,快换,ATI QC-11 主盘 9120-011M-000-000-SQ-yyyy，含 M01、SIP 和双 PNP,套,1,1,0,0,待认可,mechanical/Interface/Q26/RFQ/Return.csv,客户侧试配条件。Q26 外缘方案与订货号待供方回签。
+ATI-QC-T,快换,ATI 9120-011T-000-000,套,2,2,0,0,待认可,mechanical/Interface/Q26/RFQ/Return.csv,客户侧试配条件。Q26 外缘方案与订货号待供方回签。
+TAIL-EM,快换,M8 8 芯母头直出 · CF98.PLUS.01.08 配作候选 5 m,套,1,1,0,0,待认可,mechanical/Interface/Q26/Build/Cut.csv,以 Q26 下料表为准，保留成品线端，余长另核。
+TAIL-ET2,快换,M8 8 芯公头密封编码插头，按 3–4 桥接图配作,套,1,1,0,0,待认可,hardware/YT1/Wiring/Kit.csv,仅 T2，3 跨 4，余芯各自绝缘。
+TAIL-SQ,快换,SQ 含配对端 · CF98.PLUS.01.03 配作候选 5 m,套,2,2,0,0,待认可,mechanical/Interface/Q26/Build/Cut.csv,以 Q26 下料表为准，保留成品线端，余长另核。
+BOX-E-FOOT,控制盒,自粘防滑垫 Φ14 × 7 · 硅胶,件,4,4,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+BOX-HS10,控制盒,M3 内内六角隔离柱 L10 对边 5.5 · 黄铜,件,8,8,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+BOX-HS45,控制盒,M3 内内六角隔离柱 L45 对边 5.5 · 黄铜,件,8,8,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+BOX-N03,控制盒,M3 六角螺母 · 钢,件,10,10,0,0,核版,mechanical/Interface/Changes.csv,沿用 C6 基线
+BOX-N04,控制盒,M4 六角螺母 · 钢,件,6,6,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+BOX-W03,控制盒,M3 平垫 Φ7 厚 0.5 · 钢,件,8,8,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+OEM-D04,末端,Omron E2B-S08KS02-WP-B1 2M,件,2,2,0,0,核版,mechanical/Interface/Q26/Level/A350-Q26-Level.pdf,每只随附两只薄螺母及齿垫，钢靶另计。按实际开关外形与回差核对。
+OEM-MH16,末端,SMC MHZ2-16C 常闭平行气爪,件,1,1,0,0,核版,mechanical/Interface/Q26/A350-Q26.pdf,按到货槽形试配两只 D-M9PV。包含两滑块。
+OEM-N51,末端,QSM-M5-4 直通气接头,件,7,7,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OEM-N53,末端,QSML-M3-4 弯头,件,2,2,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OEM-N55,末端,QSML-M5-4 弯头,件,2,2,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OEM-QDP,末端,QDP 双径销 Ø3×8 · C45，按实测配磨,件,2,2,0,0,核版,mechanical/Interface/Q26/Drawing/QDP.step,根端与工作端分开控制，见 Q26 图册 11。
+OEM-ZP16,末端,SMC ZPT16UGN-A5 导电平吸盘,件,2,2,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+TOOL-D-M9PV,末端,SMC D-M9PV,件,2,2,0,0,核版,hardware/YT1/Wiring/Kit.csv,DSC DSO · PNP 直角出线，带线。原厂槽位、调节量和布线需合样。
+ZP-N,末端,ZP-N 调节螺母 M5 对边 8 厚 4,件,4,4,0,0,核随件,mechanical/Interface/Q26/Installation.csv,每吸盘两颗，若 ZP16 已含则计作随附。
+IC-C110775,板上元件,RT0805BRD0710KL · C110775,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C113281,板上元件,SN74LVC541APWR · C113281,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C131334,板上元件,B4B-PH-K-S(LF)(SN) · C131334,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C131337,板上元件,B2B-PH-K-S(LF)(SN) · C131337,件,4,4,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C131339,板上元件,B3B-PH-K-S(LF)(SN) · C131339,件,10,10,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C131342,板上元件,B6B-PH-K-S(LF)(SN) · C131342,件,1,1,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C141836,板上元件,TLV62569DBVR · C141836,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C144394,板上元件,B3B-XH-A(LF)(SN) · C144394,件,8,8,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C14663,板上元件,CC0603KRX7R9BB104 · C14663,件,21,21,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C149504,板上元件,0805W8F1003T5E · C149504,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C157993,板上元件,B5B-PH-K-S(LF)(SN) · C157993,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C160389,板上元件,BM03B-SRSS-TB(LF)(SN) · C160389,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C160390,板上元件,BM04B-SRSS-TB(LF)(SN) · C160390,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C160391,板上元件,BM05B-SRSS-TB(LF)(SN) · C160391,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C160392,板上元件,BM06B-SRSS-TB(LF)(SN) · C160392,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C160403,板上元件,SM03B-SRSS-TB(LF)(SN) · C160403,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C160404,板上元件,SM04B-SRSS-TB(LF)(SN) · C160404,件,6,6,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C1647,板上元件,CL10C180JB8NNNC · C1647,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C165948,板上元件,TYPE-C-31-M-12 · C165948,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C1710,板上元件,CL21B103KBANNNC · C1710,件,8,8,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C1713,板上元件,CL21A106KOQNNNE · C1713,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17408,板上元件,0805W8F1000T5E · C17408,件,28,28,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17414,板上元件,0805W8F1002T5E · C17414,件,31,31,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17506,板上元件,0805W8F1802T5E · C17506,件,6,6,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17513,板上元件,0805W8F1001T5E · C17513,件,29,29,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17663,板上元件,0805W8F4021T5E · C17663,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17673,板上元件,0805W8F4701T5E · C17673,件,52,52,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17710,板上元件,0805W8F4700T5E · C17710,件,12,12,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17713,板上元件,0805W8F4702T5E · C17713,件,20,20,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17719,板上元件,0805W8F4992T5E · C17719,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17772,板上元件,0805W8F6801T5E · C17772,件,4,4,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C1790,板上元件,CL21C101JBANNNC · C1790,件,12,12,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17909,板上元件,1206W4F1200T5E · C17909,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C179171,板上元件,W25Q64JVSSIQ · C179171,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C17948,板上元件,1206W4F2201T5E · C17948,件,8,8,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C181881,板上元件,EL816C-F · C181881,件,12,12,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C1852061,板上元件,TCAN1044VDRQ1 · C1852061,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C20917,板上元件,AO3400A · C20917,件,13,13,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C22459307,板上元件,NR6045-2R2MTSX01 · C22459307,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C2296,板上元件,KT-0805Y · C2296,件,9,9,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C2297,板上元件,KT-0805G · C2297,件,11,11,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C22978,板上元件,0603WAF3301T5E · C22978,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C243087,板上元件,FQP30N06L · C243087,件,4,4,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C25804,板上元件,0603WAF1002T5E · C25804,件,7,7,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C26010,板上元件,0805W8F3301T5E · C26010,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C26030,板上元件,1206W4F1501T5E · C26030,件,24,24,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C2671345,板上元件,THVD1410DR · C2671345,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C2682775,板上元件,X32258MOB4SI · C2682775,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C27834,板上元件,0805W8F5101T5E · C27834,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C28233,板上元件,CL21B104KCFNNNE · C28233,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C284012,板上元件,SMBJ28A · C284012,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C2848695,板上元件,SS56-SMC · C2848695,件,1,1,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C2864745,板上元件,SN74HCS165DR · C2864745,件,1,1,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C293966,板上元件,SM712 · C293966,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C309062,板上元件,CL32B226KAJNNNE · C309062,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C37593,板上元件,ADS1115IDGSR · C37593,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C380054,板上元件,MS1040-150M · C380054,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C380327,板上元件,TCC0603X7R105K160CT · C380327,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C4153828,板上元件,"TBD62083AFG(Z,EL) · C4153828",件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C42379244,板上元件,EL357N(C)(TA)-G · C42379244,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C431632,板上元件,STM32G474VET6 · C431632,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C4328,板上元件,0805W8F2002T5E · C4328,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C44750835,板上元件,LMR51625XDDCR · C44750835,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C473217,板上元件,50RX3047M8X11.5 · C473217,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C474892,板上元件,KF350-3.5-2P · C474892,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C474893,板上元件,KF350-3.5-3P · C474893,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C47546,板上元件,"BAT54S,215 · C47546",件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C48391380,板上元件,BSMD2920-150-60V · C48391380,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C49678,板上元件,CC0805KRX7R9BB104 · C49678,件,24,24,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C5189844,板上元件,CS2012X7R475K160NRE · C5189844,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C5449052,板上元件,TCC1210X7R225K101MT · C5449052,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C55266,板上元件,TPS2553DBVR · C55266,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C57112,板上元件,0603B103K500NT · C57112,件,5,5,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C571378,板上元件,BZT52C10 · C571378,件,4,4,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C60580,板上元件,1N4148WS-7-F · C60580,件,16,16,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C6197635,板上元件,FSMD075-60-2920-R · C6197635,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C720477,板上元件,TS-1088-AR02016 · C720477,件,3,3,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C728649,板上元件,RT0805BRD0730KL · C728649,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C728670,板上元件,RT1206BRD07100RL · C728670,件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C7428237,板上元件,SS36(SMA) · C7428237,件,6,6,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C7428603,板上元件,DSHP-01-R · C7428603,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C75176,板上元件,"PESD2CAN,215 · C75176",件,2,2,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C7519,板上元件,USBLC6-2SC6 · C7519,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C7663,板上元件,SN74LVC14APWR · C7663,件,4,4,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C861462,板上元件,RT0603BRD0752K3L · C861462,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C880382,板上元件,0805B475K160NT · C880382,件,1,1,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+IC-C95204,板上元件,RT0603BRD0710KL · C95204,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-C967633,板上元件,LSM6DS3TR-C · C967633,件,1,1,0,0,按料号,hardware/S2/Assembly/BOM-All.csv,沿用 C6 基线
+IC-EEUFR1H470,板上元件,EEUFR1H470 · Panasonic,件,1,1,0,0,按料号,hardware/FIO/Assembly/BOM.csv,沿用 C6 基线
+YT1-J1,板上元件,JST S08B-PASK-2(LF)(SN),件,1,1,0,0,按料号,hardware/YT1/Assembly/BOM.csv,PA 2 mm 卧式直插，8 回路，带防反插锁扣
+YT1-J2,板上元件,JST S03B-PASK-2(LF)(SN),件,1,1,0,0,按料号,hardware/YT1/Assembly/BOM.csv,PA 2 mm 卧式直插，3 回路，带防反插锁扣
+YT1-J3,板上元件,JST S04B-PASK-2(LF)(SN),件,1,1,0,0,按料号,hardware/YT1/Assembly/BOM.csv,PA 2 mm 卧式直插，4 回路，带防反插锁扣
+LABEL-CAL,标识,镜头标定棋盘及尺寸复核,套,1,1,0,0,按图询价,vision/A350-Targets.pdf,沿用 C6 基线
+MARK-ID12,标识,12 号试片哑光贴,枚,1,1,0,0,按图询价,vision/A350-Targets.pdf,沿用 C6 基线
+MARK-W03B,标识,W03 · 宽口座标记 33、23 各一,件,2,2,0,0,按图询价,mechanical/STEP/W03.step,沿用 C6 基线
+MARK-W03T2,标识,W03 · T2 标记 32、22 各一,件,2,2,0,0,按图询价,mechanical/STEP/W03.step,沿用 C6 基线
+PB4-13,标识,PB4 · 标记 13,枚,1,1,0,0,按图询价,mechanical/B99/Parts.csv,沿用 C6 基线
+PB4-16,标识,PB4 · 标记 16,枚,1,1,0,0,按图询价,mechanical/C6/Parts.csv,沿用 C6 基线
+TAG-E,标识,电线双端标记,张,478,478,0,0,按图询价,mechanical/Interface/Q26/Build/Lines.csv,不含 8 处直接排气。微型接头在线束上做组标，分芯号留记录。
+TAG-P,标识,气管双端标记,张,58,58,0,0,按图询价,mechanical/Interface/Q26/Build/Lines.csv,不含 8 处直接排气。微型接头在线束上做组标，分芯号留记录。
+LINE-22,气管,PUN-H-4×0.75,m,26,26,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-23,气管,PUN-H-6×1,m,3,3,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-01,现场线,0.34 mm² 棕,m,7,7,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-02,现场线,0.34 mm² 橙,m,3,3,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-03,现场线,0.34 mm² 白,m,2.5,2.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-04,现场线,0.34 mm² 红,m,16,16,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-05,现场线,0.34 mm² 蓝,m,5.5,5.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-06,现场线,0.34 mm² 黄,m,3.5,3.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-07,现场线,0.34 mm² 黑,m,13,13,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-08,现场线,0.5 mm² 红,m,0.5,0.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-09,现场线,0.5 mm² 黑,m,0.5,0.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-10,现场线,1.0 mm² 红,m,2.5,2.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-11,现场线,1.5 mm² 红,m,1,1,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-12,现场线,1.5 mm² 黑,m,3,3,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-13,现场线,18 AWG 红,m,6.5,6.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-14,现场线,18 AWG 黑,m,6,6,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-15,现场线,2.5 mm² 红,m,4,4,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-16,现场线,2.5 mm² 黑,m,0.5,0.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-17,现场线,24 AWG 黑,m,1.5,1.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-18,现场线,26 AWG 信号对 · 对外径 ≤2.10 mm,m,0.5,0.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-19,现场线,3G0.5 mm² · 1119003,m,5.5,5.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-20,现场线,3G0.75 mm² · 0027591,m,6,6,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-21,现场线,CAN 120 Ω 柔性双绞对 24 AWG · 对外径 ≤2.60 mm,m,8,8,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-24,现场线,关节 18 AWG 红 · 动态单芯外径 ≤2.30 mm,m,18.5,18.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+LINE-25,现场线,关节 18 AWG 黑 · 动态单芯外径 ≤2.30 mm,m,18.5,18.5,0,0,含余量,mechanical/Interface/Q26/Build/Stock.csv,按整站下料合并，含损耗。
+SITE-AC,现场范围,机柜外壳、隔离、配电保护、散热风道、照明及主机供电,项,1,1,0,0,集成报价,wiring/Cabinet/README.md,沿用 C6 基线
+SITE-AIR,现场范围,洁净气源、AV0、FR、PG、超压保护、隔离进排气和 AA01–04,项,1,1,0,0,集成报价,wiring/Cabinet/TubeList.csv,沿用 C6 基线
+SITE-ANCHOR,现场范围,地面承载、锚固与调平,项,1,1,0,0,集成报价,support/Anchors.csv,沿用 C6 基线
+SITE-CONSUME,现场范围,指定螺纹处理、防松、封护、防腐与辅助消耗,项,1,1,0,0,集成报价,assembly/README.md,沿用 C6 基线
+SITE-GUARD,现场范围,围护、门锁、夹点隔离、工具和工件承接、防护空间及检修通道,项,1,1,0,0,集成报价,support/README.md,沿用 C6 基线
+SITE-HOLD,现场范围,重力轴独立保持、受控停止与检修支撑,项,1,1,0,0,集成报价,mechanical/Grip/Loads/README.md,沿用 C6 基线
+SITE-LOGISTICS,现场范围,周转、防静电包装、运费与运输吊装,项,1,1,0,0,集成报价,support/README.md,沿用 C6 基线
+SITE-PC,现场范围,工业主机或测试计算机，含 USB 3 相机带宽和串口,项,1,1,0,0,集成报价,vision/README.md,沿用 C6 基线
+SITE-PE,现场范围,保护导体、端子、软跨接、连接点和实测,项,1,1,0,0,集成报价,wiring/Cabinet/Bonding.csv,沿用 C6 基线
+SITE-PWR,现场范围,PROT、48 V 预充和受监控切断、回馈与残压处置,项,1,1,0,0,集成报价,wiring/Cabinet/README.md,沿用 C6 基线
+SITE-SHOP,现场范围,紧固、压接、拔出和配平工装，秤、等高测头及校准，防静电工具,项,1,1,0,0,集成报价,assembly/README.md,沿用 C6 基线
+SITE-STOP,现场范围,硬件急停、防意外重启、门锁、监控、许可 KQ 与 KOK 状态反馈,项,1,1,0,0,集成报价,wiring/Cabinet/README.md,沿用 C6 基线
+SITE-TEST,现场范围,保护功能、压力与泄漏、静态承托、热、寿命及精度试验,项,1,1,0,0,集成报价,verification/README.md,沿用 C6 基线
+SITE-WIRE,现场范围,未单列的封护与应力释放、护套、线号、加工和试制损耗,项,1,1,0,0,集成报价,wiring/Cell/README.md,沿用 C6 基线
+LEAD-20-11,盒内线,20 AWG · 红，外径不超过 1.76,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-20-12,盒内线,20 AWG · 黑，外径不超过 1.76,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-24-13,盒内线,24 AWG · 棕，外径不超过 1.14,m,2,2,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-24-14,盒内线,24 AWG · 白，外径不超过 1.14,m,2,2,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-24-15,盒内线,24 AWG · 红，外径不超过 1.14,m,2,2,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-24-16,盒内线,24 AWG · 蓝，外径不超过 1.14,m,3,3,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-24-17,盒内线,24 AWG · 黄，外径不超过 1.14,m,2,2,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-24-18,盒内线,24 AWG · 黑，外径不超过 1.14,m,3,3,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-28-19,盒内线,28 AWG · 橙，外径不超过 0.75,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-28-20,盒内线,28 AWG · 白，外径不超过 0.75,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-28-21,盒内线,28 AWG · 红，外径不超过 0.75,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-28-22,盒内线,28 AWG · 蓝，外径不超过 0.75,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-28-23,盒内线,28 AWG · 黄，外径不超过 0.75,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+LEAD-28-24,盒内线,28 AWG · 黑，外径不超过 0.75,m,1,1,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+FIX-FN8,紧固件,ISO 4032 M8×1.25-6H · 8 级,件,16,16,0,0,核版,support/Parts.csv,沿用 C6 基线
+FIX-FS6,紧固件,ISO 4762 M6×16 · 8.8 级,件,16,16,0,0,核版,support/Parts.csv,沿用 C6 基线
+FIX-FS8,紧固件,ISO 4014 M8×65 · 8.8 级,件,16,16,0,0,核版,support/Parts.csv,沿用 C6 基线
+FIX-FW6,紧固件,ISO 7093-1 6.4×18×1.6 · 200 HV,件,15,15,0,0,核版,support/Parts.csv,沿用 C6 基线
+FIX-FW6N,紧固件,ISO 7089 6.4×12×1.6 · 200 HV,件,1,1,0,0,核版,support/Parts.csv,沿用 C6 基线
+FIX-FW8,紧固件,ISO 7093-1 8.4×24×2 · 200 HV,件,32,32,0,0,核版,support/Parts.csv,沿用 C6 基线
+FIX-HS4,紧固件,ISO 4762 M4×20 · 8.8 级,件,24,24,0,0,核版,wiring/Transfer/Parts.csv,沿用 C6 基线
+FIX-HW4,紧固件,ISO 7089 4.3×9×0.8 · 200 HV 或以上,件,24,24,0,0,核版,wiring/Transfer/Parts.csv,沿用 C6 基线
+ISO-SH2-10,紧固件,ISO 4762 M2×10,件,7,7,0,0,试配,procurement/Q26/Bags.csv,按头下长检查。M5 另有专用锁固件。
+ISO-SH2-16,紧固件,ISO 4762 M2×16,件,2,2,0,0,试配,procurement/Q26/Bags.csv,按头下长检查。M5 另有专用锁固件。
+ISO-SH2-6,紧固件,ISO 4762 M2×6,件,6,6,0,0,选配,wiring/Cabinet/Purchase.csv,按装机、选件和工装的袋号重新分配
+ISO-SH2.5-10,紧固件,ISO 4762 M2.5×10,件,4,4,0,0,选配,mechanical/B99/Parts.csv,沿用 C6 基线
+ISO-SH3-10,紧固件,ISO 4762 M3×10,件,26,26,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH3-12,紧固件,ISO 4762 M3×12,件,38,38,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH3-14,紧固件,ISO 4762 M3×14,件,6,6,0,0,选配,mechanical/Options/VariantBOM.csv,按装机、选件和工装的袋号重新分配
+ISO-SH3-16,紧固件,ISO 4762 M3×16,件,20,20,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH3-18,紧固件,ISO 4762 M3×18,件,8,8,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH3-20,紧固件,ISO 4762 M3×20,件,10,10,0,0,选配,wiring/Rack/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH3-22,紧固件,ISO 4762 M3×22,件,6,6,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH3-25,紧固件,ISO 4762 M3×25,件,4,4,0,0,选配,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+ISO-SH3-30,紧固件,ISO 4762 M3×30,件,6,6,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH3-35,紧固件,ISO 4762 M3×35,件,4,4,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH3-5,紧固件,ISO 4762 M3×5,件,8,8,0,0,选配,wiring/Rack/Parts.csv,沿用 C6 基线
+ISO-SH3-8,紧固件,ISO 4762 M3×8,件,52,62,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH4-10,紧固件,ISO 4762 M4×10,件,18,21,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH4-12,紧固件,ISO 4762 M4×12,件,22,24,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH4-14,紧固件,ISO 4762 M4×14,件,4,8,4,0,选配,mechanical/C6/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH4-16,紧固件,ISO 4762 M4×16,件,7,7,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH4-20,紧固件,ISO 4762 M4×20,件,18,18,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH4-22,紧固件,ISO 4762 M4×22,件,8,8,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH4-25,紧固件,ISO 4762 M4×25,件,18,18,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH4-30,紧固件,ISO 4762 M4×30,件,12,12,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH4-32,紧固件,ISO 4762 M4×32,件,4,4,0,0,选配,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+ISO-SH4-35,紧固件,ISO 4762 M4×35,件,6,6,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH4-40,紧固件,ISO 4762 M4×40,件,10,10,0,0,选配,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+ISO-SH4-6,紧固件,ISO 4762 M4×6,件,54,54,0,0,选配,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+ISO-SH4-80,紧固件,ISO 4762 M4×80,件,4,4,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH5-16,紧固件,ISO 4762 M5×16,件,10,10,0,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH5-20,紧固件,ISO 4762 M5×20,件,20,20,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH5-25,紧固件,ISO 4762 M5×25,件,2,2,0,0,试配,procurement/Q26/Bags.csv,按头下长检查。M5 另有专用锁固件。
+ISO-SH5-55,紧固件,ISO 4762 M5×55,件,4,4,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH6-16,紧固件,ISO 4762 M6×16,件,8,8,4,0,选配,mechanical/Parts.csv,按装机、选件和工装的袋号重新分配
+ISO-SH6-20,紧固件,ISO 4762 M6×20,件,4,4,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH6-22,紧固件,ISO 4762 M6×22,件,4,4,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH6-30,紧固件,ISO 4762 M6×30,件,2,2,0,0,选配,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+ISO-SH6-40,紧固件,ISO 4762 M6×40,件,0,2,0,0,试配,procurement/Q26/Bags.csv,按头下长检查。M5 另有专用锁固件。
+ISO-SH8-25,紧固件,ISO 4762 M8×25,件,16,16,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+ISO-SH8-30,紧固件,ISO 4762 M8×30,件,12,12,0,0,选配,mechanical/Parts.csv,沿用 C6 基线
+PN3,紧固件,Ettinger 003.10.030 · ISO 7092 PA66 3.2×6×0.5,件,4,4,0,0,核版,mechanical/B99/Parts.csv,沿用 C6 基线
+Q26N,紧固件,M2 螺母 AF4 × 1.6,件,9,9,0,0,试配,mechanical/Interface/Q26/Installation.csv,配四只板钉、两只压盖钉和三只定形壳钉。
+Y11-N3,紧固件,DIN 985，M3 对边 5.5，高 4，自锁，A2,件,6,6,0,0,选配,wiring/Taps/Y11/Extras.csv,沿用 C6 基线
+Y11-W3,紧固件,DIN 125 A，3.2/7 × 0.55，A2,件,6,6,0,0,选配,wiring/Taps/Y11/Extras.csv,沿用 C6 基线
+JST-GHR-02V-S,线端,GHR-02V-S · GH 1.25 胶壳 2P,件,2,2,0,0,含余量,wiring/Cell/README.md,沿用 C6 基线
+JST-PHR-2,线端,PHR-2 · JST 胶壳,件,6,6,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-PHR-3,线端,PHR-3 · JST 胶壳,件,8,8,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-PHR-6,线端,PHR-6 · JST 胶壳,件,3,3,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-SHR-03V-S,线端,SHR-03V-S · JST 胶壳,件,3,3,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-SHR-06V-S,线端,SHR-06V-S · JST 胶壳,件,3,3,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-SPH-002T-P0.5S,线端,SPH-002T-P0.5S · JST 端子,件,32,32,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-SPH-004T-P0.5S,线端,SPH-004T-P0.5S · JST 端子,件,8,8,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-SSH-003T-P0.2-H,线端,SSH-003T-P0.2-H · JST 端子,件,11,11,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-SSHL-002T-P0.2,线端,SSHL-002T-P0.2 · GH 1.25 端子,件,4,4,0,0,含余量,wiring/Cell/README.md,沿用 C6 基线
+JST-SXH-001T-P0.6,线端,SXH-001T-P0.6 · JST 端子,件,29,29,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+JST-XHP-3,线端,XHP-3 · JST 胶壳,件,10,10,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+OEM-MP-XT22,线端,XT30(2+2)-F.G.B 线端带尾套,件,5,5,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OEM-MP-XT30,线端,XT30UW-F.G.B 线端带尾套,件,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+SPL-41975,线端,TE 41975 候选 · 每个三通的两极分别压接，核实线规组合与模具,压点,8,8,0,0,样件,wiring/Taps/Y11/Extras.csv,沿用 C6 基线
+SPLICE-Y,线端,柔性 CAN 压接分支及独立绝缘 · 分 H 和 L,处,8,8,0,0,配作,wiring/Cell/README.md,沿用 C6 基线
+TA-318-40400,线端,TA42 外封，缩后含胶外包络 Ø5.3 × 14 内，试缩确定下料,段,8,8,0,0,样件,wiring/Taps/Y11/Extras.csv,沿用 C6 基线
+TF-309-10160,线端,TF21 入端增厚，剪前实量，不能越过封护边界,段,8,8,0,0,样件,wiring/Taps/Y11/Extras.csv,沿用 C6 基线
+TOOL-1404178,线端,Phoenix Contact 1404178,件,1,1,0,0,核版,hardware/YT1/Wiring/Kit.csv,ET · 1.5 m 直头 8 芯 M8 A 公，保留模压头，另一端配作
+TOOL-PAP-03V-S,线端,JST PAP-03V-S,件,1,1,0,0,核版,hardware/YT1/Wiring/Kit.csv,P2 · 3 位线壳
+TOOL-PAP-04V-S,线端,JST PAP-04V-S,件,1,1,0,0,核版,hardware/YT1/Wiring/Kit.csv,P3 · 4 位线壳，4 号不装端子
+TOOL-PAP-08V-S,线端,JST PAP-08V-S,件,1,1,0,0,核版,hardware/YT1/Wiring/Kit.csv,P1 · 8 位线壳
+TOOL-SPHD-002T-P0.5,线端,JST SPHD-002T-P0.5,件,14,14,0,0,核版,hardware/YT1/Wiring/Kit.csv,P1 P2 P3 · 净用量。追加压接试片与备品，选经验证的线材和压模。
+BAND-118-00137,装配辅料,T18LOS-AS 候选 · 装后核带头与带尾,条,2,2,0,0,样件,wiring/Taps/Y21/Extras.csv,沿用 C6 基线
+ET-L,装配辅料,ET 开缝弹性管衬，长 9，内径 5.10 外径 6.00,件,1,1,0,0,试配,mechanical/Interface/Q26/Installation.csv,软料，按护套受压重新选择。
+PAD-25,装配辅料,PA66 · 2.5 × 100 扎带，锁头高 ≤4.1,根,18,18,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+PAD-26,装配辅料,承托衬 · EPDM 闭孔自粘软垫，分厚度现场配合,片,16,16,0,0,含余量,wiring/Harness-BOM.csv,沿用 C6 基线
+TIE-CA3,装配辅料,CA3 扎带，按实际线束与支座相配,根,15,15,0,0,含余量,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+TIE-V,装配辅料,V09 和 V10 可松式束带及 V07、V08 软衬,套,1,1,0,0,配作,wiring/Light/Saddles.csv,沿用 C6 基线
+Y11-LINER,装配辅料,封护软衬，每极上下对合一套，按样件配作,套,6,6,0,0,样件,wiring/Taps/Y11/Extras.csv,沿用 C6 基线
+Y21-FIT,装配辅料,主束软衬及两处封护衬片，按实物配作,套,1,1,0,0,样件,wiring/Taps/Y21/Extras.csv,沿用 C6 基线
+PCB-FIO,裸板,A350-FIO1 · 99×99×1.6 mm · 两层，红油为设计选色,片,1,1,0,0,按图询价,hardware/FIO/Fabrication/A350-FIO1-Gerber.zip,沿用 C6 基线
+PCB-S2,裸板,RoboBridge-G4-S2 · 99×99×1.6 mm · 六层绿油,片,1,1,0,0,按图询价,hardware/S2/Fabrication/RoboBridge-G4-S2-Gerber.zip,沿用 C6 基线
+PCB-YT1,裸板,YT1 · 34 × 30 × 1.6 双层工具板,块,1,1,0,0,首件,hardware/YT1/Fabrication/A350-YT1-Gerber.zip,仅 T1。绿色或其他可选阻焊色按实物报价。
+OEM-CAM,视觉,Basler acA2440-35uc,件,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OEM-LDR,视觉,CCS LDR2-120SW2 白光环形灯,件,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OEM-OPT,视觉,Basler C23-1228-16M 12 mm,件,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+OPT-PD4,视觉,CCS PD4-6024-2-E 独立控制器,套,1,1,0,0,核版,wiring/Station/README.md,沿用 C6 基线
+TAIL-CAM-USB,视觉,Basler 2200000621 · 3 m USB 3 Micro B 锁紧至 A，仅固定安装,套,1,1,0,0,核版,mechanical/Interface/Q26/Build/Cut.csv,以 Q26 下料表为准，保留成品线端，余长另核。
+TAIL-LDR-24,视觉,CCS FCB-2 · 2 m 延长线,套,1,1,0,0,核版,mechanical/Interface/Q26/Build/Cut.csv,以 Q26 下料表为准，保留成品线端，余长另核。
+LINK-CAN,调试,CAN 2.0 诊断适配器和关节原厂参数工具,套,1,1,0,0,可复用,firmware/README.md,沿用 C6 基线
+LINK-SWD,调试,SWD 探针与 S2 J2 配对试制线,套,1,1,0,0,可复用,hardware/S2/Assembly/Mates.csv,沿用 C6 基线
+RU42-O,轴承,THK RU42UUCC0 整套,套,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+RU85-O,轴承,THK RU85UUCC0 整套,套,1,1,0,0,核版,mechanical/Parts.csv,沿用 C6 基线
+LINK-P04,通信,3.3 V USB 转 UART 及至主机的 USB 连接,套,1,1,0,0,核版,wiring/Conductors.csv,沿用 C6 基线
+CP-FL3,配气,SMC ZFC53-B,件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-10773,配气,Festo PEV-1/4-B · 10773,件,3,3,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-150261,配气,Festo VPEV-1/8 · 150261,件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-153128,配气,Festo QST-4 · 153128,件,4,4,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-153129,配气,Festo QST-6 · 153129,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-186095,配气,Festo QS-G1/8-4 · 186095,件,11,11,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-186096,配气,Festo QS-G1/8-6 · 186096,件,9,9,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-186100,配气,Festo QS-G3/8-8 · 186100,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-193508,配气,Festo VN-07-H-T3-PI4-VI4-RO1 · 193508,件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-2077,配气,Festo FR-8-1/8 · 2077,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-2307,配气,Festo U-1/8 · 2307,件,4,4,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-3568,配气,Festo B-1/8 · 3568,件,4,4,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-3577,配气,Festo D-1/8I-1/4A · 3577,件,3,3,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-539712,配气,Festo MSSD-EB-M12 · 539712,件,3,3,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-575264,配气,Festo VUVS-L20-M52 · 575264,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FES-575274,配气,Festo VUVS-L20-M32 · 575274,件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CAN-TERM,配电,CAN 远端 120 Ω,只,2,2,0,0,实测选配,wiring/Cell/README.md,沿用 C6 基线
+CP-CA3-L1,配电,CA3 · 15×18×4 · M3,件,11,11,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-DC12,配电,Mean Well DDR-15G-12,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-DSR,配电,maxon DSR 70/30 · 235811,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-FM0,配电,Eaton Bussmann CHM1DCU,件,12,12,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-PS24,配电,PULS CP5.241,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-PS48,配电,PULS CP20.481,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-RD,配电,Vishay Dale RH005 2K2 1% 5 W,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-RR4,配电,Vishay PR01000101001FA100,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+CP-RR8,配电,Vishay PR01000101501FA100,件,1,1,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FUSE-KLM-1,配电,Eaton Bussmann KLM-1,件,2,2,0,0,待定型,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FUSE-KLM-1-2,配电,Eaton Bussmann KLM-1/2,件,3,3,0,0,待定型,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FUSE-KLM-12,配电,Eaton Bussmann KLM-12,件,1,1,0,0,待定型,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FUSE-KLM-2,配电,Eaton Bussmann KLM-2,件,1,1,0,0,待定型,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FUSE-KLM-3,配电,Eaton Bussmann KLM-3,件,3,3,0,0,待定型,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+FUSE-KLM-5,配电,Eaton Bussmann KLM-5,件,2,2,0,0,待定型,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-2966171,配电,Phoenix Contact PLC-RSC-24DC/21 2966171,件,5,5,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3022276,配电,Phoenix Contact CLIPFIX 35-5 3022276,件,28,28,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+PHX-3036796,配电,Phoenix Contact P-CO 3036796,件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3038590,配电,"Phoenix Contact D-ST 2,5-QUATTRO-MT 3038590",件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3208100,配电,"Phoenix Contact PT 1,5/S 3208100",件,62,62,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+PHX-3208142,配电,"Phoenix Contact D-PT 1,5/S 3208142",件,7,7,0,0,核版,wiring/Rack/Parts.csv,沿用 C6 基线
+PHX-3210208,配电,"Phoenix Contact PT 2,5-QUATTRO-TG 3210208",件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3273014,配电,"Phoenix Contact PTFIX 6X2,5-NS35 BK 3273014",件,6,6,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3273092,配电,"Phoenix Contact PTFIX 6/12X2,5-NS35 RD 3273092",件,3,3,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+PHX-3273102,配电,"Phoenix Contact PTFIX 6/12X2,5-NS35 BK 3273102",件,2,2,0,0,核版,wiring/Cabinet/Purchase.csv,沿用 C6 基线
+MAKE-JG4,量检具,JG4 平端顶杆 POM-C,件,0,0,0,1,复用优先,mechanical/Interface/Dock/STEP/JG4.step,只用一件。原有 Dock 工装的顶杆可复用。
+MAKE-Q26J,量检具,Q26J 测量环 · SUS304,件,0,0,0,1,按图试制,mechanical/Interface/Q26/Gauge/Q26J.step,环厚 10.00 ±0.02。上下端面磨平并逐孔标定。用于 Q26A 散件。
+MAKE-Q26V,量检具,Q26V 散件开口托座 · PA12,件,0,0,0,1,按图试制,mechanical/Interface/Q26/Gauge/Q26V.step,四圆台找平。放在平板上，只托散件，勿装上机。打印文件以 mm 为单位。

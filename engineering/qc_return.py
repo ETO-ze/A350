@@ -63,7 +63,7 @@ def page(p):
             raise ValueError('依据文件不是可读 PDF')
         return doc.page_count
 
-def intake(root,r):
+def intake(root,r,*,schema=None):
     try:
         form=local(root,'Return.csv')
         r.record(form)
@@ -72,7 +72,7 @@ def intake(root,r):
         r.add('FORM','Return','缺少或无法读取 UTF-8 的 Return.csv');return
     if not lines or lines[0]!=HEAD:
         r.add('FORM','Return','列名或列序与模板不同');return
-    partial={};index={f.key:f for f in fields()}
+    partial={};index={f.key:f for f in (fields() if schema is None else schema)}
     for i,line in enumerate(lines[1:],2):
         if len(line)!=len(HEAD)or line[0]not in index:
             r.add('FORM',str(i),'列数不符或 ID 未知');continue
@@ -136,6 +136,8 @@ def intake(root,r):
         x=vals['SIP'];y=vals['MAIN'];z=vals['SEAM']
         if x[0]+y[0]!=z[0] or x[1]+y[1]>z[2] or x[2]+y[2]<z[1]:
             r.add('CHAIN','SEAM','SIP、主盘及总高名义值不相加或保证区间不相交')
+
+    return vals
 
 def check(root):
     root=Path(root).resolve()

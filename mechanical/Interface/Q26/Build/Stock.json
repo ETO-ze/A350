@@ -1,0 +1,49 @@
+{
+  "stock_changes": [
+    [
+      "LINE-24",
+      "关节 18 AWG 红",
+      18.0,
+      18.5
+    ],
+    [
+      "LINE-25",
+      "关节 18 AWG 黑",
+      18.0,
+      18.5
+    ]
+  ],
+  "lead_extension_mm": {
+    "48-1": 25,
+    "48-2": 20,
+    "48-3": 20,
+    "C01-A": 20,
+    "48-4": 25,
+    "C02-A": 25,
+    "48-5": 25,
+    "48-6": 20,
+    "AH3": 20,
+    "AH4": 20,
+    "AH5": 25,
+    "AHLOCK": 25,
+    "AHUNLOCK": 20
+  },
+  "remaining_5m_mm": {
+    "EM": 802.824471,
+    "SL7": 1099.179264,
+    "SL8": 844.653174
+  },
+  "cutting_keys": 140,
+  "line_records": 276,
+  "inputs": {
+    "assembly/Drive/Budget.csv": "c60affb8bfe7ef58abd160245a5d45adb9fd986713343e53e96ded2d84a110ec",
+    "assembly/Drive/Uncut.csv": "5c7d168dec32c4dfa0117231e4d903170dfedf400525744557b303a6c4662e06",
+    "assembly/Drive/Cut.csv": "ef3ae0d64b3ae0723bfcfc94b86573492ed2704035854c84d90478d8a14d86aa",
+    "assembly/Drive/Lines.csv": "a339807444001218cef562a2d62bf1baa6d0238c1d804bc89cc1525e1475eeee",
+    "assembly/Drive/Stock.csv": "04999f09f0280438c1eae9d1067393f390569dc0a50242b5ea3ce3b75e8584a0",
+    "hardware/YT1/Wiring/Conductors.csv": "897cf165c72f8e0909736715853e53ec9b8c18da00837933283260d13800f9b5",
+    "hardware/YT1/Wiring/M8.csv": "b6ff76d7175a2ab5eee0888e7c92496e239cf14b2086fa0bc40bc59d3df742cc",
+    "mechanical/Interface/Q26/Low/Runs.csv": "5ade9ee501ca6fb2b8a55824f768438c3e9d5d3f616e7230b7bd2ff594683e50"
+  },
+  "scope": "P0 Z18.5. Amounts rounded up to 5 mm over the entire old blank. 10% stock rounded up to half-metres. Keep the three 5 m products. ET DSC DSO are fit-only. See YT1. Excludes field leads, PE design and final allowance approval."
+}

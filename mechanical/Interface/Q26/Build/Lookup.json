@@ -1,0 +1,24 @@
+{
+  "rev": "Q26.1",
+  "links_live": false,
+  "lookups": 1091,
+  "files": {
+    "mechanical/Interface/Q26/Build/Lines.csv": "6652da678fa79b9656b563aa6d958932b0d7ada1b884628dfbff019c4d49a70a",
+    "mechanical/Interface/Q26/Build/Cut.csv": "6b0553cde4ebfe7141199259e318dbf8369a850ce232b48ff9707337ecd63bb2",
+    "mechanical/Interface/Q26/Build/Links.csv": "a6d56cad18e35fc1b4ccd2bf9c32c8755f33a3939c34a99c63b5eb1d549d86be",
+    "mechanical/Interface/Q26/Build/Unused.csv": "67a47a68ac10eefef352aadceeda96169735f39e9cdb47802c0f509e180c70d2",
+    "mechanical/Interface/Q26/Build/TagData.csv": "13952af733f99eddd297521a542bed914a6e57410add2342efd4bda1aa21f8f9",
+    "hardware/YT1/Wiring/M8.csv": "b6ff76d7175a2ab5eee0888e7c92496e239cf14b2086fa0bc40bc59d3df742cc",
+    "hardware/YT1/Wiring/Conductors.csv": "897cf165c72f8e0909736715853e53ec9b8c18da00837933283260d13800f9b5",
+    "hardware/YT1/Wiring/Jackets.csv": "369fa86a64c111bf6f68aa67af28fb1c65f829ee3ae7d0539762961bc211490e"
+  },
+  "status": "Offline design, no electrical test",
+  "groups": {
+    "两端": 253,
+    "托盘": 15
+  },
+  "pairs": 268,
+  "labels": 536,
+  "jumps": 108,
+  "open_ports": 77
+}

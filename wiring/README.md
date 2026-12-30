@@ -1,3 +1,5 @@
+> [Q26.1 首件](../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # A350 · 接线与端接
 
 **新制工位先读 [Drive 总装](../assembly/Drive/) 与 [16 页接线图](../assembly/Drive/A350-Drive.pdf)。** 上层 W01E、下层 W30-F，机上按 [Drive 六轴分线](Taps/) 和 [Q1-C 腕端](Wrist/)，光学线用 [V02E](Light/)。

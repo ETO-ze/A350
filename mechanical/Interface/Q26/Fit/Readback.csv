@@ -1,0 +1,7 @@
+﻿file,items,bodies,volume_mm3,readback_mm3,result
+T1-seated.step,101,101,397016.11,397016.11,PASS
+T1-bare.step,24,24,295800.377,295800.377,PASS
+T1-parked.step,62,62,231085.724,231085.724,PASS
+T2-seated.step,53,53,347868.373,347868.373,PASS
+T2-bare.step,26,26,303375.942,303375.942,PASS
+T2-parked.step,34,34,188965.304,188965.304,PASS

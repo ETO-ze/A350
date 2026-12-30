@@ -1,0 +1,251 @@
+{
+  "file": "A350-Q26-S48.step.zip",
+  "bytes": 25704772,
+  "step_sha256": "0c373430753adecb27baba7780ac82dc1b1ae98ef758c7aad08df5273087c443",
+  "solids": 2165,
+  "name": "A350-Q26-S48-C6",
+  "BB_mm": [
+    [
+      -600.0,
+      -330.0,
+      -900.0
+    ],
+    [
+      600.0,
+      638.0,
+      910.15
+    ]
+  ],
+  "checks": {
+    "Q-01-Arm": {
+      "count": 444,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-02-Dress": {
+      "count": 14,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-03-Support": {
+      "count": 193,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-04-DC": {
+      "count": 960,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-05-Air": {
+      "count": 126,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-06-Tubes": {
+      "count": 22,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-07-Field": {
+      "count": 8,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-08-Transfer": {
+      "count": 95,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-09-P0": {
+      "count": 22,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-10-Trunk": {
+      "count": 12,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-11-Y11": {
+      "count": 20,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-12-Bus1-Trunk": {
+      "count": 6,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-13-Y21-Trunk": {
+      "count": 4,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-14-Y12": {
+      "count": 19,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-15-M3": {
+      "count": 3,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-16-Y21": {
+      "count": 16,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-17-Y22": {
+      "count": 22,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-18-S48": {
+      "count": 57,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-19-Saddle": {
+      "count": 8,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "Q-20-Q26": {
+      "count": 114,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0002168
+    }
+  },
+  "inputs": {
+    "Arm": "0918ea2aa5c928a2d84eab4f4ee98a6f01555f50d05f9ab05a3f6c647cd6798b",
+    "Dress": "c96441c7d8f3fbb43118f039d99cbd098df450cceacc81d1f939886f413da0dd",
+    "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
+    "DC": "b9ac989ab339544e006f43bf520dd2b49ca0da55ed18e53377b0dfc775ea06a2",
+    "Air": "0a8afac62fab3b0db222406f4e662ac5da369b92976a895f80d2ab1c74b8001e",
+    "Tubes": "dabfe8122614ded980161f5c825e8a35e578333fbaeeb73ed1ded9bf03596710",
+    "Field": "69bf60e964c1eb4702fcbf4720385ff64e118052b2a24710784099bf08baf077",
+    "Transfer": "a9050f65074af1103dd5e2c95af0ad66c90ae1ba49f1bf534c516f78de0026fd",
+    "P0": "d2ce5f15a30f3c1412c7f0fb0d100c36c7141d02f9925886eaf954cb68530cf7",
+    "Trunk": "5827288ef876e369a16cf089606979eb12efe05187b4c60ab32e7990a2ec44fc",
+    "Y11": "744e809b2852241afee8e6a6891697dc1487d36da8e09e8bce1c4b8992f2353c",
+    "Bus1-Trunk": "1a4c3197b2c17ca07ece100d906cc6e1ee50682e159dfad526e222709536d9b6",
+    "Y21-Trunk": "b9411e6ee4511a82736cb994dac9ea10315737eba3b6a65f5ce27a7da1b75dc8",
+    "Y12": "b1ed6e534616c15b0ca007ef8391bc4e2e563147ba27a54ceea8404eb43a3c7a",
+    "M3": "b75517077c996bd154bf3237605ab6234325dd069642013fa261dc503e903912",
+    "Y21": "ad782d6b6778bf5ddbbfad100e42e129fb53e8d10d70bfa3277f7d8b2e4474fc",
+    "Y22": "79b6141bdab054682349b48c099340fd7132d84b634d6ef485ba8afd086abd63",
+    "S48": "eb9f74bb4972f5bd163b115dc2c89b638cfe94227ab1e73fd4d938485aeba62f",
+    "Saddle": "878fea5599c4ee8e89a6dbaab684490d84b465885e0eb814300486eec5dbac5d",
+    "Q26": "697614a8be46234848423bbeab20093a701dc46939e32409c5b6b615a2e10748"
+  },
+  "note": "Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests. W01 C6, T1 +32 mm with 0.35 mm shim pair. T2 in dock. P0-Low on D01. No portable support. M01 axis only. S48 is an unapproved independent option. Assembly fit study only.",
+  "excluded": {
+    "Arm": [
+      "K17-2_K17",
+      "K19_K19",
+      "K16_K16",
+      "T1-QC_QC-T",
+      "T1-M8_M8T",
+      "T1-M8-tail_M8-W",
+      "T1-S_M02",
+      "T1-S.01_SH5-16",
+      "T1-S.02_SH5-16",
+      "T1-S.03_SH5-16",
+      "T1-S.04_SH5-16",
+      "T1-pilot_M03",
+      "T1-D_QDP",
+      "T2-QC_QC-T",
+      "T2-M8_M8T",
+      "T2-M8-tail_M8-W",
+      "T2-S_M02",
+      "T2-S.01_SH5-16",
+      "T2-S.02_SH5-16",
+      "T2-S.03_SH5-16",
+      "T2-S.04_SH5-16",
+      "T2-pilot_M03",
+      "T2-D_QDP",
+      "T11_T11",
+      "T11.01_SH3-10",
+      "T11.02_SH3-10",
+      "T11.03_SH3-10",
+      "T11.04_SH3-10",
+      "T21_T21",
+      "T21.01_SH3-10",
+      "T21.02_SH3-10",
+      "T21.03_SH3-10",
+      "T21.04_SH3-10",
+      "MH16_MH16",
+      "T11.06_SH4-10",
+      "T11.07_SH4-10",
+      "T23_T23",
+      "T22-1_T22",
+      "T21.06_SH3-12",
+      "T23.01_SH3-12",
+      "T22-2_T22",
+      "T21.07_SH3-12",
+      "T23.02_SH3-12",
+      "pad-1_ZP16",
+      "pad-1-n1_ZP-N",
+      "pad-1-n2_ZP-N",
+      "pad-2_ZP16",
+      "pad-2-n1_ZP-N",
+      "pad-2-n2_ZP-N",
+      "T1-5_N51",
+      "T1-A_N51",
+      "AT1_AT1",
+      "T1-C_AS",
+      "T1-O_AS",
+      "T2-3_N55",
+      "T2-B3_N53",
+      "AT3_AT3",
+      "T2-4_N55",
+      "T2-B4_N53",
+      "AT4_AT4",
+      "T1-flag_D05",
+      "T2-flag_D05",
+      "T1-stand.01_SH5-16",
+      "T1-stand.03_SH5-16",
+      "A11_A11",
+      "A21_A21",
+      "K11_K11",
+      "K12_K12"
+    ],
+    "Dress": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "M1",
+      "M2V",
+      "M2D",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "ET",
+      "DSC",
+      "DSO"
+    ],
+    "Support": [
+      "Through-P0"
+    ],
+    "Trunk": [
+      "AX-04",
+      "C01-B",
+      "AX-05",
+      "AX-06",
+      "AX-03",
+      "C01-C",
+      "AX-07",
+      "AX-08",
+      "C02-A",
+      "C02-B"
+    ],
+    "Y11": [
+      "P0-C01-A"
+    ]
+  }
+}

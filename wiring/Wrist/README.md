@@ -1,3 +1,5 @@
+> [Q26.1 首件](../../mechanical/Interface/Q26/)　沿用基础结构。快换、停靠、低位走线、端接及相关零件以新图为准。请勿按原版整包下单。
+
 # Q1-C　从台下端子到快换盘
 
 **装六轴分接时** 使用 [Drive 接线册](../../assembly/Drive/A350-Drive.pdf)和 [Drive 新下料表](../../assembly/Drive/Cut.csv)。本页保留九组 Q1-C 的原始长度与截面数据。台下 H-D1-1 和 H-D1-2 均需避让 AHLOCK，见[穿台工具表](Tools.csv)和[独立几何复核](../../assembly/Drive/Screws/Witness.csv)。

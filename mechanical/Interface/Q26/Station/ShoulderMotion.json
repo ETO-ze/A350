@@ -1,0 +1,25 @@
+{
+  "estimate_mm": {
+    "frame": 158.01265772082942,
+    "trim": 157.27357102334224,
+    "fasteners": 155.8202059231573,
+    "moving": 163.15532476753555,
+    "ram": 143.8993620398445
+  },
+  "nearest": [
+    "T1",
+    "T1",
+    "Q26H_Q26H",
+    12186,
+    5851,
+    58.51,
+    87.5165412,
+    17.6149925
+  ],
+  "solids": 114,
+  "poses": 78702,
+  "cases": 684,
+  "tests": 8972028,
+  "s48_enclosures": "c3b18b6f1df32327d0a5693497f1005ae34dff24f040ecc50fc217c9704bef9d",
+  "scope": "All Q26 head solids in their parent axes vs S48 additions. Uses the shoulder ball, four zone bounds and cap slabs of assist_outer. The minimum lower bound can occur at a different tick than minimum distance to the centre. No flex or between-sample claim."
+}

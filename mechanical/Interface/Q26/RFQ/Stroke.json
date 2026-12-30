@@ -1,0 +1,69 @@
+{
+  "geometry": "A61. X=u, Y=d-99, Z=v. Withdraw the robot to -Y. Low1 is kept in W01 in its STEP and transformed here by fixture(T1).",
+  "groups": {
+    "Robot": 30,
+    "Fitting": 5,
+    "Umbilical": 13,
+    "Gauges": 8,
+    "NoGo": 4,
+    "T1": 84,
+    "T2": 36,
+    "Rack1": 21,
+    "Rack2": 15,
+    "Low1": 22
+  },
+  "read": 238,
+  "stroke_mm": [
+    0.0,
+    16.0
+  ],
+  "pivot_Y": 39.9,
+  "bound_pad_mm": 0.001,
+  "tests": [
+    {
+      "case": "aligned",
+      "xz_mm": 0.0,
+      "cock_deg": 0.0,
+      "twist_deg": 0.0,
+      "extra_mm": 0.0
+    },
+    {
+      "case": "teach",
+      "xz_mm": 0.2,
+      "cock_deg": 0.2,
+      "twist_deg": 0.25,
+      "extra_mm": 0.0
+    },
+    {
+      "case": "trial",
+      "xz_mm": 0.2,
+      "cock_deg": 0.2,
+      "twist_deg": 0.25,
+      "extra_mm": 0.25
+    },
+    {
+      "case": "stress",
+      "xz_mm": 1.0,
+      "cock_deg": 0.8,
+      "twist_deg": 2.0,
+      "extra_mm": 0.0
+    }
+  ],
+  "total": 34176,
+  "unresolved": 0,
+  "scope": "Customer envelope. No OEM mechanism, seals, dynamic cables or release inference.",
+  "files": {
+    "RFQ/Robot.step": "1907e6e239d82203f71ae7682a33ddd3a36fa8771ab51d81df0fc53c33e684e4",
+    "RFQ/Fitting.step": "824b5c4c5ff4dc9a177bf1cca11fd3d5c944eca08abc30a792c909039953d9d8",
+    "RFQ/Umbilical-C.step": "13cdfe89fbbc82edd9ea56eea50d22cc5fb773077447d4d25d80eb09e9592562",
+    "RFQ/Gauges.step": "7c99763c5fbb95c7f3a758379d48be0ec7eb903d98027662fd65b75ab5f316fa",
+    "RFQ/NoGo.step": "85a2bdfba3b0ea3595e041e9af99e7f856198b271036bd1c8767fdcf122cf62c",
+    "Q26/RFQ/T1.step": "e273429358f56140423299f1e21236db852db5135a77f1eca7fdf43c0f2d978a",
+    "Q26/RFQ/T2.step": "06e103cd80fb4b90c8d909b0fd7c2f907c3b30f84098aa80e82469400874eac9",
+    "Q26/RFQ/Rack1.step": "c5289b60e9f69068903f3938956ecb574ddc0872fed463a9df26253e81c7140d",
+    "Q26/RFQ/Rack2.step": "f45f264379c9c49a96111384e2c2b3fc4782c914b17366bc66c580657145ad11",
+    "Q26/Low/P0-Low.step": "d2ce5f15a30f3c1412c7f0fb0d100c36c7141d02f9925886eaf954cb68530cf7"
+  },
+  "order": false,
+  "motion": false
+}

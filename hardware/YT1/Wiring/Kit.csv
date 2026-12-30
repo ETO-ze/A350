@@ -1,0 +1,8 @@
+﻿part,manufacturer,qty,refs,note,url
+1404178,Phoenix Contact,1,ET,1.5 m 直头 8 芯 M8 A 公，保留模压头，另一端配作,https://www.phoenixcontact.com/en-us/products/sensoractuator-cable-sac-8p-m-8ms-15-pur-1404178
+D-M9PV,SMC,2,DSC DSO,PNP 直角出线，带线。原厂槽位、调节量和布线需合样。,https://www.smcworld.com/catalog/New-products-en/mpv/es100-111-motorless/data/es100-111-motorless.pdf#page=96
+PAP-08V-S,JST,1,P1,8 位线壳,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf#page=6
+PAP-03V-S,JST,1,P2,3 位线壳,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf#page=6
+PAP-04V-S,JST,1,P3,4 位线壳，4 号不装端子,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf#page=6
+SPHD-002T-P0.5,JST,14,P1 P2 P3,净用量。追加压接试片与备品，选经验证的线材和压模。,https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf#page=6
+ET2,RFQ,1,MT2,密封 M8 A 公头，内部只连 3、4。定制，外露含锁套 ≤Ø14×34。待认可。,https://www.ati-ia.com/app_content/Documents/9630-20-M8-011.auto.pdf#page=3

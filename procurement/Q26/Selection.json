@@ -1,0 +1,33 @@
+{
+  "model": "Q26.1",
+  "currency": "CNY",
+  "basis": "原项目目录与费率假设，按本版实际加工清单重算。不含 14 项现场费用、气弹簧整支询价及新增定制溢价。未取得报价。",
+  "scenario": {
+    "Drive": [
+      87143.765,
+      243199.765
+    ],
+    "S48": [
+      88402.765,
+      247549.765
+    ],
+    "托架": [
+      350,
+      1200
+    ],
+    "量具": [
+      150,
+      540
+    ]
+  },
+  "sources": {
+    "procurement/Q26/Allowance.csv": "2e14a9872e6898783649d6d224be9c821559290866c160e891c7a15982b86409",
+    "procurement/Q26/Variants.csv": "05599b3ef9984b5c5eb3a2ef066fb10a93fe6e1f0bcaa1d8065bd15918d3f06d",
+    "procurement/Q26/Places.csv": "8d664278e0c9e9c7ddf36a5f481b7d724ab323352421900c61bb12fa6c736f9c",
+    "procurement/Q26/Bags.csv": "b3ff85eb32118e48bd431819e3da012b8d747a6588d98a075f005214aa0108a9",
+    "procurement/Q26/Delta.csv": "497ac3546eb32e7eb790eb456e1b3d1fa11914316cff756888d76ce0dfc90817",
+    "mechanical/Interface/Q26/Build/Cut.csv": "6b0553cde4ebfe7141199259e318dbf8369a850ce232b48ff9707337ecd63bb2",
+    "mechanical/Interface/Q26/Build/Stock.csv": "dc9fafeab1923702870a3155b9b6521bf0583a3b9616d886b7dda84d7bc3ede9",
+    "mechanical/Interface/Q26/Build/Lines.csv": "6652da678fa79b9656b563aa6d958932b0d7ada1b884628dfbff019c4d49a70a"
+  }
+}

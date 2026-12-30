@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "T1": {
+      "static_pairs": 6941,
+      "common_seated": 173,
+      "common_parked": 91,
+      "screened_pairs": 77282,
+      "tool_or_sweep_solids": 360,
+      "common_drive": 2,
+      "common_cap bolt": 4,
+      "common_cap head": 2,
+      "common_lever": 2,
+      "common_stem": 10,
+      "common_dowel": 4,
+      "common_recovery": 5,
+      "common_move-1": 11,
+      "common_move-2": 11,
+      "common_vertical": 2,
+      "nested_post_sweeps": 2
+    },
+    "T2": {
+      "static_pairs": 1939,
+      "common_seated": 85,
+      "common_parked": 43,
+      "screened_pairs": 24908,
+      "tool_or_sweep_solids": 122,
+      "common_stem": 10,
+      "common_dowel": 4,
+      "common_lip": 2,
+      "common_recovery": 5,
+      "common_move-1": 7,
+      "common_move-2": 7,
+      "common_vertical": 8,
+      "nested_post_sweeps": 8
+    }
+  },
+  "maximum_common_mm3": 0.0,
+  "report_threshold_mm3": 0.001,
+  "lead_path": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -12.0
+    ],
+    [
+      0.0,
+      2.0,
+      -12.0
+    ],
+    [
+      0.0,
+      2.0,
+      -36.0
+    ],
+    [
+      -115.0,
+      2.0,
+      -36.0
+    ]
+  ],
+  "screw_travel": 23.0,
+  "pin_travel": 16.0,
+  "service_circle": 25.4,
+  "limits": "Arm removed, isolated bench, loose hoses off, empty nests. No fluid or latch kinematics. Nominal rigid customer parts. Intended matched cavities, plate/post and groove fits treated separately."
+}

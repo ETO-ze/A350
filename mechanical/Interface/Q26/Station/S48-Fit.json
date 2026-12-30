@@ -1,0 +1,77 @@
+{
+  "solids": 2165,
+  "tool_solids": 114,
+  "exact_near": 312,
+  "control_filtered": 827,
+  "control_cells": 1171623,
+  "cell_exact": 0,
+  "cable_exact": {},
+  "max_module_volume_error_mm3": 5.5372460337821394e-05,
+  "max_module_BB_error_mm": 4.999999998478444e-07,
+  "pairs": 240255,
+  "interference": [],
+  "overlap_limit_mm3": 0.0001,
+  "cable_or_tap_lower_mm": {
+    "Dress": [
+      2.1,
+      "T1-bush2_Q26D",
+      "V1"
+    ],
+    "P0": [
+      177.373813,
+      "Q26H_Q26H",
+      "AX-03"
+    ],
+    "Trunk": [
+      5.876484,
+      "DSC_DSC",
+      "AX-10"
+    ],
+    "Bus1-Trunk": [
+      1.354759,
+      "Q26H_Q26H",
+      "AX-05"
+    ],
+    "Y21-Trunk": [
+      1.556476,
+      "T1-M8-tail_ET-P",
+      "AX-07"
+    ],
+    "Y11": [
+      116.283292,
+      "Q26H_Q26H",
+      "AX-02"
+    ],
+    "Y12": [
+      128.866755,
+      "Q26H_Q26H",
+      "Y12-C01-S2"
+    ],
+    "M3": [
+      175.178677,
+      "Q26H_Q26H",
+      "M3-C01-C"
+    ],
+    "Y21": [
+      225.837622,
+      "T1-M8_M8T",
+      "Y21-M4-AX-08"
+    ],
+    "Y22": [
+      84.118076,
+      "T1-QC_QC-T",
+      "Y22-C02-S2"
+    ],
+    "Tubes": [
+      318.607552,
+      "Q26G_Q26G",
+      "AH5"
+    ],
+    "Field": [
+      319.595158,
+      "Q26G_Q26G",
+      "HA-V1"
+    ]
+  },
+  "scope": "W01 C6 +32 mm. Q26 versus all groups in the imported STEP and within Q26. 1 mm AABB filter, cable control hulls and OCCT on remaining candidates. No dynamic or mechanism claim."
+}

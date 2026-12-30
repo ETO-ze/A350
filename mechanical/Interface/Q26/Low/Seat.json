@@ -1,0 +1,15 @@
+{
+  "saddle_vs_other": 17108,
+  "brep_checks": 22,
+  "max_common_mm3": 0.0,
+  "new_run_boxes": 46,
+  "new_run_vs_groups": 2135,
+  "minimum_projected": [
+    "Arm",
+    "K17-1_K17",
+    2.9999
+  ],
+  "bore_nominal_diameter_mm": 25.0,
+  "channel_radial_lower_mm": 1.2467803819829109,
+  "scope": "X changed interval only. Station reference STEP and projected boxes. The original gland and ends were retained. Within the new holder, use R11.5 section proof in the matched 25 mm channel. No pressure or preload."
+}

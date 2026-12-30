@@ -1,0 +1,9 @@
+﻿case,tool,pairs,unseparated,lower_mm,arm,parked
+aligned,T1,6096,0,4.198,Umbilical/M8-cable-main_M8-W,T1/T1-M8-tail_ET-P
+teach,T1,6096,0,3.8344,Umbilical/M8-cable-main_M8-W,T1/T1-M8-tail_ET-P
+trial,T1,6096,0,3.3344,Umbilical/M8-cable-main_M8-W,T1/T1-M8-tail_ET-P
+stress,T1,6096,0,1.169384,Robot/Q61_Q61,T1/T1-M8-tail_ET-P
+aligned,T2,2448,0,3.198,Umbilical/M8-cable-main_M8-W,T2/T2-M8-tail_M8-W
+teach,T2,2448,0,2.8344,Umbilical/M8-cable-main_M8-W,T2/T2-M8-tail_M8-W
+trial,T2,2448,0,2.3344,Umbilical/M8-cable-main_M8-W,T2/T2-M8-tail_M8-W
+stress,T2,2448,0,1.169384,Robot/Q61_Q61,T2/T2-M8-tail_M8-W

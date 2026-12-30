@@ -1,0 +1,32 @@
+{
+  "poses": "Fixed on W01 only",
+  "start": -412.0,
+  "down": -312.0,
+  "rise": -251.0,
+  "end": -162.0,
+  "centre_y": -117.0,
+  "centre_z": [
+    56.0,
+    18.5,
+    56.0
+  ],
+  "chords_mm": 1.5,
+  "pairs": 231,
+  "wires": 22,
+  "station_step_mm": 0.032,
+  "minimum_radius_mm": 28.510556759165414,
+  "minimum_wall_mm": 0.2467803819829109,
+  "minimum_deck_mm": 7.989008007191059,
+  "closest_pair": [
+    "AX-02",
+    "AX-11",
+    0.200897,
+    370.0,
+    370.048
+  ],
+  "extra_range_mm": [
+    17.62638422731942,
+    22.259225420208963
+  ],
+  "scope": "Flat run between nominal s=0 and end of each P0 wire. Check curvature by derivative hulls, separation and containment with speed bounds. All 22 centres follow the surface normal through two eased bends. The vertical feed and first 90 degrees stay original. CAD pipe and production tolerances separate."
+}

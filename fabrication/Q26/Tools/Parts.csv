@@ -1,0 +1,7 @@
+﻿图号,采购号,数量,工法,名称,材料,工序,孔表行,起页,末页,来源,原页,条件,主文件,SHA256
+Q26P,MAKE-Q26P,1,CNC,检修托架底板,6061-T6,CNC,8,4,4,Q26 专册,19,核实原厂接口或试配,mechanical/Interface/Q26/STEP/Q26P.step,94a58b009b1980c4ba203dbc9c7b4a90718302d8bf93dc90d8fbe69833de1afc
+Q26S,MAKE-Q26S,2,Turn,带牙托柱,SUS304,车铣,2,5,5,Q26 专册,20,核实原厂接口或试配,mechanical/Interface/Q26/STEP/Q26S.step,54feaaabb4a809f2b1dbb9ed86a037bfcb3e5421c83c3b52f174e1ee42e6cf62
+Q26U,MAKE-Q26U,2,Turn,带销托柱,SUS304,车铣,1,6,6,Q26 专册,21,核实原厂接口或试配,mechanical/Interface/Q26/STEP/Q26U.step,47fabd76a1d2a5ca33048a4d3354dca1bb7d5e686b9774b8261f78f526bd1428
+Q26J,MAKE-Q26J,1,Turn,测量环,SUS304,车铣,8,7,7,Q26 专册,22,核实原厂接口或试配,mechanical/Interface/Q26/Gauge/Q26J.step,b73a70d700d3b96d191c1ff53eae2a176ba8c89749ca08401aea1e96ef99facf
+Q26V,MAKE-Q26V,1,SLS,散件开口托座,PA12,SLS,0,8,8,Q26 专册,23,核实原厂接口或试配,mechanical/Interface/Q26/Gauge/Q26V.step,c7c618e813bfce82903bf49033c8fa4a1274b4f151e93c9bc04f7a9afd1995d0
+JG4,MAKE-JG4,1,Turn,平端顶杆,POM-C,车削,0,9,9,顶杆,1,已有时复用,mechanical/Interface/Dock/STEP/JG4.step,a3557e61a6a6a81bd54e3fe3c0c58a5fe085b5e0e30f88d5f5d092cf423a0e93

@@ -1,6 +1,6 @@
 {
   "scope": "ARM instruction emulation, mock timing and MMIO",
-  "bench_sha256": "a29694d2baac422958e5ec70c6f412cbaa9a6ecf7a6eaff60d20a5911594cb64",
+  "bench_sha256": "9fb5995b32903abf1eeff25712e8caa9547aa002190012359ab64c1491ef5a33",
   "runs": [
     {
       "case": "inputs",

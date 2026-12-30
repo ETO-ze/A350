@@ -34,7 +34,7 @@ typedef struct {
     uint16_t seq,subtick,wait,quiet,age,photo_age;
     uint8_t mode,error,origin,culprit,stage,recipe,outputs,received,expected;
     uint8_t ready,config,stable,acked,pre,settled;
-    uint8_t pending,expect_mode,need_tx,stop_count;
+    uint8_t pending,expect_mode,need_tx,stop_count,stand_changed;
     uint16_t reg;
     Inputs in;
     int16_t point[10];

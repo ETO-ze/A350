@@ -1,0 +1,4 @@
+﻿Ref,Footprint,Face,OriginX_mm,OriginY_mm,BodyX_mm,BodyY_mm,W_mm,H_mm,Z_mm,Pin1X_mm,Pin1Y_mm,Pin1_net,EDA_deg,Note
+J1,PA_SIDE_8,Top,17.0,21.8,17.0,24.15,18,11.7,7.7,24.0,21.8,ID1,0,8 芯 ET，按 M8 脚号顺接。3、4 单独悬空。
+J2,PA_SIDE_3,Top,11.2,8.2,11.2,5.85,8,11.7,7.7,9.2,8.2,TS0,180,闭爪磁开关 DSC。蓝、黑、棕。
+J3,PA_SIDE_4,Top,22.8,8.2,22.8,5.85,10,11.7,7.7,19.8,8.2,TS0,180,张爪磁开关 DSO。蓝、黑、棕，四号腔留空。
