@@ -1,0 +1,63 @@
+{
+  "solids": 2107,
+  "variant": 57,
+  "pairs": 118446,
+  "exact_near": 300,
+  "control_filtered": 984,
+  "control_cells": 1183752,
+  "cell_exact": 1356,
+  "interference": [],
+  "cable_or_tap_lower_mm": {
+    "Dress": [
+      1.28197,
+      "P-LO.01_SH6-40",
+      "EM"
+    ],
+    "P0": [
+      76.565625,
+      "A11B_A11B",
+      "AX-03"
+    ],
+    "Trunk": [
+      1.000831,
+      "A11B_A11B",
+      "AX-12"
+    ],
+    "Bus1-Trunk": [
+      1.023535,
+      "S48-F_S48-F",
+      "AX-03"
+    ],
+    "Y21-Trunk": [
+      1.023953,
+      "S48-F_S48-F",
+      "AX-08"
+    ],
+    "Y11": [
+      71.990041,
+      "A11B_A11B",
+      "AX-02"
+    ],
+    "Y12": [
+      1.870962,
+      "A11B_A11B",
+      "Y12-C01-S2"
+    ],
+    "M3": [
+      2.233537,
+      "A21B_A21B",
+      "M3-AX-06"
+    ],
+    "Y21": [
+      29.799752,
+      "A21B_A21B",
+      "Y21-C02-S1"
+    ],
+    "Y22": [
+      107.745466,
+      "A21B_A21B",
+      "K16Y"
+    ]
+  },
+  "scope": "W01 reference, S48 versus original and within S48. Bounding boxes then OCCT within 1 mm. Cable groups first use conservative spline control boxes, then OCCT on unresolved cases. Values marked control are lower bounds. No person, workpiece hold or internal mechanism evaluated."
+}

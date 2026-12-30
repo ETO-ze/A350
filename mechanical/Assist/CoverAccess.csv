@@ -1,0 +1,58 @@
+﻿stage,J2_deg,part,check,tool_mm,gap_mm,nearest,method,pairs,near
+F4s,80.4090343,S48-T1,rotate,D11.547,0.025,A11B,exact,2037,1
+F4s,80.4090343,S48-T1,socket,D15.400,23.5264973,S48-T2,box,2037,0
+F4s,80.4090343,S48-T2,rotate,D11.547,0.025,A11B,exact,2037,1
+F4s,80.4090343,S48-T2,socket,D15.400,17.0704028,P-HI.01,box,2037,0
+F4s,80.4090343,S48-T3,rotate,D11.547,0.025,A11B,exact,2037,1
+F4s,80.4090343,S48-T3,socket,D15.400,1.2029218,GS-L,exact,2037,1
+V-bench,80.4090343,S48-V,slide,+X,0.023,S48-F,interval,1,1
+V-bench,80.4090343,S48-S01,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S02,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S03,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S04,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S05,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S06,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S07,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S08,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S09,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-S10,sleeve,D4.3,0.025,S48-F,exact,11,2
+V-bench,80.4090343,S48-G,slide,+X,0.023,S48-S06,interval,12,10
+V-bench,80.4090343,S48-G.01,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.01,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.02,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.02,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.03,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.03,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.04,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.04,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.05,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.05,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.06,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.06,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.07,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.07,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.08,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.08,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.09,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.09,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+V-bench,80.4090343,S48-G.10,shank,D3,0.03,S48-F,exact,22,4
+V-bench,80.4090343,S48-G.10,head+driver,D5.5 / AF2.5,0.025,S48-G,exact,22,1
+L3s,80.4090343,S48-F.01,shank,D4,0.03,S48-T1,exact,2106,2
+L3s,80.4090343,S48-F.01,head+driver,D7 / AF3,0.025,S48-F,exact,2106,1
+L3s,80.4090343,S48-F.02,shank,D4,0.03,S48-T2,exact,2106,2
+L3s,80.4090343,S48-F.02,head+driver,D7 / AF3,0.025,S48-F,exact,2106,1
+L3s,80.4090343,S48-F.03,shank,D4,0.03,S48-T3,exact,2106,2
+L3s,80.4090343,S48-F.03,head,D7,0.025,S48-F,exact,2106,1
+L3s,80.4090343,S48-F.03,retrieve,+Y 137,2.0,S48-F,exact,2106,1
+L3s,80.4090343,S48-F.03,bit,AF3,1.8655026,S48-F,exact,2106,1
+L3s,80.4090343,S48-F.03,handle,D4.5 x 85 | -11..+51,1.2,S48-F,exact,2106,5
+L3s,80.4090343,S48-F.03,feed-key,+Y 138,3.5757749,Trunk/7/AX-12,hull,2106,0
+L3s,80.4090343,V1,gap-X,6 / 100 / 125,0.025,S48-T1,exact,2081,1
+L3s,80.4090343,V1,lift-Z,6 / 100 / 125,2.0257322,Y21-Trunk/2/AX-08,hull,2081,0
+L3s,80.4090343,V1,release-X,6 / 100 / 125,23.022102,S48-T2,box,2081,0
+L3s,80.4090343,V2,gap-X,6 / 100 / 125,0.025,S48-T3,exact,2081,2
+L3s,80.4090343,V2,lift-Z,6 / 100 / 125,2.7891338,Dress/10/SL8,hull,2081,0
+L3s,80.4090343,V2,release-X,6 / 100 / 125,2.8318771,Dress/13/SL7,hull,2081,0
+L3s,80.4090343,V3,gap-X,6 / 100 / 125,5.1218383,Dress/10/SL8,hull,2081,0
+L3s,80.4090343,V3,lift-Z,6 / 100 / 125,9.3255157,Dress/10/SL8,box,2081,0
+L3s,80.4090343,V3,release-X,6 / 100 / 125,15.5,GS-U,box,2081,0

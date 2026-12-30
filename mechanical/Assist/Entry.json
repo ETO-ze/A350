@@ -1,0 +1,11 @@
+{
+  "stations": 71,
+  "counts": {
+    "pairs": 10155,
+    "near": 182,
+    "sweep": 36
+  },
+  "blocked": [],
+  "slide_mm": 125.0,
+  "approach": "Along +X from final. For free sliding sheets check 0.025 to 125 mm, endpoint separately in Fit. Excludes fixtures and operator."
+}

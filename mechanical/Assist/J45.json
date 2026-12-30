@@ -1,0 +1,15 @@
+{
+  "total": 326,
+  "j45": 53,
+  "variant": 32,
+  "tests": {
+    "pairs": 9904,
+    "static": 133,
+    "removal": 45,
+    "infeed_pairs": 3772
+  },
+  "removals": 80,
+  "rechecked_feeds": 6,
+  "worst_common_mm3": 0.0,
+  "premature_shroud_interference_mm3": 1132.237342
+}

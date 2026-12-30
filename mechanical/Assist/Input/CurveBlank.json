@@ -1,0 +1,138 @@
+{
+  "format": "S48-1",
+  "record": "supplier",
+  "model": "GS-12-50 / C3.5 / C3.5",
+  "serial": null,
+  "reference": null,
+  "free_mm": null,
+  "stroke_mm": null,
+  "length_error_mm": null,
+  "F1_N": null,
+  "F1_error_N": null,
+  "low_C": null,
+  "high_C": null,
+  "speed_mm_s": null,
+  "force_error_N": null,
+  "intervals": [
+    {
+      "from_mm": 124,
+      "to_mm": 126,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 126,
+      "to_mm": 128,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 128,
+      "to_mm": 130,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 130,
+      "to_mm": 132,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 132,
+      "to_mm": 134,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 134,
+      "to_mm": 136,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 136,
+      "to_mm": 138,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 138,
+      "to_mm": 140,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 140,
+      "to_mm": 142,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 142,
+      "to_mm": 144,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 144,
+      "to_mm": 146,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 146,
+      "to_mm": 148,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 148,
+      "to_mm": 150,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 150,
+      "to_mm": 152,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 152,
+      "to_mm": 154,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 154,
+      "to_mm": 156,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 156,
+      "to_mm": 158,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 158,
+      "to_mm": 160,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 160,
+      "to_mm": 162,
+      "min_N": null,
+      "max_N": null
+    },
+    {
+      "from_mm": 162,
+      "to_mm": 164,
+      "min_N": null,
+      "max_N": null
+    }
+  ]
+}

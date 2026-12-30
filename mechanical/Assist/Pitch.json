@@ -1,0 +1,21 @@
+{
+  "checks": 31115,
+  "pairs": 61,
+  "contacts": [],
+  "min_pair": {
+    "stage": "work",
+    "a": "S1",
+    "b": "SL",
+    "samples": 511,
+    "gap_mesh_mm": 0.0485999,
+    "first": "N4-L",
+    "other": "GS-L",
+    "J2_deg": 64.8,
+    "gap_mm": 0.05,
+    "volume_mm3": 0.0
+  },
+  "fit": {
+    "contacts": 12,
+    "pivots": 18
+  }
+}

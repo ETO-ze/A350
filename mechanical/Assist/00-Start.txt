@@ -1,0 +1,23 @@
+A350   /   S48   /   机械肩轴助力选件   /   首件试配
+
+这是一条与常规 Drive 分开的试制支路。原固件和伺服限位不适用。
+先看机械册第 1 至 6 页。制作四个替换件之前，务必确认是否使用 S48。
+无压几何试配只用无储能的样规。切断并核实全部能源，独立承托和防坠。
+任何文件或筛选结果均不授权带压装拆、带载、修改运行限位或通电。
+
+01   从 mechanical/Assist/A350-S48.pdf 的第 20 页定位装配工序。
+02   A350-S48-Scale.pdf 选实际大小打印，横、竖校准线都应为 100 mm。
+03   STEP 目录有 12 种自制件、57 件模块及 326 件带托架配合图。
+     整站 A350-S48-Drive.step.zip 另行解压。孔、牙、材料以单件图和表为准。
+04   simulation/A350-S48.mp4 演示拆窗和另一阶段的空架试配。
+     blender/A350-S48.blend 是整站。A350-S48-Fit.blend 分两场景展示检修。
+05   Input 下两份 Blank 表先复制再填写。Example 只是合成数据。
+06   在独立包根目录用 Python 3.10 或更新版本离线查询，示例如下。
+
+python check_files.py
+python a350/assist.py --part S48-U
+python a350/assist.py --path R350 --setup 6xP14
+python a350/assist.py --example --json
+
+完整工程用 python -m a350 assist 加同样的参数。
+独立包用 check_files.py 校对原始文件，填写的报告留在自建目录。

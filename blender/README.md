@@ -1,5 +1,9 @@
 # Blender 工程
 
+[S48 整站](A350-S48.blend) · [S48 开窗与无压试配](A350-S48-Fit.blend) · [58 秒影片](../simulation/A350-S48.mp4) · [工程条件](../mechanical/Assist/)。整站从 Drive 引入共用动作和线束，杆筒各以另一端为跟踪目标。检修文件分两个场景，窗口在 1 至 599 帧，独立空架在 600 至 1450 帧。两个文件可独立打开，无需启用脚本。相机切换、角度和位移可用[逐帧表](../simulation/data/S48.csv)查对。
+
+重建时先在完整工程编译 `python -m engineering.assist_blender`，再在 Blender 5.0.1 后台依次运行 [assist_scene.py](assist_scene.py) 的 `write skip`、`verify all`，以及 [assist_fit_scene.py](assist_fit_scene.py) 的 `write`、[assist_verify.py](assist_verify.py) 的 `report render`。渲染和编码共用环境变量 `A350_FRAME_CACHE`，若不指定则使用项目下的 build 目录。编码用 `python -m engineering.assist_movie encode`。先备份本地手改场景，生成命令会覆盖同名文件。
+
 [IO12 三板台架](A350-IO12.blend) · [56 秒动画](../simulation/A350-IO12.mp4) · [装配与信号](../hardware/IO12/) · [生成](io12_scene.py) · [逐帧检查](io12_verify.py)。第 901 至 1275 帧对应随包的 375 条虚拟串口记录。选中元件可查看 MPN、1 脚网络和装配提示。`SIM` 显示按键、FIO 与 DI。场景用简化包络，实际尺寸查[加工件 STEP](../hardware/IO12/Bench/STEP/)。
 
 [Drive 整站分拣](../simulation/A350-Drive.mp4) · [Beam 离机装料与称量](../simulation/A350-Beam.mp4) · [字幕与逐帧数据](../simulation/)

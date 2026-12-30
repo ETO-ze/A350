@@ -1,0 +1,98 @@
+{
+  "file": "A350-S48-Fit.blend",
+  "sha256": "f4cdc6e412c07f28bd1f08e92218ef39373212cffa5a958c1ed7a74fe32fd90a",
+  "parent_sha256": "04db3a7bd050053fe9709a96a328fd6edb73490e0c415cca9f0fbf729c46ccf0",
+  "frames": 1450,
+  "fps": 25,
+  "shots": 19,
+  "scenes": [
+    "01   |   S48   /   Window",
+    "02   |   S48   /   Cold fit"
+  ],
+  "rendered": 787,
+  "sightlines": [
+    [
+      166,
+      "S48-F.03",
+      0.4026,
+      0.4034
+    ],
+    [
+      200,
+      "S48-F.03",
+      0.575,
+      0.4971
+    ],
+    [
+      242,
+      "S48-F.01",
+      0.4779,
+      0.3304
+    ],
+    [
+      242,
+      "S48-F.02",
+      0.481,
+      0.5936
+    ],
+    [
+      866,
+      "N4-U",
+      0.432,
+      0.6317
+    ],
+    [
+      891,
+      "N4-U",
+      0.5022,
+      0.6355
+    ],
+    [
+      940,
+      "N4-L",
+      0.5615,
+      0.5026
+    ],
+    [
+      968,
+      "N4-L",
+      0.495,
+      0.499
+    ],
+    [
+      1095,
+      "P-HI",
+      0.511,
+      0.4795
+    ],
+    [
+      1161,
+      "N6-HI",
+      0.4161,
+      0.418
+    ],
+    [
+      1189,
+      "P-HI.01",
+      0.6443,
+      0.5962
+    ]
+  ],
+  "bodies": [
+    57,
+    194
+  ],
+  "placements": 187027,
+  "max_mm": 6.758962283984554e-05,
+  "max_matrix": 2.5735270647864184e-07,
+  "blender": "5.0.1",
+  "autoexec": false,
+  "source": {
+    "mechanical/Assist/Lift.json": "1328e59de91f3f311b4eaa9199a2ed185e7eeccd9118b586ac3cbc14300e2d5e",
+    "mechanical/Assist/Entry.csv": "7cc9677b53d04cb8e3004c79f8458b01e042bc5900835a8c5d2f1333d1e6bd28",
+    "mechanical/Assist/CoverAccess.csv": "d8c088c382af40bb98f95e46cd282956b722d4be03aea0e512827f8c3bcdad0a",
+    "mechanical/Assist/Service.csv": "4a472a422561bb0991d7a195ebbc9cb2e450f98774e0f102d1396d8b7df4871a",
+    "mechanical/Assist/J45.json": "887b9003442d06bbe52ceb957a84f45b06232a097981e50f9aab32b7afa2c476"
+  },
+  "scope": "W01 reference joints, frozen external cable display interpolated from nearby studio frames. H3 stripped mockup, not a loaded support. External restraints omitted."
+}

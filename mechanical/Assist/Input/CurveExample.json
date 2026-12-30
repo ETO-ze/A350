@@ -1,0 +1,138 @@
+{
+  "format": "S48-1",
+  "record": "example",
+  "model": "GS-12-50 / C3.5 / C3.5",
+  "serial": "DEMO-85",
+  "reference": "合成推力范围，仅演示字段",
+  "free_mm": 168.0,
+  "stroke_mm": 50.0,
+  "length_error_mm": 0.1,
+  "F1_N": 85.0,
+  "F1_error_N": 0.5,
+  "low_C": 10.0,
+  "high_C": 35.0,
+  "speed_mm_s": 16.0,
+  "force_error_N": 1.0,
+  "intervals": [
+    {
+      "from_mm": 124,
+      "to_mm": 126,
+      "min_N": 101.635,
+      "max_N": 128.57
+    },
+    {
+      "from_mm": 126,
+      "to_mm": 128,
+      "min_N": 100.7,
+      "max_N": 127.635
+    },
+    {
+      "from_mm": 128,
+      "to_mm": 130,
+      "min_N": 99.765,
+      "max_N": 126.7
+    },
+    {
+      "from_mm": 130,
+      "to_mm": 132,
+      "min_N": 98.83,
+      "max_N": 125.765
+    },
+    {
+      "from_mm": 132,
+      "to_mm": 134,
+      "min_N": 97.895,
+      "max_N": 124.83
+    },
+    {
+      "from_mm": 134,
+      "to_mm": 136,
+      "min_N": 96.96,
+      "max_N": 123.895
+    },
+    {
+      "from_mm": 136,
+      "to_mm": 138,
+      "min_N": 96.025,
+      "max_N": 122.96
+    },
+    {
+      "from_mm": 138,
+      "to_mm": 140,
+      "min_N": 95.09,
+      "max_N": 122.025
+    },
+    {
+      "from_mm": 140,
+      "to_mm": 142,
+      "min_N": 94.155,
+      "max_N": 121.09
+    },
+    {
+      "from_mm": 142,
+      "to_mm": 144,
+      "min_N": 93.22,
+      "max_N": 120.155
+    },
+    {
+      "from_mm": 144,
+      "to_mm": 146,
+      "min_N": 92.285,
+      "max_N": 119.22
+    },
+    {
+      "from_mm": 146,
+      "to_mm": 148,
+      "min_N": 91.35,
+      "max_N": 118.285
+    },
+    {
+      "from_mm": 148,
+      "to_mm": 150,
+      "min_N": 90.415,
+      "max_N": 117.35
+    },
+    {
+      "from_mm": 150,
+      "to_mm": 152,
+      "min_N": 89.48,
+      "max_N": 116.415
+    },
+    {
+      "from_mm": 152,
+      "to_mm": 154,
+      "min_N": 88.545,
+      "max_N": 115.48
+    },
+    {
+      "from_mm": 154,
+      "to_mm": 156,
+      "min_N": 87.61,
+      "max_N": 114.545
+    },
+    {
+      "from_mm": 156,
+      "to_mm": 158,
+      "min_N": 86.675,
+      "max_N": 113.61
+    },
+    {
+      "from_mm": 158,
+      "to_mm": 160,
+      "min_N": 85.74,
+      "max_N": 112.675
+    },
+    {
+      "from_mm": 160,
+      "to_mm": 162,
+      "min_N": 84.805,
+      "max_N": 111.74
+    },
+    {
+      "from_mm": 162,
+      "to_mm": 164,
+      "min_N": 83.87,
+      "max_N": 110.805
+    }
+  ]
+}

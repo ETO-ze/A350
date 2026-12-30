@@ -1,0 +1,144 @@
+{
+  "format": "MSH 2.2 ASCII",
+  "gmsh": "4.15.2",
+  "axes": "U V N / mm",
+  "cases": [
+    {
+      "file": "S48-L-face.msh",
+      "sha256": "7b9715511ce4dce3da5332dac9ca81b2f7f4feeee007beafe28399a67ea594b2",
+      "cells": 32446,
+      "nodes": 53669,
+      "fixed": 6286,
+      "bore": 621,
+      "pivot": [
+        41.0,
+        -48.0,
+        46.0
+      ],
+      "deg": 39.0,
+      "FU_N": -54.5989571,
+      "FV_N": -145.6457233,
+      "tipU_mm": -0.0174307,
+      "tipV_mm": -0.0471847,
+      "tip_norm_mm": 0.0503013,
+      "vm99_MPa": 24.1693598,
+      "vm_peak_MPa": 74.2514837,
+      "energy_mJ": 3.9119724,
+      "residual_N": 1.79e-10,
+      "balance_N": 1.43e-10,
+      "moment_Nmm": 2.24e-09,
+      "read_error": 5.7e-14,
+      "views": [
+        "VM_39_MPa",
+        "Displacement_mm",
+        "Force_N",
+        "Constrained_xyz",
+        "Reaction_N",
+        "VM_bound_MPa"
+      ]
+    },
+    {
+      "file": "S48-L-pads.msh",
+      "sha256": "6e64034f17f483d6619ccfdd172706da351367f6b25d27fef11b397015deff13",
+      "cells": 32446,
+      "nodes": 53669,
+      "fixed": 1537,
+      "bore": 621,
+      "pivot": [
+        41.0,
+        -48.0,
+        46.0
+      ],
+      "deg": 39.0,
+      "FU_N": -54.5989571,
+      "FV_N": -145.6457233,
+      "tipU_mm": -0.0186423,
+      "tipV_mm": -0.0557577,
+      "tip_norm_mm": 0.0587916,
+      "vm99_MPa": 24.7323813,
+      "vm_peak_MPa": 74.2514748,
+      "energy_mJ": 4.5693605,
+      "residual_N": 2.21e-10,
+      "balance_N": 1.53e-10,
+      "moment_Nmm": 2.657e-09,
+      "read_error": 5e-14,
+      "views": [
+        "VM_39_MPa",
+        "Displacement_mm",
+        "Force_N",
+        "Constrained_xyz",
+        "Reaction_N",
+        "VM_bound_MPa"
+      ]
+    },
+    {
+      "file": "S48-U-face.msh",
+      "sha256": "65c52111acd2413e34f3a8347226609d309b15212ac49e2709b0caf1f9da90bb",
+      "cells": 16756,
+      "nodes": 28204,
+      "fixed": 2434,
+      "bore": 627,
+      "pivot": [
+        109.0,
+        0.0,
+        28.0
+      ],
+      "deg": 39.0,
+      "FU_N": 134.0891826,
+      "FV_N": 78.8277486,
+      "tipU_mm": 0.0283707,
+      "tipV_mm": 0.0169409,
+      "tip_norm_mm": 0.0330438,
+      "vm99_MPa": 28.1173112,
+      "vm_peak_MPa": 79.9228822,
+      "energy_mJ": 2.5698103,
+      "residual_N": 1.01e-10,
+      "balance_N": 1.25e-10,
+      "moment_Nmm": 9.92e-10,
+      "read_error": 5e-14,
+      "views": [
+        "VM_39_MPa",
+        "Displacement_mm",
+        "Force_N",
+        "Constrained_xyz",
+        "Reaction_N",
+        "VM_bound_MPa"
+      ]
+    },
+    {
+      "file": "S48-U-pads.msh",
+      "sha256": "0be8c14318deed24ed3a67d7b07eb1c2f74a0e0eaa4cffefe2d1cf8f09248b02",
+      "cells": 16756,
+      "nodes": 28204,
+      "fixed": 761,
+      "bore": 627,
+      "pivot": [
+        109.0,
+        0.0,
+        28.0
+      ],
+      "deg": 39.0,
+      "FU_N": 134.0891826,
+      "FV_N": 78.8277486,
+      "tipU_mm": 0.0348241,
+      "tipV_mm": 0.0175864,
+      "tip_norm_mm": 0.0390128,
+      "vm99_MPa": 29.0551777,
+      "vm_peak_MPa": 79.9193758,
+      "energy_mJ": 3.0279148,
+      "residual_N": 1.23e-10,
+      "balance_N": 8.7e-11,
+      "moment_Nmm": 9.61e-10,
+      "read_error": 5.7e-14,
+      "views": [
+        "VM_39_MPa",
+        "Displacement_mm",
+        "Force_N",
+        "Constrained_xyz",
+        "Reaction_N",
+        "VM_bound_MPa"
+      ]
+    }
+  ],
+  "checked_views": 24
+}

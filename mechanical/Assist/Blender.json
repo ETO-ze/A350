@@ -1,0 +1,23 @@
+{
+  "ticks": 10897,
+  "bodies": 57,
+  "poses": 621129,
+  "max_position_mm": 3.942707786676275e-05,
+  "matrix_error": 3.642864169206561e-07,
+  "max_coaxial_error_mm": 3.151456985506229e-05,
+  "min_length_mm": 144.31826782226562,
+  "max_length_mm": 160.90196228027344,
+  "file": "A350-S48.blend",
+  "sha256": "04db3a7bd050053fe9709a96a328fd6edb73490e0c415cca9f0fbf729c46ccf0",
+  "blender": "5.0.1",
+  "objects": 2844,
+  "shape_keys": 85,
+  "cables": 118,
+  "frames": 2725,
+  "fps": 25,
+  "autoexec": false,
+  "isolated": true,
+  "weak_provenance": 1633,
+  "linked_ids": 0,
+  "scope": "Re-opened native scene. Evaluated S48 transforms and coaxiality, all station motions inherited. Not a physical validation."
+}

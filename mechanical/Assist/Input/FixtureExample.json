@@ -1,0 +1,21 @@
+{
+  "format": "S48-fixture-1",
+  "record": "example",
+  "id": "DEMO-A11B",
+  "reference": "合成空架，只演示字段",
+  "serial": "DEMO-85",
+  "low_deg": 39.5,
+  "high_deg": 90.5,
+  "angle_error_deg": 0.1,
+  "upper_offset_mm": 0.03,
+  "lower_offset_mm": 0.03,
+  "offset_error_mm": 0.02,
+  "upper_flex_mm": 0.06,
+  "lower_flex_mm": 0.08,
+  "end_tilt_deg": 0.4,
+  "tilt_error_deg": 0.1,
+  "service_deg": 104.4,
+  "service_error_deg": 0.1,
+  "free_mm": 168.0,
+  "free_error_mm": 0.1
+}

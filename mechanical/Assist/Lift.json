@@ -1,0 +1,76 @@
+{
+  "reference": "W01 in G1",
+  "travel_mm": [
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      100
+    ],
+    [
+      125,
+      0,
+      0
+    ]
+  ],
+  "window": [
+    "S48-F",
+    "S48-G",
+    "S48-G.01",
+    "S48-G.02",
+    "S48-G.03",
+    "S48-G.04",
+    "S48-G.05",
+    "S48-G.06",
+    "S48-G.07",
+    "S48-G.08",
+    "S48-G.09",
+    "S48-G.10",
+    "S48-S01",
+    "S48-S02",
+    "S48-S03",
+    "S48-S04",
+    "S48-S05",
+    "S48-S06",
+    "S48-S07",
+    "S48-S08",
+    "S48-S09",
+    "S48-S10",
+    "S48-V"
+  ],
+  "volumes": [
+    [
+      72.0,
+      78.0,
+      -61.0,
+      -35.0,
+      155.0,
+      330.0
+    ],
+    [
+      72.0,
+      78.0,
+      -35.0,
+      97.0,
+      123.0,
+      330.0
+    ],
+    [
+      78.0,
+      84.7,
+      -32.0,
+      92.0,
+      187.0,
+      330.0
+    ]
+  ],
+  "clearance_check": "swept rectangular supersets, no operator, screw starting from .025",
+  "late_socket_interference_mm3": 58.7814391,
+  "conflict": "Y21-Trunk/2/AX-08",
+  "posts_before": "HP",
+  "key": "AF3 special tool 7.5 x 80, required actual envelope checked separately; index -11 to +51 deg from +Y. Handle inside limit x=79.2 mm, x=94 maximum"
+}

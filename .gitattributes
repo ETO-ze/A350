@@ -25,6 +25,9 @@ hardware/IO12/Documents/Checks.json -text !eol
 hardware/IO12/Fabrication/*.ipc -diff
 hardware/IO12/Bench/DXF/*.dxf whitespace=cr-at-eol
 hardware/IO12/00-Start.txt text eol=lf
+mechanical/Assist/**/*.json text eol=lf
+mechanical/Assist/DXF/*.dxf whitespace=cr-at-eol
+mechanical/Assist/00-Start.txt text eol=lf
 *.j7 binary
 *.glb binary
 *.html -diff

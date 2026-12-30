@@ -16,6 +16,8 @@ A350 面向桌面电子件分拣。T1 常闭钩指可以提起小件盒、带盖
 
 **装上臂与腕部**　[四点定位架](assembly/Drive/Jig45/) · [23 页加工与装拆册](assembly/Drive/Jig45/A350-J45.pdf) · [296 件试装 STEP](assembly/Drive/Jig45/STEP/J45-F4.step) · [49 秒撤架示范](simulation/A350-J45.mp4) · 输入 `python -m a350 jig45 N5` 查腕托的板边距离。工装用在 H1 至 F4 之间，断能并另行承托各轴，完成后拆净。
 
+**决定是否选装肩轴助力**　[S48 设计与边界](mechanical/Assist/) · [32 页加工装配册](mechanical/Assist/A350-S48.pdf) · [A4 原大核对纸](mechanical/Assist/A350-S48-Scale.pdf) · [改件整站 STEP](mechanical/Assist/A350-S48-Drive.step.zip) · [58 秒开窗与无压试配](simulation/A350-S48.mp4) · `python -m a350 assist --path R350`。R350 净件 299.842 g 的 J2 名义峰值由 13.08 降至 7.62 N·m，尚待实测。此选件替换四件并改变限位，原固件不适用。常规 Drive 的采购表与工序仍保留。
+
 **做第一套线束**　[25 页首件配线册](assembly/Drive/Trial/A350-Drive-FirstFit.pdf) · [六轴端面与 MT4 测孔卡](assembly/Drive/Trial/A350-Drive-Axes.pdf) · [按卷排料、查线和实测复算](assembly/Drive/Trial/) · [八件腕部托架](wiring/Wrist/Gauges/) · [28 秒试配动画](simulation/A350-Wrist-Guides.mp4)
 
 **新制从这里开始**　[按配置下载五个加工包](https://github.com/ETO-ze/A350/releases/tag/drive-make-01) · [16 页六轴工位册](assembly/Drive/A350-Drive.pdf) · [44 页分步装配图](assembly/Drive/Stages/A350-Drive-Stages.pdf) · [按工序领料](assembly/Drive/Stages/) · [197 页加工册](fabrication/Drive/A350-Drive-Make.pdf) · [分工艺提取](fabrication/Drive/) · [全程 Blender](blender/A350-Drive.blend) · [整站 STEP](assembly/Drive/A350-Drive.step.zip) · [逐点接线](assembly/Drive/Lines.csv) · [整站下料](assembly/Drive/Cut.csv) · [采购工作簿](procurement/Drive/A350-Drive.xlsx) · [实测记录](assembly/Drive/CutRecord.csv)

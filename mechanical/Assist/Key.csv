@@ -1,0 +1,5 @@
+﻿stage,J2_deg,part,check,tool_mm,gap_mm,nearest,method,pairs,near,preliminary_mm,first_obstacle,first_method
+DW-W01,80.4090343,S48-F.03,bit,tip x75.55 to 86.40 / d3.56,2.0058415,S48-F,exact,2106,1,2.0058415,S48-F,exact
+DW-W01,80.4090343,S48-F.03,swing,-11 to +51 deg / R76,1.0,S48-F,exact,2106,4,0.4921124,Trunk/7/AX-12,hull
+DW-W01,80.4090343,S48-F.03,side,x86.40 to 96.60 / +Y,1.6516256,Y21-Trunk/2/AX-08,hull,2106,0,0.9905052,Trunk/7/AX-12,hull
+DW-W01,80.4090343,S48-F.03,out,y175 / +X 150,13.4284896,Arm/273/AT1_AT1,box,2106,0,13.4284896,Arm/273/AT1_AT1,box

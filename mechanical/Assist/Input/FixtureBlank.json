@@ -1,0 +1,21 @@
+{
+  "format": "S48-fixture-1",
+  "record": "measurement",
+  "id": null,
+  "reference": null,
+  "serial": null,
+  "low_deg": null,
+  "high_deg": null,
+  "angle_error_deg": null,
+  "upper_offset_mm": null,
+  "lower_offset_mm": null,
+  "offset_error_mm": null,
+  "upper_flex_mm": null,
+  "lower_flex_mm": null,
+  "end_tilt_deg": null,
+  "tilt_error_deg": null,
+  "service_deg": null,
+  "service_error_deg": null,
+  "free_mm": null,
+  "free_error_mm": null
+}

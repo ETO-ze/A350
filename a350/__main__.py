@@ -52,6 +52,8 @@ def parse(argv=None):
     jig45.command(commands)
     from . import io12
     io12.command(commands)
+    from . import assist
+    assist.command(commands)
     loom.command(commands)
     from .yfit import command as tap_command
     tap_command(commands)
@@ -120,6 +122,9 @@ def main(argv=None):
         d=beamphoto.run(a)
         dump(d)
         return 2 if d.get('status')=='hold' else 0
+    elif k=='assist':
+        from . import assist
+        return assist.execute(a)
     elif k=='io12':
         from . import io12
         return io12.execute(a)

@@ -1,0 +1,72 @@
+﻿stage,J2_deg,part,check,tool_mm,gap_mm,nearest,method,pairs,near
+H1s,45.0,S48-L.01,shank,D4,0.03,A11,exact,154,2
+H1s,45.0,S48-L.01,head+driver,D7 / AF3,0.025,S48-L,exact,154,1
+H1s,45.0,S48-L.01,rib-corridor,D7,1.0,S48-L,exact,154,1
+H1s,45.0,S48-L.02,shank,D4,0.03,A11,exact,154,2
+H1s,45.0,S48-L.02,head+driver,D7 / AF3,0.025,S48-L,exact,154,1
+H1s,45.0,S48-L.02,rib-corridor,D7,1.0,S48-L,exact,154,1
+H1s,45.0,S48-L.03,shank,D4,0.03,A11,exact,154,2
+H1s,45.0,S48-L.03,head+driver,D7 / AF3,0.025,S48-L,exact,154,1
+H1s,45.0,S48-L.03,rib-corridor,D7,0.75,S48-L,exact,154,1
+H1s,45.0,S48-L.04,shank,D4,0.03,A11,exact,154,2
+H1s,45.0,S48-L.04,head+driver,D7 / AF3,0.025,S48-L,exact,154,1
+H1s,45.0,S48-L.04,rib-corridor,D7,0.75,S48-L,exact,154,1
+H1s,45.0,P-LO,seat,D16,0.025,A11,exact,151,1
+H1s,45.0,P-LO,register,D10,5.938242,J2S,exact,150,1
+H1s,45.0,P-LO,rear socket,D15.4,0.025,A11,exact,151,2
+H1s,45.0,P-LO.01,shank,D6,0.1044031,N6-LO,exact,154,4
+H1s,45.0,P-LO.01,head+driver,D10 / AF5,0.025,P-LO,exact,154,1
+H1s,45.0,S48-L,slide,+X,0.023,A11,interval,149,1
+H2s-1,45.0,K12.01,shank,D3,0.03,A21,exact,17,3
+H2s-1,45.0,K12.01,head+driver,D5.5 / AF2.5,0.025,K12,exact,17,1
+H2s-1,45.0,K12.02,shank,D3,0.03,A21,exact,17,3
+H2s-1,45.0,K12.02,head+driver,D5.5 / AF2.5,0.025,K12,exact,17,1
+H2s-1,45.0,K12.03,shank,D3,0.03,A21,exact,17,3
+H2s-1,45.0,K12.03,head+driver,D5.5 / AF2.5,0.025,K12,exact,17,1
+H2s-1,45.0,K12.04,shank,D3,0.03,A21,exact,17,3
+H2s-1,45.0,K12.04,head+driver,D5.5 / AF2.5,0.025,K12,exact,17,1
+H2s-2,45.0,S48-U.01,shank,D4,0.03,A21,exact,21,4
+H2s-2,45.0,S48-U.01,head+driver,D7 / AF3,0.025,S48-U,exact,21,2
+H2s-2,45.0,S48-U.01,rib-corridor,D7,1.1,S48-U,exact,21,2
+H2s-2,45.0,S48-U.02,shank,D4,0.03,A21,exact,21,4
+H2s-2,45.0,S48-U.02,head+driver,D7 / AF3,0.025,S48-U,exact,21,2
+H2s-2,45.0,S48-U.02,rib-corridor,D7,1.1,S48-U,exact,21,2
+H2s-2,45.0,S48-U,slide,+X,0.023,A21,interval,18,3
+H3,45.0,A21.01,shank,D4,0.03,J2R,exact,183,7
+H3,45.0,A21.01,head+driver,D7 / AF3,0.025,A21,exact,183,3
+H3,45.0,A21.02,shank,D4,0.03,J2R,exact,183,5
+H3,45.0,A21.02,head+driver,D7 / AF3,0.025,A21,exact,183,1
+H3,45.0,A21.03,shank,D4,0.03,J2R,exact,183,5
+H3,45.0,A21.03,head+driver,D7 / AF3,0.025,A21,exact,183,1
+H3,45.0,A21.04,shank,D4,0.03,J2R,exact,183,5
+H3,45.0,A21.04,head+driver,D7 / AF3,0.025,A21,exact,183,1
+H3,45.0,A21.05,shank,D4,0.03,J2R,exact,183,5
+H3,45.0,A21.05,head+driver,D7 / AF3,0.025,A21,exact,183,1
+H3,45.0,A21.06,shank,D4,0.03,J2R,exact,183,5
+H3,45.0,A21.06,head+driver,D7 / AF3,0.025,A21,exact,183,1
+H3d,97.3712552,N4-U,nut-feed,D8.2 x 3.2,0.4,GS-U,exact,189,3
+H3d,97.3712552,N4-U,jaw-feed,D13.1 x 2.5,0.25,S48-U,exact,189,3
+H3d,97.3712552,N4-U,start-handle,W6 × 51,0.15,S48-U,exact,189,3
+H3d,97.3712552,N4-U,start,D13.1 / d4.1,0.05,GS-U,exact,189,3
+H3d,97.3712552,N4-L,nut-feed,D8.2 x 3.2,0.4,GS-L,exact,189,3
+H3d,97.3712552,N4-L,jaw-feed,D13.1 x 2.5,0.75,GS-L,exact,189,3
+H3d,97.3712552,N4-L,start-handle,W6 × 51,0.15,S48-L,exact,189,3
+H3d,97.3712552,N4-L,start,D13.1 / d4.1,0.05,GS-L,exact,189,2
+H3d,104.3995798,N4-U,nut-feed,D8.2 x 3.2,0.4,GS-U,exact,189,4
+H3d,104.3995798,N4-U,jaw-feed,D13.1 x 2.5,0.25,S48-U,exact,189,3
+H3d,104.3995798,N4-U,start-handle,W6 × 51,0.15,S48-U,exact,189,4
+H3d,104.3995798,N4-U,start,D13.1 / d4.1,0.05,GS-U,exact,189,3
+H3d,104.3995798,N4-L,nut-feed,D8.2 x 3.2,0.4,GS-L,exact,189,3
+H3d,104.3995798,N4-L,jaw-feed,D13.1 x 2.5,0.75,GS-L,exact,189,3
+H3d,104.3995798,N4-L,start-handle,W6 × 51,0.15,S48-L,exact,189,3
+H3d,104.3995798,N4-L,start,D13.1 / d4.1,0.05,GS-L,exact,189,2
+H3d,114.1397886,N4-U,nut-feed,D8.2 x 3.2,0.4,GS-U,exact,189,4
+H3d,114.1397886,N4-U,jaw-feed,D13.1 x 2.5,0.25,S48-U,exact,189,3
+H3d,114.1397886,N4-U,start-handle,W6 × 51,0.15,S48-U,exact,189,4
+H3d,114.1397886,N4-U,start,D13.1 / d4.1,0.05,GS-U,exact,189,3
+H3d,114.1397886,N4-L,nut-feed,D8.2 x 3.2,0.4,GS-L,exact,189,3
+H3d,114.1397886,N4-L,jaw-feed,D13.1 x 2.5,0.75,GS-L,exact,189,3
+H3d,114.1397886,N4-L,start-handle,W6 × 51,0.15,S48-L,exact,189,3
+H3d,114.1397886,N4-L,start,D13.1 / d4.1,0.05,GS-L,exact,189,2
+H3e,70.0,P-HI.01,shank,D6,0.1044031,N6-HI,exact,193,6
+H3e,70.0,P-HI.01,head+driver,D10 / AF5,0.025,P-HI,exact,193,2

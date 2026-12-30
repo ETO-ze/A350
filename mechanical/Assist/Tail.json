@@ -1,0 +1,313 @@
+{
+  "worst": {
+    "AH3": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "AH3",
+      "time_s": 8.77,
+      "poses": 12186,
+      "boxes": 50,
+      "centre_mm": 18.0006555,
+      "radius_mm": 2.15,
+      "margin_mm": 15.8506555
+    },
+    "AH4": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "AH4",
+      "time_s": 58.38,
+      "poses": 12186,
+      "boxes": 28,
+      "centre_mm": 18.0009384,
+      "radius_mm": 2.15,
+      "margin_mm": 15.8509384
+    },
+    "AH5": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "AH5",
+      "time_s": 72.24,
+      "poses": 12186,
+      "boxes": 24,
+      "centre_mm": 18.000065,
+      "radius_mm": 2.15,
+      "margin_mm": 15.850065
+    },
+    "AHLOCK": {
+      "path": "corrected",
+      "frame": "6",
+      "cable": "AHLOCK",
+      "time_s": 45.21,
+      "poses": 19850,
+      "boxes": 35,
+      "centre_mm": 18.0000939,
+      "radius_mm": 2.15,
+      "margin_mm": 15.8500939
+    },
+    "AHUNLOCK": {
+      "path": "corrected",
+      "frame": "6",
+      "cable": "AHUNLOCK",
+      "time_s": 58.17,
+      "poses": 19850,
+      "boxes": 44,
+      "centre_mm": 18.000038,
+      "radius_mm": 2.15,
+      "margin_mm": 15.850038
+    },
+    "EM": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "EM",
+      "time_s": 12.53,
+      "poses": 12186,
+      "boxes": 112,
+      "centre_mm": 5.0710461,
+      "radius_mm": 3.4,
+      "margin_mm": 1.6710461
+    },
+    "QSL7": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "QSL7",
+      "time_s": 104.99,
+      "poses": 12186,
+      "boxes": 7,
+      "centre_mm": 18.0000881,
+      "radius_mm": 2.4,
+      "margin_mm": 15.6000881
+    },
+    "QSL8": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "QSL8",
+      "time_s": 75.1,
+      "poses": 12186,
+      "boxes": 7,
+      "centre_mm": 18.0103783,
+      "radius_mm": 2.4,
+      "margin_mm": 15.6103783
+    },
+    "SL7": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "SL7",
+      "time_s": 47.36,
+      "poses": 12186,
+      "boxes": 79,
+      "centre_mm": 8.3501417,
+      "radius_mm": 2.4,
+      "margin_mm": 5.9501417
+    },
+    "SL8": {
+      "path": "T1",
+      "frame": "6",
+      "cable": "SL8",
+      "time_s": 46.95,
+      "poses": 12186,
+      "boxes": 90,
+      "centre_mm": 7.5982717,
+      "radius_mm": 2.4,
+      "margin_mm": 5.1982717
+    },
+    "D1": {
+      "path": "T1",
+      "frame": "0",
+      "cable": "D1",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 6,
+      "centre_mm": 170.8209613,
+      "radius_mm": 2.0,
+      "margin_mm": 168.8209613
+    },
+    "D2": {
+      "path": "T1",
+      "frame": "0",
+      "cable": "D2",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 6,
+      "centre_mm": 91.8668799,
+      "radius_mm": 2.0,
+      "margin_mm": 89.8668799
+    },
+    "M1": {
+      "path": "T1",
+      "frame": "0",
+      "cable": "M1",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 8,
+      "centre_mm": 18.447123,
+      "radius_mm": 3.35,
+      "margin_mm": 15.097123
+    },
+    "P0": {
+      "path": "T1",
+      "frame": "0",
+      "cable": "P0",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 1,
+      "centre_mm": 66.0,
+      "radius_mm": 11.65,
+      "margin_mm": 54.35
+    },
+    "V1": {
+      "path": "T1",
+      "frame": "0",
+      "cable": "V1",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 28,
+      "centre_mm": 283.0254704,
+      "radius_mm": 3.3,
+      "margin_mm": 279.7254704
+    },
+    "V2": {
+      "path": "T1",
+      "frame": "0",
+      "cable": "V2",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 32,
+      "centre_mm": 283.0470465,
+      "radius_mm": 3.3,
+      "margin_mm": 279.7470465
+    },
+    "DSC": {
+      "path": "corrected",
+      "frame": "T1",
+      "cable": "DSC",
+      "time_s": 51.59,
+      "poses": 19850,
+      "boxes": 6,
+      "centre_mm": 18.0201686,
+      "radius_mm": 1.55,
+      "margin_mm": 16.4701686
+    },
+    "DSO": {
+      "path": "corrected",
+      "frame": "T1",
+      "cable": "DSO",
+      "time_s": 42.32,
+      "poses": 19850,
+      "boxes": 6,
+      "centre_mm": 18.1482241,
+      "radius_mm": 1.55,
+      "margin_mm": 16.5982241
+    },
+    "ET": {
+      "path": "R350",
+      "frame": "T1",
+      "cable": "ET",
+      "time_s": 39.12,
+      "poses": 7221,
+      "boxes": 13,
+      "centre_mm": 18.0022381,
+      "radius_mm": 2.65,
+      "margin_mm": 15.3522381
+    },
+    "M2D": {
+      "path": "T1",
+      "frame": "1",
+      "cable": "M2D",
+      "time_s": 2.32,
+      "poses": 12186,
+      "boxes": 5,
+      "centre_mm": 37.5,
+      "radius_mm": 1.95,
+      "margin_mm": 35.55
+    },
+    "M2V": {
+      "path": "T1",
+      "frame": "1",
+      "cable": "M2V",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 6,
+      "centre_mm": 37.95,
+      "radius_mm": 2.85,
+      "margin_mm": 35.1
+    },
+    "M3": {
+      "path": "T1",
+      "frame": "2",
+      "cable": "M3",
+      "time_s": 0.0,
+      "poses": 12186,
+      "boxes": 10,
+      "centre_mm": 39.3630931,
+      "radius_mm": 3.35,
+      "margin_mm": 36.0130931
+    },
+    "M4": {
+      "path": "corrected",
+      "frame": "3",
+      "cable": "M4",
+      "time_s": 52.46,
+      "poses": 19850,
+      "boxes": 7,
+      "centre_mm": 79.8918741,
+      "radius_mm": 3.35,
+      "margin_mm": 76.5418741
+    },
+    "M5": {
+      "path": "studio",
+      "frame": "4",
+      "cable": "M5",
+      "time_s": 4.15,
+      "poses": 10897,
+      "boxes": 15,
+      "centre_mm": 68.5008802,
+      "radius_mm": 3.35,
+      "margin_mm": 65.1508802
+    },
+    "P4": {
+      "path": "corrected",
+      "frame": "4",
+      "cable": "P4",
+      "time_s": 52.46,
+      "poses": 19850,
+      "boxes": 96,
+      "centre_mm": 23.419056,
+      "radius_mm": 8.4,
+      "margin_mm": 15.019056
+    },
+    "M6": {
+      "path": "studio",
+      "frame": "4",
+      "cable": "M6",
+      "time_s": 4.43,
+      "poses": 10897,
+      "boxes": 60,
+      "centre_mm": 18.0150699,
+      "radius_mm": 3.2,
+      "margin_mm": 14.8150699
+    },
+    "P5": {
+      "path": "T1",
+      "frame": "5",
+      "cable": "P5",
+      "time_s": 47.21,
+      "poses": 12186,
+      "boxes": 120,
+      "centre_mm": 18.0005565,
+      "radius_mm": 8.4304981,
+      "margin_mm": 9.5700584
+    }
+  },
+  "total_boxes": 70910502,
+  "nearest": {
+    "path": "T1",
+    "frame": "6",
+    "cable": "EM",
+    "time_s": 12.53,
+    "poses": 12186,
+    "boxes": 112,
+    "centre_mm": 5.0710461,
+    "radius_mm": 3.4,
+    "margin_mm": 1.6710461
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "invalid": 407,
+  "outside": 74,
+  "within": 2,
+  "paths": 6,
+  "loads": 101,
+  "parts": 25,
+  "angles": 1041,
+  "rows": 27071,
+  "note": "Synthetic and corrupt-input tests only. No serial port or actuator."
+}

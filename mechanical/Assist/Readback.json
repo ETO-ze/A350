@@ -1,0 +1,175 @@
+{
+  "file": "A350-S48-Drive.step.zip",
+  "bytes": 22007096,
+  "step_sha256": "ce04ffdd57c35edd9f4ad2912ff0032a9e8ef58b4c462324a099e7442eecfe0c",
+  "solids": 2107,
+  "name": "A350-S48-Drive-C6",
+  "BB_mm": [
+    [
+      -600.0,
+      -330.0,
+      -900.0
+    ],
+    [
+      600.0,
+      638.0,
+      910.15
+    ]
+  ],
+  "checks": {
+    "S-01-Arm": {
+      "count": 505,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0002168
+    },
+    "S-02-Dress": {
+      "count": 17,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-03-Support": {
+      "count": 193,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-04-DC": {
+      "count": 960,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-05-Air": {
+      "count": 126,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-06-Tubes": {
+      "count": 22,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-07-Field": {
+      "count": 8,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-08-Transfer": {
+      "count": 95,
+      "max_BB_delta_mm": 1e-07,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-09-P0": {
+      "count": 21,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-10-Trunk": {
+      "count": 12,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-11-Y11": {
+      "count": 21,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-12-Bus1-Trunk": {
+      "count": 6,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-13-Y21-Trunk": {
+      "count": 4,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-14-Y12": {
+      "count": 19,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-15-M3": {
+      "count": 3,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-16-Y21": {
+      "count": 16,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-17-Y22": {
+      "count": 22,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    },
+    "S-18-S48": {
+      "count": 57,
+      "max_BB_delta_mm": 0.0,
+      "max_abs_volume_delta_mm3": 0.0
+    }
+  },
+  "inputs": {
+    "Arm": "0918ea2aa5c928a2d84eab4f4ee98a6f01555f50d05f9ab05a3f6c647cd6798b",
+    "Dress": "c96441c7d8f3fbb43118f039d99cbd098df450cceacc81d1f939886f413da0dd",
+    "Support": "86d8389a76bc03a05d7095474f088adc5095bc057c7b78f77956d80976cd9344",
+    "DC": "b9ac989ab339544e006f43bf520dd2b49ca0da55ed18e53377b0dfc775ea06a2",
+    "Air": "0a8afac62fab3b0db222406f4e662ac5da369b92976a895f80d2ab1c74b8001e",
+    "Tubes": "dabfe8122614ded980161f5c825e8a35e578333fbaeeb73ed1ded9bf03596710",
+    "Field": "69bf60e964c1eb4702fcbf4720385ff64e118052b2a24710784099bf08baf077",
+    "Transfer": "a9050f65074af1103dd5e2c95af0ad66c90ae1ba49f1bf534c516f78de0026fd",
+    "P0": "2fb1c236ba0a87cf4e98841b2f925b1cc57146955191e4571fb6b610a9076947",
+    "Trunk": "5827288ef876e369a16cf089606979eb12efe05187b4c60ab32e7990a2ec44fc",
+    "Y11": "744e809b2852241afee8e6a6891697dc1487d36da8e09e8bce1c4b8992f2353c",
+    "Bus1-Trunk": "1a4c3197b2c17ca07ece100d906cc6e1ee50682e159dfad526e222709536d9b6",
+    "Y21-Trunk": "b9411e6ee4511a82736cb994dac9ea10315737eba3b6a65f5ce27a7da1b75dc8",
+    "Y12": "b1ed6e534616c15b0ca007ef8391bc4e2e563147ba27a54ceea8404eb43a3c7a",
+    "M3": "b75517077c996bd154bf3237605ab6234325dd069642013fa261dc503e903912",
+    "Y21": "ad782d6b6778bf5ddbbfad100e42e129fb53e8d10d70bfa3277f7d8b2e4474fc",
+    "Y22": "79b6141bdab054682349b48c099340fd7132d84b634d6ef485ba8afd086abd63",
+    "S48": "eb9f74bb4972f5bd163b115dc2c89b638cfe94227ab1e73fd4d938485aeba62f"
+  },
+  "note": "Each child name, bounding box and volume re-read against its source. Includes nominal envelopes. No physical tests. Optional S48 with three cover standoffs. At W01, T1 +32 mm, C6. Nominal C3.5 fitting envelopes. Reference for passive fit only.",
+  "excluded": {
+    "Arm": [
+      "K17-2_K17",
+      "K19_K19",
+      "K16_K16",
+      "A11_A11",
+      "A21_A21",
+      "K11_K11",
+      "K12_K12"
+    ],
+    "Dress": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "M1",
+      "M2V",
+      "M2D",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ],
+    "Support": [
+      "Through-P0"
+    ],
+    "P0": [
+      "C01"
+    ],
+    "Trunk": [
+      "AX-04",
+      "C01-B",
+      "AX-05",
+      "AX-06",
+      "AX-03",
+      "C01-C",
+      "AX-07",
+      "AX-08",
+      "C02-A",
+      "C02-B"
+    ]
+  }
+}
