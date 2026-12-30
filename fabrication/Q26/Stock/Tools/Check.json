@@ -1,0 +1,34 @@
+{
+  "mode": "Tools",
+  "schema": [
+    "references",
+    "count",
+    "offcut_items",
+    "lots"
+  ],
+  "stages": {
+    "Q": [
+      5,
+      7,
+      6,
+      3
+    ],
+    "R": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "hold": [
+    "Q26J",
+    "Q26P",
+    "Q26S",
+    "Q26U",
+    "Q26V"
+  ],
+  "slots": 7,
+  "lots": 4,
+  "short_vs_long_cm3": 166.31,
+  "negative_tests": 11
+}

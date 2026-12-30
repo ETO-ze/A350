@@ -1,0 +1,178 @@
+﻿图号,名称,数量,批,先决,原条件,工法,材料,来源,参考,图页,STEP_X,STEP_Y,STEP_Z,成品体积_mm3,料轴,单件参考_mm,主文件,SHA256
+A12,肩输出隔套,1,P,成对复核,配对首件,Turn,7075-T6,短圆坯,Slots.csv,13,44.0,44.0,17.5,20486.129,XYZ,Ø50 × 24,mechanical/STEP/A12.step,5c9423a5628578428c921671b193ce4ff169243511cd2b4473720584d9ef0101
+A13,回转线束随动支座,1,L,先试一件,试制首件,CNC,6061-T6,方料,Slots.csv,14,114.0,29.0,10.0,27393.042,XYZ,118 × 33 × 12,mechanical/STEP/A13.step,0556491fdf59e7d53ee99ce0d05ae26fc999fb28441291484fe446e1b9a3c374
+A22,肘输出隔套,1,P,成对复核,配对首件,Turn,7075-T6,圆棒,Slots.csv,15,36.0,36.0,11.5,8837.889,XYZ,Ø40 × 14,mechanical/STEP/A22.step,0113aea44079abdd628b7188dedd2e4e766ea5540d5af6c46ecfe7a07604bd4d
+A31,前臂承力侧板,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,16,139.1,60.0,8.0,40424.129,XYZ,144 × 64 × 10,mechanical/STEP/A31.step,8074048601be5c71647945c60929381991b2c43e077e5286accb6b053db337e0
+A32,滚转电机前座,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,17,74.0,70.0,10.0,30184.333,XYZ,78 × 74 × 12,mechanical/STEP/A32.step,49b99053d724fa4b74f9a4c44df9f5cd73ccca64e57043c13ba685905b4c8840
+A33,滚转外圈配磨隔片,1,P,成对复核,配对首件,Turn,SUS304,短圆坯,Slots.csv,18,69.8,69.8,2.0,3918.414,XYZ,Ø75 × 14,mechanical/STEP/A33.step,c10e2ac3450a7fb7d8313af22f54ed36bd35e453a515d189bac48af65ef4144e
+A34,滚转输入键盘,1,P,成对复核,配对首件,Turn,7075-T6,圆棒,Slots.csv,19,34.0,34.0,12.5,6321.491,XYZ,Ø40 × 15,mechanical/STEP/A34.step,dbd154ac1d67e00596f307ad63d898b9b0df1aee28bdd70e7903e501d3fedda2
+A35,滚转十字浮动滑块,1,P,成对复核,配对首件,Turn,POM-C,圆棒,Slots.csv,20,18.65,18.65,15.1,3320.825,XYZ,Ø22 × 18,mechanical/STEP/A35.step,d0f9612a18b3333d6a12ef5eada445b805cab19b46fe102762ba03df5ff75dad
+A41,滚转内圈输出座,1,P,成对复核,配对首件,Turn,7075-T6,短圆坯,Slots.csv,21,52.0,58.0,16.9,30652.024,XYZ,Ø80 × 23,mechanical/STEP/A41.step,0940d95e8756a372d7f44602029c008ce480745b2000ca06bbe078b343ae4e09
+A42,腕俯仰背梁,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,22,98.9,58.0,8.0,33448.949,XYZ,103 × 62 × 10,mechanical/STEP/A42.step,affb608675f84bde590fa5e2f5b2c884dd7f818163deaa927bb651591064fed3
+A51,腕输出避让环,1,P,成对复核,配对首件,Turn,7075-T6,圆棒,Slots.csv,23,34.0,34.0,3.0,2221.043,XYZ,Ø40 × 5,mechanical/STEP/A51.step,e0f84df8ecff318c99eaf7ac6f8f87af1f8a4ab235f5f8a5d1eb1771324f43b0
+A52,腕俯仰输出侧板,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,24,71.0,54.0,8.0,26409.388,XYZ,75 × 58 × 10,mechanical/STEP/A52.step,a999193f321f1223b2b632bea2430ca5f0377afb790b7666d9e7a025b2320ad2
+A53,末轴尾座,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,25,52.6,54.0,10.0,27517.039,XYZ,57 × 58 × 12,mechanical/STEP/A53.step,0d809efeedde822c4914b9ef1b64a9fd190e5c8976a149da949e3bfb7a7b85a0
+A54,末轴定侧引线座,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,26,55.34241,18.2,79.84241,7940.104,XZY,60 × 84 × 22,mechanical/STEP/A54.step,682f1bf87c641dcb827eb291516f990b0cf02c993ee0b3a8dffc9ce29836d641
+A61,末轴定位法兰,1,Q,仅询价,待快换认可图,Turn,7075-T6,短圆坯,Slots.csv,27,68.0,68.0,11.0,33148.542,XYZ,Ø70 × 17,mechanical/STEP/A61.step,3a537cb200a47a8ab95abfb3ead73aee2b874562b3692792d2d4dbe7f04e1996
+A62Q,末轴动侧引线座 Q1,1,Q,仅询价,待快换认可图,CNC,7075-T6,方料,Slots.csv,28,24.0,18.5,81.4,10153.998,XZY,28 × 86 × 22,mechanical/Interface/STEP/A62Q.step,344386736819823346d7b32c0bd6ba440d5fc700ae9a9532d6358131a50a40e2
+B01,基座底板,1,L,先试一件,试制首件,CNC,6061-T6,方料,Slots.csv,29,172.0,172.0,10.0,288468.693,XYZ,176 × 176 × 12,mechanical/STEP/B01.step,ec85e610e81b82fa22b4d7184b0e990ef092192d0bebabd26fe252d936d64184
+B02,基座支柱,4,L,先试一件,试制首件,Turn,6061-T6,圆棒,Slots.csv,30,18.0,18.0,70.0,17105.972,XYZ,Ø20 × 72,mechanical/STEP/B02.step,08dc95ecd4e9d0cd7f6d9b2a17440d85c4dbf31e7fe3188394b02f01cf8ff1a7
+B03,回转支承座,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,31,140.0,140.0,12.0,206927.8,XYZ,144 × 144 × 15,mechanical/STEP/B03.step,0e928a0f73ddd329a70fe476fc50bd3f3b909567dd64c547abdcd510a16dbb35
+B04,下联轴凸榫,1,P,成对复核,配对首件,Turn,7075-T6,圆棒,Slots.csv,33,34.0,34.0,14.0,7213.229,XYZ,Ø40 × 16,mechanical/STEP/B04.step,6b22a037a010c5db9c0f01380c9c866c5c8db327bf799b02358454b27ed9c583
+B05,十字浮动滑盘,1,P,成对复核,配对首件,Turn,POM-C,圆棒,Slots.csv,34,37.2,37.2,17.5,16166.222,XYZ,Ø40 × 20,mechanical/STEP/B05.step,71c86ac32b1e677f44d8fca95924b387a03d30e529dd9017cb2813b2732d682b
+B06,上回转盘与上榫,1,P,成对复核,配对首件,Turn,7075-T6,短圆坯,Slots.csv,35,130.0,130.0,21.5,175387.467,XYZ,Ø135 × 28,mechanical/STEP/B06.step,debfc9f0dd9c27ab390ba6c5bd9db46e0510bb6901c6177ad5d25299fa116e68
+K01,底座出线半罩,1,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,36,,,,,,,mechanical/STEP/K01.step,73ec93f288e2f602d2bb8cba95d000e7e7cd04a58dd7df0ed2420f88e6b3953f
+K02,底座后半罩,1,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,37,,,,,,,mechanical/STEP/K02.step,4ece1065b9f030d0d5982bbb37515231a98930036d864314b4a014801397ec1e
+K03,第一轴软线口,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,38,,,,,,,mechanical/STEP/K03.step,dc15fa83652d5bb83774c6043e24ed00146d5802e5a5b3f129d96318e71f1fd8
+K13,上臂分体线夹内半,2,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,39,,,,,,,mechanical/STEP/K13.step,58a0933f287596d0c2da27b122e1ab8002ba965d5d4d4ee1031f642c056dbc3e
+K14,上臂分体线夹外半,2,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,40,,,,,,,mechanical/STEP/K14.step,7a3e565ff2255b2b23427371189c18b14e9d133be575c319c2ced07583975f8f
+K15,前臂分体线夹内半,1,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,41,,,,,,,mechanical/STEP/K15.step,b55da1af912eb0a40ac12be420118c20973fcc548160566999b34500bef1b2a7
+K16Y,前臂外半夹,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,42,,,,,,,wiring/Taps/Y22/K16Y.step,a670dac04a4408629646986c6db9ca2a056328f241be91d5652478b61a6a9a3a
+K17,底座入线架下座,1,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,43,,,,,,,mechanical/STEP/K17.step,42e9905606a8d6b2c4226c7a4fc48649d6f3244a014479f9aa7c7ae40ad25404
+K17Y,底座下座,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,44,,,,,,,wiring/Taps/Y11/K17Y.step,bf6ddd9a17d6b1119d404b0303791a416a1f27489149070d2291db7779e58170
+K17Z,防反上盖,3,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,45,,,,,,,wiring/Taps/Y11/K17Z.step,140a35d93483b09b76a302261291e4f73408dfe7d01e6f884fc2fc74bf1a319f
+K18,底座入线架上盖,2,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,46,,,,,,,mechanical/STEP/K18.step,5500ba9e2bb9f0f5f554690fcba6cf8979f104f3f214554e649c9a7c7c0ffa95
+K19Y,肩部线夹外盖,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,47,,,,,,,wiring/Taps/Y12/K19Y.step,e6e04f12082740d5deb54691d9b7e559a146127dd2fc2f27575a446b7baf36dc
+K21,回转线束四分之一导槽,2,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,48,,,,,,,mechanical/STEP/K21.step,630bb0d2e47fd98d8e3a8f487c9e0433c30dcdfaa7565c2f5ef3387f816c31f7
+K23A,双槽座,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,49,,,,,,,wiring/Taps/Y21/K23A.step,285f8bbfc629a0232614ede99fbedfc4a3c296d926d7fcfe9873b415f02a1d69
+K23B,上盖,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,50,,,,,,,wiring/Taps/Y21/K23B.step,b7f81e32b14efbfa90f81da922f87aef217141eb063b3dc5f1fdf05a867f9d93
+K23C,护瓦,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,51,,,,,,,wiring/Taps/Y21/K23C.step,133dfb442f479d05314743394222fb7e2cbacb9f6a1bdd5ef7871f73c5d8a98f
+K24,末端线束半夹盖,1,Q,仅询价,待快换认可图,SLS,PA12,SLS 打印,Files.csv,52,,,,,,,mechanical/STEP/K24.step,5e8f7474edeb1720685986ffa32e90439c155bf1548c6453bd8635965d105103
+K26,末端线束半夹盖,1,Q,仅询价,待快换认可图,SLS,PA12,SLS 打印,Files.csv,53,,,,,,,mechanical/STEP/K26.step,4b874d3c030ed02acee17df78b3662957e7f221768358c85123c10aca495505e
+Q61,双尾线随动座,1,Q,仅询价,待快换认可图,SLS,PA12,SLS 打印,Files.csv,54,,,,,,,mechanical/Interface/STEP/Q61.step,b50359f6b8776a341a6f141c2b894f76477157d3608bfdc5511fe25340d9c380
+Q62,双尾线压盖,1,Q,仅询价,待快换认可图,SLS,PA12,SLS 打印,Files.csv,55,,,,,,,mechanical/Interface/STEP/Q62.step,9fdb448586b49d3d429bea1e6ec27216427d1c8adc862e6989c88b1c1a4c005a
+Q63,M8 对接软衬半环,4,Q,仅询价,待快换认可图,FDM,TPU,FDM 打印,Files.csv,56,,,,,,,mechanical/Interface/STEP/Q63.step,aa7a41cd7a508b4ee7b7d1a0fb832ac8a437fa4887377a80d5676b55d2cf1939
+D01,工具座底板,2,Q,仅询价,待快换认可图,CNC,6061-T6,方料,Slots.csv,57,156.0,66.0,10.0,96117.158,XYZ,160 × 70 × 12,mechanical/STEP/D01.step,677c03cb2406a4e5b9ae286e1ce046ee0f7b2c67a403c8956f5168f988f17f47
+D02,带导入销的支承柱,4,Q,仅询价,待快换认可图,Turn,SUS304,圆棒,Slots.csv,58,20.0,20.0,118.2,34957.609,XYZ,Ø22 × 121,mechanical/STEP/D02.step,d4e896d7fe98c854b26480732f5dfb6b3fb4910d34ad111b37d9573e2ab9521c
+D03,接近开关支架,2,Q,仅询价,待快换认可图,CNC,6061-T6,方料,Slots.csv,59,36.0,104.0,18.0,28727.256,XYZ,40 × 108 × 20,mechanical/STEP/D03.step,01ab90ae13f67eaea38504035e18c093e58945399afce43013f3c951646b40a3
+T12,托片捕获指,2,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,60,8.5,33.2,10.0,1971.372,XYZ,13 × 38 × 12,mechanical/STEP/T12.step,54bb249f68f7c88fbf4fc0dc0923639912cecc8a3bad4d2abd5ddcd13ef15e11
+T13,薄垫片,2,T,实测后选厚,实测选厚,Shim,SUS304,配磨选片,量两侧后按图分配,61,,,,,,,mechanical/Grip/T13.dxf,356beab0522813e1d4c1bfc117664964d3128c901038d533743dd66b6028448e
+T22,吸具立柱,2,P,成对复核,配对首件,Turn,6061-T6,圆棒,Slots.csv,62,10.0,10.0,24.2,1802.489,XYZ,Ø12 × 27,mechanical/STEP/T22.step,6b7eaae63f0fe015aa5b30333059f402fb46697129f1405089efea9b37336d73
+T23,双吸盘定位桥,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,63,52.0,28.0,6.0,8213.189,XYZ,56 × 32 × 8,mechanical/STEP/T23.step,88dd168192df52ff49581871059595c3ccf6dbb4399ad755a14786500b025ea3
+C61,六槽承料盒,1,P,成对复核,配对首件,MJF,PA12,MJF 打印,Files.csv,64,,,,,,,mechanical/C6/STEP/C61.step,eb7ba2fa5d6136d811a07222c10964c6f6350a1ae250a5c9e903caa267cb02ba
+C62,透明限位盖,1,M,实物试配,试配首件,Flat,PC,原厚板,Slots.csv,65,99.0,99.0,1.0,7980.391,XYZ,103 × 103 × 1,mechanical/C6/STEP/C62.step,552f24e240179b1f1d28df53f587dd1fcedcb3e49089e0f1fca4920c2ceb28c7
+C63,盖板识别片,4,M,实物试配,试配首件,Flat,PETG,原厚板,Slots.csv,66,22.0,12.0,0.2,52.628,XYZ,26 × 16 × 0.2,mechanical/C6/STEP/C63.step,5a4019bc6afaf8d3497834d8f954b78c27b953e99ae46269f1faa2923c408353
+P03,吸取试片 64×52,1,L,先试一件,试制首件,Flat,FR4,原厚板,Slots.csv,67,64.0,52.0,1.6,5312.439,XYZ,68 × 56 × 1.6,mechanical/STEP/P03.step,f5c8c6ff1729f9823f01c98c5d24fd407241d206b783f259cdc7fba3d69c519a
+P14,对称试重条,6,K,工装配套,工装配套,CNC,SUS304,方料,Slots.csv,68,69.0,12.0,8.0,6301.85,XYZ,73 × 16 × 10,mechanical/Options/STEP/P14.step,51c2599e2b9aacfcd0dbd483b0ad21b61976b1874b5eadf33dc9694d488a801f
+PB1,电路板托框,1,M,实物试配,试配首件,CNC,6061-T6,方料,Slots.csv,69,111.0,108.0,15.0,10588.933,XYZ,115 × 112 × 18,mechanical/B99/STEP/PB1.step,a1152919786908cd1b7d65a2701e16b29d3503c0085141ce0c3d76df7c3bbca0
+PB2L,减重提手横梁,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,70,111.0,26.0,4.6,7690.617,XYZ,115 × 30 × 8,mechanical/C6/STEP/PB2L.step,2daa62a5bcfcb38b55424226a7037a6e47b99d2c40729c4cc327099f4093c59c
+PB3,低脚提手,1,P,成对复核,配对首件,CNC,7075-T6,方料,Slots.csv,71,13.4,26.0,12.4,3641.663,XYZ,18 × 30 × 15,mechanical/B99/STEP/PB3.step,4224f728c83bdc4cc0e720e08897b5c0ff5fd70ca4b0079d1e1e1d4f20cdfe1f
+V01,视觉立柱底座,1,L,先试一件,试制首件,CNC,6061-T6,方料,Slots.csv,72,120.0,72.0,12.0,96268.748,XYZ,124 × 76 × 15,mechanical/STEP/V01.step,207b651e78188f460770e4e54dd71efbb22c3e7ad5ab3b76ea7a02a1153867ae
+V02E,加高立柱,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,73,40.0,40.0,800.0,1271005.443,ZXY,810 × 50 × 45,mechanical/C6/STEP/V02E.step,c4c997eedb61573d1fde2c177d737c52b365838268c42802ff5d6f325a9eafe4
+V03E,左偏 22.5 相机悬梁,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,74,74.0,40.0,136.5,400474.403,ZXY,141 × 78 × 45,mechanical/C6/STEP/V03E.step,252541fbad177e194e4f8d8f972dea88c58685d5c26595703bc33f54a42f1172
+V04,相机安装板,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,75,68.0,36.0,9.0,20891.685,XYZ,72 × 40 × 12,mechanical/STEP/V04.step,e41ad102b6f5ea7e6dcb3a493fd469545500baca00be8d24a4930db5c5dca090
+V05,环形光源支架,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,76,107.0,167.5,6.0,60045.918,XYZ,111 × 172 × 8,mechanical/STEP/V05.step,906ac72332c1d7643b4b430711eef7f61e5f914f48f9ec9acfaac7ba428b76e6
+V06,照明隔柱,4,P,成对复核,配对首件,Turn,6061-T6,圆棒,Slots.csv,77,12.0,12.0,14.0,1350.696,XYZ,Ø15 × 16,mechanical/STEP/V06.step,8660e4a146092df709b4a444aebcb06c91fc4aa540949e1d7be6cb8949cba70a
+V07,立柱双线夹内座,3,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,78,,,,,,,mechanical/STEP/V07.step,8e3b7e8a1461685f71ca729e07ca6bd81e17f63ea8ae1e9967d6039ef962d223
+V08,立柱双线夹压盖,3,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,79,,,,,,,mechanical/STEP/V08.step,185fb2c82ed1f46cb530829e23237fa48139fd6658ce14ea6b6abf70ee88a69f
+V09,相机线拱顶承座,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,80,,,,,,,wiring/Light/V09.step,1c0f9ca7cb55ebe6e143e55b311a9cfeeda52ddef6120bdd830a9aa1923ef676
+V10,灯尾承座,1,M,实物试配,试配首件,SLS,PA12,SLS 打印,Files.csv,81,,,,,,,wiring/Light/V10.step,a214f828fd9167f627eed1745be7a2e8f38cee0bd6aa83240665c6c4d5a72195
+W01E,带外圈试位的基准台面,1,Q,仅询价,待快换认可图,CNC,6061-T6,方料,Slots.csv,82,800.0,600.0,16.0,7646505.127,XYZ,810 × 610 × 20,mechanical/Reach/W01E.step,de3c6c32bb5f23e02c16f47d82fa30c966da0677d5d1a12b469b494e7137642b
+W02,标定贴片,4,L,先试一件,试制首件,Flat,PETG,原厚板,Slots.csv,87,32.0,32.0,0.2,204.244,XYZ,36 × 36 × 0.2,mechanical/STEP/W02.step,9f0b780b7bbb2c5ba9a2a2d70a3d232fbff28c301250faf149be589acac609f4
+W12,T2 定位底托,2,L,先试一件,试制首件,CNC,POM-C,方料,Slots.csv,88,100.0,84.0,25.0,204719.189,XYZ,104 × 88 × 28,mechanical/STEP/W12.step,c8d0358985b88decb7dc7d6c8114d73d0d838261f36604fcff7cf14074a0d702
+W21,台下等高支柱,12,L,先试一件,试制首件,Turn,6061-T6,圆棒,Slots.csv,89,36.0,36.0,70.0,69653.382,XYZ,Ø40 × 72,mechanical/STEP/W21.step,fa1580c258fbc1417696c39f86dd10b882c9bd5bc0527a0307f8515133d17cca
+W22,回转槽支柱,4,L,先试一件,试制首件,Turn,6061-T6,圆棒,Slots.csv,90,15.0,15.0,36.8,6263.613,XYZ,Ø18 × 39,mechanical/STEP/W22.step,fcec1f6eab0acb17dcc7f48daed6f92b5ea04d88a1af46c4c6155aa96a33a65a
+WB1,宽口 T1 定位座,2,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,91,117.6,116.0,16.0,178222.678,XYZ,122 × 120 × 18,mechanical/B99/STEP/WB1.step,5e3d0a72d628f7e9afd2b0516f5458f6a3a4f10a2ca58fc96c9fe9aa26a9cb86
+E01,双仓仪表底板,1,L,先试一件,试制首件,CNC,6061-T6,方料,Slots.csv,92,258.0,152.0,4.0,154547.292,XYZ,262 × 156 × 6,enclosure/STEP/E01.step,1785a1fd552e904a3c353fcf231a7b6ab8538f1e0811debb6bbce86d6c1747dc
+E11,S2 侧可拆上罩,1,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,93,,,,,,,enclosure/STEP/E11.step,d3ada37f9f8645529ec73658bd2708c95da9604e5e3642c2475886dfb049efa7
+E12,FIO 侧可拆上罩,1,L,先试一件,试制首件,SLS,PA12,SLS 打印,Files.csv,94,,,,,,,enclosure/STEP/E12.step,ec021a6f82b5314e4b18b60e0d701f5c016c6a6a729f1aa262d16e1005e299d6
+E21,透明观察片,2,L,先试一件,试制首件,Flat,PC,原厚板,Slots.csv,95,101.0,49.0,1.5,6536.862,XYZ,105 × 53 × 1.5,enclosure/STEP/E21.step,a1f76168dd6c8d7114ad8f6240343499f0222a68c3a8c4d2079bb9b61eef1daa
+E22,香槟金观察窗框,2,L,先试一件,试制首件,Flat,6061-T6,原厚板,Slots.csv,96,102.0,50.0,1.5,4623.552,XYZ,106 × 54 × 1.5,enclosure/STEP/E22.step,e53e1dbb4b53710dc54aa040de848a36fd81e9f2ccdf972d9cedca3dc94b793e
+E31,开口护线套 14 / Φ6.8,2,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,97,,,,,,,enclosure/STEP/E31.step,974fe537e575cdc80dac0e3c01e9aa132b5303ce17530e3287b779a598efe839
+E32,开口护线套 21 / Φ10.0,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,98,,,,,,,enclosure/STEP/E32.step,6e4be1a271cd24f90a08fd9d38caea12d31fcf5d9c37a616acc398ea8fbed0d2
+E33,开口护线套 20 / Φ10.0,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,99,,,,,,,enclosure/STEP/E33.step,7962fba808563cf8f6873738406516af06a2fa7767ba9c83fcf8bd9ae87be5b5
+E34,开口护线套 22.5 / Φ9.0,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,100,,,,,,,enclosure/STEP/E34.step,6988fce5862a34280f35011b9337857278b8ae4965ee296cf175a94689949948
+E35,开口护线套 22 / Φ10.0,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,101,,,,,,,enclosure/STEP/E35.step,cbcea084863a603559825dba6d500ee0ac07571e59ca228f549591fa096966a8
+E36,开口护线套 33 / Φ11.5,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,102,,,,,,,enclosure/STEP/E36.step,a8aeeec2d4353556725a811f9610c78c1808d0671d229085dedfe2feceedd7ef
+E37,开口护线套 32 / Φ11.5,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,103,,,,,,,enclosure/STEP/E37.step,0f51c24e3be6b752dbeb7177e732e67087bac182a126a6d80d094f910f335a06
+E38,开口护线套 15 / Φ7.0,1,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,104,,,,,,,enclosure/STEP/E38.step,ea7a6e7cdbc48629e3d8c2321d11d87d32b4aaba23b2ec57d4f39f9dcb4f681e
+E39,开口护线套 28 / Φ13.5,3,L,先试一件,试制首件,FDM,TPU,FDM 打印,Files.csv,105,,,,,,,enclosure/STEP/E39.step,03a319291b7704da6fc8700412415ea013def541bdeb81f49054875b2eb1fd05
+E41,直流束线鞍座,3,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,106,,,,,,,enclosure/STEP/E41.step,a57e214098c2dab3ba6266984c9902c5f1cb3efa25932fb1f5ee7437c63ed24a
+E42,总线束线鞍座,2,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,107,,,,,,,enclosure/STEP/E42.step,7bc6f85c05a14ac25a9a8c21814e3e5a873e7cfbdadcdbb6ad1d284d7fdd5ffe
+E43,离散束线鞍座,2,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,108,,,,,,,enclosure/STEP/E43.step,fdd37a2f9af5fd67c7334a38801e6dac5b6855e320abd30d204e33ed90869c5d
+E44,阀组束线鞍座,2,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,109,,,,,,,enclosure/STEP/E44.step,2cd93de81a3d49b33d155d03d62ad0b373a2543780d858fcfd355d54b663030e
+E45,传感束线鞍座,3,L,先试一件,试制首件,FDM,PETG,FDM 打印,Files.csv,110,,,,,,,enclosure/STEP/E45.step,4f01be535deb358154425a5af1a119a31d7d54b87bf4d6b980d2b6d33e36170e
+R01-V,柜装接线板,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,111,288.0,360.0,4.0,413586.527,XYZ,292 × 364 × 6,wiring/Cabinet/STEP/R01-V.step,70975c5d334962584137e09182303d60d304e13c7d496024f41f422a406f790a
+R04,隔套 Φ7/3.4 × 8,4,L,先试一件,试制首件,Turn,6061-T6,圆棒,Slots.csv,112,7.0,7.0,8.0,235.242,XYZ,Ø10 × 10,wiring/Rack/STEP/R04.step,f89165e506609ae73a5ebc7e0cfed43f72bfd7db35095b0a8eedb256b029c05f
+CA1,安装垫板,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,113,114.0,40.0,1.5,6736.077,XYZ,118 × 44 × 4,wiring/Cabinet/STEP/CA1.step,c921fef9d7dd24cff6c5c5be6c6b64ec1d80fee98ac5205a3c4fa92dff181e9d
+CA2,安装垫板,2,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,114,26.2,51.0,13.0,16945.929,XYZ,31 × 55 × 15,wiring/Cabinet/STEP/CA2.step,368a6eb82043eec1db9ab12b5f2b07167d5ec3528f8054fc9c5f3bdacef60b5b
+CA4,压力开关正面压条,5,P,成对复核,配对首件,CNC,304,方料,Slots.csv,115,29.8,12.0,8.0,2717.085,XYZ,34 × 16 × 10,wiring/Cabinet/STEP/CA4.step,5855b3f77df5539af5a3e2b01b9aba6cfae29ef497383ce102de4d74dd56c705
+CA5,三通支座,2,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,116,26.0,13.0,9.8,3126.035,XYZ,30 × 17 × 12,wiring/Cabinet/STEP/CA5.step,542591fe3e5f07f6d3b2d13b868621a7b0c82fadcfdd1f347e985a16ab25d8e8
+CA6,三通支座,2,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,117,26.0,13.0,14.8,4720.951,XYZ,30 × 17 × 18,wiring/Cabinet/STEP/CA6.step,20c579e2bbdfd150a931a54675f206045af93c10c18413992e785c695399622f
+CA7,三通支座,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,118,30.0,16.0,85.0,40491.416,ZXY,89 × 34 × 18,wiring/Cabinet/STEP/CA7.step,88d5e3c761fbe8a39f89674e4d0cc0e5ed1eb46a8b3eeb3847e6207fc7e5be1c
+CP01,直流安装板,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,119,1080.0,600.0,6.0,3881857.687,XYZ,1090 × 610 × 10,wiring/Cabinet/STEP/CP01.step,6cc72005c49082d955c8c65d2e85dbfd8e428783f17817cc42d31715dbf6214c
+CP02,配气侧板,1,P,成对复核,配对首件,CNC,6061-T6,方料,Slots.csv,124,480.0,600.0,6.0,1722326.617,XYZ,490 × 610 × 10,wiring/Cabinet/STEP/CP02.step,4fe04ea1702ef0fbfbe8c0f8286379f5204bf09509fae901cd95981b482cbb86
+CR7,隔套 10 / 4.5 × 11,4,P,成对复核,配对首件,CNC,6061-T6,圆棒,Slots.csv,128,10.0,10.0,11.0,688.991,XYZ,Ø12 × 13,wiring/Cabinet/STEP/CR7.step,fd796376e9a76ffd88eeb4f61015903df237c78a7235a3bf77838070969ec75e
+G-D,开口桌面护套 D,2,F,核实机架,核台架后配作,FDM,TPU,FDM 打印,Files.csv,129,,,,,,,wiring/Cell/Bench/G-D.step,dfc2b5a66d292c4bb28713847e2a9bc99015d22155e6c0d4c51de92e18434c68
+G-P0,开口桌面护套 P0,1,F,核实机架,核台架后配作,FDM,TPU,FDM 打印,Files.csv,130,,,,,,,wiring/Cell/Bench/G-P0.step,23d9c102fc0a65d59a9363221950aab990cde71808e38cfda5928c4fe7593156
+G-V,开口桌面护套 V,1,F,核实机架,核台架后配作,FDM,TPU,FDM 打印,Files.csv,131,,,,,,,wiring/Cell/Bench/G-V.step,b2504154a9882106605c6e31b6913b97f7648f9a3694facfb620dee1756b8fc1
+H01,对合导向块 P0,2,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,132,68.0,17.75,14.0,11493.933,XYZ,72 × 22 × 16,wiring/Transfer/STEP/H01.step,bf35db46ccf35538d7c362c93a2107effed647717e7c4b56d5dc38609bceeb29
+H02,对合导向块 D,4,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,133,41.0,17.75,14.0,9159.281,XYZ,45 × 22 × 16,wiring/Transfer/STEP/H02.step,21779a8009b711e1e1e33ffc0368548eab30c6f118c7b51cdfcdda11d280e424
+H03,对合导向块 V,2,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,134,68.0,17.75,14.0,14018.174,XYZ,72 × 22 × 16,wiring/Transfer/STEP/H03.step,d4009730e7e5ba100a5cbe375940f22b5ef5528c71ff8ce5fd1647d15f828987
+H04,视觉线吊夹 128,1,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,135,66.0,12.0,127.75,53573.727,ZXY,132 × 70 × 15,wiring/Transfer/STEP/H04.step,646a5dc17ecfaccf8d3cb57911b4159faca718f0a644e3d2c1410320efba3fde
+H05,视觉线吊夹 76,1,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,136,66.0,12.0,75.75,33605.727,ZXY,80 × 70 × 15,wiring/Transfer/STEP/H05.step,0e8d6cae49e73b0af28d6ff388b26719f8e106d7b26c9a5baea36095bc5e9077
+H06,吊夹下盖,2,M,实物试配,试配首件,CNC,POM-C,方料,Slots.csv,137,32.0,12.0,10.25,3050.458,XYZ,36 × 16 × 15,wiring/Transfer/STEP/H06.step,bdbb955c9b55a5bac1ccdce2cc206e95c82042521ea4c073ed2dd86c3309f64f
+H11,开口内衬 P0,2,M,实物试配,试配首件,FDM,TPU,FDM 打印,Files.csv,138,,,,,,,wiring/Transfer/STEP/H11.step,d9845778a95ebe99774254ac97ce1d4d3a0c8cf7b4a9d012e901419cb553e23f
+H12,开口内衬 D,4,M,实物试配,试配首件,FDM,TPU,FDM 打印,Files.csv,139,,,,,,,wiring/Transfer/STEP/H12.step,75d53221e1cc8fbf29e104b722e6926712371eb3c604734286e6dddfd67de480
+H13,开口内衬 V,8,M,实物试配,试配首件,FDM,TPU,FDM 打印,Files.csv,140,,,,,,,wiring/Transfer/STEP/H13.step,7af4936b01c97213db988906a681771c799e417df88410811afff4f770c6b3e6
+F10,地脚板,4,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,141,120.0,184.0,12.0,260760.744,XYZ,124 × 188 × 12,support/STEP/F10.step,febb3b037ecf5087b42efb4af874ef9b66a175f65f7f7795419f7e8133bdeb37
+F11,角撑,4,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,142,95.0,95.0,5.0,25952.5,XYZ,99 × 99 × 5,support/STEP/F11.step,7749d43b65d4bb6f84544e853e68704399e96151ea2503e0174ed787cd29dbf3
+F12,横梁端接板,2,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,143,40.0,80.0,5.0,16000.0,XYZ,44 × 84 × 5,support/STEP/F12.step,1534a147ab9e1df940550c048c54adc978c45907d565fcbcb3f72fe737d896e1
+F13,端封板,3,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,144,40.0,40.0,4.0,6276.389,XYZ,44 × 44 × 4,support/STEP/F13.step,b4d9d4923e5bec84ae8ebe3fde58642082af72803a261366e7699840562e0d62
+F14,侧向连接板,2,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,145,56.0,68.0,5.0,19040.0,XYZ,60 × 72 × 5,support/STEP/F14.step,173076cc880ea535c4bf6b887391113ab41a1a2e81d53ca43feeeff017d09349
+F15,安装板螺纹座,16,F,核实机架,核台架后配作,Turn,S355J2+N 可焊圆钢,圆棒,Slots.csv,146,24.0,24.0,12.0,5193.053,XYZ,Ø28 × 14,support/STEP/F15.step,072b6d1b9ae5cd34bf201b4ce4d605129e2c1663aeceff2bf996cc529d6015a8
+F16,台面压套,16,F,核实机架,核台架后配作,Turn,S355J2+N 可焊圆钢,圆棒,Slots.csv,147,16.0,16.0,40.0,5497.787,XYZ,Ø18 × 42,support/STEP/F16.step,70a359d63085ed655fe6967706857f2315f4ae5afb2f8877c80ea7849747ebe7
+F17,下框连接端板,3,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,148,40.0,100.0,5.0,20000.0,XYZ,44 × 104 × 5,support/STEP/F17.step,47012aee72553a7dc74c1aee8d494eb39b22720899ca6ac1c211d184c945af50
+F18,入口补强板,4,F,核实机架,核台架后配作,Flat,S355J2+N,原厚板,Slots.csv,149,140.0,140.0,5.0,47870.0,XYZ,144 × 144 × 5,support/STEP/F18.step,637bc99d1d6efd59c176f1bbf1d8e8aef292fb3efb31ef863c47d0786f109396
+W30-F,机架版工装台面,1,F,核实机架,核台架后配作,CNC,6061-T6,方料,Slots.csv,150,1200.0,960.0,12.0,13760542.995,XYZ,1210 × 970 × 16,support/STEP/W30-F.step,4ab92bd82795a92f49ddfea86e8eca244f11ffa6ead3dc339f24adebd3d19f78
+F01,方管 941,2,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,154,,,,,,,support/STEP/F01.step,fe27682c170fb6b55c007972cf3c54a371a7303f7f46273047898b26c7f2d45e
+F02,方管 1100,2,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,155,,,,,,,support/STEP/F02.step,f5ad58136fefef47b13798b2ca6a349281868bbf98257a9071bc170195413f52
+F03,方管 861,4,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,156,,,,,,,support/STEP/F03.step,fad05b322c3b53498d60fb0c3f2c01dea104df17d6e6abc32e360556a99b781c
+F04,方管 750,4,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,157,,,,,,,support/STEP/F04.step,6134c12d2d8c47164d2d90ee2d68231ed97d693aa3e53687e762676055e9b5bc
+F05,方管 528,4,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,158,,,,,,,support/STEP/F05.step,8ffbebeb2544441c7e4d34fcc8a45c2872a7cefc0ebdee6f1a46547afc5aac90
+F06,方管 1100,2,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,159,,,,,,,support/STEP/F06.step,d708cdf1a46db2d9975ecd387907b2ee48ea22ba15e97172bb7ada60267882b5
+F07,方管 1090,2,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,160,,,,,,,support/STEP/F07.step,6d6f3bb167b27eca04fd88c42e85bc8af0fecfc30240ed74cf36253dbced45cb
+F08,方管 503,1,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,161,,,,,,,support/STEP/F08.step,37048591d191b60d3c4a324a992ea5b9e8a22dedd95b87ea47f7265f2a8fff64
+F09,方管 498,1,C,型材原表,按母料截取,Tube,S355J2H,管材下料,fabrication/Drive/Cut.csv,162,,,,,,,support/STEP/F09.step,b6794923f9e5374b46d49fced2eaf00122a5c7bba4245cf5bb3465d7949a6d8f
+R02,NS 35    导轨 270,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,163,,,,,,,wiring/Rack/STEP/R02.step,32fdf54dec495b8b7e953c3302e9d2cc62335f021b98b32a22d08d8c4e93e233
+R03,NS 35    导轨 202,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,164,,,,,,,wiring/Rack/STEP/R03.step,f36f246289b3402218f17df08713e8abe73d904676469d10ad4f25f17e6773d8
+CR1,NS 35    导轨 242,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,165,,,,,,,wiring/Cabinet/STEP/CR1.step,3cb79f3e6295a9bd102f05479dfad89bffe60dd115a9975da69442ff81b436b0
+CR2,NS 35    导轨 242,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,166,,,,,,,wiring/Cabinet/STEP/CR2.step,28cfc68a6fb07cbde4011f881be4245bc61a6a7f2722682b10794987cf71b570
+CR3,NS 35    导轨 96,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,167,,,,,,,wiring/Cabinet/STEP/CR3.step,f5dd3a558705a5f4f2170f848a554f129acbcb1dbad52713a74e168e79590330
+CR4,NS 35    导轨 272,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,168,,,,,,,wiring/Cabinet/STEP/CR4.step,cb4804a4ff4e785e84ce0f49bb3456da13acbd0245749cbeb1abe2842b7a8018
+CR5,NS 35    导轨 272,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,169,,,,,,,wiring/Cabinet/STEP/CR5.step,e1eea4a10f1fd956d3a7b9c2a00b2baddff6b3ad71c800dca9d0dae497597857
+CR6,NS 35    导轨 107,1,C,型材原表,按母料截取,Rail,钢,导轨下料,fabrication/Drive/Cut.csv,170,,,,,,,wiring/Cabinet/STEP/CR6.step,40193d33ebecde50c9c01d7585ed90a74f20bbec6136bf87ac0eccb67bd90e9d
+C81,CD 40    线槽 650,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,171,,,,,,,wiring/Cabinet/STEP/C81.step,5f6ad8bb4df4dabcd9abbaf3ea9b3b5f0160e795ec491b7846971838f69824fc
+C82,CD 40    线槽 250,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,172,,,,,,,wiring/Cabinet/STEP/C82.step,a371d7d4ae56114b1a357d14066b550846d0eeb2d1914c0dad4ac4fde829c865
+C83,CD 25    线槽 225,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,173,,,,,,,wiring/Cabinet/STEP/C83.step,3ab0a57ff0cdfe62f99f30b391234c97c7c1f84b3c9fd73d35a9ed93d9c30a64
+C84,CD 25    线槽 250,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,174,,,,,,,wiring/Cabinet/STEP/C84.step,ee73cf727ce6f08fdd1492289c32aa207f864488fcfdb63f44bb25f9189577fb
+C85,CD 25    线槽 225,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,175,,,,,,,wiring/Cabinet/STEP/C85.step,857ad345a200551c267db6e53c2f519a113a20ca12351289c9f82d6d374de7d9
+C86,CD 25    线槽 250,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,176,,,,,,,wiring/Cabinet/STEP/C86.step,d769a395fc039656f13845b8917493bc79f113ebec21d752ae56ac7130274a71
+C87,CD 40    线槽 350,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,177,,,,,,,wiring/Cabinet/STEP/C87.step,8854af0955422c4c253ab34e34ea4eb7912c2ebf4b8b00dfb8164ba901b131a0
+C88,CD 40    线槽 325,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,178,,,,,,,wiring/Cabinet/STEP/C88.step,6d0de046689432c306d9a05709026b5dcebec370a68e4c383cc4ffa83d40b037
+C89,CD 40    线槽 450,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,179,,,,,,,wiring/Cabinet/STEP/C89.step,5a7a2711a9195053be693e364d58186549307f3a877801ba76720dc5388fa440
+C90,CD 40    线槽 450,1,C,型材原表,按母料截取,Duct,PVC,线槽下料,fabrication/Drive/Cut.csv,180,,,,,,,wiring/Cabinet/STEP/C90.step,b9ed99f47d210ab003ac6d9ad44762dac7b0ff12279a9b2f0457d1ab06d92a1a
+A11B,肩部立座 · S48,1,S,助力肩专用,与 S48 成套试装,CNC,7075-T6,方料,Slots.csv,181,122.5,135.59703,10.0,101458.129,XYZ,127 × 140 × 12,mechanical/Assist/STEP/A11B.step,3744e28dfd72db6eee972a07c018afdeefa3e47636c778178b38beffdd4fe7a2
+A21B,上臂双窗梁 · S48,1,S,助力肩专用,与 S48 成套试装,CNC,7075-T6,方料,Slots.csv,182,289.204,98.40762,8.0,88664.377,XYZ,294 × 103 × 10,mechanical/Assist/STEP/A21B.step,7ae24e37547b6e30da0b73ef5116696865529a01e5ee6ece5c6e548f63af2703
+K11B,上臂护甲金边 · S48,1,S,助力肩专用,与 S48 成套试装,Flat,6061-T6,原厚板,Slots.csv,184,124.0,46.8,1.5,3371.248,XYZ,128 × 51 × 1.5,mechanical/Assist/STEP/K11B.step,e6360a7865dcf381746f48a380535eb8247df8b500c9e7d885d6c998f89477e4
+K12B,上臂导风护甲 · S48,1,S,助力肩专用,与 S48 成套试装,SLS,PA12,SLS 打印,Files.csv,185,,,,,,,mechanical/Assist/STEP/K12B.step,0458db180ac2fd69fdef6bc320036c9a67770868f34642a5f055b58d1e415a65
+S48-L,下球销支座,1,S,助力肩专用,与 S48 成套试装,CNC,7075-T6,方料,Slots.csv,186,33.0,31.5,37.5,11986.014,XYZ,37 × 36 × 40,mechanical/Assist/STEP/S48-L.step,949acfbbad25a863670a887a360be7359747e13754ad10adbf0f5dd442e0070b
+S48-U,上球销支座,1,S,助力肩专用,与 S48 成套试装,CNC,7075-T6,方料,Slots.csv,187,32.0,25.8,19.5,5538.238,XYZ,36 × 30 × 22,mechanical/Assist/STEP/S48-U.step,d90a28b6d47e235253e7ecb6742d05da328ad30d279ba0e2830c9ae4a882cf61
+S48-P,肩轴限位柱,2,S,助力肩专用,与 S48 成套试装,Turn,C45,圆棒,Slots.csv,188,16.0,16.0,27.2,3349.855,XYZ,Ø18 × 30,mechanical/Assist/STEP/S48-P.step,86cb0438b999926e9678ee3d93433aa1b082d342da68b49ddeb009e2c374e285
+S48-T,六方隔柱 10×56,3,S,助力肩专用,与 S48 成套试装,Turn,7075-T6,圆棒,Slots.csv,189,10.0,11.54701,64.0,4804.92,XYZ,Ø15 × 66,mechanical/Assist/STEP/S48-T.step,3899f0e23ce0f46d06c1e6fe6baf8b677a8e638f8d3cbb7eb585e9cc9c26a42d
+S48-F,观察窗承框,1,S,助力肩专用,与 S48 成套试装,CNC,6061-T6,方料,Slots.csv,190,157.2871,206.93917,6.0,75433.873,XYZ,162 × 211 × 8,mechanical/Assist/STEP/S48-F.step,ce57aacfb8e45e832a60d3cf8b38f6bf6edf70f68595e212fe74fa2fc64b672e
+S48-V,透明观察片,1,S,助力肩专用,与 S48 成套试装,Flat,PC,原厚板,Slots.csv,191,122.62848,139.13716,2.0,27167.27,XYZ,127 × 144 × 2,mechanical/Assist/STEP/S48-V.step,5f633ef818a638fd610da180de5ce629c11f0f3a2d8c151cab3e57f8766f4f8b
+S48-S,压圈限高套,10,S,助力肩专用,与 S48 成套试装,Turn,SUS304,圆棒,Slots.csv,192,4.3,4.3,2.2,14.255,XYZ,Ø8 × 5,mechanical/Assist/STEP/S48-S.step,6f68e814736897db7ddfd83245139ffbe224a729ac0c4e6729404fb97f71e3fc
+S48-G,香槟金压圈,1,S,助力肩专用,与 S48 成套试装,Flat,6061-T6,原厚板,Slots.csv,193,122.62848,139.13716,1.5,5592.086,XYZ,127 × 144 × 1.5,mechanical/Assist/STEP/S48-G.step,fcc47ae41a782f27cb5d28d977f31c4f83410945c9c2bd8ea7ea6cd542b57695
+Q26A,外缘定心停靠桥,2,Q,仅询价,核实原厂接口或试配,CNC,7075-T6,方料,Slots.csv,195,110.0,54.0,24.3,40817.113,XYZ,114 × 58 × 28,mechanical/Interface/Q26/STEP/Q26A.step,d521bf25611ee86d135af418a4aca1d4f8ff8ae8c4266924566c2b3fa21c8505
+Q26B,左靶夹爪滑板,1,Q,仅询价,核实原厂接口或试配,CNC,7075-T6,方料,Slots.csv,197,87.5,47.0,8.0,20440.319,XYZ,92 × 51 × 10,mechanical/Interface/Q26/STEP/Q26B.step,be4c28fcdcd1751708495027989ec334ccc9d104cbd4b18d02ef108237b8fee1
+Q26C,右靶真空滑板,1,Q,仅询价,核实原厂接口或试配,CNC,7075-T6,方料,Slots.csv,198,87.5,47.0,8.0,20566.676,XYZ,92 × 51 × 10,mechanical/Interface/Q26/STEP/Q26C.step,3db7a4cd25716dd1ea0bd2d89970ef1408af3b1e7103aa624f0cbe69860154db
+Q26D,可抽法兰定位衬套,4,Q,仅询价,核实原厂接口或试配,Turn,SUS304,圆棒,Slots.csv,199,8.5,8.5,12.5,288.187,XYZ,Ø12 × 15,mechanical/Interface/Q26/STEP/Q26D.step,14a4100a6f2f926b927ae44338d990838c5c2c9acc92b052ea8f7e7909a48c77
+QDP,双径定位销,2,Q,仅询价,核实原厂接口或试配,Turn,C45,圆棒,Slots.csv,200,3.005,3.005,8.0,56.087,XYZ,Ø6 × 10,mechanical/Interface/Q26/Drawing/QDP.step,28e495aedc3d2d6893696ed31cbc2eb73cca98e301fc589f31f5b080f6db181a
+Q26E,双螺钉检测靶,2,Q,仅询价,核实原厂接口或试配,Flat,钢,原厚板,Slots.csv,201,20.4,12.0,1.0,232.319,XYZ,25 × 16 × 1,mechanical/Interface/Q26/STEP/Q26E.step,a3ea2ef3d46bd2ca3d2a89e3eaf23613d5dffdc9c6f00c260bf13abd6bd2f190
+Q26F,YT1 传感器线座,1,Q,仅询价,核实原厂接口或试配,SLS,PA12,SLS 打印,Files.csv,202,,,,,,,mechanical/Interface/Q26/STEP/Q26F.step,d2be70f6c788a5ca405c241244dc2672a094bc04fb0a7106c8a04f4d889d4f43
+Q26G,ET 护套压盖,1,Q,仅询价,核实原厂接口或试配,SLS,PA12,SLS 打印,Files.csv,203,,,,,,,mechanical/Interface/Q26/STEP/Q26G.step,2b6ba9b67b26d2bcdb9261b85c9118cd2e7d3b7bc6e785e4a092189f88aec816
+Q26H,线弯定形正半壳,1,Q,仅询价,核实原厂接口或试配,SLS,PA12,SLS 打印,Files.csv,204,,,,,,,mechanical/Interface/Q26/STEP/Q26H.step,a15705216574f85aeaa5f6d77437c9fb047d74a3452e1ae3da5522ff6d4172dd
+Q26K,线弯定形负半壳,1,Q,仅询价,核实原厂接口或试配,SLS,PA12,SLS 打印,Files.csv,205,,,,,,,mechanical/Interface/Q26/STEP/Q26K.step,3faeab925db41e9460c4a18518330eb36daa060569f0c09dce840be7d9346fcf
+Q26L,P0 低位线托,1,Q,仅询价,核实原厂接口或试配,CNC,6061-T6,方料,Slots.csv,206,80.5,64.5,17.7,26519.036,XYZ,85 × 69 × 20,mechanical/Interface/Q26/Low/Q26L.step,4e5fdf03d009d545f845edb408bc52a163fed3f77b72b044af42288995a9a660
+Q26M,P0 低位线盖,1,Q,仅询价,核实原厂接口或试配,CNC,6061-T6,方料,Slots.csv,207,30.0,44.0,16.0,12752.528,XYZ,34 × 48 × 18,mechanical/Interface/Q26/Low/Q26M.step,9c67be4e4ada00171fc70a8f83ae6cdd5e08b492a1163173920a8c3e749e57d8

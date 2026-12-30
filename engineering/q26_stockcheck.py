@@ -4,7 +4,8 @@ Probe bore openings, shoulder lands and remaining material under
 counterbores from the exported solids, not the hidden-line views.
 """
 from pathlib import Path
-import csv,json,math
+import csv,json,math,re
+from tempfile import TemporaryDirectory
 from collections import Counter
 import numpy as np
 from .qc_request import write,sha
@@ -95,10 +96,22 @@ def inspect(k,a,h):
     return [k,n,face,round(core,8),flat,seat,test]
 
 
+def pin_export():
+    """Rebuilding projections must not invalidate an unchanged drawing and shop kit."""
+    dest=step('QDP')
+    def body(path):
+        return re.sub(rb"(?m)^(FILE_NAME\('[^']*',')\d\d\d\d-\d\d-\d\dT\d\d:\d\d:\d\d(')",rb'\1\2',path.read_bytes(),count=1)
+    with TemporaryDirectory(dir=SHOP)as tmp:
+        temp=Path(tmp)/dest.name
+        rec=export_step([('QDP',pin().solid,STEEL)],temp,adaptive=True)
+        if not dest.exists() or body(temp)!=body(dest):
+            temp.replace(dest)
+    return rec
+
+
 def run():
     silent();SHOP.mkdir(exist_ok=True,parents=True)
-    p=pin()
-    rec=export_step([('QDP',p.solid,STEEL)],step('QDP'),adaptive=True)
+    rec=pin_export()
     write(SHOP/'Pin.csv','file items bodies volume_mm3 readback_mm3 result'.split(),[rec])
     items=rows();holes=drills()
     projections=[];check=[];marks=[]

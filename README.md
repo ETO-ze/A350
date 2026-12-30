@@ -20,7 +20,9 @@ A350 在一张工作台上完成两种搬运。相机从上方定位工件，机
 
 ## 准备首台样机
 
-**先看接口。** [原厂要求](mechanical/Purchase-QC11.md) · [5 页配合图](mechanical/Interface/Q26/RFQ/A350-Q26-RFQ.pdf) · [70 项回件表](mechanical/Interface/Q26/RFQ/Return.csv) · [Q26 检修与定位基准](mechanical/Interface/Q26/A350-Q26.pdf#page=29)。图中的原厂总成用于留出装配空间。请向供方取得批准图和实际带接头模型。
+**先做一根基座支柱。** [B02 加工图与实测表](fabrication/Q26/B02/A350-Q26-B02.pdf) · [单件 STEP](mechanical/STEP/B02.step) · [分批备料图](fabrication/Q26/Stock/README.md)。这根支柱独立于快换总成。首根合格后配齐四根，可在空台核两端孔位、有效牙长与贴合。每款整机的快换相关 23 种 37 件归入 Q 批，先询价。
+
+**核对快换接口。** [原厂要求](mechanical/Purchase-QC11.md) · [5 页配合图](mechanical/Interface/Q26/RFQ/A350-Q26-RFQ.pdf) · [70 项回件表](mechanical/Interface/Q26/RFQ/Return.csv) · [Q26 检修与定位基准](mechanical/Interface/Q26/A350-Q26.pdf#page=29)。图中的原厂总成用于留出装配空间。请向供方取得批准图和实际带接头模型。
 
 **选一套机械配置。** 建议首台用 Drive。S48 适合单独验证肩轴助力。整站 STEP 用于检查空间，机加工按单件图与配合表。不要混用两种肩部的结构件和紧固件。
 

@@ -11,7 +11,7 @@ WB='A350-Q26-Workbench'
 FIELD='A350-Q26-Field'
 PROJECT='A350-Q26-Project'
 EXTRAS=['Shop/A350-Q26-'+m+'-Shop.zip'for m in ('Drive','S48','Tools')]+[
-    'Picking/A350-Q26-'+m+'-Stock.zip'for m in ('First','Drive','S48','Tools')]+['RFQ/A350-Q26-RFQ.zip']
+    'Picking/A350-Q26-'+m+'-Stock.zip'for m in ('First','Drive','S48','Tools')]+['RFQ/A350-Q26-RFQ.zip','First/A350-Q26-B02.zip']
 MODULES='__init__ workshop q26 fit26 level26 loom26 linebook supply26 dockfit spec'.split()
 STORED=('.mp4','.zip','.blend','.png','.jpg','.jpeg','.xlsx','.eprj3')
 BEST={'Drive':(169,330,864),'S48':(177,350,922),'Tools':(6,8,None)}
@@ -86,8 +86,17 @@ def check_inputs(paths):
                 holes=list(csv.DictReader(io.StringIO(z.read('Holes.csv').decode('utf-8-sig'))))
                 require(len(parts)==a and sum(int(v['数量'])for v in parts)==b and
                         (c is None or c==len(holes)),sub,a,b,c,len(holes))
+                files=read('fabrication/Q26/'+m+'/Files.csv')
+                for row in files:
+                    k=row['路径']
+                    require(k in paths and row['SHA256']==file_sha(R/k)==sha(z.read(k)),sub,'model',k)
                 for k in ('Parts.csv','Holes.csv','Pages.csv','A350-Q26-'+m+'-Shop.pdf'):
                     require(z.read(k)==(R/'fabrication/Q26'/m/k).read_bytes(),m,k)
+            elif sub.startswith('First/'):
+                for k in ('A350-Q26-B02.pdf','Seats.csv','Holes.csv','One.csv','Set.csv','README.md'):
+                    require(z.read(k)==(R/'fabrication/Q26/B02'/k).read_bytes(),sub,k)
+                require(z.read('post26.py')==(R/'a350/post26.py').read_bytes(),sub,'app')
+                require(z.read('B02.step')==(R/'mechanical/STEP/B02.step').read_bytes(),sub,'post')
             elif sub.startswith('RFQ/'):
                 for k in ('A350-Q26-RFQ.pdf','Return.csv','Stations.csv','Index.csv'):
                     require(z.read(k)==(R/Q/'RFQ'/k).read_bytes(),sub,k)
@@ -168,6 +177,7 @@ def start(kind,refs):
         intro+=f"""| 总装 | [Drive]({Q}Station/A350-Q26-Drive.step.zip) · [S48]({Q}Station/A350-Q26-S48.step.zip) · [选装说明](mechanical/Assist/A350-S48.pdf) |
 | 机加工 | [Drive](Shop/A350-Q26-Drive-Shop.zip) · [S48](Shop/A350-Q26-S48-Shop.zip) · [共享](Shop/A350-Q26-Tools-Shop.zip) |
 | 首台物料 | [Drive、托架、量具各一套](Picking/A350-Q26-First-Stock.zip) · [配置说明](procurement/Q26/README.md) |
+| 先做一根 | [B02 图纸、单件 STEP 与测量脚本](First/A350-Q26-B02.zip) · [备料与分批](fabrication/Q26/Stock/README.md) |
 | 接口 | [原厂询价用的共坐标模型](RFQ/A350-Q26-RFQ.zip) · [量具和支承]({Q}Gauge/Q26-Setup.step) |
 | 电路 | [S2](hardware/S2/RoboBridge-G4-S2.eprj3) · [FIO1](hardware/FIO/A350-FIO1.eprj3) · [YT1](hardware/YT1/A350-YT1.eprj3) |
 | 软件 | [控制器](firmware/README.md) · [视觉和示教](vision/README.md) · [回放]({Q}Control/README.md) |
@@ -274,6 +284,13 @@ def offline(root,rich):
         for line in ('wire --q26 YT1.J2.2','q26 joined --demo','demo --fixture C6','fit-q26','level-q26',
                 'supply-q26 Drive --rests 1 --gauges 1','fit-loom --q26 --design','fit-tap --q26 --design'):
             call(root,['-m','a350',*line.split()],rich=True);n+=1
+        call(root,['-m','a350.post26','--demo'])
+        call(root,['-m','a350.post26','--measure','fabrication/Q26/B02/Set.csv'],(2,))
+        with tempfile.TemporaryDirectory(dir=root)as dirname:
+            with zipfile.ZipFile(root/'First/A350-Q26-B02.zip')as kit:kit.extractall(dirname)
+            call(Path(dirname),['post26.py','--demo'])
+            call(Path(dirname),['post26.py','--measure','One.csv'],(2,))
+        n+=4
     return n
 
 

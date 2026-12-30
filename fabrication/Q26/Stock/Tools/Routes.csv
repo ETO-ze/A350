@@ -1,0 +1,7 @@
+﻿图号,名称,数量,批,先决,原条件,工法,材料,来源,参考,图页,STEP_X,STEP_Y,STEP_Z,成品体积_mm3,料轴,单件参考_mm,主文件,SHA256
+Q26P,检修托架底板,1,Q,仅询价,核实原厂接口或试配,CNC,6061-T6,方料,Slots.csv,4,126.0,90.0,10.0,108607.116,XYZ,130 × 94 × 12,mechanical/Interface/Q26/STEP/Q26P.step,94a58b009b1980c4ba203dbc9c7b4a90718302d8bf93dc90d8fbe69833de1afc
+Q26S,带牙托柱,2,Q,仅询价,核实原厂接口或试配,Turn,SUS304,圆棒,Slots.csv,5,12.0,12.0,110.0,8754.398,XYZ,Ø15 × 112,mechanical/Interface/Q26/STEP/Q26S.step,54feaaabb4a809f2b1dbb9ed86a037bfcb3e5421c83c3b52f174e1ee42e6cf62
+Q26U,带销托柱,2,Q,仅询价,核实原厂接口或试配,Turn,SUS304,圆棒,Slots.csv,6,12.0,12.0,114.0,8903.924,XYZ,Ø15 × 116,mechanical/Interface/Q26/STEP/Q26U.step,47fabd76a1d2a5ca33048a4d3354dca1bb7d5e686b9774b8261f78f526bd1428
+Q26J,测量环,1,Q,仅询价,核实原厂接口或试配,Turn,SUS304,短圆坯,Slots.csv,7,49.7,49.7,10.0,11832.73,XYZ,Ø55 × 16,mechanical/Interface/Q26/Gauge/Q26J.step,b73a70d700d3b96d191c1ff53eae2a176ba8c89749ca08401aea1e96ef99facf
+Q26V,散件开口托座,1,Q,仅询价,核实原厂接口或试配,SLS,PA12,SLS 打印,Files.csv,8,,,,,,,mechanical/Interface/Q26/Gauge/Q26V.step,c7c618e813bfce82903bf49033c8fa4a1274b4f151e93c9bc04f7a9afd1995d0
+JG4,平端顶杆,1,R,查库存,已有时复用,Turn,POM-C,圆棒,Slots.csv,9,14.0,14.0,41.0,4241.401,XYZ,Ø16 × 43,mechanical/Interface/Dock/STEP/JG4.step,a3557e61a6a6a81bd54e3fe3c0c58a5fe085b5e0e30f88d5f5d092cf423a0e93
