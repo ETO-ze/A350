@@ -31,6 +31,13 @@ mechanical/Assist/00-Start.txt text eol=lf
 *.j7 binary
 *.glb binary
 *.html -diff
+
+# Standalone exports embed PCB drawings, images and simulation data.
+hardware/S2/Inspect.html linguist-generated
+hardware/S2/Compare.html linguist-generated
+simulation/A350.html linguist-generated
+concept/A350.html linguist-generated
+
 *.eprj3 -text
 *.epcb2 -text -diff
 *.esch2 -text -diff
