@@ -1,0 +1,65 @@
+{
+  "installed": false,
+  "applied_in_disposable_directories_only": true,
+  "sources": {
+    "a350/recipe.py": "993ce4ac86b9003c71e8235cd8705b9d1a52156666b2dbc50722171848449348",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "a350/vision.py": "3847d0b78e384aca2487c336decda791f76d6a2ebc68da0f3b013689eaa89697",
+    "a350/seating.py": "41801656dc08fbfddd342df4dedbc8c0a786862afe36bed9f167694937e1a204",
+    "firmware/robot.c": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734"
+  },
+  "patch_sha256": "f2f42d49af03e0156ee232234c467198b594419adc7edd30484c9c48cd763d62",
+  "tests": [
+    {
+      "build": "original",
+      "checks": 5202,
+      "accepted": 3600,
+      "denied": 1602,
+      "nonpositive_extremes": 196,
+      "minimum_accepted_mm": -0.021182,
+      "nominal_cycles": [],
+      "faults": 0
+    },
+    {
+      "build": "candidate",
+      "checks": 5202,
+      "accepted": 3204,
+      "denied": 1998,
+      "nonpositive_extremes": 0,
+      "minimum_accepted_mm": 0.000818,
+      "nominal_cycles": [
+        {
+          "stages": 38,
+          "exchanges": 73830,
+          "ticks": 12350,
+          "end": "HOLD",
+          "outputs_used": 3
+        },
+        {
+          "stages": 34,
+          "exchanges": 52806,
+          "ticks": 8846,
+          "end": "HOLD",
+          "outputs_used": 5
+        },
+        {
+          "stages": 68,
+          "exchanges": 120534,
+          "ticks": 20134,
+          "end": "HOLD",
+          "outputs_used": 7
+        },
+        {
+          "stages": 68,
+          "exchanges": 120534,
+          "ticks": 20134,
+          "end": "HOLD",
+          "outputs_used": 7
+        }
+      ],
+      "faults": 51
+    }
+  ],
+  "scope": "Same compiled C plant and Python integer recipe checks. Two opposite sign quadrants. One coordinate extremum at a time. No actual equipment. Candidate changes the allowed set and requires a new build ID, matching host, qualification and field validation.",
+  "rule": "For T2 also reject 1000*abs(y_um)+507*abs(yaw_mdeg)>728000. W12 nominal Y side 0.728818 mm after observation allowances, slope magnitude bounded by 29*pi/180 mm per degree. Conservatively round inward. This is a geometry guard, not a practical positioning margin."
+}

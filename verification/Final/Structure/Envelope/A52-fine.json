@@ -1,0 +1,19 @@
+{
+  "item": "A52",
+  "mesh": "fine",
+  "inputs": 85923,
+  "path": "R350",
+  "setup": "E-2+2-24",
+  "t_s": 41.01,
+  "event": "place_arc",
+  "tetra_index": 40959,
+  "integration_index": 3,
+  "vm_gauss_max_MPa": 10.935629273,
+  "vm995_at_peak_MPa": 3.625689289,
+  "crosscheck_MPa": 0.0,
+  "points": 166804,
+  "shortlist": 5,
+  "rotated": 5,
+  "fully_evaluated": 5,
+  "peak_bound_MPa": 12.363369079
+}

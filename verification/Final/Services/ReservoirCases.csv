@@ -1,0 +1,9 @@
+﻿case,path,remaining_J,worst_r350_J,reaches
+sole_cap,studio,-3.359751476,-2.304105474,6
+documented_bleed,studio,0.090612833,0.1991028,0
+cap_low,studio,-0.315105239,-0.216242224,2
+supply_high,studio,-0.799447266,-0.721548659,2
+bleed_weaker,studio,0.012047142,0.137292802,0
+combined,studio,-1.083660048,-0.997119198,2
+combined_partial,studio,0.497013894,0.49701396,0
+combined_no_bleed,studio,-4.635434676,-3.579788674,6

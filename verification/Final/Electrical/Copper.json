@@ -1,0 +1,93 @@
+{
+  "results": [
+    {
+      "board": "FIO",
+      "zip_sha": "c7759c24afd868621ea6fd7847066428161de4aec46d9c2ccebbe2e084c1c652",
+      "ipc_sha": "92be0a3764d507a751186f418298e20345f690852422b94cb2ae9a58d0feb7fc",
+      "template": "JLCPCB Capability(Two Layers Board)",
+      "copper_layers": 2,
+      "plated": 131,
+      "NPTH": 4,
+      "slots": 0,
+      "NC_designators": [
+        "U9.7"
+      ],
+      "plated_or_smt_IPC": 367,
+      "signal_and_power_nets": 84,
+      "disconnected_nets": {},
+      "shorted_groups": [],
+      "min_diameter_mm": 0.3,
+      "min_flash_ring_mm": 0.174872154,
+      "min_slot_ring_mm": null,
+      "min_trace_mm": 0.28,
+      "min_between_nets_mm": 0.254264285,
+      "largest_registration_delta_mm": 0.001767824,
+      "unlabelled": 0,
+      "n_components": 144,
+      "vias": 23
+    },
+    {
+      "board": "YT1",
+      "zip_sha": "6d4fdbbf9ae2fc34dae9b676364ae1c711bd432bf7901ea32846df4518ad22cd",
+      "ipc_sha": "5a60f5b097440407f90b40fe69ccc889c5e60229d4b9c1a156e26b5ba55cbdeb",
+      "template": "JLCPCB Capability(Two Layers Board)",
+      "copper_layers": 2,
+      "plated": 15,
+      "NPTH": 10,
+      "slots": 0,
+      "NC_designators": [
+        "J1.3",
+        "J1.4",
+        "J3.4"
+      ],
+      "plated_or_smt_IPC": 15,
+      "signal_and_power_nets": 5,
+      "disconnected_nets": {},
+      "shorted_groups": [],
+      "min_diameter_mm": 0.75,
+      "min_flash_ring_mm": 0.324724638,
+      "min_slot_ring_mm": null,
+      "min_trace_mm": 0.4,
+      "min_between_nets_mm": 0.6,
+      "largest_registration_delta_mm": 0.001659518,
+      "unlabelled": 0,
+      "n_components": 3,
+      "vias": 0
+    },
+    {
+      "board": "S2",
+      "zip_sha": "d6ec79ddf93a2bf920d6d48356bd62e87a2420a214234e38e734d5c6272a0332",
+      "ipc_sha": "670ba2e7b97a116d912c426b448dfb502af336d759fc109e3bc7d71ed5624e80",
+      "template": "JLCPCB Capability(Two Layers Board)",
+      "copper_layers": 6,
+      "plated": 702,
+      "NPTH": 6,
+      "slots": 4,
+      "NC_designators": [
+        "J6.10",
+        "J6.3",
+        "U10.10",
+        "U10.11",
+        "U10.9",
+        "U20.8",
+        "U21.8",
+        "U22.8",
+        "U23.8"
+      ],
+      "plated_or_smt_IPC": 1774,
+      "signal_and_power_nets": 261,
+      "disconnected_nets": {},
+      "shorted_groups": [],
+      "min_diameter_mm": 0.3,
+      "min_flash_ring_mm": 0.159878054,
+      "min_slot_ring_mm": 0.249924705,
+      "min_trace_mm": 0.16,
+      "min_between_nets_mm": 0.18,
+      "largest_registration_delta_mm": 0.001767824,
+      "unlabelled": 0,
+      "n_components": 366,
+      "vias": 623
+    }
+  ],
+  "method": "RS274 native subset to copper polygons, actual drilled holes subtracted, plated walls bridge layers. Geometric components compared to IPC-D-356A after extraction. Nominal polygon approximation. Inner films included. No plating tolerances, solder, SI, PI or thermal evidence."
+}

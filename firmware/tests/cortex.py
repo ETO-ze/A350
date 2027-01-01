@@ -20,10 +20,12 @@ CAN=[0x40006400,0x40006800];RAMCAN=0x4000a400
 GP=[0x48000000+i*1024 for i in range(6)]
 A,B,C,D,E,F=GP
 
-def run(image,tag,case,*,trace=None,io12=None):
+def run(image,tag,case,*,trace=None,io12=None,wire=None):
     active=bool(tag)
     logger=trace is not None
     assert not(active and logger)
+    if wire is not None:
+        assert active and case=='stop' and io12 is None and image.stem=='nondeploy'
     if io12 is not None:
         # Passive jig, one set of dry contact states per 40 ms status period.
         assert not active and not logger and case=='io12' and 3<=len(io12)<=512
@@ -185,13 +187,20 @@ def run(image,tag,case,*,trace=None,io12=None):
             assert ix//3==i
             allmsgs[b]+=1;can_frames+=1
             if f.id>>24==4:stops+=1
-            ans=nodes[ix].answer(f)
-            if case=="silent"and ix==5 and nodes[ix].on:continue
-            k=responded[b]%3;responded[b]+=1
-            assert len(table[b])<3
-            table[b].append(k)
-            ptr_rx=ptr+176+k*72
-            m.mem_write(ptr_rx,struct.pack("<II",ans.id|(1<<30),8<<16)+bytes(ans.data))
+            if wire is None:
+                replies=[nodes[ix].answer(f)]
+                if case=="silent"and ix==5 and nodes[ix].on:continue
+            else:
+                # Optional offline arbitration model. Only delivered requests
+                # reach the six virtual drives. No real device I/O.
+                replies=wire.enqueue(i,f,nodes)
+            for ans in replies:
+                k=responded[b]%3;responded[b]+=1
+                assert len(table[b])<3
+                table[b].append(k)
+                ptr_rx=ptr+176+k*72
+                m.mem_write(ptr_rx,struct.pack("<II",ans.id|(1<<30),8<<16)+bytes(ans.data))
+    if wire is not None:wire.instrument(m)
     for a,z in [(TIM,0x4000b400),(A,F+1023)]:
         m.hook_add(UC_HOOK_MEM_WRITE,write,begin=a,end=z)
         m.hook_add(UC_HOOK_MEM_READ,read,begin=a,end=z)
@@ -212,8 +221,12 @@ def run(image,tag,case,*,trace=None,io12=None):
             assert (r.flags&1)==int(case!="echo")
             assert r.di==15 and r.flags&2
     else:
-        assert r.mode==Mode.TRIPPED and r.fault=={"silent":"FEEDBACK","unplug":"LINK","stop":"STOP"}[case],r
-        assert stops>=36 and not r.outputs and not any(m.on for m in nodes)
+        if wire is None:
+            assert r.mode==Mode.TRIPPED and r.fault=={"silent":"FEEDBACK","unplug":"LINK","stop":"STOP"}[case],r
+            assert stops>=36 and not r.outputs and not any(m.on for m in nodes)
+        else:
+            assert r.mode==Mode.TRIPPED and r.fault==wire.expected_fault and not r.outputs,r
+            wire.finish(nodes,stops,ack_count,allmsgs,rd)
         assert outputs=={0,8}
     if case!="hse":
         for b in CAN:

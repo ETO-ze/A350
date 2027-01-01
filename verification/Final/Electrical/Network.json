@@ -1,0 +1,77 @@
+{
+  "lines": 276,
+  "domains": {
+    "IN": 59,
+    "CP": 165,
+    "PE": 15,
+    "AIR": 37
+  },
+  "links": 108,
+  "unused": 77,
+  "conductor_ledger": 65,
+  "stock_keys": 140,
+  "allowances": 40,
+  "field_lengths": {
+    "首件配作": 14,
+    "配作": 1,
+    "现场": 15,
+    "—": 12
+  },
+  "shortest_after_reserved": {
+    "key": "C02-B",
+    "run": "C02-B",
+    "leg": "L",
+    "blank_mm": 245.0,
+    "service_mm": 35.0,
+    "extra_after_service_mm": 0.3816,
+    "extra_at_1pct_growth_mm": -1.714584
+  },
+  "negative_after_1pct": [
+    "C01-A/H",
+    "C01-A/L",
+    "C01-S2/H",
+    "C01-C/H",
+    "C02-S1/H",
+    "C02-S1/L",
+    "48-5/",
+    "48-6/",
+    "C02-B/H",
+    "C02-B/L",
+    "AH3/",
+    "AH4/",
+    "AH5/",
+    "AHLOCK/",
+    "AHUNLOCK/"
+  ],
+  "paths": 223,
+  "isolated": 123,
+  "serial": {
+    "U9": "SN74HCS165DR",
+    "normal_combinations": 512,
+    "parallel_bit_errors_invisible_to_echo": 4096,
+    "note": "SPI echo only. A disagreeing parallel input may separately trip the recipe state machine.",
+    "IN6_switch_mA_at_24V_led_1p2V": 7.6,
+    "resistor_W_at_25p2V_led_1V_Rminus1pct": 0.098592593
+  },
+  "spare_T2": {
+    "MT2.6": "FIO.J5.2 / T1 CLOSED",
+    "MT2.7": "FIO.J7.2 / T1 OPEN",
+    "S2.J28.1": "IIN0",
+    "S2.J28.2": "IIN1"
+  },
+  "sources": {
+    "mechanical/Interface/Q26/Build/Lines.csv": "6652da678fa79b9656b563aa6d958932b0d7ada1b884628dfbff019c4d49a70a",
+    "mechanical/Interface/Q26/Build/Links.csv": "a6d56cad18e35fc1b4ccd2bf9c32c8755f33a3939c34a99c63b5eb1d549d86be",
+    "mechanical/Interface/Q26/Build/Budget.csv": "c157c4da280f3307bd4fdd39a27b1e7045ce5f931dbfac8c5336e292b1e6e538",
+    "mechanical/Interface/Q26/Build/Cut.csv": "6b0553cde4ebfe7141199259e318dbf8369a850ce232b48ff9707337ecd63bb2",
+    "mechanical/Interface/Q26/Build/Unused.csv": "67a47a68ac10eefef352aadceeda96169735f39e9cdb47802c0f509e180c70d2",
+    "wiring/Conductors.csv": "61e4419eafa16d500cccaeeb6b14abc6b868cedfa8f7567508785b7f12c0153c",
+    "hardware/FIO/Assembly/BOM.csv": "ccb32a7c926482c9dcc5f2d48ffdc970f47e8d4936a759904dd060892be61c66",
+    "firmware/board.c": "9510e9101a6b5e564ff2d11a8fc39ac19c79f0f0787fc66d9e61523c466bbbbe",
+    "firmware/robot.c": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734",
+    "hardware/S2/Fabrication/RoboBridge-G4-S2.ipc": "670ba2e7b97a116d912c426b448dfb502af336d759fc109e3bc7d71ed5624e80",
+    "hardware/FIO/Fabrication/A350-FIO1.ipc": "92be0a3764d507a751186f418298e20345f690852422b94cb2ae9a58d0feb7fc",
+    "hardware/YT1/Fabrication/A350-YT1.ipc": "5a60f5b097440407f90b40fe69ccc889c5e60229d4b9c1a156e26b5ba55cbdeb"
+  },
+  "limitations": "No fabricated harness, PE impedance, diode/coil mechanics, driver terminations, shield, ADC or leakage measurements. MT2 unused pins are on existing T1 proof channels. Current firmware rejects T1 proofs with ID2."
+}

@@ -1,0 +1,9 @@
+﻿path,baseline,comparison,same_final_plane_and_gap,delta_shift_at_close_mm,delta_first_0p5mm_after_verify_ms,delta_planar_margin_mm,delta_peak_finger_z_N,delta_drop_tilt_deg
+T1,nominal,refine_dt,1,0.000197241,0.0,0.002193,0.001846831,0.0
+T1,nominal,refine_arc,1,0.0,0.25,0.000239,0.0,0.0
+T1,nominal,box,1,0.0,0.5,0.006647,0.470269303,0.0
+T1,low_mu,low_mu_refine,1,0.000323871,0.125,0.000214,0.005292076,0.0
+R350,nominal,refine_dt,1,0.000780566,0.125,0.003731,0.007070648,0.0
+R350,nominal,refine_arc,1,0.0,0.25,0.000976,0.0,0.0
+R350,nominal,box,1,0.0,0.25,0.002683,0.503271104,0.0
+R350,low_mu,low_mu_refine,1,0.000611629,0.0,0.422964,0.950344031,0.006798476

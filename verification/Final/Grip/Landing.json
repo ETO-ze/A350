@@ -1,0 +1,262 @@
+{
+  "cases": 20,
+  "level_control": {
+    "zmin_mm": 13.0,
+    "common_mm3": 0.0,
+    "lift_20um_common_mm3": 0.0,
+    "floor_gap_raised_mm": 0.02,
+    "lip_gap_raised_mm": 1.5,
+    "floor_y_mm": -54.0,
+    "floor_z_mm": 13.0,
+    "wall_y_mm": -48.0,
+    "wall_z_mm": 13.02,
+    "floor_and_top": 0
+  },
+  "view_yz_mm": [
+    46.0,
+    11.7,
+    58.6,
+    19.8
+  ],
+  "diagrams": {
+    "nominal": {
+      "PB1": [
+        [
+          [
+            48.5,
+            15.5
+          ],
+          [
+            54.0,
+            15.5
+          ],
+          [
+            54.0,
+            13.0
+          ],
+          [
+            48.5,
+            13.0
+          ],
+          [
+            48.5,
+            15.5
+          ]
+        ]
+      ],
+      "WB1": [
+        [
+          [
+            55.5,
+            13.0
+          ],
+          [
+            55.5,
+            16.0
+          ],
+          [
+            58.0,
+            16.0
+          ],
+          [
+            58.0,
+            11.7
+          ],
+          [
+            46.0,
+            11.7
+          ],
+          [
+            46.0,
+            13.0
+          ],
+          [
+            55.5,
+            13.0
+          ]
+        ]
+      ]
+    },
+    "repeat": {
+      "PB1": [
+        [
+          [
+            50.340711,
+            18.356967
+          ],
+          [
+            55.838572,
+            18.510332
+          ],
+          [
+            55.908284,
+            16.011305
+          ],
+          [
+            50.410422,
+            15.857939
+          ],
+          [
+            50.340711,
+            18.356967
+          ]
+        ]
+      ],
+      "WB1": [
+        [
+          [
+            55.5,
+            13.0
+          ],
+          [
+            55.5,
+            16.0
+          ],
+          [
+            58.0,
+            16.0
+          ],
+          [
+            58.0,
+            11.7
+          ],
+          [
+            46.0,
+            11.7
+          ],
+          [
+            46.0,
+            13.0
+          ],
+          [
+            55.5,
+            13.0
+          ]
+        ]
+      ]
+    },
+    "ring": {
+      "PB1": [
+        [
+          [
+            50.339841,
+            18.356975
+          ],
+          [
+            55.837704,
+            18.510322
+          ],
+          [
+            55.907407,
+            16.011294
+          ],
+          [
+            50.409545,
+            15.857947
+          ],
+          [
+            50.339841,
+            18.356975
+          ]
+        ]
+      ],
+      "WB1": [
+        [
+          [
+            55.5,
+            13.0
+          ],
+          [
+            55.5,
+            16.0
+          ],
+          [
+            58.0,
+            16.0
+          ],
+          [
+            58.0,
+            11.7
+          ],
+          [
+            46.0,
+            11.7
+          ],
+          [
+            46.0,
+            13.0
+          ],
+          [
+            55.5,
+            13.0
+          ]
+        ]
+      ]
+    },
+    "ring_local": {
+      "PB1": [
+        [
+          [
+            48.958212,
+            15.49997
+          ],
+          [
+            54.458348,
+            15.49997
+          ],
+          [
+            54.458348,
+            12.99997
+          ],
+          [
+            48.958212,
+            12.99997
+          ],
+          [
+            48.958212,
+            15.49997
+          ]
+        ]
+      ],
+      "WB1": [
+        [
+          [
+            55.5,
+            13.0
+          ],
+          [
+            55.5,
+            16.0
+          ],
+          [
+            58.0,
+            16.0
+          ],
+          [
+            58.0,
+            11.7
+          ],
+          [
+            46.0,
+            11.7
+          ],
+          [
+            46.0,
+            13.0
+          ],
+          [
+            55.5,
+            13.0
+          ]
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "mechanical/B99/STEP/PB1.step": "a1152919786908cd1b7d65a2701e16b29d3503c0085141ce0c3d76df7c3bbca0",
+    "mechanical/B99/STEP/WB1.step": "5e3d0a72d628f7e9afd2b0516f5458f6a3a4f10a2ca58fc96c9fe9aa26a9cb86",
+    "verification/Final/Grip/Transfer.csv": "33cf64a890b30974295858eebd4f47999e82c4442c94e7e587745c34b9426fc4"
+  },
+  "method": "Apply six-axis final carrier pose to PB1 STEP above WB1 STEP. Split WB1 exactly at z=13. Compare minimum distances after raising PB1 by 0.020 mm to avoid numerical contact softness. floor_and_top means distances below 0.050 mm to both pieces, nearest floor point near z=13 and rim point near z=16. These are diagnostic distances only. Display section at x=0 uses original simulated pose.",
+  "limitations": "Discrete simulation only. Approximate equivalent friction and support. Ring surrogate uses rails, rounded R6 corners and 2.5 mm rim height, tower envelopes, and exact inner wall positions. No seat corner radii, internal cutout radii, tag recess or screw holes in dynamics. CAD check includes actual features of PB1 and WB1 in the final pose, not the entire assembly or during motion. No edge-pressure or fatigue validation."
+}

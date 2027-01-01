@@ -1,0 +1,35 @@
+﻿build,observed_y_mm,command_um,observed_side_mm,integer_side_mm,vision,vision_note,raw_command_configure
+original,-0.751,-751,-0.022182,-0.022182,0,T2 rotated piece outside pocket allowance,0
+original,-0.75,-750,-0.021182,-0.021182,0,pocket clearance input W12 Y- -0.021182 mm,1
+original,-0.729,-729,-0.000182,-0.000182,0,pocket clearance input W12 Y- -0.000182 mm,1
+original,-0.7288,-729,1.8e-05,-0.000182,1,ready,1
+original,-0.7286,-729,0.000218,-0.000182,1,ready,1
+original,-0.7284,-728,0.000418,0.000818,1,ready,1
+original,-0.728,-728,0.000818,0.000818,1,ready,1
+original,-0.72,-720,0.008818,0.008818,1,ready,1
+original,0.0,0,0.728818,0.728818,1,ready,1
+original,0.72,720,0.008818,0.008818,1,ready,1
+original,0.728,728,0.000818,0.000818,1,ready,1
+original,0.7284,728,0.000418,0.000818,1,ready,1
+original,0.7286,729,0.000218,-0.000182,1,ready,1
+original,0.7288,729,1.8e-05,-0.000182,1,ready,1
+original,0.729,729,-0.000182,-0.000182,0,pocket clearance input W12 Y+ -0.000182 mm,1
+original,0.75,750,-0.021182,-0.021182,0,pocket clearance input W12 Y+ -0.021182 mm,1
+original,0.751,751,-0.022182,-0.022182,0,T2 rotated piece outside pocket allowance,0
+candidate,-0.751,-751,-0.022182,-0.022182,0,T2 rotated piece outside pocket allowance,0
+candidate,-0.75,-750,-0.021182,-0.021182,0,pocket clearance input W12 quantized Y,0
+candidate,-0.729,-729,-0.000182,-0.000182,0,pocket clearance input W12 quantized Y,0
+candidate,-0.7288,-729,1.8e-05,-0.000182,0,pocket clearance input W12 quantized Y,0
+candidate,-0.7286,-729,0.000218,-0.000182,0,pocket clearance input W12 quantized Y,0
+candidate,-0.7284,-728,0.000418,0.000818,1,ready,1
+candidate,-0.728,-728,0.000818,0.000818,1,ready,1
+candidate,-0.72,-720,0.008818,0.008818,1,ready,1
+candidate,0.0,0,0.728818,0.728818,1,ready,1
+candidate,0.72,720,0.008818,0.008818,1,ready,1
+candidate,0.728,728,0.000818,0.000818,1,ready,1
+candidate,0.7284,728,0.000418,0.000818,1,ready,1
+candidate,0.7286,729,0.000218,-0.000182,0,pocket clearance input W12 quantized Y,0
+candidate,0.7288,729,1.8e-05,-0.000182,0,pocket clearance input W12 quantized Y,0
+candidate,0.729,729,-0.000182,-0.000182,0,pocket clearance input W12 quantized Y,0
+candidate,0.75,750,-0.021182,-0.021182,0,pocket clearance input W12 quantized Y,0
+candidate,0.751,751,-0.022182,-0.022182,0,T2 rotated piece outside pocket allowance,0

@@ -1,0 +1,63 @@
+{
+  "scenarios": 48,
+  "max_previous_minus_exact_abs_J": 0.001020069,
+  "summary": [
+    {
+      "case": "sole_cap",
+      "path": "studio",
+      "remaining_J": -3.359751476,
+      "worst_r350_J": -2.304105474,
+      "reaches": 6
+    },
+    {
+      "case": "documented_bleed",
+      "path": "studio",
+      "remaining_J": 0.090612833,
+      "worst_r350_J": 0.1991028,
+      "reaches": 0
+    },
+    {
+      "case": "cap_low",
+      "path": "studio",
+      "remaining_J": -0.315105239,
+      "worst_r350_J": -0.216242224,
+      "reaches": 2
+    },
+    {
+      "case": "supply_high",
+      "path": "studio",
+      "remaining_J": -0.799447266,
+      "worst_r350_J": -0.721548659,
+      "reaches": 2
+    },
+    {
+      "case": "bleed_weaker",
+      "path": "studio",
+      "remaining_J": 0.012047142,
+      "worst_r350_J": 0.137292802,
+      "reaches": 0
+    },
+    {
+      "case": "combined",
+      "path": "studio",
+      "remaining_J": -1.083660048,
+      "worst_r350_J": -0.997119198,
+      "reaches": 2
+    },
+    {
+      "case": "combined_partial",
+      "path": "studio",
+      "remaining_J": 0.497013894,
+      "worst_r350_J": 0.49701396,
+      "reaches": 0
+    },
+    {
+      "case": "combined_no_bleed",
+      "path": "studio",
+      "remaining_J": -4.635434676,
+      "worst_r350_J": -3.579788674,
+      "reaches": 6
+    }
+  ],
+  "scope": "Conditional energy budget only, ideal non-sinking supply and 10 ms interval average shaft work. The calculation with no clamp is truncated conceptually at the first threshold crossing. Negative arithmetic reserve is demand for dissipation or other losses, not predicted bus failure. No pre-charge, actual electrical efficiency, bus waveform, validated ratings, thermal or overvoltage protection."
+}

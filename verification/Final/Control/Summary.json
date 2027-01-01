@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "drive.c": "4317f18fd8c074f2c55da90da499ecc49a84f5766657b094fe1d8d19a465a65a",
+    "robot.c": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734",
+    "a350.h": "403954e39af89bf5dd5f6337c9294893c4eafe4dd391058e8f71169bdabf34e5",
+    "Recipe.csv": "ad3617bdb3a921f04eba3db04efb13bef9875212c7829af8e65442d6658360f1",
+    "tests/bridge.c": "ff67ae852081019b62fe6b5873d53725663188e20ccadde0344acb14f9b1028e",
+    "tests/plant.py": "8df3a80193781e0d3f3a2dfea23147ee8321f9f8ff29d3151ec06ba1986bfe3c",
+    "tests/q26.py": "c1a9361671f7c29a867623de177015abacd80f54a621a9ba0574974f5e659a50",
+    "build.py": "bc5ffbe0bf7fd09027b092a116b36a10f554cfff17a3fc2db5cdf588662782c9"
+  },
+  "virtual_tag": "317a416f",
+  "nominal": 4,
+  "stage_count": 208,
+  "position_frames": 366480,
+  "dynamic_steps": 610800,
+  "all_steps": 1727950,
+  "nominal_max_tcp_mm": 0.018946309,
+  "nominal_max_handoff_mm": 0.000313122,
+  "trip_scenarios": [
+    "four_late",
+    "J2_restricted",
+    "loss_during_lift"
+  ],
+  "loop": "Host C + six framed position targets + coupled MuJoCo with local linear interpolation, PD acceleration servo and ideal bias compensation. Replies at end of tick. Rack logic uses integrated positions. Attachment inertias follow the scheduled handoffs. No contact impulse, current or heat model.",
+  "scope": "Virtual site, rate scale 2, 3 firmware recipes plus one coordinate correction. No firmware recipe for R350 or studio. No real drives, sensor wiring or stopping distances tested."
+}

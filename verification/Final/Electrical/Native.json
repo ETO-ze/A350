@@ -1,0 +1,78 @@
+{
+  "tool": "JLCEDA Pro",
+  "version": "4.1.128.eafc08c8",
+  "source": {
+    "YT1": {
+      "files": {
+        "A350-YT1.eprj3": "13b1c000715fc153c569c42d5821aa015f9c08793e662224c2ecb55be00c2adb",
+        "sch/YT1/Jaw.esch2": "cb2d3c473f83f859d1d2f72c766033b107dfa55b554a9c7d7cf40029551675b0",
+        "pcb/PCB1.epcb2": "1c77f5c907f7577c2cbcade3466284cf92869aac12c9ba1b91ac6411cac86466",
+        "sch/YT1/YT1.ecfg": "13269f36206b8b017eee9ac86b43a6b7c99a7f8687f0d0f7ced54fcc2a8ef331",
+        "sch/YT1/YT1.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sch": {
+        "gate": true,
+        "count": 0,
+        "example": null
+      },
+      "copper": {
+        "gate": true,
+        "count": 0,
+        "example": null
+      },
+      "ratlines": 0,
+      "components": 3,
+      "vias": 0,
+      "lines": 20,
+      "pcb": "5c1aef64eaa622b6"
+    },
+    "FIO": {
+      "files": {
+        "A350-FIO1.eprj3": "a6d403d705d91b5db79120d16aa9e97fd84972a1f1a9dc262321312c7c5b2e3d",
+        "sch/FieldIO/Control.esch2": "1e87973116690becfd51a373b7b575ec3830d79f31c26e24a045a72cb90d28c0",
+        "pcb/PCB1.epcb2": "f54c3e6818f20a1fc4d78a36b9cf82e437820fd50e01dbbb8479bc1af29bf5c7",
+        "sch/FieldIO/FieldIO.ecfg": "867bf1e2d632329ba6ccd6804ac7a47d240650bf18b988a43c947bc710c90603",
+        "sch/FieldIO/FieldIO.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sch": {
+        "gate": true,
+        "count": 0,
+        "example": null
+      },
+      "copper": {
+        "gate": true,
+        "count": 0,
+        "example": null
+      },
+      "ratlines": 0,
+      "components": 144,
+      "vias": 23,
+      "lines": 485,
+      "pcb": "ec8003f1c350bd17"
+    },
+    "S2": {
+      "files": {
+        "RoboBridge-G4-S2.eprj3": "e6baf0b1e7afeeac14145fe2d7719e1d217ff9d5ca9a3fe7dc27cdf8b6d0ef01",
+        "sch/RoboBridge/Control.esch2": "16caea1f1846ca46311e9fe99f85a1bd676a557aab9eca2932fa16a3c24c1f8c",
+        "pcb/PCB1.epcb2": "105f9e8aea6aab96f9011d3188d044f5869bca26ebaa199190412e9e75dfe506",
+        "sch/RoboBridge/RoboBridge.ecfg": "e759bb3550ffe6f3c146b582acfc57364ee66a6c3b8ecc1724f11a7e94fc83ab",
+        "sch/RoboBridge/RoboBridge.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sch": {
+        "gate": true,
+        "count": 0,
+        "example": null
+      },
+      "copper": {
+        "gate": true,
+        "count": 0,
+        "example": null
+      },
+      "ratlines": 0,
+      "components": 366,
+      "vias": 623,
+      "lines": 2423,
+      "pcb": "97045300be5b2a01"
+    }
+  }
+}

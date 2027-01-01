@@ -1,0 +1,31 @@
+{
+  "cases": 14,
+  "maps": 14,
+  "samples_per_mesh": 85923,
+  "total_tets": 346646,
+  "max_relative_patch_test": 2.335380777651608e-10,
+  "max_residual_N": 7.323941817928748e-10,
+  "max_moment_residual_Nmm": 2.8093304067573142e-08,
+  "max_reciprocity": 1.1275327332930053e-09,
+  "max_rigid_delta_Nm": 7.105427357601002e-15,
+  "fine_worst": {
+    "path": "R350",
+    "load": "E-2+2-24",
+    "mesh": "fine",
+    "samples": 7221,
+    "rigid_delta_Nm": 7.105427357601002e-15,
+    "max_combined_mm": 1.295389977,
+    "max_vertical_mm": 0.327251913,
+    "max_xy_mm": 1.264159076,
+    "at_s": 44.84,
+    "event": "place",
+    "active_state": 3,
+    "at_handoffs_mm": 1.212296107,
+    "triangle_bound_mm": 1.472093093
+  },
+  "max_mesh_difference_mm": 0.009577617,
+  "max_mesh_difference_ratio": 0.008716142,
+  "scope": "Drive only. A11 A21 A31 A42 A52 A61 rigidly clamped on ideal bolt patches, mass split by station. Sum of small translations and rotation cross lever vectors at active seam/TCP. Separate isolated T12.",
+  "assumption": "Uniform isotropic linear elastic 69 GPa, nu=.33. Geometric tetrahedra with straight midside nodes and quadratic displacement. Equivalent distal and distributed plate wrenches from split-body RNE. No wiring/wire loads, preloads, local contact, connector loads, bearing or drive compliance, clearances, tolerance, yield, modal or fatigue prediction.",
+  "stress_scope": "Element maxima from four quadrature points, volume percentile 99.5%, sampled at maximum plate strain energy, not a global bound. Fixation peaks are mesh and boundary-condition dependent."
+}

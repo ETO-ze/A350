@@ -1,0 +1,159 @@
+{
+  "trials": 303,
+  "examples": [
+    {
+      "window": "constant",
+      "slot_us": 146,
+      "boot_us": 50,
+      "stop_us": 50,
+      "off_reply_when_tripped": 1,
+      "reached_run": 0,
+      "enable_count": 0,
+      "execute_ticks": 0,
+      "trip_from": "PHOTO",
+      "reason": "FEEDBACK",
+      "requested": 0,
+      "transmitted": 0,
+      "stop_counts": "0,0,0,0,0,0",
+      "still_on": "",
+      "frames": 8,
+      "final_do": 0
+    },
+    {
+      "window": "level",
+      "slot_us": 146,
+      "boot_us": 250,
+      "stop_us": 50,
+      "off_reply_when_tripped": 1,
+      "reached_run": 1,
+      "enable_count": 6,
+      "execute_ticks": 11,
+      "trip_from": "EXECUTE",
+      "reason": "STOP",
+      "requested": 30,
+      "transmitted": 20,
+      "stop_counts": "5,5,0,5,5,0",
+      "still_on": "3,6",
+      "frames": 916,
+      "final_do": 0
+    },
+    {
+      "window": "level",
+      "slot_us": 146,
+      "boot_us": 250,
+      "stop_us": 50,
+      "off_reply_when_tripped": 0,
+      "reached_run": 1,
+      "enable_count": 6,
+      "execute_ticks": 11,
+      "trip_from": "EXECUTE",
+      "reason": "STOP",
+      "requested": 30,
+      "transmitted": 28,
+      "stop_counts": "5,5,4,5,5,4",
+      "still_on": "",
+      "frames": 910,
+      "final_do": 0
+    },
+    {
+      "window": "single",
+      "slot_us": 146,
+      "boot_us": 250,
+      "stop_us": 50,
+      "off_reply_when_tripped": 1,
+      "reached_run": 1,
+      "enable_count": 6,
+      "execute_ticks": 11,
+      "trip_from": "EXECUTE",
+      "reason": "STOP",
+      "requested": 30,
+      "transmitted": 28,
+      "stop_counts": "5,5,4,5,5,4",
+      "still_on": "",
+      "frames": 932,
+      "final_do": 0
+    },
+    {
+      "window": "onebus",
+      "slot_us": 146,
+      "boot_us": 250,
+      "stop_us": 50,
+      "off_reply_when_tripped": 1,
+      "reached_run": 1,
+      "enable_count": 6,
+      "execute_ticks": 11,
+      "trip_from": "EXECUTE",
+      "reason": "STOP",
+      "requested": 30,
+      "transmitted": 25,
+      "stop_counts": "5,5,0,5,5,5",
+      "still_on": "3",
+      "frames": 926,
+      "final_do": 0
+    }
+  ],
+  "summary": [
+    {
+      "case": "constant",
+      "off_answers": 1,
+      "tests": 60,
+      "starts": 24,
+      "incomplete": 0,
+      "unreached": 0
+    },
+    {
+      "case": "level",
+      "off_answers": 1,
+      "tests": 60,
+      "starts": 60,
+      "incomplete": 36,
+      "unreached": 36
+    },
+    {
+      "case": "level",
+      "off_answers": 0,
+      "tests": 60,
+      "starts": 60,
+      "incomplete": 36,
+      "unreached": 0
+    },
+    {
+      "case": "single",
+      "off_answers": 1,
+      "tests": 60,
+      "starts": 60,
+      "incomplete": 36,
+      "unreached": 0
+    },
+    {
+      "case": "onebus",
+      "off_answers": 1,
+      "tests": 60,
+      "starts": 60,
+      "incomplete": 36,
+      "unreached": 36
+    },
+    {
+      "case": "jitter",
+      "off_answers": 1,
+      "tests": 3,
+      "starts": 3,
+      "incomplete": 3,
+      "unreached": 3
+    }
+  ],
+  "timings_checked": 6030,
+  "third_cancelled_all_slots_us": [
+    4,
+    134
+  ],
+  "method": "Boot through IDLE, PHOTO, CONFIGURE plus 11 exchanges in EXECUTE (if reachable). User stop then five batches. Both buses modeled. 1 Mbit/s, three queued, 3 intermission bits. Constant tests use the same latency for all stages. Other cases start at 250 us. Off behaviour is varied AFTER the trip only. No time-outs between windows in this short test.",
+  "limits": "This is a witness with a change in response timing or repeated jitter, not a measured rate. All replies before the next tick. Same DAR and virtual motor restrictions as CAN.json. Width sweep is an analytical slot envelope for full queued channels, not a bit-level waveform simulation.",
+  "sources": {
+    "engineering/final_bus.py": "dadfaea138e5b392959706a974698cca95bf05cc195d617a04cfaa19180245b4",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "firmware/board.c": "9510e9101a6b5e564ff2d11a8fc39ac19c79f0f0787fc66d9e61523c466bbbbe",
+    "firmware/tests/plant.py": "8df3a80193781e0d3f3a2dfea23147ee8321f9f8ff29d3151ec06ba1986bfe3c",
+    "firmware/drive.c": "4317f18fd8c074f2c55da90da499ecc49a84f5766657b094fe1d8d19a465a65a"
+  }
+}

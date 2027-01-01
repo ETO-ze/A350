@@ -1,0 +1,13 @@
+{
+  "integration_steps": 2151520,
+  "matched_steps": 1573920,
+  "matched_cases": 12,
+  "matched_max_tip_mm": 0.00793037,
+  "matched_max_joint_deg": 0.001826507,
+  "matched_min_margin_deg": 5.299244321,
+  "matched_clips": 0,
+  "open_loop_refinement_mm": 0.034891871,
+  "model": "Nominal inverse + critical mass-matrix feedback, 45 rad/s. Effort clipped at project comparison values. Ideal motors, fixed nominal wire loads. S48 spring branch at prescribed trajectory. State continuity, no tool capture impulse.",
+  "sensitivity": "Not the deployed position loop. Deviations are stress cases, not promised errors. Each reported tip error uses the current active TCP or QC seam, sampled at 10 ms.",
+  "loss": "50 ms unconstrained from rest at an elevated near-stationary posture, no brake/rotor/drag/stops, frozen wire gravity, no payload drop, no collisions. Sensitivity indicator only."
+}

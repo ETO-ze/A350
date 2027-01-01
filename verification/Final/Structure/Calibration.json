@@ -1,0 +1,91 @@
+{
+  "summary": [
+    {
+      "mesh": "base",
+      "assumption": "rigid",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 0,
+      "worst_path": "corrected",
+      "tool": "T2",
+      "min_screen_mm": 0.118104
+    },
+    {
+      "mesh": "base",
+      "assumption": "centered_on_tool",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 10,
+      "worst_path": "corrected",
+      "tool": "T1",
+      "min_screen_mm": -0.457897
+    },
+    {
+      "mesh": "base",
+      "assumption": "fixed_from_pick",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 7,
+      "worst_path": "corrected",
+      "tool": "T1",
+      "min_screen_mm": -0.22994
+    },
+    {
+      "mesh": "base",
+      "assumption": "empty_site_reference",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 0,
+      "worst_path": "corrected",
+      "tool": "T2",
+      "min_screen_mm": 0.13234
+    },
+    {
+      "mesh": "fine",
+      "assumption": "rigid",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 0,
+      "worst_path": "corrected",
+      "tool": "T2",
+      "min_screen_mm": 0.118104
+    },
+    {
+      "mesh": "fine",
+      "assumption": "centered_on_tool",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 10,
+      "worst_path": "corrected",
+      "tool": "T1",
+      "min_screen_mm": -0.465724
+    },
+    {
+      "mesh": "fine",
+      "assumption": "fixed_from_pick",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 7,
+      "worst_path": "corrected",
+      "tool": "T1",
+      "min_screen_mm": -0.235868
+    },
+    {
+      "mesh": "fine",
+      "assumption": "empty_site_reference",
+      "cases": 10,
+      "nonpositive_without_extra": 0,
+      "nonpositive_with_extra": 0,
+      "worst_path": "corrected",
+      "tool": "T2",
+      "min_screen_mm": 0.132451
+    }
+  ],
+  "min_free_dock_gap_mm": 0.295454089,
+  "max_free_bare_xy_mm": 0.468158267,
+  "max_xy_shift_upon_loading_mm": 0.12828907,
+  "max_xyz_shift_upon_loading_mm": 0.131724957,
+  "scope": "Six plates only. Free deformations before adding bearing, contact or stand reactions. Do not use these values as robot offsets. Mid-transition negative Z is a contact flag, not predicted penetration.",
+  "transfer": "Rigid reference, fully recentred on tool, or work fixed relatively to the actual unloaded pick pose. Empty site reference hypothetically removes locally measured unloaded deformation at both stations. No controller changes.",
+  "limits": "XY clearance after bottom-centre and heading projection. Corner height separately reported. Uncertain carry allowance may overlap elastic errors. Positive planar clearance cannot establish assembly, engagement, blind pickup or seating."
+}

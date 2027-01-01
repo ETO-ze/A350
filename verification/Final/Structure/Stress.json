@@ -1,0 +1,27 @@
+{
+  "maps": 12,
+  "times_per_map": 85923,
+  "peak_fine": {
+    "item": "A21",
+    "mesh": "fine",
+    "inputs": 85923,
+    "path": "R350",
+    "setup": "E-2+2-24",
+    "t_s": 36.44,
+    "event": "R350_in",
+    "tetra_index": 42195,
+    "integration_index": 1,
+    "vm_gauss_max_MPa": 24.443212358,
+    "vm995_at_peak_MPa": 9.735099414,
+    "crosscheck_MPa": 1.7763568394002505e-13,
+    "points": 180356,
+    "shortlist": 398,
+    "rotated": 155,
+    "fully_evaluated": 155,
+    "peak_bound_MPa": 32.444562682
+  },
+  "total_discrete_pairs": 113352714828,
+  "independent_peak_error_MPa": 1.1901590823981678e-12,
+  "method": "Pointwise weighted deviatoric stress norm. Column triangle bounds in two bases, refined by exact combination of all times on potentially governing points. Separately crosschecked with full displacement field at each witnessed maximum.",
+  "limits": "Discrete quadrature and input times only. Local stress at imposed restraints depends on mesh and clamp geometry. No yield, certification, fatigue or joint durability determination."
+}

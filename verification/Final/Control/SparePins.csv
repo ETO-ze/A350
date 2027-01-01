@@ -1,0 +1,7 @@
+﻿MT2,actual_mask,phase,mode,fault,ticks
+6,16,verify_grip,TRIPPED,INPUT,1
+6,16,place_arc,TRIPPED,INPUT,1
+7,64,verify_grip,TRIPPED,INPUT,1
+7,64,place_arc,TRIPPED,INPUT,1
+67,80,verify_grip,TRIPPED,INPUT,1
+67,80,place_arc,TRIPPED,INPUT,1

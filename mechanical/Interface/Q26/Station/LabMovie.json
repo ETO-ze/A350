@@ -1,0 +1,113 @@
+{
+  "name": "A350-Lab.mp4",
+  "sha256": "e46dd62f9f7ceef23743a27e5e893b65964cb42360e3a1629b84b188fd72a095",
+  "bytes": 90982047,
+  "subtitle": "A350-Lab.zh.srt",
+  "subtitle_sha256": "102eb9eb92009b694b65a7cf96b285051a463b8c122ae0feae13a4ffa41de0f1",
+  "png_count": {
+    "Line": 0,
+    "Palette": 0,
+    "Clay": 0,
+    "Beauty": 1719
+  },
+  "inputs_sha256": "c2ed70c08dc7ee5e199a49ca6fc548b675946fd76b7089f326ed89620ce815cc",
+  "blend": "A350-Lab.blend",
+  "scene_sha256": "ad0d2ddc9fc70f64712e9f9c4f37f90f50d551b66ad9e0c86788bc79c8767d55",
+  "subtitles_default": false,
+  "crf": 15,
+  "audio": {
+    "method": "Synthesized laboratory ambience, servo whir and solenoids. No measured audio.",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples_per_channel": 3300480,
+    "motion_edits": 11,
+    "cue_frame_tick_event": [
+      [
+        250,
+        1809,
+        "unlock_empty"
+      ],
+      [
+        308,
+        2040,
+        "seat_T1"
+      ],
+      [
+        519,
+        3038,
+        "open"
+      ],
+      [
+        570,
+        3240,
+        "close"
+      ],
+      [
+        785,
+        4182,
+        "release"
+      ],
+      [
+        821,
+        4325,
+        "close_empty"
+      ],
+      [
+        855,
+        5234,
+        "uncouple"
+      ],
+      [
+        910,
+        5452,
+        "reset_lock"
+      ],
+      [
+        1073,
+        6919,
+        "seat_T2"
+      ],
+      [
+        1260,
+        8164,
+        "vac_on"
+      ],
+      [
+        1481,
+        9203,
+        "vent"
+      ],
+      [
+        1561,
+        10266,
+        "uncouple"
+      ],
+      [
+        1616,
+        10484,
+        "reset_lock"
+      ]
+    ],
+    "peak": 0.71844,
+    "rms_dBFS": -24.499
+  },
+  "ffprobe": true,
+  "frames": 1719,
+  "seconds": 68.76,
+  "rate": 25,
+  "format": "H.264 / YUV420P / BT.709 limited",
+  "width": 1080,
+  "height": 1440,
+  "chapters": 19,
+  "sampled_psnr": 95,
+  "min_psnr_dB": 36.311,
+  "min_psnr_frame": 459,
+  "decode_frames": 1719,
+  "uniform": 0,
+  "duplicate_thumbnails": 0,
+  "audio_peak": 0.70061,
+  "decoded_audio_rms_dBFS": [
+    -24.528,
+    -24.608
+  ]
+}

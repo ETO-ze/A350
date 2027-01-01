@@ -1,0 +1,19 @@
+{
+  "item": "A11",
+  "mesh": "base",
+  "inputs": 85923,
+  "path": "R350",
+  "setup": "E-2+2-24",
+  "t_s": 41.64,
+  "event": "place_arc",
+  "tetra_index": 14353,
+  "integration_index": 0,
+  "vm_gauss_max_MPa": 6.386565876,
+  "vm995_at_peak_MPa": 1.735188337,
+  "crosscheck_MPa": 8.881784197001252e-16,
+  "points": 79532,
+  "shortlist": 1,
+  "rotated": 1,
+  "fully_evaluated": 1,
+  "peak_bound_MPa": 7.521451848
+}

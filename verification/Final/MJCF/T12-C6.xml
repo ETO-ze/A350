@@ -1,0 +1,48 @@
+<mujoco model="A350 C6 capture nominal">
+  <compiler angle="radian" inertiafromgeom="false" />
+  <option timestep="0.0005" gravity="0 0 -9.806649999999999" integrator="Euler" solver="Newton" cone="elliptic" jacobian="dense" iterations="50" tolerance="1e-10" impratio="20" />
+  <default>
+    <geom solref=".0015 1" solimp=".96 .995 .0001" condim="3" margin="0" />
+  </default>
+  <worldbody>
+    <body name="hook-L" gravcomp="1">
+      <inertial pos="0 0 0" mass="200.0" diaginertia="2 2 2" />
+      <joint type="slide" name="Lx" axis="1 0 0" />
+      <joint type="slide" name="Ly" axis="0 1 0" />
+      <joint type="slide" name="Lz" axis="0 0 1" />
+      <joint type="hinge" name="Lroll" axis="0 0 1" />
+      <geom type="box" name="ledgeL" pos="-0.005900000000000001 0 -0.0015" size="0.0009499999999999998 0.005 0.0015" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="toeL" pos="-0.0092 0 -0.0035" size="0.003249999999999999 0.005 0.0005" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="wallL" pos="-0.01045 0 0.0131" size="0.003 0.005 0.0161" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="rootL" pos="-0.00715 0 -0.0015" size="0.0003000000000000003 0.005 0.0015" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+    </body>
+    <body name="hook-R" gravcomp="1">
+      <inertial pos="0 0 0" mass="200.0" diaginertia="2 2 2" />
+      <joint type="slide" name="Rx" axis="1 0 0" />
+      <joint type="slide" name="Ry" axis="0 1 0" />
+      <joint type="slide" name="Rz" axis="0 0 1" />
+      <joint type="hinge" name="Rroll" axis="0 0 1" />
+      <geom type="box" name="ledgeR" pos="0.005900000000000001 0 -0.0015" size="0.0009499999999999998 0.005 0.0015" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="toeR" pos="0.0092 0 -0.0035" size="0.003249999999999999 0.005 0.0005" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="wallR" pos="0.01045 0 0.0131" size="0.003 0.005 0.0161" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="rootR" pos="0.00715 0 -0.0015" size="0.0003000000000000003 0.005 0.0015" contype="1" conaffinity="2" friction="0.25 0.001 0.0001" />
+    </body>
+    <body name="C6" pos="0 0 0">
+      <inertial pos="1.598805270926015e-06 5.390216951434334e-19 -0.01876365187624465" mass="0.4022851704315904" quat="1.103757102350177e-05 -0.7071067811004019 0.7071067811004023 -1.103757102334476e-05" diaginertia="0.0002552168423457072 0.0002711125081398955 0.0005072875926441263" />
+      <freejoint name="free" />
+      <geom type="box" name="flat" pos="0 0 0.000225" size="0.00625 0.013 0.000225" contype="2" conaffinity="1" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="crown" pos="0 0 0.002725" size="0.0067 0.013 0.002275" contype="2" conaffinity="1" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="stem" pos="0 0 -0.0037" size="0.0043 0.008 0.0037" contype="2" conaffinity="1" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="endN" pos="0 -0.0105 -0.0037" size="0.0067 0.0025 0.0037" contype="2" conaffinity="1" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="endP" pos="0 0.0105 -0.0037" size="0.0067 0.0025 0.0037" contype="2" conaffinity="1" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="PB2L" pos="0 0 -0.0097" size="0.0555 0.013 0.0023" contype="2" conaffinity="1" friction="0.25 0.001 0.0001" />
+      <geom type="box" name="PB1" pos="0 0 -0.0195" size="0.0555 0.054 0.0075" contype="2" conaffinity="5" friction="0.25 0.001 0.0001" />
+      <site name="handle" pos="0 0 0" size=".0004" />
+    </body>
+    <body name="seat" gravcomp="1">
+      <inertial pos="0 0 0" mass="500" diaginertia="40 40 40" />
+      <joint name="seat_z" type="slide" axis="0 0 1" />
+      <geom type="box" name="floor" pos="0 0 0.003" size="0.75 0.75 0.01" contype="4" conaffinity="2" friction="0.4 0.001 0.0001" />
+    </body>
+  </worldbody>
+</mujoco>

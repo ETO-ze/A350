@@ -1,0 +1,15 @@
+﻿id,file,rows,field,filled_in_template,sha256
+V01,mechanical/Interface/Q26/RFQ/Return.csv,70,答复或名义值,0,eea66981709fea1919700efca3f4ade6db1f0ecbac31b8f72c95de880eb8144e
+M01,mechanical/Interface/Q26/Gauge/Record.csv,153,实测或包络,0,fd3ad37c8bfdefe4506daee62328909275839a53169d0d080fe98719372df0b9
+M02,mechanical/Interface/Q26/Level/Record.csv,34,实测或包络,0,9832b683e1f23fab65039d6e655f10ccda9f588448b0493be75f16ffc5616c4d
+M03,assembly/Drive/Jig45/Blank.csv,37,meas_gap,0,2f43523f2065c056dd2def2ed5f77e81a0c5d442ce77dfb7a0c96b311fb02e88
+M04,assembly/Drive/Screws/Record.csv,519,实际夹持_mm,0,16f711f97ab2a7b0ff8dd6c4de9cecd8307c7ac87466fc889d3aeb74bf736f1e
+M05,assembly/Drive/Stages/Record.csv,114,实测与单据,0,80e2dd40587cf99bb2706dd977596bcf9777fb132af5f71ea5599200084aaeac
+M06,support/PanelRecord.csv,16,受控紧固,0,a81f3f9ed5c50dc0d0e9d62d8cb8cde0a3f7d44616dfb77712c13a66886be928
+E01,hardware/IO12/Wiring/Meter-blank.csv,126,Measured,0,279fc46eeae4eff9ac8d80e0556d46169394104e70a8a982de45178a855752b0
+E02,mechanical/Interface/Q26/Build/CutRecord.csv,140,实物料号,0,f8f2518a6dfff6b42011cec1a6aae67dbedfc2f97b62372855ca22875d8b397d
+E03,wiring/Wrist/TrunkRecord.csv,27,实测最大外径_mm,0,50081508104f683ceeee51baff37e7a950367a757262297fa84f890984f2203e
+P01,mechanical/C6/Record.csv,18,实测,0,2fe30cd95283ee571f93108ca0dea7e74f81d97323f1b1884f12b6a64f96fdb0
+P02,mechanical/Grip/Record.csv,13,实测或记录,0,c91ea0d621618e1fecbcd91f8a372c59fc75160214eada8c50dbe50658f825a7
+C01,vision/Holdout.template.csv,12,x_mm,0,cc559a08a1a794aab62d04f243efb0973c2fc158e0cdf98e3a24830bd171b2cd
+C02,wiring/Light/Record.csv,10,实测,0,321953dffb8aed29256a13a686e28053d946404bd956fde979b8ff01e52f3eda

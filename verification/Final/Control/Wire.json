@@ -1,0 +1,43 @@
+{
+  "trials": 21,
+  "events": 876,
+  "batches": 200,
+  "total_requests": 23676,
+  "test_image_sha256": "1568f649a72afad95c42ea64046f1754d58f16070972ca07cfa4fa636887d78e",
+  "compiler": "14.3.1",
+  "emulator": "2.1.4",
+  "test_tag": 830095727,
+  "first_to_third_instructions": [
+    246,
+    246
+  ],
+  "witness": {
+    "case": "slot_50",
+    "early": "no",
+    "enabled": 1,
+    "off_latency_override_us": "",
+    "reply_latency_us": "50,50,50,50,50",
+    "off_reply": 1,
+    "nominal_spacing_us": 0,
+    "mode": "TRIPPED",
+    "cause": "STOP",
+    "target_requests": 1230,
+    "fixture_replies": 1220,
+    "all_slots_min": 139,
+    "all_slots_max": 151,
+    "stop_requested": 30,
+    "stop_delivered": 20,
+    "by_axis": "5,5,0,5,5,0",
+    "active_at_end": "3,6"
+  },
+  "sources": {
+    "firmware/board.c": "9510e9101a6b5e564ff2d11a8fc39ac19c79f0f0787fc66d9e61523c466bbbbe",
+    "firmware/drive.c": "4317f18fd8c074f2c55da90da499ecc49a84f5766657b094fe1d8d19a465a65a",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "firmware/tests/plant.py": "8df3a80193781e0d3f3a2dfea23147ee8321f9f8ff29d3151ec06ba1986bfe3c",
+    "firmware/tests/cortex.py": "59744c02a47d717b31bc756d6d56a6ddbd91a8558f9e795041909de58457f25d",
+    "firmware/build.py": "bc5ffbe0bf7fd09027b092a116b36a10f554cfff17a3fc2db5cdf588662782c9",
+    "hardware/S2/BringUp/board_pins.h": "2665b8083a69933c6685239a5963e7cd5ed69bf1ea527ad9b2aa7a7ab97b864e"
+  },
+  "scope": "Only the nondeploy test image on a Cortex-M4 instruction emulator. Two mock controllers with three pending requests each. All admitted replies are posted before the next tick. Error-free 1 Mbit/s extended CAN, FIFO head, disabled host retransmission, normal responder retry. Fixed 250 us before an enabled STOP unless marked early. Times relative to the end of each triggering request, not measured. Arbitration cutoff includes equality on microsecond grid. Counts are instructions between Tx requests, not CPU cycles, response time, bus contention measurements, motor braking or proof of a physical hazard."
+}

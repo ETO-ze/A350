@@ -1,0 +1,153 @@
+{
+  "model": "Offline 1 Mbit/s CAN arbitration. Actual C controllers and virtual motor response types. No bus, probe, live device or automatic deployment.",
+  "sample_point_pct": 75,
+  "scenarios": 648,
+  "frame_slots_us": [
+    131,
+    146,
+    160
+  ],
+  "delays_us": [
+    0,
+    2,
+    5,
+    25,
+    50,
+    100,
+    130,
+    140,
+    155,
+    170,
+    250,
+    500,
+    1000,
+    2000,
+    2357,
+    2500,
+    5000,
+    10000
+  ],
+  "period_us": 10000,
+  "buses": 2,
+  "healthy_single_bus_frame_budget_pct": 9.6,
+  "legs": {
+    "C01": {
+      "main_mm": 3015,
+      "stubs_mm": [
+        170,
+        195
+      ]
+    },
+    "C02": {
+      "main_mm": 3505,
+      "stubs_mm": [
+        195,
+        210
+      ]
+    }
+  },
+  "reference_stop": {
+    "phase": "button",
+    "schedule": "queued_DAR",
+    "frame_slot_us": 146,
+    "reply_after_EOF_us": 50,
+    "off_node_reply": 1,
+    "first_lost_TX": "3,6",
+    "first_acks_in_tick": 4,
+    "last_response_us": 581,
+    "controller": "TRIPPED",
+    "code": "STOP",
+    "trip_ticks": 1,
+    "issued_stop_requests": 30,
+    "transmitted_stop_requests": 20,
+    "arrived_per_motor": "5,5,0,5,5,0",
+    "virtual_still_on": "3,6",
+    "bus1_window": "Q1 Q2 R1 R2",
+    "bus2_window": "Q4 Q5 R4 R5"
+  },
+  "stagger_counterexample": {
+    "phase": "button",
+    "schedule": "stagger_model",
+    "frame_slot_us": 146,
+    "reply_after_EOF_us": 2357,
+    "off_node_reply": 1,
+    "first_lost_TX": "2,5",
+    "first_acks_in_tick": 4,
+    "last_response_us": 7643,
+    "controller": "TRIPPED",
+    "code": "STOP",
+    "trip_ticks": 1,
+    "issued_stop_requests": 30,
+    "transmitted_stop_requests": 20,
+    "arrived_per_motor": "5,0,5,5,0,5",
+    "virtual_still_on": "2,5",
+    "bus1_window": "Q1 R1 Q3 R3",
+    "bus2_window": "Q4 R4 Q6 R6"
+  },
+  "stop_sensitivity": [
+    {
+      "schedule": "queued_DAR",
+      "off_node_reply": 1,
+      "timings": 54,
+      "trip_on_position_feedback": 27,
+      "stops_short_of_30": 24,
+      "at_least_one_motor_still_on": 24
+    },
+    {
+      "schedule": "queued_DAR",
+      "off_node_reply": 0,
+      "timings": 54,
+      "trip_on_position_feedback": 27,
+      "stops_short_of_30": 24,
+      "at_least_one_motor_still_on": 0
+    },
+    {
+      "schedule": "retry_model",
+      "off_node_reply": 1,
+      "timings": 54,
+      "trip_on_position_feedback": 3,
+      "stops_short_of_30": 0,
+      "at_least_one_motor_still_on": 0
+    },
+    {
+      "schedule": "retry_model",
+      "off_node_reply": 0,
+      "timings": 54,
+      "trip_on_position_feedback": 3,
+      "stops_short_of_30": 0,
+      "at_least_one_motor_still_on": 0
+    },
+    {
+      "schedule": "stagger_model",
+      "off_node_reply": 1,
+      "timings": 54,
+      "trip_on_position_feedback": 7,
+      "stops_short_of_30": 1,
+      "at_least_one_motor_still_on": 1
+    },
+    {
+      "schedule": "stagger_model",
+      "off_node_reply": 0,
+      "timings": 54,
+      "trip_on_position_feedback": 7,
+      "stops_short_of_30": 1,
+      "at_least_one_motor_still_on": 0
+    }
+  ],
+  "queued_stop_scenarios": 108,
+  "queued_with_unreached_motor": 24,
+  "cautions": [
+    "One-shot host (DAR) cancellation is conditional on arbitration timing. All three frames assumed queued before the second slot. Variable device latencies, interrupts, timeouts, retries, errors, CAN peripheral errata, physical isolation and CPU behaviour require measurements.",
+    "Uniform frame durations bracket the protocol. No bit stream or CRC simulation. Device responders retry on arbitration loss. If a response completes after the sampled period it is omitted from next-window feedback. No carryover model for late responses.",
+    "Virtual motors stay on until an explicit STOP. No driver watchdog, damping or physical stop-distance model. Unreached STOP means no STOP reached that virtual drive under the given assumptions.",
+    "Staggered and retry cases are hypothetical timing comparisons, not firmware changes. Test counts are not failure rates. A timed-out software message is not an independent protection circuit."
+  ],
+  "sources": {
+    "firmware/board.c": "9510e9101a6b5e564ff2d11a8fc39ac19c79f0f0787fc66d9e61523c466bbbbe",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "firmware/drive.c": "4317f18fd8c074f2c55da90da499ecc49a84f5766657b094fe1d8d19a465a65a",
+    "firmware/tests/plant.py": "8df3a80193781e0d3f3a2dfea23147ee8321f9f8ff29d3151ec06ba1986bfe3c",
+    "firmware/tests/bridge.c": "ff67ae852081019b62fe6b5873d53725663188e20ccadde0344acb14f9b1028e",
+    "mechanical/Interface/Q26/Build/Cut.csv": "6b0553cde4ebfe7141199259e318dbf8369a850ce232b48ff9707337ecd63bb2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "cases": 192,
+  "radii_mm": [
+    8,
+    8
+  ],
+  "centres_x_mm": [
+    -15,
+    15
+  ],
+  "sheet_mm": [
+    64,
+    52,
+    1.6
+  ],
+  "white_sticker_mm": [
+    16,
+    16
+  ],
+  "sticker_xy_mm": [
+    0,
+    15
+  ],
+  "minimum_sheet_mm": 7.480443873,
+  "minimum_sticker_mm": 0.893833036,
+  "lowest_mm": -0.286448745,
+  "highest_mm": -0.131869889,
+  "maximum_centre_gap_mm": 0.098959855,
+  "method": "Values above are for the unreferenced fine model at the four unloaded T2 pickup occurrences, using extra planar scatter and zero additional encoder bias. T2 cups bounded by projected 8 mm radius circles. The entire ID12 16 mm white backing is avoided. XY shift and yaw bounded by Euclidean displacement. Additional angular offsets use only signed joint corners.",
+  "limits": "Nominal CAD envelope, ideal flat sheet with centred sticker, no tolerance in sticker location or thickness. Z below 0 is free approach into the plane without reaction. No inference about seal, suction, height settings, rubber stiffness or actual compression.",
+  "sources": {
+    "engineering/targets.py": "623abd78d844ac15194c7b32072c818365d46e78f9c37009c9b2aa0090b357a8",
+    "a350/spec.py": "002a36ba38b0fd2dd553bbc3748a3cb682dbcbd6c0a705ab876344d99e85a0c9",
+    "a350/seating.py": "41801656dc08fbfddd342df4dedbc8c0a786862afe36bed9f167694937e1a204",
+    "verification/Final/Inputs/Bodies.json": "e425e9880419ceb97623dcb35107034b5af75fb4007bfb5e4223af453c57d040"
+  }
+}

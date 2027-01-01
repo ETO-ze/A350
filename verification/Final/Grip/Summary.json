@@ -1,0 +1,82 @@
+{
+  "cases": 91,
+  "expected_retention": 80,
+  "retention_fail": 0,
+  "steps": 3834040,
+  "negative_control": 2,
+  "negative_not_delivered": 2,
+  "max_nominal_one_hook_N": 2.167954322,
+  "max_screen_one_hook_N": 3.032606314,
+  "min_fraction": 1.0,
+  "max_drift_mm": 0.000426473,
+  "max_yaw_drift_deg": 0.000145093,
+  "max_penetration_mm": 0.003048196,
+  "min_ideal_nest_margin_mm": 0.569105,
+  "convergence_max_N": 0.001501153,
+  "world_vs_comoving_mm": 0.0,
+  "friction_screen": [
+    {
+      "mu": 0.01,
+      "held": false,
+      "drift_mm": 3.071474717
+    },
+    {
+      "mu": 0.02,
+      "held": false,
+      "drift_mm": 3.06973559
+    },
+    {
+      "mu": 0.025,
+      "held": false,
+      "drift_mm": 2.207130929
+    },
+    {
+      "mu": 0.03,
+      "held": false,
+      "drift_mm": 1.162239728
+    },
+    {
+      "mu": 0.035,
+      "held": false,
+      "drift_mm": 0.275400749
+    },
+    {
+      "mu": 0.04,
+      "held": true,
+      "drift_mm": 0.00012703
+    },
+    {
+      "mu": 0.05,
+      "held": true,
+      "drift_mm": 0.000126038
+    },
+    {
+      "mu": 0.075,
+      "held": true,
+      "drift_mm": 0.000126038
+    },
+    {
+      "mu": 0.1,
+      "held": true,
+      "drift_mm": 0.000126038
+    }
+  ],
+  "nominal_mu": 0.25,
+  "offset_trial_mu": 0.1,
+  "dimensions_mm": {
+    "inner": 4.95,
+    "outer": 13.45,
+    "wall": 7.45,
+    "bearing_half_width": 5.0,
+    "crown": 6.7,
+    "flat": 6.25,
+    "stem": 4.3,
+    "web": 8.0,
+    "bridge": -7.4,
+    "lift_plane": 40.0,
+    "floor": -27.0
+  },
+  "method": "Two prescribed T12 ledges and a free 6-DOF C6 on an ideal horizontal plane. Tilt, slip and release solved by contact. Translation only for the noninertial frame, inertia at the COM. Fixed-world cross-check.",
+  "criterion": "Both ledges above 0.01 N every airborne substep above 2 mm, no stem or wall contact, drift, vertical gap and yaw drift below 0.1 mm/mm/deg, release back on plane and positive final rounded-rectangle allowance.",
+  "exclusion": "No latch or jaw compliance, surface/wear calibration, manufacturing scatter, floor pocket contact, lead motion, impact strength or live test. Loss branches describe rejection only. The post-slip trajectory cannot predict a fall."
+}

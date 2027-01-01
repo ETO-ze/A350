@@ -1,0 +1,15 @@
+﻿board,check,code,level,count,handling
+YT1,erc,E001,error,3,"Check NC.csv, IPC N/C and schematic attrs by designator."
+YT1,drc,D007,warn,1,Unassigned pads. See NC.csv.
+FIO,erc,E001,error,1,"Check NC.csv, IPC N/C and schematic attrs by designator."
+FIO,drc,D004,error,2,Net connectivity re-extracted after adding pours and plated walls in Copper.json.
+FIO,drc,D007,warn,1,Unassigned pads. See NC.csv.
+FIO,drc,D009,error,21,Generic 12 mil drill. 0.30 mm via in CAM.
+S2,erc,E001,error,9,"Check NC.csv, IPC N/C and schematic attrs by designator."
+S2,drc,D001,error,707,Generic 10 mil spacing. See layer to layer copper minima in Layers.csv.
+S2,drc,D002,error,1204,Generic 8 mil width. See trace apertures in Layers.csv.
+S2,drc,D004,error,4,Net connectivity re-extracted after adding pours and plated walls in Copper.json.
+S2,drc,D007,warn,1,Unassigned pads. See NC.csv.
+S2,drc,D009,error,592,Generic 12 mil drill. 0.30 mm via in CAM.
+S2,drc,D010,warn,4,J6 slots. See Slots.csv for capsule vs circular drill.
+S2,drc,D013,error,26,Opposite-side projection. See Projections.csv. Verify actual package envelopes separately.

@@ -56,3 +56,39 @@ hardware/YT1/Fabrication/*.ipc -diff
 mechanical/Interface/Q26/**/*.json text eol=lf
 mechanical/Interface/Q26/**/*.dxf whitespace=cr-at-eol
 mechanical/Interface/Q26/00-Start.txt text eol=lf
+
+# Preserve the verification snapshot when core.autocrlf is enabled.
+verification/Final/** -text !eol
+verification/Final/Inputs/*.npz binary
+assembly/Drive/Screws/Queries.json text eol=lf
+engineering/final_native.js text eol=lf
+firmware/Site.blank.json text eol=lf
+firmware/bin/A350-ReadOnly.json text eol=lf
+firmware/bin/A350-Trace.json text eol=lf
+firmware/g474.ld text eol=lf
+hardware/MT4/Test/Verification.json -text
+mechanical/B99/CameraEmu.json text eol=lf
+mechanical/B99/HostLoop.json text eol=lf
+mechanical/Beam/Examples/Results.json text eol=lf
+mechanical/C6/Patch.json text eol=lf
+mechanical/C6/Vision.json text eol=lf
+mechanical/Datum/Verification.json -text
+mechanical/Grip/ScaleTests.json text eol=lf
+mechanical/Interface/ReturnTests.json text eol=lf
+verification/CameraEmu.json text eol=lf
+verification/Controller.json text eol=lf
+verification/Cortex.json text eol=lf
+verification/HostLoop.json text eol=lf
+verification/Q1Host.json text eol=lf
+verification/Seat.json text eol=lf
+verification/SiteImages.json text eol=lf
+verification/Trace/Verification.json text eol=lf
+verification/Utilities.json text eol=lf
+verification/Vision.json text eol=lf
+vision/C6/Synthetic.json text eol=lf
+vision/example/Synthetic.json text eol=lf
+wiring/Wrist/Domain.json text eol=lf
+# These two sealed JSON sources use CRLF. The caption track ends on an empty cue separator.
+mechanical/Interface/Q26/Fit/Gravity.json -text !eol whitespace=cr-at-eol
+procurement/Q26/Workbook.json -text !eol whitespace=cr-at-eol
+simulation/A350-Lab.zh.srt whitespace=-blank-at-eof

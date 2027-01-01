@@ -1,0 +1,23 @@
+﻿tool,case,residual_deg,events,max_side_mm,max_tilt_deg,max_yaw_deg,min_R70_mm,min_D04_margin_mm,flagged,issues
+T1,nominal_rigid,0.0,6,0.0,1e-06,1e-06,0.499998,0.199998,0,
+T1,unreferenced,0.0,6,0.46082,0.207464,0.003363,0.041727,0.205394,6,POSE
+T1,unreferenced,0.005,6,0.502352,0.213807,0.0154,-0.00594,0.159363,6,POSE PRE.outer_reference_R70
+T1,unreferenced,0.01,6,0.543882,0.221086,0.027437,-0.054749,0.112422,6,POSE PRE.outer_reference_R70
+T1,unreferenced,0.02,6,0.626932,0.238096,0.05151,-0.155355,0.016153,6,POSE PRE.outer_reference_R70
+T1,unreferenced,0.05,6,0.876018,0.303252,0.123727,-0.474374,-0.286486,6,D04 POSE PRE PRE.centre PRE.disk_R25 PRE.outer_reference_R70
+T1,ideal_local_reference,0.0,6,0.0,1e-06,1e-06,0.499998,0.199998,0,
+T1,ideal_local_reference,0.005,6,0.041535,0.015687,0.011982,0.440928,0.145028,0,
+T1,ideal_local_reference,0.01,6,0.083073,0.031374,0.023965,0.38186,0.090046,0,
+T1,ideal_local_reference,0.02,6,0.166156,0.062748,0.047935,0.26373,-0.019952,6,D04
+T1,ideal_local_reference,0.05,6,0.415472,0.156871,0.11988,-0.090603,-0.350223,6,D04 POSE PRE.outer_reference_R70
+T2,nominal_rigid,0.0,4,0.0,1e-06,1e-06,0.499998,0.199998,0,
+T2,unreferenced,0.0,4,0.355382,0.165197,0.003971,0.111243,0.228186,4,POSE
+T2,unreferenced,0.005,4,0.396916,0.17204,0.015989,0.062966,0.18168,4,POSE
+T2,unreferenced,0.01,4,0.438454,0.179996,0.028009,0.013333,0.134094,4,POSE
+T2,unreferenced,0.02,4,0.521538,0.198694,0.052053,-0.089331,0.036213,4,POSE PRE.outer_reference_R70
+T2,unreferenced,0.05,4,0.770853,0.26936,0.12422,-0.415068,-0.27169,4,D04 POSE PRE PRE.centre PRE.disk_R25 PRE.outer_reference_R70
+T2,ideal_local_reference,0.0,4,0.0,1e-06,1e-06,0.499998,0.199998,0,
+T2,ideal_local_reference,0.005,4,0.041535,0.015687,0.011982,0.440928,0.145028,0,
+T2,ideal_local_reference,0.01,4,0.083073,0.031374,0.023965,0.38186,0.090046,0,
+T2,ideal_local_reference,0.02,4,0.166156,0.062748,0.047935,0.26373,-0.019952,4,D04
+T2,ideal_local_reference,0.05,4,0.415472,0.156871,0.11988,-0.090603,-0.350223,4,D04 POSE PRE.outer_reference_R70

@@ -1,0 +1,23 @@
+{
+  "series_combinations": 64,
+  "series_false_ready": 33,
+  "useful_detected": 16,
+  "replacing_series_by_software_AND_changes": 0,
+  "additional_lip_sensor_is_conditional": true,
+  "pressure_true_object_absent_counterexample": true,
+  "spare_pin_trials": 6,
+  "current_firmware_rejected": 6,
+  "visual_lid_trials": 18,
+  "accepted_unseen_load_cases": [
+    "NoContent",
+    "InWeight1",
+    "InWeight3",
+    "OutWeight1",
+    "OutWeight3"
+  ],
+  "park_casts": 2916,
+  "scope": "Enumerated binary counterexamples only. The cases overlap and counts are not probabilities. No actual sensors, object detection, pressure network or signal propagation. Local sensing can also miss covered or obstructed ports. Test independent object presence and retention.",
+  "sources": {
+    "mechanical/C6/Vision.json": "1f51050bfdf92d7d542b0bc582a6da6e15b3e61d2bfb1e61b71b172d376d5556"
+  }
+}

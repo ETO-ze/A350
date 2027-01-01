@@ -1,0 +1,25 @@
+--- a/a350/recipe.py
++++ b/a350/recipe.py
+@@ -15,6 +15,10 @@
+     radius=750-(abs(yaw)*(873,721)[i]+999)//1000
+     if abs(yaw)>800 or x*x+y*y>radius*radius:
+         raise ValueError(f"T{i+1} rotated piece outside pocket allowance")
++    # C6 and P1 use the same W12 pocket. Check integer command coordinates
++    # after rounding, including the project observation allowance.
++    if i==1 and abs(y)*1000+507*abs(yaw)>728000:
++        raise ValueError("pocket clearance input W12 quantized Y")
+     if a*a+b*b>400**2:raise ValueError(f"T{i+1} taught drop outside fixture")
+ @dataclass(frozen=True,slots=True)
+ class Recipe:
+--- a/firmware/control.c
++++ b/firmware/control.c
+@@ -44,6 +44,9 @@
+            small-angle bound. Radius 50 / 41.24 mm. Round upward in microns. */
+         int32_t radius=750-((r<0?-r:r)*(i?721:873)+999)/1000;
+         if(x*x+y*y>radius*radius||a*a+b*b>400*400)return false;
++        /* W12, T2 only. 728 um at zero yaw with 0.16 mm and
++           0.22 degree observation allowances. Conservative slope. */
++        if(i==1 && (y<0?-y:y)*1000 + (r<0?-r:r)*507 > 728000)return false;
+         if(!(mask&(1u<<i))&&(x||y||r||a||b))return false;
+     }
+     return true;

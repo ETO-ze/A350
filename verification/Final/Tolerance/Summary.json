@@ -1,0 +1,112 @@
+{
+  "placements": 9,
+  "scenarios": 18,
+  "samples": 9432,
+  "main_sweep_deg": [
+    0.0,
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "secondary_allowance": [
+    0.36,
+    0.4
+  ],
+  "centered": "Load fully recentres on the tool. Apply residual joint zero deviation at drop only.",
+  "fixed_from_pick": "Same joint zero errors at pickup and delivery. Load starts at nominal pick and stays rigid relative to the biased TCP from capture onward.",
+  "datum_mm": {
+    "T1": -27.0,
+    "T2": -1.6
+  },
+  "models": [
+    {
+      "tool": "T1",
+      "nest": "WB1",
+      "min_input_mm": 0.400288,
+      "realizable_input_at_min": [
+        0.0,
+        0.75,
+        0.0
+      ],
+      "pickup_yaw_levels_nonpositive": 0,
+      "levels": 801,
+      "drop_min_command_envelope_mm": 0.395597,
+      "drop_centered_mm": 0.795597
+    },
+    {
+      "tool": "T2",
+      "nest": "W12",
+      "min_input_mm": -0.021182,
+      "realizable_input_at_min": [
+        0.0,
+        0.75,
+        0.0
+      ],
+      "pickup_yaw_levels_nonpositive": 97,
+      "levels": 801,
+      "drop_min_command_envelope_mm": 0.038104,
+      "drop_centered_mm": 0.438104
+    }
+  ],
+  "minimum_at_no_extra_mm": 0.118103945,
+  "corrected": [
+    {
+      "path": "corrected",
+      "tool": "T1",
+      "transfer": "centered_on_tool",
+      "pick_tick": 5345,
+      "drop_tick": 7012,
+      "zero_extra_deg_mm": 0.569105786,
+      "at_0p01deg_mm": 0.382153676,
+      "at_0p02deg_mm": 0.195210667,
+      "at_0p05deg_mm": -0.365563097,
+      "sample_corner_zero_crossing_deg": 0.0304432
+    },
+    {
+      "path": "corrected",
+      "tool": "T1",
+      "transfer": "fixed_from_pick",
+      "pick_tick": 5345,
+      "drop_tick": 7012,
+      "zero_extra_deg_mm": 0.569105786,
+      "at_0p01deg_mm": 0.461435324,
+      "at_0p02deg_mm": 0.353730323,
+      "at_0p05deg_mm": 0.030408753,
+      "sample_corner_zero_crossing_deg": 0.0528202
+    },
+    {
+      "path": "corrected",
+      "tool": "T2",
+      "transfer": "centered_on_tool",
+      "pick_tick": 14765,
+      "drop_tick": 16702,
+      "zero_extra_deg_mm": 0.118103945,
+      "at_0p01deg_mm": -0.032784504,
+      "at_0p02deg_mm": -0.183675637,
+      "at_0p05deg_mm": -0.63636467,
+      "sample_corner_zero_crossing_deg": 0.0078278
+    },
+    {
+      "path": "corrected",
+      "tool": "T2",
+      "transfer": "fixed_from_pick",
+      "pick_tick": 14765,
+      "drop_tick": 16702,
+      "zero_extra_deg_mm": 0.118103945,
+      "at_0p01deg_mm": 0.017455912,
+      "at_0p02deg_mm": -0.083140487,
+      "at_0p05deg_mm": -0.384619735,
+      "sample_corner_zero_crossing_deg": 0.011735
+    }
+  ],
+  "limitations": "Extra residual biases selected for sensitivity, not measured. Corner samples only. Bisection estimates a sign change for these corners. The additional planar allowance can overlap actual zero error. Bottom-centre and heading projected into 2D. Out-of-plane corner error separate. No compliant contact or failure probability.",
+  "sources": {
+    "a350/seating.py": "41801656dc08fbfddd342df4dedbc8c0a786862afe36bed9f167694937e1a204",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "engineering/seat_test.py": "ac13921e4c08783e0348ddcac911d1c26a622720904575608c7c8166f8c1c6d1"
+  }
+}

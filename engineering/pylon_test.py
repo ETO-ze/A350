@@ -23,8 +23,11 @@ def test(label):
             assert eq
             try:report=inspect(data,imgs,after=3 if name.endswith("Output")else 0)
             except ValueError as e:
-                assert req=='reject'and 'board presence'in str(e),e
-            else:assert report["status"]==req
+                station='drop' if name.endswith('Output') else 'pick'
+                expected=f'{label} {station}: presence or texture mismatch ['
+                assert req=='reject' and str(e).startswith(expected),e
+            else:
+                assert req!='reject' and report["status"]==req,(name,req,report["status"])
             results["cases"].append(dict(sample=name,frames=len(imgs),pixel_match=eq,result=req))
             print(name,req,flush=True)
         results["camera"]=cam.meta()

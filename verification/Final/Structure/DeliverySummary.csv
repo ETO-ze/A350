@@ -1,0 +1,9 @@
+﻿mesh,assumption,cases,nonpositive_without_extra,nonpositive_with_extra,worst_path,tool,min_screen_mm
+base,rigid,10,0,0,corrected,T2,0.118104
+base,centered_on_tool,10,0,10,corrected,T1,-0.457897
+base,fixed_from_pick,10,0,7,corrected,T1,-0.22994
+base,empty_site_reference,10,0,0,corrected,T2,0.13234
+fine,rigid,10,0,0,corrected,T2,0.118104
+fine,centered_on_tool,10,0,10,corrected,T1,-0.465724
+fine,fixed_from_pick,10,0,7,corrected,T1,-0.235868
+fine,empty_site_reference,10,0,0,corrected,T2,0.132451

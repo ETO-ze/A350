@@ -1,0 +1,18 @@
+{
+  "samples": 85923,
+  "plate_states": 515538,
+  "traction_components": 6186456,
+  "largest_differences": {
+    "force_N": 4.263256414560601e-14,
+    "moment_Nmm": 1.2732925824820995e-11,
+    "displacement_mm": 3.1423175173017626e-10,
+    "rotation": 1.1102230246251565e-15,
+    "lever_mm": 5.115907697472721e-13
+  },
+  "scope": "Independent direct force and Euler moment sums using the same rigid masses, supplied trajectories and offsets. Reciprocal virtual work on the original six fine flexibility matrices. Checks sign, reference, units and transforms. Cannot check actual compliance, mass grouping or constraints.",
+  "sources": {
+    "verification/Final/Inputs/Partitions.json": "619147dd4f83e3119101d8cbef9ca35d5381390b97ca6e8f08b9b553721f5d83",
+    "verification/Final/Structure/Systems.csv": "13e6d068a97301d73473247022f092d2b34486ceb1bcd9cddbe3911557b76dc4",
+    "verification/Final/Grip/SolidCapture.csv": "ee7efe430ea7dba47b3ba509b514680fcb43defc2ef204ec3ceaf77589a3f783"
+  }
+}

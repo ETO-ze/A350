@@ -1,0 +1,40 @@
+{
+  "editions": {
+    "Drive": {
+      "parts": 169,
+      "units": 330,
+      "rows": 864
+    },
+    "S48": {
+      "parts": 177,
+      "units": 350,
+      "rows": 922
+    },
+    "Tools": {
+      "parts": 6,
+      "units": 8,
+      "rows": 19
+    }
+  },
+  "unique": 187,
+  "step": 186,
+  "holes": 989,
+  "features": 1177,
+  "results": {
+    "CYL": 1166,
+    "OPEN_PROFILE": 9,
+    "DXF_XY": 2
+  },
+  "physical_parts_to_review": [],
+  "bores_to_review": [],
+  "nominal_tolerance_mm": 0.001,
+  "sources": {
+    "fabrication/Q26/Drive/Parts.csv": "028ebf2d1ae8234e471e927a8aaeced6a84ac36cd418b37ed810c36baa43882d",
+    "fabrication/Q26/Drive/Holes.csv": "1f684f0ed6395f7a3764ea34f04200c9b76f612427517f6c808193a2eb61b33c",
+    "fabrication/Q26/S48/Parts.csv": "35281111964ae70a0f0f710647efeb38d647adb61c005af21c5cf3a3ca991b98",
+    "fabrication/Q26/S48/Holes.csv": "05a2745c7a4dc7b82554e103b3fb43bdd17868afbba43e9efa03a145602ef2dd",
+    "fabrication/Q26/Tools/Parts.csv": "7a1e0299a0241b5b9b55810f7ca5a4872e647cfa6c11cf689236d385d5437697",
+    "fabrication/Q26/Tools/Holes.csv": "d57892a4fc86b33dbe9ded34dce23fe35303ef3e610ae08c463becc8ee6ab356"
+  },
+  "scope": "Shared geometry checked once. Planar shim thickness selected at fit-up. UV cylinder extent and selective residual solid tests only. Thread profile, stack-up, burr, gauge, side access and incoming inspection remain separate."
+}

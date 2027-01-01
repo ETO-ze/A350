@@ -1,0 +1,37 @@
+{
+  "stages": 208,
+  "totals": {
+    "ticks": 61032,
+    "nominal_errors": 0,
+    "matrix": 249987072,
+    "admitted": 84009,
+    "rejected": 249903063,
+    "advances": 248,
+    "lock_violation": 0,
+    "proof_violation": 0,
+    "permit_violation": 0,
+    "fault_do": 0,
+    "flags": 427224,
+    "flag_violation": 0,
+    "wrong_reason": 0,
+    "unknown": 0
+  },
+  "trips": {
+    "AIR": 62496768,
+    "PERMIT": 124993536,
+    "INPUT": 49256373,
+    "STAND": 13156386
+  },
+  "methods": "Every pre-step EXECUTE state of four nominal virtual jobs is copied for every combination of eight FIO and four DI bits. Separately test all seven non-normal combinations of echo, power and stop flags on the nominal inputs. C tick() compiled with real functional sources and virtual configuration. A changed sample is discarded after one controller tick. The original job always sees nominal feedback.",
+  "scope": "All BOOT, CONFIGURE and HOLD samples excluded from this matrix. Acceptance includes waits, phase-dependent transitions and redundant bits. One tick admission is not a diagnosis of physical safety or fault coverage over time. Relays, asynchronous sampling, undetectable aliasing, cable defects and mechanical outcomes are outside this model.",
+  "sources": {
+    "engineering/final_probe.c": "859d63a2af640b809666dae2fb5858f46763e75b0b9d916a48ed39d1fc3fdeab",
+    "firmware/control.c": "6d13998f38ae3c27fafc74223501b8c98c4b8f07adc839f3a78269a44aa03663",
+    "firmware/a350.h": "403954e39af89bf5dd5f6337c9294893c4eafe4dd391058e8f71169bdabf34e5",
+    "firmware/robot.c": "a05a8da8c51e788eafa1ae59bbafa8ef3336a8013765a2d1af1b8a695320e734",
+    "firmware/drive.c": "4317f18fd8c074f2c55da90da499ecc49a84f5766657b094fe1d8d19a465a65a",
+    "firmware/Recipe.csv": "ad3617bdb3a921f04eba3db04efb13bef9875212c7829af8e65442d6658360f1",
+    "firmware/tests/bridge.c": "ff67ae852081019b62fe6b5873d53725663188e20ccadde0344acb14f9b1028e",
+    "firmware/tests/q26.py": "c1a9361671f7c29a867623de177015abacd80f54a621a9ba0574974f5e659a50"
+  }
+}

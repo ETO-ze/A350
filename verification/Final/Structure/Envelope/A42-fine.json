@@ -1,0 +1,19 @@
+{
+  "item": "A42",
+  "mesh": "fine",
+  "inputs": 85923,
+  "path": "studio",
+  "setup": "6x50g",
+  "t_s": 4.16,
+  "event": "inspect",
+  "tetra_index": 29426,
+  "integration_index": 0,
+  "vm_gauss_max_MPa": 19.360021382,
+  "vm995_at_peak_MPa": 2.952679702,
+  "crosscheck_MPa": 3.552713678800501e-15,
+  "points": 150616,
+  "shortlist": 15,
+  "rotated": 14,
+  "fully_evaluated": 14,
+  "peak_bound_MPa": 31.219372784
+}

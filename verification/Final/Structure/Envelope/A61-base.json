@@ -1,0 +1,19 @@
+{
+  "item": "A61",
+  "mesh": "base",
+  "inputs": 85923,
+  "path": "studio",
+  "setup": "6x50g",
+  "t_s": 37.42,
+  "event": "place_arc",
+  "tetra_index": 1148,
+  "integration_index": 2,
+  "vm_gauss_max_MPa": 0.993764143,
+  "vm995_at_peak_MPa": 0.229456601,
+  "crosscheck_MPa": 2.220446049250313e-16,
+  "points": 61780,
+  "shortlist": 18,
+  "rotated": 7,
+  "fully_evaluated": 7,
+  "peak_bound_MPa": 1.187942786
+}

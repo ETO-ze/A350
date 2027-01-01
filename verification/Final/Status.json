@@ -1,0 +1,50 @@
+{
+  "revision": "C6 / Q26.1",
+  "offline_checks": {
+    "discrete_poses": 78702,
+    "torque_rows": 1272,
+    "iterations": 2151520,
+    "contact_cases": 91,
+    "can_scenarios": 648,
+    "CAD_records": 187,
+    "feature_checks": 1177,
+    "regenerative_cases": 48,
+    "legacy_commands": 82,
+    "fresh_outputs_equal": 143,
+    "base_checks": 85923,
+    "continuous_transfers": 52,
+    "landing_rechecks": 20,
+    "kit_files": 26,
+    "arm_trials": 21,
+    "arm_requests": 23676,
+    "closure_trials": 150,
+    "closure_steps": 706800,
+    "solid_capture_cases": 336,
+    "direct_checks": 85923,
+    "cold_trials": 303,
+    "single_sample_inputs": 249987072,
+    "dock_groups": 220,
+    "fk_checks": 54276,
+    "isolated_outputs_equal": 152
+  },
+  "physical": {
+    "disposition": "HOLD",
+    "physical_acceptance": false,
+    "production_changes_deployed": false,
+    "firmware_flash": false,
+    "source_templates": 14,
+    "monitored_template_rows": 1289,
+    "topics": 21,
+    "reasons": [
+      "CAN arbitration can prevent delivery of repeated stop requests in the model.",
+      "One aggregate vacuum bit can miss independent seal loss. Part presence unproved.",
+      "Estimated compliance can exhaust planar seating margins. Per-station metrology is absent.",
+      "Unreferenced Drive plate model exceeds the project lateral allowance at both tool stations.",
+      "T12 and PB3 STEP bodies intersect at closure if the modeled free offset is imposed on the stationary carrier.",
+      "A tilted PB1 can bridge the WB1 floor and lip even with a positive nominal planar margin.",
+      "Integer rounding can exceed the W12 allowance. Guard exercised in isolation only.",
+      "Physical support, independent protection, grip, heat, power transients, supplier interfaces and endurance remain open."
+    ]
+  },
+  "negative_checks": 11
+}

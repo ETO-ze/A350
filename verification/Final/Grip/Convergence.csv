@@ -1,0 +1,10 @@
+﻿path,change,h_ms,delta_one_peak_N,delta_drift_mm,delta_vertical_error_mm,delta_rest_z_mm,delta_yaw_drift_deg,delta_peak_penetration_mm
+T1,fixed-world,0.5,1e-09,0.0,0.0,0.0,0.0,0.0
+T1,refine,0.25,0.000728643,0.0,0.0,0.0,0.0,0.001573488
+pair,fixed-world,0.5,1e-09,0.0,0.0,0.0,0.0,0.0
+corrected,fixed-world,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+studio,fixed-world,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+R350,fixed-world,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+R350,refine,0.25,8.3604e-05,2e-09,0.0,0.0,0.0,0.001573488
+R350,refine,0.125,0.000125387,3e-09,0.0,0.0,0.0,0.002283916
+R350,lower-kinematic-mass,0.5,0.001501153,0.000300435,7.0872e-05,0.0,1.1e-08,0.0

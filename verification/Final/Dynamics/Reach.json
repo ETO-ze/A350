@@ -1,0 +1,31 @@
+{
+  "radius_mm": 350.0,
+  "arm_mm": [
+    210.0,
+    200.0
+  ],
+  "shoulder_mm": 194.0,
+  "J3_limit_deg": -23.0,
+  "kinematic_ceiling_at_R350_mm": 391.287626804,
+  "radius_at_wrist438_mm": 319.196503255,
+  "vertical_lattice_trials": 60900,
+  "azimuth_trials": 2520,
+  "azimuth_reachable": 1458,
+  "vertical_lattice_solutions": 52818,
+  "fk_crosschecks": 54276,
+  "max_coord_error_mm": 2.2737367544323206e-13,
+  "max_rotation_entry_error": 9.544881049963415e-16,
+  "actual": {
+    "outer_samples": 628,
+    "azimuth_deg": -36.869897646,
+    "wrist_z_min_mm": 303.0,
+    "wrist_z_max_mm": 326.0
+  },
+  "method": "Production zero-roll IK with fixed world heading and joint limits. At azimuth 0, integer radii 1..350 and heights 265..438, plus 360 azimuths at seven heights. Independent FK on every solution. No tool, power, collisions, stand or cable constraints. Positive results do not grant travel or a usable volume. R350 has one fixture only.",
+  "sources": {
+    "a350/spec.py": "002a36ba38b0fd2dd553bbc3748a3cb682dbcbd6c0a705ab876344d99e85a0c9",
+    "a350/kinematics.py": "4655eb2917171a5f556b1537ab918eb31ec8ff5e1047836de11935d38e1e2f68",
+    "engineering/final_tolerance.py": "4bb152e10dff9029afeb654d87789e3769add21cac8f007e21fc3991b5905457",
+    "verification/Final/Inputs/R350.npz": "c2c998f31f3c7a4f3b59a0d316e1225363a009cefb861b7fdee8a0d7716588d6"
+  }
+}

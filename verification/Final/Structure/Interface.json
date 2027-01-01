@@ -1,0 +1,48 @@
+{
+  "samples": 85923,
+  "max_difference": 2.842170943040401e-14,
+  "bending": {
+    "path": "R350",
+    "load": "E-2+2-24",
+    "extreme": "bending",
+    "time_s": 32.96,
+    "stage": "test_lift",
+    "state": 3,
+    "Fx_N": -0.003373929,
+    "Fy_N": 0.004498572,
+    "Fz_N": -68.250020771,
+    "Mx_Nm": -9.806362063,
+    "My_Nm": -7.352168494,
+    "Mz_Nm": 5.4877e-05,
+    "lateral_N": 0.005623214,
+    "bending_Nm": 12.256390923,
+    "force_line_x_mm": -107.724047709,
+    "force_line_y_mm": 143.682916898
+  },
+  "down_N": 68.820669865,
+  "shear_N": 1.248408292,
+  "yaw_Nm": 0.296998299,
+  "sources": {
+    "mechanical/Interface/Q26/Station/Drive-Index.csv": "9a6dcf0112648f3063514091b29d2cd8e28c3c0aac13ffddcf6e999bda00ace2"
+  },
+  "B01_fastener_xy_mm": [
+    [
+      -74.0,
+      -74.0
+    ],
+    [
+      -74.0,
+      74.0
+    ],
+    [
+      74.0,
+      -74.0
+    ],
+    [
+      74.0,
+      74.0
+    ]
+  ],
+  "method": "World axes. Wrench transmitted by moving rigid bodies only, on the stationary structure about the J1 centre projected to z=0. Referred to B01/W01E datum. Negative Fz is down. X and Y coordinates reproduce the overturning moment without distributing load to fasteners. Rows retain simultaneous force and moment components at each extremum.",
+  "scope": "Drive. No base or frame self weight, harness reactions, other equipment, support preload or flexibility, braking, impacts, contact or operator forces. Excludes S48. Not a floor, stability, motor or bolt qualification."
+}

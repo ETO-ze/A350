@@ -1,0 +1,211 @@
+{
+  "scenario": "Q26 Drive. 300 g net in C6 and 60 g sheet, stage specific. No equipment attached.",
+  "files": {
+    "mechanical/Interface/Q26/Build/Cut.csv": "6b0553cde4ebfe7141199259e318dbf8369a850ce232b48ff9707337ecd63bb2",
+    "verification/BranchPower.csv": "f674a29ca27deca23944a1fdfe5791c314df0d1acdb3af19ca68cbb4a2cb7ba7",
+    "verification/Utilities.json": "9db476050db7da31aae72e37a10f6af0c8e569b9f8223681d271a86176ac116e",
+    "a350/seating.py": "41801656dc08fbfddd342df4dedbc8c0a786862afe36bed9f167694937e1a204"
+  },
+  "sheet_paths": 4,
+  "vacuum_cases": 36,
+  "samples_loaded": 6793,
+  "peak_pad_N": 0.405781077,
+  "max_shear_N": 0.007688924,
+  "cup_D_mm": 16,
+  "horizontal_load_factor": 4.0,
+  "full_area_one_pad_at_45kPa_N": 9.047786842,
+  "required_kPa_full": 8.072758034,
+  "required_kPa_quarter": 32.291032136,
+  "single_pad_nearest_offset_mm": 9.624780502,
+  "geometric_assumptions": "Vertical lift. Circular ideal pressure. No leak, active diameter, peel, shear or line dynamics qualification.",
+  "tubes": [
+    {
+      "branch": "ZP3",
+      "ids": [
+        "AV3A",
+        "AV3F",
+        "AV3B",
+        "AH3",
+        "AT3"
+      ],
+      "length_mm": [
+        75.0,
+        65.0,
+        420.0,
+        4170.0,
+        140.0
+      ],
+      "trunk_and_tool_ml": 21.156663027,
+      "all_cut_tube_ml": 23.905556598
+    },
+    {
+      "branch": "ZP4",
+      "ids": [
+        "AV4A",
+        "AV4F",
+        "AV4B",
+        "AH4",
+        "AT4"
+      ],
+      "length_mm": [
+        75.0,
+        65.0,
+        400.0,
+        4235.0,
+        140.0
+      ],
+      "trunk_and_tool_ml": 21.47573103,
+      "all_cut_tube_ml": 24.126449832
+    }
+  ],
+  "pockets": [
+    {
+      "seat": "W12",
+      "pose": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "error": [
+        0.36,
+        0.4
+      ],
+      "part": [
+        64.0,
+        52.0,
+        3.0
+      ],
+      "pocket": [
+        66.0,
+        54.0,
+        2.5
+      ],
+      "side_mm": {
+        "X-": 0.480138,
+        "X+": 0.480138,
+        "Y-": 0.438104,
+        "Y+": 0.438104
+      },
+      "nearest": "Y-",
+      "minimum_mm": 0.438104,
+      "status": "clear",
+      "path": "T2",
+      "t_s": 55.5,
+      "tcp_z_mm": 26.0
+    },
+    {
+      "seat": "W12",
+      "pose": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "error": [
+        0.36,
+        0.4
+      ],
+      "part": [
+        64.0,
+        52.0,
+        3.0
+      ],
+      "pocket": [
+        66.0,
+        54.0,
+        2.5
+      ],
+      "side_mm": {
+        "X-": 0.480138,
+        "X+": 0.480138,
+        "Y-": 0.438104,
+        "Y+": 0.438104
+      },
+      "nearest": "Y-",
+      "minimum_mm": 0.438104,
+      "status": "clear",
+      "path": "pair",
+      "t_s": 167.02,
+      "tcp_z_mm": 26.0
+    },
+    {
+      "seat": "W12",
+      "pose": [
+        0.2400000000000091,
+        0.3199999999999932,
+        0.0
+      ],
+      "error": [
+        0.36,
+        0.4
+      ],
+      "part": [
+        64.0,
+        52.0,
+        3.0
+      ],
+      "pocket": [
+        66.0,
+        54.0,
+        2.5
+      ],
+      "side_mm": {
+        "X-": 0.720138,
+        "X+": 0.240138,
+        "Y-": 0.758104,
+        "Y+": 0.118104
+      },
+      "nearest": "Y+",
+      "minimum_mm": 0.118104,
+      "status": "clear",
+      "path": "corrected",
+      "t_s": 167.02,
+      "tcp_z_mm": 26.0
+    },
+    {
+      "seat": "W12",
+      "pose": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "error": [
+        0.36,
+        0.4
+      ],
+      "part": [
+        64.0,
+        52.0,
+        3.0
+      ],
+      "pocket": [
+        66.0,
+        54.0,
+        2.5
+      ],
+      "side_mm": {
+        "X-": 0.480138,
+        "X+": 0.480138,
+        "Y-": 0.438104,
+        "Y+": 0.438104
+      },
+      "nearest": "Y-",
+      "minimum_mm": 0.438104,
+      "status": "clear",
+      "path": "studio",
+      "t_s": 92.02,
+      "tcp_z_mm": 26.0
+    }
+  ],
+  "QC11_XY_static_Nm": 20.33726922,
+  "QC11_Z_static_Nm": 12.42833119,
+  "moment_screen_sum": 0.005029205,
+  "QC_scope": "Sum of two static moment fractions for orientation only. No manufacturer interaction law, impact or latch validation.",
+  "branch_max_drop_V": 0.39824604,
+  "branch_sum_loss_W": 2.168410852,
+  "resistance_65C_ohm_per_m": 0.028244,
+  "bus_DC_allocation_A": 8.0,
+  "energy_paths_over_ideal": 6,
+  "energy_paths_over_with_bleed": 0,
+  "power_scope": "Worst-cut branch lengths only, contacts and trunk excluded. Phase torque proxy independent of DC allocation. Mechanical energy envelope, no actual DC clamp, switching, losses or thermal rating.",
+  "measured": false
+}

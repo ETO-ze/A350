@@ -1,0 +1,53 @@
+{
+  "events_per_mesh": 10,
+  "trial_groups": 220,
+  "pose_samples": 10300,
+  "bare_before_lock": [
+    {
+      "tool": "T1",
+      "case": "unreferenced",
+      "residual_deg": 0.0,
+      "events": 6,
+      "max_side_mm": 0.46082,
+      "max_tilt_deg": 0.207464,
+      "max_yaw_deg": 0.003363,
+      "min_R70_mm": 0.041727,
+      "min_D04_margin_mm": 0.205394,
+      "flagged": 6,
+      "issues": "POSE"
+    },
+    {
+      "tool": "T2",
+      "case": "unreferenced",
+      "residual_deg": 0.0,
+      "events": 4,
+      "max_side_mm": 0.355382,
+      "max_tilt_deg": 0.165197,
+      "max_yaw_deg": 0.003971,
+      "min_R70_mm": 0.111243,
+      "min_D04_margin_mm": 0.228186,
+      "flagged": 4,
+      "issues": "POSE"
+    }
+  ],
+  "thresholds": {
+    "SIDE_mm": 0.2,
+    "TILT_deg": 0.2,
+    "YAW_deg": 0.25,
+    "prelock_mm": [
+      0,
+      1.5
+    ],
+    "D04_seat_max_mm": 1.6
+  },
+  "method": "Actual a350.fit26.review with a synthetic gauge-test stack. Load the bare station seam before transfer, propagate plate motion and corner perturbations to A61 and the master face. Round the maximum angle, displacement and PRE bounds outward. D04 at 0.90 mm nominal. Evaluate bounding boxes per job, not a statistical sample. Same rack poses can recur in different jobs.",
+  "limits": "Unreferenced = no station-specific alignment. Ideal reference removes all nominal bare elastic displacements/rotations before applying residual biases. Both are conditional. No station compliance, backlash, load-time contact, stand displacement, physical measurement or controller setting inferred. Envelopes can combine extrema from different corners. R70 is a project screening radius, not the metal disk.",
+  "sources": {
+    "a350/fit26.py": "c7d31b34beb6f678a9076dfcbc3707d931e38c4ec13afb25a985431dbeed93d8",
+    "a350/dockfit.py": "3b775f77dc1e2575f3b6ef54ade010d096cc6583958ed61657dc9ca1682bccc7",
+    "engineering/q26_gauge_test.py": "f79d9bd56b1036e4ad6ac3b393d24e3ec5d30e9bab76522d177bd62c578c5434",
+    "engineering/final_coupling.py": "c397cfb74910605415352d533b3e57c92ef2ab8657b0946c5058293903d957e8",
+    "mechanical/Interface/Q26/Gauge/Record.csv": "fd3ad37c8bfdefe4506daee62328909275839a53169d0d080fe98719372df0b9",
+    "verification/Final/Structure/Seam.csv": "52147f85efd9d883a9bd82a9a4a56f229f4cf53647dd91931732d759f6cc1a62"
+  }
+}

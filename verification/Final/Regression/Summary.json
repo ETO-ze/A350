@@ -1,0 +1,41 @@
+{
+  "original_baseline": "bf7d89db638203d04d0a13d5d6749b7f15670c79",
+  "run_counts": {
+    "suite": 40,
+    "board": 8,
+    "generic-diagnostics": 9,
+    "numerical": 25
+  },
+  "zero_exit": 77,
+  "requires_interpretation": 6,
+  "structured_diagnostics": {
+    "noconnects": 13,
+    "opposite_side": 26,
+    "errors": 2569,
+    "warnings": 7
+  },
+  "regenerated_equal": 143,
+  "Q26_equal": 53,
+  "equal_contents_bytes": 11806947,
+  "environment": {
+    "platform": "Windows",
+    "python": "3.14.2",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.17.1",
+      "mujoco": "4.2.0",
+      "shapely": "2.1.2",
+      "ezdxf": "1.4.5",
+      "gmsh": "4.15.2",
+      "qdldl": "0.1.9.post1",
+      "scikit-fem": "13.0.0",
+      "python-fcl": "0.7.0.11",
+      "trimesh": "5.2.6",
+      "unicorn": "2.1.4",
+      "reportlab": "4.4.10",
+      "pymupdf": "1.27.2.3"
+    }
+  },
+  "scope": "Only the working copy was used for new final calculations. Legacy generators used an isolated copy of tracked inputs, existing numerical caches as seeds and the corrected Pylon regression assertion. Matched.csv records rewritten files whose final byte contents agree. Repetition checks do not establish physical correctness.",
+  "logs": "Per-run SHA256 is a record for comparison against the original local stdout archive. Re-running may vary with duration and platform. No output was taken from a live device."
+}

@@ -1,0 +1,15 @@
+{
+  "step_sha256": "7377da23ca008b42eff805fe7ae133ee93c1bcb94dfcdf993556e0017d5b42ea",
+  "solids": 2054,
+  "screws": 519,
+  "stock_ducts": 10,
+  "lid_mm": 2.0,
+  "tool_stroke_mm": 75.0,
+  "min_volume_mm3": 0.0001,
+  "probes": 1038,
+  "pairs": 1893,
+  "static_contacts": 654,
+  "setup_contacts": 29,
+  "affected_positions": 10,
+  "method": "Open 10 ducts in memory, keep whole loose hoses at their installed loci. Presence by join. Head and bit only. No hand, socket swing, torque, live tests or acceptance."
+}

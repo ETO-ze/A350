@@ -1,0 +1,7 @@
+﻿schedule,off_node_reply,timings,trip_on_position_feedback,stops_short_of_30,at_least_one_motor_still_on
+queued_DAR,1,54,27,24,24
+queued_DAR,0,54,27,24,0
+retry_model,1,54,3,0,0
+retry_model,0,54,3,0,0
+stagger_model,1,54,7,1,1
+stagger_model,0,54,7,1,0

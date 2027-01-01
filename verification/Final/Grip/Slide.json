@@ -1,0 +1,97 @@
+{
+  "trials": 150,
+  "steps": 706800,
+  "mujoco": "4.2.0",
+  "stem": 84,
+  "local_controls": 54,
+  "local_touches": 0,
+  "rim": 0,
+  "other": 0,
+  "summary": [
+    {
+      "path": "T1",
+      "load": "6x50g",
+      "trials": 71,
+      "K_N_per_mm": 2.359299103,
+      "dx_free_mm": 1.060477327,
+      "slide_mm": 0.033913276,
+      "bend_mm": -0.380200347,
+      "sampled_slide_range_mm": [
+        0.001956377,
+        0.345169152
+      ],
+      "max_delta_vs_62_5us_mm": [
+        0.001962664,
+        0.00083345
+      ],
+      "uncalibrated_corners": 24,
+      "corners_stem": 24,
+      "corner_peak_slide_mm": 0.741946605,
+      "worst_residual_open_mm": 0.247007027
+    },
+    {
+      "path": "pair",
+      "load": "6x50g",
+      "trials": 2,
+      "K_N_per_mm": 2.359299103,
+      "dx_free_mm": 1.060477327,
+      "slide_mm": 0.033913276,
+      "bend_mm": -0.380200347
+    },
+    {
+      "path": "corrected",
+      "load": "6x50g",
+      "trials": 2,
+      "K_N_per_mm": 2.377028804,
+      "dx_free_mm": 1.060469528,
+      "slide_mm": 0.033971583,
+      "bend_mm": -0.380076404
+    },
+    {
+      "path": "studio",
+      "load": "6x50g",
+      "trials": 2,
+      "K_N_per_mm": 2.359299103,
+      "dx_free_mm": 1.061139854,
+      "slide_mm": 0.03362971,
+      "bend_mm": -0.381132673
+    },
+    {
+      "path": "R350",
+      "load": "6x50g",
+      "trials": 71,
+      "K_N_per_mm": 3.729113493,
+      "dx_free_mm": 0.76869096,
+      "slide_mm": 0.004403121,
+      "bend_mm": -0.121230148,
+      "sampled_slide_range_mm": [
+        4.0007e-05,
+        0.076425896
+      ],
+      "max_delta_vs_62_5us_mm": [
+        0.000766281,
+        0.000153796
+      ],
+      "uncalibrated_corners": 24,
+      "corners_stem": 12,
+      "corner_peak_slide_mm": 0.476619568,
+      "worst_residual_open_mm": 0.01654749
+    },
+    {
+      "path": "R350",
+      "load": "E-2+2-24",
+      "trials": 2,
+      "K_N_per_mm": 3.729113493,
+      "dx_free_mm": 0.76869096,
+      "slide_mm": 0.004164455,
+      "bend_mm": -0.121454358
+    }
+  ],
+  "anchors": {
+    "Inputs/Bodies.json": "e425e9880419ceb97623dcb35107034b5af75fb4007bfb5e4223af453c57d040",
+    "Inputs/Partitions.json": "619147dd4f83e3119101d8cbef9ca35d5381390b97ca6e8f08b9b553721f5d83",
+    "Structure/Systems.csv": "13e6d068a97301d73473247022f092d2b34486ceb1bcd9cddbe3911557b76dc4",
+    "Grip/SolidSummary.csv": "7d2beba22ca67e097b50bf09eaf509027e55dcb13d721477c14023f52ca3426c"
+  },
+  "scope": "WB1 closure only. Four straight rim walls, rounded PB1 sides, flat floor, box hook features. Closure-end gravity pose held fixed (<0.001 mm/component variation over stroke). Free C6. Hypothetical common horizontal support spring from six fine-mesh plates, 70% damping ratio, per jaw mass 25 g and gains 60 kN/m and 65 N s/m. Jaw contact coefficient 0.10. Floor coefficients screened, not measured. Artificial 50 ms initial and 100 ms end dwell. Primary values at end of commanded stroke before extra dwell. Step differences compare 250 and 125 us against 62.5 us. No certification of jam, force, lift or retention."
+}
